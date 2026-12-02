@@ -156,6 +156,8 @@
 }
 
 .metaTable td { padding: .28rem 1rem .28rem 0; vertical-align: top; }
+/* Long email addresses wrap instead of pushing the table past the card on phones. */
+.metaTable td:last-child { overflow-wrap: anywhere; }
 
 .metaKey {
   font-size: .62rem;
@@ -623,6 +625,8 @@
 
 @media print {
   .pkg { break-inside: avoid; page-break-inside: avoid; background: #fff; }
+  /* Keep a package section's heading and intro on the same page as the package. */
+  .sec:has(.pkg) { break-inside: avoid; page-break-inside: avoid; }
   .pkgName { font-size: 10.5pt; }
   .pkgPrice { font-size: 11pt; }
   .pkgMeta, .pkgPriceNote { font-size: 8pt; }
