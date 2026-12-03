@@ -359,7 +359,9 @@ export default function ProposalPage() {
         if (!data) return
         setOffer(data)
         setPageState('ok')
-        fetch(`https://admin.pmax.online/api/proposals/${code}/viewed`, { method: 'POST' }).catch(() => {})
+        // credentials: an admin session cookie tells the API that this is our
+        // own open, not the client's, so viewed_at stays untouched.
+        fetch(`https://admin.pmax.online/api/proposals/${code}/viewed`, { method: 'POST', credentials: 'include' }).catch(() => {})
       })
       .catch(() => setPageState('error'))
   }, [code])
