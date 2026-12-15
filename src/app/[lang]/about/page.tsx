@@ -39,7 +39,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
         <section className="page-intro">
           <div className="container">
             <nav className="page-intro-crumbs" aria-label="Breadcrumb">
-              <Link href={p}>Home</Link><span className="sep">/</span>
+              <Link href={`${p}/`}>Home</Link><span className="sep">/</span>
               <span>{a.eyebrow}</span>
             </nav>
             <span className="page-intro-eyebrow">{a.eyebrow}</span>
@@ -50,13 +50,19 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
 
         <section className="container" style={{ padding: '48px 0' }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
-            <li className="stat"><span className="stat-num">2023</span><span className="stat-label">{lang === 'de' ? 'Gründung auf Mallorca durch Philipp Enders' : lang === 'es' ? 'Fundada en Mallorca por Philipp Enders' : 'Founded in Mallorca by Philipp Enders'}</span></li>
+            {a.stats.map(s => (
+              <li key={s.num} className="stat"><span className="stat-num">{s.num}</span><span className="stat-label">{s.label}</span></li>
+            ))}
           </ul>
         </section>
 
         <section className="section">
           <div className="container about-layout">
             <div className="prose reveal">
+              <div className="cmp-takeaway">
+                <span className="k">{a.takeawayLabel}</span>
+                <p>{a.takeaway}</p>
+              </div>
               <h2>{a.whyTitle}</h2>
               {a.whyText}
               <h2>{a.howTitle}</h2>
@@ -67,11 +73,18 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
                   <li key={b.strong}><strong>{b.strong}</strong> {b.text}</li>
                 ))}
               </ul>
+              <h2>{a.fitTitle}</h2>
+              {a.fitText}
+              <h2>{a.workTitle}</h2>
+              {a.workText}
+              <h2>{a.reviewsTitle}</h2>
+              <p>{a.reviewsText}</p>
+              <h2>{a.feesTitle}</h2>
+              <p>{a.feesText}</p>
               <h2>{a.certsTitle}</h2>
               <p>{a.certsText}</p>
               <h2>{a.servicesTitle}</h2>
               <p>{a.servicesText}</p>
-              <p>{a.casesText}</p>
             </div>
 
             <aside style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
@@ -106,7 +119,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
               <div className="reveal" style={{ border: '1px solid var(--color-ultraviolet)', borderRadius: 'var(--radius-card)', padding: 28 }}>
                 <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: 'var(--color-ultraviolet)', marginBottom: 14 }}>{a.startTitle}</div>
                 <p style={{ fontFamily: 'var(--font-sans)', fontSize: 14, lineHeight: 1.6, color: '#e9e9e9', margin: '0 0 18px' }}>{a.startDeck}</p>
-                <Link href={`${p}/contact`} className="btn-primary" style={{ display: 'flex', justifyContent: 'center' }}>
+                <Link href={`${p}/contact/`} className="btn-primary" style={{ display: 'flex', justifyContent: 'center' }}>
                   {a.startCta} <span className="arrow" aria-hidden="true">→</span>
                 </Link>
               </div>

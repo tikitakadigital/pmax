@@ -45,8 +45,8 @@ export const testimonials: Testimonial[] = [
     date: '2026-11-16',
     quote: {
       de: 'Sie haben sich die Zeit genommen, unser Produkt und unsere Zielgruppe besser kennenzulernen.',
-      en: 'They took the time to get to know our product and our audience properly.',
-      es: 'Se tomaron el tiempo de conocer bien nuestro producto y nuestro público.',
+      en: 'They took the time to get to know our product and our audience better.',
+      es: 'Se tomaron el tiempo de conocer mejor nuestro producto y nuestro público.',
     },
   },
   {

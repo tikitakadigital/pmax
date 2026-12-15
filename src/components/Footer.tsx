@@ -57,19 +57,19 @@ const content = {
     tag: 'Digital marketing from Mallorca, for brands across Europe.',
     services: 'Services', industries: 'Industries', company: 'Company', office: 'Mallorca office',
     copyright: '© 2026 pmax Online S.L. · VAT ES B44964633 · Calvià, Mallorca',
-    links: { about: 'About pmax', cases: 'Work', blog: 'Journal', contact: 'Contact' },
+    links: { about: 'About pmax', cases: 'Work', pricing: 'Pricing', reviews: 'Reviews', blog: 'Journal', contact: 'Contact' },
   },
   de: {
     tag: 'Digitales Marketing von Mallorca, für Marken in ganz Europa.',
     services: 'Leistungen', industries: 'Branchen', company: 'Unternehmen', office: 'Büro Mallorca',
     copyright: '© 2026 pmax Online S.L. · USt-IdNr. ES B44964633 · Calvià, Mallorca',
-    links: { about: 'Über pmax', cases: 'Referenzen', blog: 'Journal', contact: 'Kontakt' },
+    links: { about: 'Über pmax', cases: 'Referenzen', pricing: 'Preise', reviews: 'Erfahrungen', blog: 'Journal', contact: 'Kontakt' },
   },
   es: {
     tag: 'Marketing digital desde Mallorca, para marcas en toda Europa.',
     services: 'Servicios', industries: 'Sectores', company: 'Empresa', office: 'Oficina Mallorca',
     copyright: '© 2026 pmax Online S.L. · NIF B44964633 · Calvià, Mallorca',
-    links: { about: 'Sobre pmax', cases: 'Trabajo', blog: 'Blog', contact: 'Contacto' },
+    links: { about: 'Sobre pmax', cases: 'Trabajo', pricing: 'Precios', reviews: 'Opiniones', blog: 'Blog', contact: 'Contacto' },
   },
 }
 
@@ -132,6 +132,8 @@ export default function Footer({ locale = 'en' }: { locale?: string }) {
             <ul>
               <li><Link href={`${p}/about`}>{t.links.about}</Link></li>
               <li><Link href={`${p}/cases`}>{t.links.cases}</Link></li>
+              <li><Link href={locale === 'de' ? '/de/preise/' : locale === 'es' ? '/es/precios/' : '/pricing/'}>{t.links.pricing}</Link></li>
+              <li><Link href={locale === 'de' ? '/de/erfahrungen/' : locale === 'es' ? '/es/opiniones/' : '/reviews/'}>{t.links.reviews}</Link></li>
               <li><Link href={`${p}/blog`}>{t.links.blog}</Link></li>
               <li><Link href={`${p}/contact`}>{t.links.contact}</Link></li>
               {legalLinks.map(l => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}

@@ -158,7 +158,7 @@ export const serviceDetails: ServiceDetail[] = [
           <li><strong>Lead-generation businesses</strong>, from training providers to B2B services and franchise networks, where the hard part is telling Google which enquiries are worth something.</li>
           <li><strong>SaaS and regulated products</strong> with a long road from click to customer. <a href="/cases/imero/">IMERO</a> runs campaigns in 11 languages.</li>
         </ul>
-        <p>We work in English, German and Spanish, from Calvià in Mallorca. If your campaigns target Spain specifically (regional CPCs, Catalan, Spanish Merchant Center settings), see our page on <a href="/google-ads-agency-spain/">Google Ads in Spain</a>. This page is about how we run an account wherever it sells.</p>
+        <p>We work in English, German and Spanish, from Calvià in Mallorca. If your campaigns target Spain specifically (regional CPCs, Catalan, Spanish Merchant Center settings), see our page on <a href="/google-ads-agency-spain/">Google Ads in Spain</a>. For online shops, <a href="/google-ads-agency-ecommerce-spain/">Google Ads for e-commerce</a> covers Shopping, Performance Max and the feed in more detail. This page is about how we run an account wherever it sells.</p>
 
         <h2>What we usually find when we take over an account</h2>
         <ul>
@@ -241,7 +241,7 @@ export const serviceDetails: ServiceDetail[] = [
         <p>More in our <a href="/cases/">case studies</a>.</p>
 
         <h2>How we charge</h2>
-        <p>A flat monthly fee, agreed before we start, never a percentage of your media spend. Typical retainers run €1,500–€5,000 a month depending on scope and number of channels. You pay Google directly; we never handle your media budget. Because our fee doesn&apos;t grow with your spend, we have no reason to push a bigger budget, and sometimes we recommend a smaller one. <a href="/blog/agency-pricing-honest/">Why we price this way</a>.</p>
+        <p>A flat monthly fee, agreed before we start, never a percentage of your media spend. Typical retainers run €1,500–€5,000 a month depending on scope and number of channels. You pay Google directly; we never handle your media budget. Because our fee doesn&apos;t grow with your spend, we have no reason to push a bigger budget, and sometimes we recommend a smaller one. <a href="/blog/agency-pricing-honest/">Why we price this way</a>. Our day rate, published market prices and how to compare offers: <a href="/pricing/">Pricing</a>.</p>
         <p>Minimum term: three months, then monthly.</p>
       </>
     ),

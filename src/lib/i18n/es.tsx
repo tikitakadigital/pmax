@@ -123,22 +123,33 @@ export const es = {
   },
 
   about: {
-    metaTitle: 'Sobre pmax — agencia de marketing digital en Mallorca | pmax',
-    metaDesc: 'Equipo senior de marketing digital en Calvià, Mallorca. Google Ads, SEO y visibilidad en IA para marcas en Europa. Tarifas fijas, sin burocracia de agencia.',
+    metaTitle: 'Sobre pmax: agencia de Google Ads y SEO en Mallorca | pmax',
+    metaDesc: 'Fundada en 2023 en Calvià (Mallorca) por Philipp Enders. Google Ads, SEO y visibilidad en IA en español, inglés y alemán. Tarifa fija, sin % del gasto.',
     eyebrow: 'Sobre pmax',
-    title: <>Un equipo pequeño.<br />Un método <em>con criterio</em>.</>,
-    deck: 'Un equipo compacto de especialistas en marketing, analítica y creatividad con base en Calvià, Mallorca — desarrollamos programas de performance y visibilidad en IA para marcas en toda Europa.',
-    whyTitle: 'Por qué existimos',
+    title: <>Menos cosas, <br /><em>bien hechas</em>.</>,
+    deck: 'pmax es una agencia de performance marketing y visibilidad en IA con sede en Calvià, Mallorca. La fundó Philipp Enders en 2023, y él sigue gestionando cuentas de clientes personalmente. Llevamos Google Ads, paid social, SEO y visibilidad en buscadores de IA para marcas de toda Europa, en español, inglés y alemán, con una tarifa mensual fija que nunca es un porcentaje de tu inversión publicitaria.',
+    stats: [
+      { num: '2023', label: 'Fundada en Calvià, Mallorca, por Philipp Enders' },
+      { num: '3', label: 'Idiomas de trabajo: español, inglés y alemán' },
+      { num: '0 %', label: 'De tu inversión publicitaria como honorario' },
+      { num: '700 €', label: 'Tarifa diaria detrás de cada propuesta' },
+    ],
+    takeawayLabel: 'En resumen',
+    takeaway: 'Una agencia de Google Ads, paid social, SEO y visibilidad en IA, fundada en 2023 y con sede en Calvià. El fundador trabaja en las cuentas de los clientes. Una tarifa fija de 1.500 a 5.000 € al mes, con un plazo mínimo de tres meses y después mes a mes. Tus cuentas publicitarias siguen a tu nombre, y cada cambio relevante lleva una nota escrita el mismo día laborable.',
+    whyTitle: 'Por qué existe pmax',
     whyText: (
       <>
         <p>
-          La mayoría de agencias digitales venden canales. Nosotros vendemos un sistema. Hace dos años, nuestro fundador Philipp Enders era director de crecimiento en el lado del cliente, viendo cómo las agencias presentaban siempre el mismo deck de Google + Meta + algo de SEO, independientemente de la empresa que tenían delante. Decidió construir algo diferente: un equipo pequeño que hace menos cosas pero más en profundidad, con la capacidad técnica de arreglar un setup de tracking de verdad o reconstruir un product feed — no solo hablar de ello en reuniones.
+          La mayoría de agencias digitales venden canales: Google, Meta y algo de SEO, presentados en el mismo deck sea cual sea la empresa que tienen delante. Philipp Enders ha visto muchos de esos decks. Antes de pmax fundó y dirigió <a href="https://tikitaka.digital" target="_blank" rel="noopener">tikitaka.digital</a>, una agencia en Hamburgo. En 2023 puso en marcha pmax en Calvià, Mallorca, con una idea más acotada: hacer menos cosas, con más profundidad, y tener la capacidad técnica de arreglar de verdad un setup de tracking o reconstruir un feed de productos, en lugar de discutirlo en reuniones.
         </p>
         <p>
-          Dos años después, los principios no han cambiado. Elegimos clientes a los que creemos que podemos ayudar de verdad. Les decimos la verdad, incluidas las partes que no quieren escuchar. Cobramos tarifas fijas, no porcentajes de la inversión publicitaria, porque nunca queremos tener un incentivo económico para recomendar más publicidad de la que es realmente necesaria.
+          Los principios son los mismos que en 2023. Aceptamos clientes a los que creemos que podemos ayudar de verdad. Les decimos la verdad, también lo que no quieren oír. Y cobramos una tarifa fija, no un porcentaje de la inversión en medios, porque no queremos tener nunca un motivo económico para recomendar más publicidad de la que necesita un negocio.
         </p>
         <p>
-          Si en la primera llamada vemos que no somos el equipo adecuado para ti, te lo decimos. No aceptamos proyectos que no podemos mover.
+          Philipp sigue gestionando cuentas él mismo y escribe la mayoría de los artículos de nuestro blog. Google Ads, paid social, SEO, analítica y visibilidad en IA se trabajan desde Calvià, con los mismos datos y hacia el mismo objetivo, de modo que una decisión de presupuesto en un canal se valora también por lo que provoca en los demás.
+        </p>
+        <p>
+          Philipp también es cofundador de <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, una plataforma de seguimiento de citas en IA. La usamos para medir lo que ChatGPT, Perplexity, Gemini, Claude y los AI Overviews de Google dicen de nuestros clientes, y de pmax. Para que lo sepas desde el principio: cuando la recomendamos, nuestro fundador tiene participación en ella.
         </p>
       </>
     ),
@@ -146,43 +157,95 @@ export const es = {
     howText: (
       <>
         <p>
-          Cada proyecto empieza con dos semanas de escucha activa: abrimos los datos, hablamos con tu equipo, entendemos el negocio. No sugerimos nada hasta que nos hemos ganado una opinión. Después: un plan escrito, un alcance definido, una tarifa mensual fija y sesiones de trabajo semanales donde ves lo que se está construyendo.
+          Todos los proyectos siguen el mismo orden. No es una metodología con nombre propio, solo la secuencia que nos impide optimizar lo que no es.
         </p>
-        <p>Sin &ldquo;discovery sprints&rdquo; ni &ldquo;talleres de co-creación&rdquo;. Trabajamos, compartimos el avance y entregamos.</p>
+        <ol>
+          <li><strong>Una primera llamada de 30 minutos, gratis.</strong> Nos cuentas qué quieres hacer crecer. Te decimos con honestidad si somos la agencia adecuada para ello. A veces no lo somos.</li>
+          <li><strong>Un diagnóstico gratuito.</strong> Danos acceso de lectura a tus cuentas publicitarias y recibes un diagnóstico de una página con tres cosas concretas que arreglar. Para la búsqueda con IA, nuestra <a href="/es/services/geo-audit/">auditoría GEO</a> gratuita muestra lo que las plataformas de IA dicen hoy de ti y en qué fuentes se apoyan.</li>
+          <li><strong>Primero, escuchar.</strong> Antes de proponer nada, revisamos las cuentas y hablamos con quienes venden, con quienes mantienen la web y con quien conoce tus márgenes.</li>
+          <li><strong>Un plan por escrito con un alcance cerrado:</strong> qué canales, qué mercados e idiomas, cuánto trabajo de creatividades y landing pages. De ese alcance sale la tarifa mensual.</li>
+          <li><strong>Primero la medición, después las pujas.</strong> Acordamos contigo qué cuenta como conversión y arreglamos cómo se mide antes de tocar pujas o presupuestos. Si tocas las pujas primero, la cuenta solo mejora en comprar lo equivocado.</li>
+        </ol>
+        <p>Una vez en marcha, esto es lo que recibes:</p>
+        <ul>
+          <li><strong>Una nota por cada cambio relevante, el mismo día laborable:</strong> qué cambia, por qué, qué esperamos y cuándo y cómo comprobaremos si ha funcionado.</li>
+          <li><strong>Un registro de cambios compartido</strong> con todas las notas, que puedes abrir cuando quieras.</li>
+          <li><strong>Una nota de estado breve cada dos semanas</strong>, además del informe mensual.</li>
+          <li><strong>Un informe mensual</strong> sobre leads, reservas o ingresos según tus propios sistemas, contrastado con lo que dicen las plataformas publicitarias.</li>
+          <li><strong>Cuentas a tu nombre.</strong> Google Ads, Meta, Merchant Center y la analítica son tuyos. Si dejamos de trabajar juntos, te lo quedas todo.</li>
+        </ul>
+        <p>
+          Las notas de cambios nacieron de una crítica. Los cinco clientes que nos valoraron en Sortlist en noviembre de 2026 dijeron que les habría gustado recibir actualizaciones más detalladas sobre el avance. Desde diciembre de 2026 trabajamos así con todos los clientes.
+        </p>
       </>
     ),
     beliefsTitle: 'En qué creemos',
     beliefs: [
-      { strong: 'Los fundamentos aburridos primero.', text: 'El tracking, los feeds, los datos estructurados y el diseño de conversión marcan la mayor parte de la diferencia. Todo lo demás amplifica.' },
-      { strong: 'Beneficio, no facturación.', text: 'Un número de ROAS que ignora el margen es ficción de marketing.' },
-      { strong: 'El creativo es un sistema, no un accesorio.', text: 'El algoritmo decide qué anuncio mostrar — pero tú decides qué anuncios existen.' },
-      { strong: 'La visibilidad en IA es el nuevo SEO.', text: 'Las marcas que aparecen en ChatGPT y Perplexity en 2026 dominarán la próxima década de adquisición orgánica.' },
-      { strong: 'La honestidad se acumula.', text: 'Decirle a un cliente que su cuenta no está rota — cuando realmente no lo está — es lo que nos da relaciones de cinco años.' },
+      { strong: 'Primero, los fundamentos aburridos.', text: 'El tracking, los feeds, los datos estructurados y el diseño de conversión marcan la mayor parte de la diferencia. Todo lo demás solo lo amplifica.' },
+      { strong: 'Beneficio, no facturación.', text: 'Un ROAS que ignora el margen es ficción de marketing. Siempre que podemos, fijamos los objetivos sobre el margen bruto, no sobre la facturación.' },
+      { strong: 'El creativo es un sistema, no un accesorio.', text: 'El algoritmo decide qué anuncio se muestra. Qué anuncios existen lo sigues decidiendo tú.' },
+      { strong: 'Las respuestas de la IA ya son parte de la búsqueda.', text: 'Los compradores piden a ChatGPT, Perplexity y Gemini listas de proveedores. Aparecer ahí lo tratamos como trabajo de búsqueda y lo medimos igual: con una línea base por motor y el número de respuestas detrás de cada porcentaje.' },
+      { strong: 'La honestidad se acumula.', text: 'Decirle a un cliente que su cuenta no está rota, cuando no lo está, nos puede costar un proyecto. Preferimos ser la agencia en la que se confía cuando algo sí se rompe.' },
+      { strong: 'Tus datos son tuyos.', text: 'Montamos las cuentas, el tracking y los informes de forma que puedas seguir sin nosotros.' },
     ],
+    fitTitle: 'Cuándo no somos la agencia adecuada',
+    fitText: (
+      <>
+        <p>Preferimos decirlo en la primera llamada que a los tres meses:</p>
+        <ul>
+          <li><strong>Tu inversión publicitaria mensual es menor que nuestra tarifa.</strong> Pagarías más por la gestión que por los anuncios. Un plan estandarizado, o una auditoría puntual para que lleves la cuenta tú mismo, te servirá mejor.</li>
+          <li><strong>Necesitas solicitudes en pocas semanas a través del SEO o la visibilidad en IA.</strong> Ambos tardan meses en dar resultados. La búsqueda de pago es el camino más rápido.</li>
+          <li><strong>Nadie puede cambiar tu web.</strong> La mayor parte del trabajo de SEO y visibilidad en IA se hace en la propia web. Sin ese acceso, podemos hacer poco.</li>
+        </ul>
+      </>
+    ),
+    workTitle: 'Nuestro trabajo',
+    workText: (
+      <>
+        <p>
+          En nuestra <a href="/es/cases/">página de casos</a> hay once casos de estudio. Nueve son proyectos de pmax. Dos son campañas que Philipp dirigió en 2020, antes de fundar pmax, y están señaladas como tales. Todas las cifras que citamos salen de esas páginas. Algunos ejemplos:
+        </p>
+        <ul>
+          <li><a href="/es/cases/centro-formacion-google-ads/">Un centro de formación con varias sedes</a> cuyo panel contaba visitas a páginas como conversiones. Primero rehicimos el tracking en torno a solicitudes reales; después, la cuenta generó 2,2 veces más leads con el mismo presupuesto.</li>
+          <li><a href="/es/cases/gabionas/">Gabiona</a>: Google Shopping y remarketing dinámico en cinco mercados europeos, con el mismo presupuesto de Google Ads que el año anterior.</li>
+          <li><a href="/es/cases/luxaflex/">La red de distribuidores de Luxaflex</a>: la búsqueda de pago reconstruida en torno a búsquedas de marca, genéricas, locales y de ofertas, con las búsquedas locales asignadas al distribuidor más cercano.</li>
+          <li><a href="/es/cases/imero/">IMERO</a>: Google Ads y trabajo en landing pages para un producto SaaS regulado en 11 idiomas.</li>
+          <li><a href="/es/cases/ledxpress/">LEDXpress</a> y <a href="/es/cases/unisono/">Unisono Luxury Homes</a>: una reconstrucción SEO para una tienda online europea, y SEO, Google Ads, Microsoft Ads y desarrollo web gestionados como un único programa semanal para una marca de villas de lujo.</li>
+          <li>Programas de SEO para <a href="/es/cases/primundus/">PRIMUNDUS</a>, <a href="/es/cases/preo/">PREO Software</a> y <a href="/es/cases/empresa-energetica/">una empresa energética B2B</a>.</li>
+        </ul>
+        <p>
+          Las dos campañas anteriores son de 2020, antes de pmax: una campaña de marca en Meta para <a href="/es/cases/automocion/">Jaguar Land Rover</a> y campañas de LinkedIn para captar inscripciones a eventos de <a href="/es/cases/inversor-capital-riesgo/">un inversor de capital riesgo</a>. Las mostramos porque el método es el mismo que seguimos usando.
+        </p>
+      </>
+    ),
+    reviewsTitle: 'Qué dicen los clientes',
+    reviewsText: <>Nuestros clientes nos han valorado en Sortlist, Google y Clutch. En nuestra página de <a href="/es/opiniones/">opiniones</a> está cada valoración con su fuente y su fecha, y citamos tanto lo que elogiaron como lo que criticaron. Si quieres hablar con un cliente de tu sector, pídenoslo y te ponemos en contacto.</>,
+    feesTitle: 'Cuánto cobramos',
+    feesText: <>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 €, según el número de canales y el alcance que acordemos por escrito. Nunca un porcentaje de tu inversión publicitaria: a Google, Meta y cualquier otra plataforma les pagas tú directamente, y nosotros nunca gestionamos tu presupuesto de medios. Nuestra tarifa diaria es de 700 € por una jornada de ocho horas. Es la base de nuestras propuestas, para que puedas calcular cuántas horas compra una tarifa mensual. El plazo mínimo es de tres meses; después, mes a mes. Los detalles, con los precios que publican otras agencias para comparar, están en nuestra página de <a href="/es/precios/">precios</a>.</>,
     certsTitle: 'Certificaciones y partnerships',
     certsText: 'Google Partner. Meta Business Partner. Microsoft Advertising Partner. Gestión de datos de clientes alineada con ISO 27001.',
     servicesTitle: 'Qué hacemos',
     servicesText: (
       <>
-        Gestionamos{' '}<a href="/es/services/google-ads/">Google Ads</a>,{' '}
+        <a href="/es/services/google-ads/">Google Ads</a>,{' '}
         <a href="/es/services/paid-social/">paid social</a>,{' '}
         <a href="/es/agencia-seo-mallorca/">SEO</a>,{' '}
         <a href="/es/services/ai-visibility/">visibilidad en IA</a>,{' '}
         <a href="/es/services/analytics/">analítica</a>,{' '}
         <a href="/es/services/conversion-design/">diseño de conversión</a> y{' '}
-        <a href="/es/services/creative/">producción creativa</a> y{' '}
-        <a href="/es/services/visibility-engineering/">Visibility Engineering</a> — nueve servicios, un sistema.{' '}
+        <a href="/es/services/creative/">producción creativa</a>. Además,{' '}
+        <a href="/es/services/visibility-engineering/">Visibility Engineering</a>, que lleva SEO, visibilidad en IA, PR digital y reputación como un solo plan, y la{' '}
+        <a href="/es/services/geo-audit/">auditoría GEO</a> gratuita. La mayoría de clientes empiezan con uno o dos servicios.{' '}
         <a href="/es/services/">Ver todos los servicios →</a>
       </>
     ),
-    casesText: <>Una selección de <a href="/es/cases/">casos de estudio</a> está disponible en nuestro archivo de trabajo — once proyectos con los números reales.</>,
     startTitle: 'Iniciar un proyecto',
-    startDeck: 'La primera llamada dura 30 minutos — a nuestra costa. Cuéntanos qué quieres construir.',
+    startDeck: 'La primera llamada dura 30 minutos y es gratis. Cuéntanos qué quieres hacer crecer y te diremos si somos la agencia adecuada para ello.',
     startCta: 'Reservar llamada',
     contactCta: 'Reservar llamada',
     leadershipLabel: 'Dirección',
     founderRole: 'Fundador y Director',
-    founderBio: <>Más de 20 años en marketing digital. Fundador de <a href="https://tikitaka.digital" target="_blank" rel="noopener" style={{ color: 'var(--color-jelly-mint)', borderBottom: '1px solid' }}>tikitaka.digital</a> en Hamburgo antes de abrir pmax en Mallorca. Escribe la mayor parte de nuestro blog y gestiona cuentas personalmente.</>,
+    founderBio: <>Más de 20 años en marketing digital. Fundador de <a href="https://tikitaka.digital" target="_blank" rel="noopener" style={{ color: 'var(--color-jelly-mint)', borderBottom: '1px solid' }}>tikitaka.digital</a> en Hamburgo antes de abrir pmax en Mallorca en 2023. Cofundador de <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-jelly-mint)', borderBottom: '1px solid' }}>CrunchJunkie</a>, una plataforma de seguimiento de citas en IA. Escribe la mayor parte de nuestro blog y gestiona cuentas personalmente.</>,
     officeLabel: 'Oficina Mallorca',
   },
 
@@ -226,6 +289,7 @@ export const es = {
       {
         q: '¿Por qué cobráis tarifas fijas y no un porcentaje de la inversión?',
         a: 'Porque los porcentajes crean incentivos perversos — las agencias acaban recomendando presupuestos mayores para aumentar sus propios ingresos. Una tarifa fija nos alinea con lo que es realmente correcto para tu negocio, aunque eso signifique recomendar gastar menos.',
+        link: { href: '/es/precios/', label: 'Precios y cómo comparar agencias →' },
       },
       {
         q: '¿Dónde está pmax y en qué mercados trabajáis?',
@@ -375,7 +439,7 @@ export const es = {
             <li><strong>Negocios que viven de captar solicitudes</strong>: centros de formación, servicios B2B, redes de franquicias. Lo difícil es enseñarle a Google qué solicitud vale algo de verdad.</li>
             <li><strong>SaaS y productos regulados</strong>, con un camino largo del clic al cliente. <a href="/es/cases/imero/">IMERO</a> tiene campañas en 11 idiomas.</li>
           </ul>
-          <p>Trabajamos desde Calvià, en Mallorca. Si tus campañas van dirigidas a España en concreto (CPC por regiones, catalán, configuración del Merchant Center para España), consulta nuestra página de <a href="/es/agencia-google-ads-espana/">agencia de Google Ads en España</a>. Aquí explicamos cómo llevamos una cuenta, venda donde venda.</p>
+          <p>Trabajamos desde Calvià, en Mallorca. Si tus campañas van dirigidas a España en concreto (CPC por regiones, catalán, configuración del Merchant Center para España), consulta nuestra página de <a href="/es/agencia-google-ads-espana/">agencia de Google Ads en España</a>. Para tiendas online, la página de <a href="/es/agencia-google-ads-ecommerce/">agencia de Google Ads para ecommerce</a> entra en detalle en Shopping, Performance Max y el feed. Aquí explicamos cómo llevamos una cuenta, venda donde venda.</p>
 
           <h2>Lo que casi siempre encontramos al heredar una cuenta</h2>
           <ul>
@@ -458,7 +522,7 @@ export const es = {
           <p>Más en nuestros <a href="/es/cases/">casos de éxito</a>.</p>
 
           <h2>Cuánto cuesta</h2>
-          <p>Una tarifa mensual fija, acordada antes de empezar, nunca un porcentaje de tu inversión. Los retainers habituales van de 1.500 a 5.000 € al mes según el alcance y el número de canales. La inversión se la pagas tú directamente a Google, y nosotros no tocamos ese dinero. Como nuestro honorario no sube con tu gasto, no tenemos ningún motivo para empujarte a invertir más, y a veces te recomendamos menos. <a href="/es/blog/agency-pricing-honest/">Por qué cobramos así</a>.</p>
+          <p>Una tarifa mensual fija, acordada antes de empezar, nunca un porcentaje de tu inversión. Los retainers habituales van de 1.500 a 5.000 € al mes según el alcance y el número de canales. La inversión se la pagas tú directamente a Google, y nosotros no tocamos ese dinero. Como nuestro honorario no sube con tu gasto, no tenemos ningún motivo para empujarte a invertir más, y a veces te recomendamos menos. <a href="/es/blog/agency-pricing-honest/">Por qué cobramos así</a>. Tarifa por día, precios publicados en el mercado y cómo comparar ofertas: <a href="/es/precios/">Precios</a>.</p>
           <p>Permanencia mínima: tres meses; después, mes a mes.</p>
         </>
       ),
@@ -1169,7 +1233,7 @@ export const es = {
       prose: (
         <>
           <h2>Para quién es</h2>
-          <p>Para tiendas online con producto propio o una selección cuidada, normalmente con Google como principal canal de pago y muchas veces en más de un país. Dos de nuestros casos publicados son tiendas online. <a href="/es/cases/gabionas/">Gabiona</a>, fabricante alemán de gaviones, vende en toda Europa; llevamos Google Shopping y el remarketing dinámico en los cinco mercados fuera de Alemania. <a href="/es/cases/ledxpress/">LEDXpress</a>, una tienda europea de iluminación LED, aumentó sus ingresos mensuales un 365 % en ocho meses con un programa de SEO. Si vendes sobre todo en tiendas físicas o a través de una red de distribuidores, te encaja mejor nuestra página de <a href="/es/industries/retail/">retail</a>.</p>
+          <p>Para tiendas online con producto propio o una selección cuidada, normalmente con Google como principal canal de pago y muchas veces en más de un país. Dos de nuestros casos publicados son tiendas online. <a href="/es/cases/gabionas/">Gabiona</a>, fabricante alemán de gaviones, vende en toda Europa; llevamos Google Shopping y el remarketing dinámico en los cinco mercados fuera de Alemania. <a href="/es/cases/ledxpress/">LEDXpress</a>, una tienda europea de iluminación LED, aumentó sus ingresos mensuales un 365 % en ocho meses con un programa de SEO. Si vendes sobre todo en tiendas físicas o a través de una red de distribuidores, te encaja mejor nuestra página de <a href="/es/industries/retail/">retail</a>. Cómo llevamos Shopping y Performance Max para tiendas que venden en España y en Europa lo explicamos en <a href="/es/agencia-google-ads-ecommerce/">agencia de Google Ads para ecommerce</a>.</p>
           <p>La plataforma de la tienda importa menos que los datos que envía. Necesitamos un evento de compra con el valor del pedido, un feed con precios y stock actualizados, y plantillas de categoría y producto que podamos tocar para el SEO. Philipp Enders, fundador de pmax, sigue llevando cuentas en persona. pmax es Google Partner y Meta Business Partner.</p>
           <h2>Lo primero que revisamos</h2>
           <p>Cada proyecto empieza con una fase de escucha: miramos los datos y hablamos con tu equipo antes de proponer nada. En una tienda online, cuatro preguntas deciden casi todo lo demás.</p>

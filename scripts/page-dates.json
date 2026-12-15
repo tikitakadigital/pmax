@@ -1,11 +1,11 @@
 {
   "/": {
     "date": "2026-12-15",
-    "hash": "e2ef3df0143c16b1"
+    "hash": "ba9d032c47b5e321"
   },
   "/about/": {
     "date": "2026-12-15",
-    "hash": "51794171d18d16b5"
+    "hash": "5c764d3b337459a9"
   },
   "/blog/": {
     "date": "2026-11-12",
@@ -25,7 +25,7 @@
   },
   "/de/about/": {
     "date": "2026-12-15",
-    "hash": "d84cb827b0e0621c"
+    "hash": "b69696c77ef9f4d3"
   },
   "/de/blog/": {
     "date": "2026-11-12",
@@ -38,6 +38,14 @@
   "/de/contact/": {
     "date": "2026-05-13",
     "hash": "2e5dfa114311980e"
+  },
+  "/de/erfahrungen/": {
+    "date": "2026-12-15",
+    "hash": "4a9b6a4ec9479a1b"
+  },
+  "/de/google-ads-agentur-ecommerce/": {
+    "date": "2026-12-15",
+    "hash": "eb30f803d8bc935f"
   },
   "/de/google-ads-agentur-spanien/": {
     "date": "2026-12-15",
@@ -57,7 +65,7 @@
   },
   "/de/industries/ecommerce/": {
     "date": "2026-12-15",
-    "hash": "42e143115f972128"
+    "hash": "14ae47b8adc50ca0"
   },
   "/de/industries/energy/": {
     "date": "2026-12-15",
@@ -95,13 +103,17 @@
     "date": "2026-12-15",
     "hash": "3171ab1fdf477c72"
   },
+  "/de/preise/": {
+    "date": "2026-12-15",
+    "hash": "fea3539aff1bfd87"
+  },
   "/de/seo-agentur-mallorca/": {
     "date": "2026-12-15",
     "hash": "80e7241fa7602ea5"
   },
   "/de/services/": {
     "date": "2026-12-15",
-    "hash": "5d9219dd2467daa6"
+    "hash": "4ab59057899d710a"
   },
   "/de/services/ai-visibility/": {
     "date": "2026-12-15",
@@ -125,7 +137,7 @@
   },
   "/de/services/google-ads/": {
     "date": "2026-12-15",
-    "hash": "1c786a46dcf08742"
+    "hash": "20048d66e950131b"
   },
   "/de/services/paid-social/": {
     "date": "2026-12-15",
@@ -141,15 +153,19 @@
   },
   "/es/": {
     "date": "2026-12-15",
-    "hash": "8722b40425c6dd0b"
+    "hash": "0f4ebf61699d1761"
   },
   "/es/about/": {
     "date": "2026-12-15",
-    "hash": "90f15a32b793c966"
+    "hash": "e8098a8155cec57b"
   },
   "/es/agencia-de-marketing-mallorca/": {
     "date": "2026-12-15",
-    "hash": "51e2434ba2898072"
+    "hash": "ec9b765a1da339d9"
+  },
+  "/es/agencia-google-ads-ecommerce/": {
+    "date": "2026-12-15",
+    "hash": "eee097d8276a97e5"
   },
   "/es/agencia-google-ads-espana/": {
     "date": "2026-12-15",
@@ -185,7 +201,7 @@
   },
   "/es/industries/ecommerce/": {
     "date": "2026-12-15",
-    "hash": "e80d50f894d0d885"
+    "hash": "af26de63a528cac1"
   },
   "/es/industries/energy/": {
     "date": "2026-12-15",
@@ -219,9 +235,17 @@
     "date": "2026-11-06",
     "hash": "d08d16a1684e7aad"
   },
+  "/es/opiniones/": {
+    "date": "2026-12-15",
+    "hash": "a89d4cf1ce72da04"
+  },
+  "/es/precios/": {
+    "date": "2026-12-15",
+    "hash": "2d25563661014db9"
+  },
   "/es/services/": {
     "date": "2026-12-15",
-    "hash": "acfaadf09f01bc34"
+    "hash": "76169d61d7c25928"
   },
   "/es/services/ai-visibility/": {
     "date": "2026-12-15",
@@ -245,7 +269,7 @@
   },
   "/es/services/google-ads/": {
     "date": "2026-12-15",
-    "hash": "2fea785c7a358914"
+    "hash": "55085bf739fd2146"
   },
   "/es/services/paid-social/": {
     "date": "2026-12-15",
@@ -258,6 +282,10 @@
   "/es/services/visibility-engineering/": {
     "date": "2026-12-15",
     "hash": "1dc967676531c323"
+  },
+  "/google-ads-agency-ecommerce-spain/": {
+    "date": "2026-12-15",
+    "hash": "c1036296f113b753"
   },
   "/google-ads-agency-spain/": {
     "date": "2026-12-15",
@@ -277,7 +305,7 @@
   },
   "/industries/ecommerce/": {
     "date": "2026-12-15",
-    "hash": "42d964edf878ff15"
+    "hash": "cf1a8ce84faa6644"
   },
   "/industries/energy/": {
     "date": "2026-12-15",
@@ -313,7 +341,15 @@
   },
   "/marketing-agency-mallorca/": {
     "date": "2026-12-15",
-    "hash": "44aace5b3bc110c0"
+    "hash": "d2e53fcc46e1df4c"
+  },
+  "/pricing/": {
+    "date": "2026-12-15",
+    "hash": "930a6a47254d1a6f"
+  },
+  "/reviews/": {
+    "date": "2026-12-15",
+    "hash": "9c06a52eb8aec801"
   },
   "/seo-company-mallorca/": {
     "date": "2026-12-15",
@@ -321,7 +357,7 @@
   },
   "/services/": {
     "date": "2026-12-15",
-    "hash": "752ab030dc402ccf"
+    "hash": "3b15cfbcac67f5c7"
   },
   "/services/ai-visibility/": {
     "date": "2026-12-15",
@@ -345,7 +381,7 @@
   },
   "/services/google-ads/": {
     "date": "2026-12-15",
-    "hash": "d84bab24998d8400"
+    "hash": "4ca48531f6bce101"
   },
   "/services/paid-social/": {
     "date": "2026-12-15",
