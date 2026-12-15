@@ -65,6 +65,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^privacy-policy/?$ /legal/privacy/ [R=301,L]
 
   RewriteRule ^kontakt/?$ /de/contact/ [R=301,L]
+  RewriteRule ^contacto/?$ /es/contact/ [R=301,L]
 
   # Old WordPress site URLs — redirect to nearest current equivalent
   RewriteRule ^google-ads-vs-meta-ads/?$ /blog/google-ads-vs-meta-ads-vs-tiktok-ads-ecommerce-2026/ [R=301,L]
