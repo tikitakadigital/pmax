@@ -29,7 +29,7 @@ Every page on this site has a Markdown twin at the same path with `.md` appended
 
 ## Case studies
 
-- [Luxaflex dealer network](https://pmax.online/cases/luxaflex/): −93% cost per lead and +3,191% monthly contact requests over three years — multi-location performance marketing for a franchise network.
+- [Luxaflex dealer network](https://pmax.online/cases/luxaflex/): −93% cost per lead and +3,191% monthly contact requests over three years, +184% showroom visits across 60+ franchisees — multi-location performance marketing for a franchise network.
 - [LEDXpress e-commerce](https://pmax.online/cases/ledxpress/): +365% monthly revenue in 8 months through SEO — pulled off the paid-ads treadmill.
 - [IMERO SaaS](https://pmax.online/cases/imero/): −60% CPC, +307% sign-ups via Google Ads rebuild across 11 languages for a regulated SaaS.
 - [Multi-location training school](https://pmax.online/cases/training-school-google-ads/): 2.2× leads and −55% cost per lead at the same Google Ads budget, after rebuilding tracking around real enquiries and restructuring by location.

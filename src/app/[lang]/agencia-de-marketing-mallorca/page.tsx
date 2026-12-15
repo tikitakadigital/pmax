@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: '¿En qué os diferenciáis de una agencia de la península?',
-    a: 'Estamos en la isla. Entendemos que la base de compradores de Mallorca busca en cuatro idiomas — español, alemán, inglés y catalán — y que un negocio de fontanería en Calvià y una marca de villas de lujo en Andratx son problemas de marketing completamente distintos. Llevamos campañas para negocios en Mallorca desde 2019 y conocemos las curvas de demanda estacional, las diferencias de CPC locales y qué canales convierten realmente en la isla.',
+    a: 'Estamos en la isla. Entendemos que la base de compradores de Mallorca busca en cuatro idiomas — español, alemán, inglés y catalán — y que un negocio de fontanería en Calvià y una marca de villas de lujo en Andratx son problemas de marketing completamente distintos. Llevamos campañas para negocios en Mallorca desde 2023 y conocemos las curvas de demanda estacional, las diferencias de CPC locales y qué canales convierten realmente en la isla.',
   },
   {
     q: '¿Trabajáis en alemán — campañas, reporting y comunicación?',
@@ -172,7 +172,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">Calvià</span>
-              <span className="stat-label">nuestra base — 20 minutos de Palma, en la isla desde 2019</span>
+              <span className="stat-label">nuestra base — 20 minutos de Palma, en la isla desde 2023</span>
             </li>
             <li className="stat">
               <span className="stat-num">0&nbsp;%</span>

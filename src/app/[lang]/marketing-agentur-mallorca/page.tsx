@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: 'Was unterscheidet Sie von einer Agentur auf dem spanischen Festland?',
-    a: 'Wir sind auf der Insel. Wir verstehen, dass Mallorcas Käuferpopulationen in vier Sprachen suchen — Spanisch, Deutsch, Englisch und Katalanisch — und dass ein Handwerksbetrieb in Calvià und eine Luxusvilla-Marke in Andratx völlig unterschiedliche Marketing-Probleme haben. Wir führen Kampagnen für Mallorca-Unternehmen seit 2019 und kennen die saisonalen Nachfragekurven, die lokalen CPC-Unterschiede und welche Kanäle auf der Insel wirklich konvertieren.',
+    a: 'Wir sind auf der Insel. Wir verstehen, dass Mallorcas Käuferpopulationen in vier Sprachen suchen — Spanisch, Deutsch, Englisch und Katalanisch — und dass ein Handwerksbetrieb in Calvià und eine Luxusvilla-Marke in Andratx völlig unterschiedliche Marketing-Probleme haben. Wir führen Kampagnen für Mallorca-Unternehmen seit 2023 und kennen die saisonalen Nachfragekurven, die lokalen CPC-Unterschiede und welche Kanäle auf der Insel wirklich konvertieren.',
   },
   {
     q: 'Arbeiten Sie wirklich auf Deutsch — Kampagnen, Reporting, Kommunikation?',
@@ -91,7 +91,7 @@ const localBusinessSchema = {
   email: 'hello@pmax.online',
   priceRange: '€€',
   vatID: 'ESB44964633',
-  foundingDate: '2019',
+  foundingDate: '2023',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Calle Cordova, 5',
@@ -151,7 +151,7 @@ export default function MarketingAgenturMallorcaPage() {
               <Link href="/de">Home</Link><span className="sep">/</span>
               <span>Marketing Agentur Mallorca</span>
             </nav>
-            <span className="page-intro-eyebrow">Marketing-Agentur · Mallorca · Calvià · Seit 2019</span>
+            <span className="page-intro-eyebrow">Marketing-Agentur · Mallorca · Calvià · Seit 2023</span>
             <h1 className="page-intro-title">Marketing Agentur<br />Mallorca.</h1>
             <p className="page-intro-deck">
               pmax (PMax Online S.L.) ist eine Performance-Marketing-Agentur in Calvià, Mallorca.
@@ -167,7 +167,7 @@ export default function MarketingAgenturMallorcaPage() {
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">Calvià</span>
-              <span className="stat-label">unser Standort — 20 Minuten von Palma, auf der Insel seit 2019</span>
+              <span className="stat-label">unser Standort — 20 Minuten von Palma, auf der Insel seit 2023</span>
             </li>
             <li className="stat">
               <span className="stat-num">0&nbsp;%</span>

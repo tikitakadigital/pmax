@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     q: 'What makes you different from an agency on the Spanish mainland?',
-    a: 'We are based on the island. We understand that Mallorca\'s buyer populations search in four languages — Spanish, German, English and Catalan — and that a plumbing business in Calvià and a luxury villa brand in Andratx are completely different marketing problems. We have run campaigns for Mallorca businesses since 2019 and know the seasonal demand curves, the local CPC differences, and which channels actually convert on the island.',
+    a: 'We are based on the island. We understand that Mallorca\'s buyer populations search in four languages — Spanish, German, English and Catalan — and that a plumbing business in Calvià and a luxury villa brand in Andratx are completely different marketing problems. We have run campaigns for Mallorca businesses since 2023 and know the seasonal demand curves, the local CPC differences, and which channels actually convert on the island.',
   },
   {
     q: 'Do you run campaigns and reporting in German?',
@@ -85,7 +85,7 @@ const localBusinessSchema = {
   email: 'hello@pmax.online',
   priceRange: '€€',
   vatID: 'ESB44964633',
-  foundingDate: '2019',
+  foundingDate: '2023',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Calle Cordova, 5',
@@ -137,7 +137,7 @@ export default function MarketingAgencyMallorcaPage() {
               <Link href="/">Home</Link><span className="sep">/</span>
               <span>Marketing Agency Mallorca</span>
             </nav>
-            <span className="page-intro-eyebrow">Marketing agency · Mallorca · Calvià · Est. 2019</span>
+            <span className="page-intro-eyebrow">Marketing agency · Mallorca · Calvià · Est. 2023</span>
             <h1 className="page-intro-title">Marketing agency<br />in Mallorca.</h1>
             <p className="page-intro-deck">
               pmax (PMax Online S.L.) is a performance marketing agency in Calvià, Mallorca.
@@ -153,7 +153,7 @@ export default function MarketingAgencyMallorcaPage() {
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">Calvià</span>
-              <span className="stat-label">our base — 20 minutes from Palma, on the island since 2019</span>
+              <span className="stat-label">our base — 20 minutes from Palma, on the island since 2023</span>
             </li>
             <li className="stat">
               <span className="stat-num">0&nbsp;%</span>

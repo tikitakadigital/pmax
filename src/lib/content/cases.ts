@@ -194,7 +194,7 @@ export const cases: Case[] = [
     ],
     client: 'VC investor fund',
     sector: 'Finance — venture capital',
-    year: '2025',
+    year: '2020',
   },
   {
     slug: 'automotive',
@@ -214,7 +214,7 @@ export const cases: Case[] = [
     ],
     client: 'European auto manufacturer',
     sector: 'Automotive',
-    year: '2025',
+    year: '2020',
   },
   {
     slug: 'luxaflex',

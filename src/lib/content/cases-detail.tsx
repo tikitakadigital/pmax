@@ -51,7 +51,7 @@ export const caseDetails: CaseDetail[] = [
     metaDesc: 'Facebook and Instagram brand-awareness campaign for Jaguar Land Rover. +9.4% estimated ad recall lift and −68% cost per landing page view over 8 months.',
     breadcrumbLabel: 'Jaguar Land Rover',
     heroVariant: 'is-slate',
-    heroKicker: 'JAGUAR LAND ROVER · BRAND AWARENESS · 2020',
+    heroKicker: 'JAGUAR LAND ROVER · BRAND AWARENESS · 2020 · PRE-PMAX',
     heroTitle: 'How we lifted ad recall 9.4% for Jaguar Land Rover — and cut cost per landing page view by 68%.',
     stats: [
       { num: '+9.4%', label: 'Estimated ad recall lift' },
@@ -62,6 +62,7 @@ export const caseDetails: CaseDetail[] = [
     prose: (
       <>
         <div className="case-brief">
+          <p><em>Work led by our founder, Philipp Enders, in 2020, before pmax was founded.</em></p>
           <p>One of the original all-wheel-drive manufacturers — 65+ years building durable, high-performance SUVs — wanted to use Meta&rsquo;s scale to stay in the mind of in-market car buyers across multiple model lines. The brief was awareness, but the CMO wanted it measured properly: not impressions and reach, but whether the ads actually changed what people remembered.</p>
         </div>
         <section className="case-chapter">
@@ -553,6 +554,8 @@ export const caseDetails: CaseDetail[] = [
       { num: '+3,191%', label: 'Growth in monthly contact requests over three years' },
       { num: '+527%', label: 'Increase in conversion value across the franchise network' },
       { num: '+270%', label: 'Conversion rate improvement, despite a dramatic rise in traffic' },
+      { num: '+184%', label: 'Showroom visits across the dealer network' },
+      { num: '60+', label: 'Franchisees in the network' },
     ],
     prose: (
       <>
@@ -856,7 +859,7 @@ export const caseDetails: CaseDetail[] = [
     metaDesc: 'Phased LinkedIn awareness-to-conversion campaign for a leading early-stage VC investor. +50% view-through rate above LinkedIn\'s global benchmark, −48% CPM.',
     breadcrumbLabel: 'VC investor',
     heroVariant: 'is-mint',
-    heroKicker: 'VENTURE CAPITAL · LINKEDIN · 2020',
+    heroKicker: 'VENTURE CAPITAL · LINKEDIN · 2020 · PRE-PMAX',
     heroTitle: 'How a phased LinkedIn campaign hit +50% VTR and −48% CPM for a leading early-stage VC investor.',
     stats: [
       { num: '+50%', label: "Video view-through-rate above LinkedIn's global benchmark" },
@@ -867,6 +870,7 @@ export const caseDetails: CaseDetail[] = [
     prose: (
       <>
         <div className="case-brief">
+          <p><em>Work led by our founder, Philipp Enders, in 2020, before pmax was founded.</em></p>
           <p>One of the largest and most active early-stage VC investors in Germany — known for its work with tech companies — needed to move flagship in-person networking events online during the pandemic. The brief: cost-efficient digital sign-ups for an event built to connect startups, innovative thinkers, top operators, experts and visionaries. LinkedIn was the right surface; the question was how to use it properly.</p>
         </div>
         <section className="case-chapter">
