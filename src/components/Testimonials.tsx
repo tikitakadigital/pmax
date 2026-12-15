@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { testimonials, SORTLIST_PROFILE } from '@/lib/content/testimonials'
 
 type Lang = 'en' | 'de' | 'es'
@@ -30,7 +31,7 @@ const L = {
  * Sortlist reviews as plain, visible quotes. Deliberately no Review schema;
  * see the note in src/lib/content/testimonials.ts.
  */
-export default function Testimonials({ lang = 'en', inSection = false, max = 3 }: { lang?: Lang; inSection?: boolean; max?: number }) {
+export default function Testimonials({ lang = 'en', inSection = false, max = 3, extra }: { lang?: Lang; inSection?: boolean; max?: number; extra?: ReactNode }) {
   const t = L[lang]
   const items = testimonials.slice(0, max)
   const body = (
@@ -53,6 +54,7 @@ export default function Testimonials({ lang = 'en', inSection = false, max = 3 }
       </div>
       <p className="quotes-foot">
         <a href={SORTLIST_PROFILE} target="_blank" rel="noopener" className="btn-tertiary">{t.link} <span className="arrow" aria-hidden="true">→</span></a>
+        {extra}
         {t.translated && <span className="quotes-note">{t.translated}</span>}
       </p>
     </div>

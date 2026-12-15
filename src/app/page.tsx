@@ -174,18 +174,15 @@ export default function HomePage() {
                 <div className="feature-visual">
                   <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', alignItems: 'flex-start', gap: 14 }}>
                     <span className="t-eyebrow" style={{ color: 'var(--color-jelly-mint)', fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                      Perplexity · 14 Dec 2026
+                      Microsoft Copilot · 14 Dec 2026
                     </span>
                     <div className="feature-answer" style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.7, color: '#e9e9e9', display: 'flex', flexDirection: 'column', gap: 14 }}>
-                      <p style={{ color: '#fff', margin: 0 }}>&gt; Question: “Performance Max Agentur Mallorca”</p>
-                      <blockquote lang="de" style={{ margin: 0 }}>
-                        „Eine passende Performance-Max-Agentur auf Mallorca ist <span style={{ color: 'var(--color-jelly-mint)' }}>pmax Online S.L.</span> Sie sitzt in Calvià und bietet Google Ads einschließlich Performance Max, Shopping und Suchkampagnen an.“
+                      <p style={{ color: '#fff', margin: 0 }}>&gt; Question: “best Google Ads agency in Mallorca”</p>
+                      <blockquote style={{ margin: 0 }}>
+                        “The strongest Google Ads agencies in Mallorca right now are Ostend Digital, <span style={{ color: 'var(--color-jelly-mint)' }}>PMax Online</span>, Serman, and DankeHanke.” On pmax: “Best for: businesses wanting Google Ads + SEO + AI visibility under one roof.”
                       </blockquote>
-                      <p style={{ margin: 0, color: '#bdbdbd' }}>
-                        Our translation: “A suitable Performance Max agency in Mallorca is pmax Online S.L. It is based in Calvià and offers Google Ads including Performance Max, Shopping and search campaigns.”
-                      </p>
                       <p style={{ margin: 0, color: '#949494', fontSize: 11 }}>
-                        The same answer also named four other Mallorca agencies. Tracked with <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, which our founder co-founded.
+                        Quoted from one answer, shortened. Tracked with <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, which our founder co-founded.
                       </p>
                     </div>
                     <div style={{ marginTop: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
@@ -227,10 +224,7 @@ export default function HomePage() {
                   </li>
                 ))}
             </ol>
-            <Testimonials inSection />
-            <p style={{ margin: '16px 0 0' }}>
-              <Link href="/reviews/" className="btn-tertiary">Read all reviews, criticism included <span className="arrow" aria-hidden="true">→</span></Link>
-            </p>
+            <Testimonials inSection extra={<Link href="/reviews/" className="btn-tertiary">Read all reviews, criticism included <span className="arrow" aria-hidden="true">→</span></Link>} />
           </div>
         </section>
 
@@ -278,8 +272,8 @@ export default function HomePage() {
               action={<Link href="/blog" className="btn-tertiary">All articles →</Link>}
             />
             <div className="svc-grid reveal-stagger">
-              {posts.slice(0, 3).map((post) => (
-                <Link key={post.slug} href={`/blog/${post.slug}`} className={`svc-card ${post.variant}${post.featured ? ' featured' : ''}`}>
+              {posts.slice(0, 3).map((post, i) => (
+                <Link key={post.slug} href={`/blog/${post.slug}`} className={`svc-card ${post.variant}${i === 0 ? ' featured' : ''}`}>
                   <span className="svc-num">{post.date} · {post.readTime}</span>
                   <h3 className="svc-title">{post.title}</h3>
                   <p className="svc-deck">{post.deck}</p>

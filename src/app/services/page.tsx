@@ -120,7 +120,7 @@ export default function ServicesPage() {
             <header className="section-head reveal">
               <div style={{ flex: 1, minWidth: 280 }}>
                 <div className="section-head-kicker">How we work</div>
-                <h2 className="section-head-title">The same way, whichever&nbsp;service.</h2>
+                <h2 className="section-head-title">The same way, whichever service.</h2>
               </div>
             </header>
             <div className="prose reveal">

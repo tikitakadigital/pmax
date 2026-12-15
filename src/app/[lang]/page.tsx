@@ -136,12 +136,9 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
                   </span>
                   <div className="feature-answer" style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.7, color: '#e9e9e9', display: 'flex', flexDirection: 'column', gap: 14 }}>
                     <p style={{ color: '#fff', margin: 0 }}>&gt; {h.spotlight.question}</p>
-                    <blockquote lang="de" style={{ margin: 0 }}>
-                      „Eine passende Performance-Max-Agentur auf Mallorca ist <span style={{ color: 'var(--color-jelly-mint)' }}>pmax Online S.L.</span> Sie sitzt in Calvià und bietet Google Ads einschließlich Performance Max, Shopping und Suchkampagnen an.“
+                    <blockquote lang={lang} style={{ margin: 0 }}>
+                      {h.spotlight.answer}
                     </blockquote>
-                    {h.spotlight.translation && (
-                      <p style={{ margin: 0, color: '#bdbdbd' }}>{h.spotlight.translation}</p>
-                    )}
                     <p style={{ margin: 0, color: '#949494', fontSize: 11 }}>{h.spotlight.note}</p>
                   </div>
                   <div style={{ marginTop: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
@@ -178,10 +175,7 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
                 )
               })}
             </ol>
-            <Testimonials lang={lang === 'de' ? 'de' : 'es'} inSection />
-            <p style={{ margin: '16px 0 0' }}>
-              <Link href={h.reviewsLink.href} className="btn-tertiary">{h.reviewsLink.label} <span className="arrow" aria-hidden="true">→</span></Link>
-            </p>
+            <Testimonials lang={lang === 'de' ? 'de' : 'es'} inSection extra={<Link href={h.reviewsLink.href} className="btn-tertiary">{h.reviewsLink.label} <span className="arrow" aria-hidden="true">→</span></Link>} />
           </div>
         </section>
 
@@ -211,10 +205,10 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
           <div className="container">
             <SectionHead kicker={h.journalKicker} title={h.journalTitle} aside={h.journalAside} action={<Link href={`${p}/blog`} className="btn-tertiary">{h.journalCta}</Link>} />
             <div className="svc-grid reveal-stagger">
-              {allPosts.filter(post => !post.external).slice(0, 3).map(post => {
+              {allPosts.filter(post => !post.external).slice(0, 3).map((post, i) => {
                 const loc = t.blog.posts.find(bp => bp.slug === post.slug)
                 return (
-                  <Link key={post.slug} href={isPostTranslated(post.slug, lang) ? blogPath(post.slug, lang) : `/blog/${post.slug}/`} className={`svc-card ${post.variant}${post.featured ? ' featured' : ''}`}>
+                  <Link key={post.slug} href={isPostTranslated(post.slug, lang) ? blogPath(post.slug, lang) : `/blog/${post.slug}/`} className={`svc-card ${post.variant}${i === 0 ? ' featured' : ''}`}>
                     <span className="svc-num">{post.date} · {post.readTime}</span>
                     <h3 className="svc-title">{loc?.title ?? post.title}</h3>
                     <p className="svc-deck">{loc?.deck ?? post.deck}</p>

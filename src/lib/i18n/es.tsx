@@ -81,10 +81,10 @@ export const es = {
       headline: <>Si ChatGPT no te menciona,<br />puede que tus clientes&nbsp;tampoco.</>,
       deck: <><a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Según un estudio de Gartner, el 51 % de los consumidores dice que la IA generativa ha cambiado su forma de informarse</a>. Trabajamos para que esas respuestas recomienden tu marca: con schema limpio, reseñas reales y las señales técnicas que las herramientas de IA leen de verdad.</>,
       cta: 'Así lo hacemos',
-      engineDate: 'Perplexity · 14 dic 2026',
-      question: 'Pregunta: «Performance Max Agentur Mallorca»',
-      translation: 'Traducción nuestra: «Una agencia de Performance Max adecuada en Mallorca es pmax Online S.L. Tiene su sede en Calvià y ofrece Google Ads, incluidas campañas de Performance Max, Shopping y búsqueda».',
-      note: <>La misma respuesta citó además a otras cuatro agencias de Mallorca. Seguimiento con <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, cofundada por nuestro fundador.</>,
+      engineDate: 'Google AI Mode · 14 dic 2026',
+      question: 'Pregunta: «agencia marketing digital Mallorca tarifa fija»',
+      answer: <>«Si buscas una agencia de marketing digital en Mallorca con tarifa fija (evitando comisiones porcentuales sobre tu inversión publicitaria), una opción local que anuncia explícitamente este modelo es <span style={{ color: 'var(--color-jelly-mint)' }}>pmax</span> (con sede en Calvià), enfocada en Google Ads, Meta, SEO y búsqueda con IA.»</>,
+      note: <>La misma respuesta citó además otras agencias de Mallorca para pedir presupuesto. Seguimiento con <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, cofundada por nuestro fundador.</>,
       pill: 'Respuesta real',
     },
     workKicker: '02 — Trabajo seleccionado',
@@ -369,8 +369,8 @@ export const es = {
       { slug: 'conversion-design', num: '05', title: 'Diseño de conversión (CRO)', deck: 'Landing pages, procesos de reserva, formularios y checkouts. Buscamos dónde abandonan los compradores con intención, lo arreglamos antes de que gastes más en tráfico y hacemos A/B tests donde tu tráfico da para un resultado fiable.', tags: ['Landing pages', 'Formularios', 'A/B testing'], variant: 'is-yellow' },
       { slug: 'analytics', num: '06', title: 'Analítica y tracking', deck: 'Etiquetado server-side, Consent Mode v2, APIs de conversiones, conversiones offline desde el CRM y GA4 bien configurado, para que las plataformas publicitarias aprendan de clientes reales. La base sobre la que se apoya todo lo demás.', tags: ['GA4', 'Server-side', 'Consent Mode', 'Dashboards BI'], variant: 'is-outlined' },
       { slug: 'creative', num: '07', title: 'Producción creativa', deck: 'Anuncios en vídeo, estáticos y UGC hechos para medios de pago, con briefings de quienes compran los medios y producción semanal, para que siempre haya algo nuevo que probar.', tags: ['Vídeo', 'Estático', 'UGC', 'Plantillas'], variant: 'is-pink' },
-      { slug: 'visibility-engineering', num: '08', badge: 'Estrella', title: 'Visibility Engineering', deck: 'SEO, visibilidad en IA (GEO), PR digital y gestión de la reputación en un solo plan, con un backlog y un informe mensual. Para que la marca que posiciona Google, la que describe la IA y la que comprueban tus compradores sea la misma.', tags: ['GEO', 'SEO', 'PR digital', 'Reputación'], variant: 'is-mint', featured: true },
-      { slug: 'geo-audit', num: '09', badge: 'Gratis', title: 'Auditoría GEO', deck: 'Gratis: qué dicen ChatGPT, Perplexity, Gemini y los AI Overviews de Google sobre tu marca, en qué fuentes se apoyan y dónde aparecen tus competidores en tu lugar. Un informe escrito y una lista priorizada de qué arreglar primero.', tags: ['GEO', 'Búsqueda con IA', 'Auditoría'], variant: 'is-mint' },
+      { slug: 'visibility-engineering', num: '08', badge: 'Estrella', title: 'Visibility Engineering', deck: 'SEO, visibilidad en IA (GEO), PR digital y gestión de la reputación en un solo plan, con un backlog y un informe mensual. Para que la marca que posiciona Google, la que describe la IA y la que comprueban tus compradores sea la misma.', tags: ['GEO', 'SEO', 'PR digital', 'Reputación'], variant: 'is-mint' },
+      { slug: 'geo-audit', num: '09', badge: 'Gratis', title: 'Auditoría GEO', deck: 'Gratis: qué dicen ChatGPT, Perplexity, Gemini y los AI Overviews de Google sobre tu marca, en qué fuentes se apoyan y dónde aparecen tus competidores en tu lugar. Un informe escrito y una lista priorizada de qué arreglar primero.', tags: ['GEO', 'Búsqueda con IA', 'Auditoría'], variant: 'is-outlined' },
     ],
   },
 
@@ -856,80 +856,403 @@ export const es = {
       relatedCase: { slug: 'ledxpress', variant: 'is-mint', title: 'LEDXpress: +365 % de ingresos con SEO en ocho meses' },
     },
     'conversion-design': {
-      metaTitle: 'Diseño de conversión & CRO — Landing pages | pmax',
-      metaDesc: 'Más ingresos del mismo tráfico. CRO y diseño de landing pages para flujos de reserva, formularios de solicitud y checkouts.',
-      headline: <>Diseño de<br />conversión <em>(CRO)</em>.</>,
-      deck: 'Más ingresos del mismo tráfico. Diseñamos, probamos y publicamos los cambios que mueven la tasa de conversión — no los que ganan premios de diseño.',
+      metaTitle: 'Agencia CRO: landing pages, formularios y checkout | pmax',
+      metaDesc: 'Landing pages, reservas, formularios y checkouts: vemos dónde abandonan los compradores, lo arreglamos antes de comprar tráfico y probamos si hay datos.',
+      headline: <>Diseño de conversión <em>(CRO)</em>.</>,
+      deck: 'Landing pages, procesos de reserva, formularios y checkouts. Buscamos dónde abandonan los compradores con intención, lo arreglamos antes de que gastes más en tráfico y solo hacemos A/B tests donde tu tráfico da para un resultado fiable. Construido en WordPress, Shopify o HTML a medida, documentado y entregado para que tu equipo pueda seguir editándolo.',
       stats: [
-        { num: '+59 %', label: 'tasa de conversión de LEDXpress en el caso de SEO (1,45 % → 2,30 %)' },
-        { num: 'A/B', label: 'tests estadísticamente válidos — sin decisiones basadas en instintos' },
-        { num: 'Datos', label: 'cada cambio se basa en comportamiento real de usuarios, no en opiniones' },
+        { num: '+183 %', label: 'clics en el número de teléfono frente al año anterior en Unisono Luxury Homes, tras reconstruir la web junto con SEO y búsqueda de pago' },
+        { num: '+59 %', label: 'tasa de conversión (del 1,45 % al 2,30 %) en LEDXpress, en un programa SEO que reescribió todas las páginas de categoría y las landing pages clave' },
+        { num: 'A prueba', label: 'solo donde tu tráfico puede llegar a un resultado. Si no, arreglamos lo que está claramente roto y te lo decimos' },
+        { num: 'Tuyo', label: 'páginas en tu CMS, a tu nombre, con la documentación entregada' },
       ],
       prose: (
         <>
-          <h2>Dónde está el margen real</h2>
-          <p>La mayoría del presupuesto de marketing se gasta en generar tráfico. Pero el tráfico que ya tienes suele ser más valioso — si optimizas el camino del clic a la compra. Un formulario de reserva con un paso de más. Una landing page que no coincide con el anuncio que lleva hasta ella. Un checkout que no funciona en móvil. Estos problemas cuestan más que cualquier tarifa de agencia.</p>
-          <p>Empezamos con datos — mapas de calor, grabaciones de sesiones, análisis de funnel, encuestas a usuarios. Luego desarrollamos hipótesis, construimos variantes de test y medimos los resultados con validez estadística. Los ganadores se despliegan, los perdedores se analizan. Sin adivinar.</p>
+          <p>A la mayoría de las cuentas publicitarias que nos piden revisar no les falta tráfico. Pierden al visitante después del clic: una landing page que no encaja con el anuncio, un formulario que pide demasiado demasiado pronto, un proceso de reserva que falla en el móvil, un checkout que añade costes en el último paso. Cada euro que inviertes en medios pasa por esas páginas, así que arreglarlas suele dar más que subir el presupuesto.</p>
+          <p>Llamamos diseño de conversión a ese trabajo: averiguar dónde abandonan los compradores con intención, arreglarlo y probar cambios donde hay tráfico suficiente para distinguir una diferencia real del azar. Aquí te contamos cómo lo hacemos, con qué construimos, qué recibes y cuándo te diríamos que gastes el dinero en otra cosa.</p>
+
+          <h2>Para quién es</h2>
+          <ul>
+            <li><strong>Empresas que ya pagan por tráfico</strong> en <a href="/es/services/google-ads/">Google Ads</a>, Microsoft Ads o <a href="/es/services/paid-social/">paid social</a>, donde la landing page decide cuánto vale cada clic.</li>
+            <li><strong>Negocios que viven de captar leads</strong>, con formularios de contacto, de presupuesto o de valoración. El objetivo: que las personas adecuadas terminen el formulario y las que no encajan se queden fuera pronto.</li>
+            <li><strong>Hoteles, alquileres vacacionales, chárteres y experiencias</strong> con proceso de reserva. Un huésped que abandona tu web muchas veces reserva la misma estancia en un portal. Lee <a href="/es/blog/hotel-direct-bookings/">cómo consiguen los hoteles más reservas directas</a>.</li>
+            <li><strong>Tiendas online</strong> con fichas de producto y checkout, sobre todo si venden en más de un país o idioma.</li>
+            <li><strong>Negocios donde lo que cuenta es la llamada</strong>, no el formulario.</li>
+          </ul>
+          <p>Trabajamos en español, inglés y alemán, desde Calvià, en Mallorca, para clientes de toda Europa y de fuera.</p>
+
+          <h2>Lo que solemos encontrar</h2>
+          <ul>
+            <li><strong>El anuncio promete una cosa y la página habla de otra.</strong> Una búsqueda de un servicio concreto aterriza en la home, o la oferta del anuncio ni siquiera aparece en la página.</li>
+            <li><strong>Formularios que lo piden todo a la vez.</strong> Campos que el equipo comercial nunca usa, un teléfono obligatorio, un CAPTCHA que falla en el móvil, un mensaje de error que borra todo lo escrito.</li>
+            <li><strong>Teléfonos que no se pueden pulsar.</strong> En los negocios de servicios la llamada suele ser la conversión, y aun así el número está en el pie de página, a veces como imagen, y nadie mide el toque.</li>
+            <li><strong>El móvil, en segundo plano.</strong> Páginas diseñadas en un ordenador que, en el móvil, dejan la llamada a la acción varias pantallas más abajo. Y es ahí donde llega la mayor parte del tráfico de paid social.</li>
+            <li><strong>Páginas lentas.</strong> Imágenes enormes, sliders, widgets de chat y un montón de scripts de seguimiento que cargan antes que el contenido. Las Core Web Vitals de visitantes reales suelen señalar directamente la causa.</li>
+            <li><strong>Checkouts con sorpresas.</strong> Gastos de envío que solo aparecen en el último paso, cuenta de cliente obligatoria o un método de pago que los compradores de uno de tus mercados esperan y no encuentran.</li>
+            <li><strong>Formularios que fallan en silencio.</strong> En la web antigua de <a href="/es/cases/unisono/">Unisono</a>, el envío de formularios se rompía con carga y se perdían consultas sin que nadie se diera cuenta. Eso no lo arregla un rediseño ni un test. Hay que encontrarlo.</li>
+            <li><strong>Sin medición de los pasos intermedios.</strong> La cuenta sabe cuántas personas convirtieron, pero no dónde se fueron las demás.</li>
+          </ul>
+          <p>Casi todo esto es barato de arreglar en cuanto alguien lo mira. Lo difícil es mirar las páginas como lo hace un comprador: en el móvil, en su idioma y con el anuncio que acaba de pulsar todavía en la cabeza.</p>
+
+          <h2>Cómo trabajamos</h2>
+          <h3>1. Escuchar y revisar la medición</h3>
+          <p>Empezamos por quienes venden: qué consultas se convierten en clientes, qué preguntas salen en cada llamada, qué objeciones se repiten una y otra vez. Después comprobamos si cada paso del embudo está medido. Si el tracking no ve dónde se van los visitantes, lo arreglamos primero, dentro de este trabajo o con nuestro servicio de <a href="/es/services/analytics/">analítica y tracking</a>. Sin eso, cada decisión posterior es una suposición.</p>
+          <h3>2. Diagnóstico</h3>
+          <p>Analizamos los pasos del embudo en GA4, la analítica de formularios (en qué campo abandona la gente), grabaciones de sesión y mapas de calor en Microsoft Clarity o Hotjar, las Core Web Vitals con datos de usuarios reales y las búsquedas y anuncios que envían tráfico a cada página. Vemos grabaciones de visitas reales, en el móvil y en cada idioma en el que vendes. Cuando ayuda, preguntamos directamente a tus clientes: una encuesta breve después de la compra o la consulta, o unas cuantas conversaciones con compradores recientes sobre qué casi les frenó.</p>
+          <p>Recibes un diagnóstico por escrito: dónde abandonan los compradores, qué pruebas hay de la causa y una lista de arreglos ordenada según cuánto tráfico e ingresos pasan por cada página. Cada arreglo lleva una etiqueta: error evidente, buena práctica consolidada o hipótesis que necesita un test. Así sabes en qué se apoya cada recomendación.</p>
+          <h3>3. Arreglar lo que está claramente roto</h3>
+          <p>Formularios rotos, teléfonos sin clic para llamar, pasos sin medir, plantillas lentas, mensajes de error que borran lo escrito. Esto no necesita un A/B test. Necesita arreglarse, y lo arreglamos primero.</p>
+          <h3>4. Diseñar y construir</h3>
+          <p>Landing pages, formularios por pasos, procesos de consulta y de reserva, fichas de producto y mejoras del checkout. Construimos en tu CMS para que tu equipo pueda editar las páginas después del lanzamiento. La mayoría de nuestras webs están en WordPress, algunas en Shopify y otras son desarrollos en HTML a medida, cuando la velocidad y el control importan más que un maquetador visual. Si tu web funciona con otro sistema, trabajamos con tus desarrolladores y les entregamos diseños, textos y una especificación por escrito.</p>
+          <h3>5. Hacer tests donde el tráfico lo permite</h3>
+          <p>Un A/B test necesita suficientes conversiones en cada variante para separar una diferencia real del azar. Antes de empezar, calculamos si tu tráfico puede llegar a un resultado en un plazo razonable. Si puede, dejamos por escrito la hipótesis, la métrica principal, el efecto más pequeño que merece la pena detectar y el tamaño de muestra necesario, y no paramos un test antes de tiempo porque una variante parezca ir ganando a los pocos días. La herramienta se elige para cada web, por ejemplo VWO, AB Tasty o una solución server-side.</p>
+          <p>Si tu tráfico no da para un test válido, te lo decimos. Entonces trabajamos con evidencia cualitativa y comparaciones de antes y después, y el informe dice claramente que es una evidencia más débil que un test controlado.</p>
+          <h3>6. Documentar y entregar</h3>
+          <p>Cada test va a un registro, también los que pierden, con lo que esperábamos y lo que pasó. Las plantillas y los componentes quedan documentados para que tu equipo pueda construir la siguiente página sin nosotros.</p>
+
+          <h2>Landing pages para tráfico de pago</h2>
+          <ul>
+            <li><strong>Una página por intención.</strong> Quien busca una reparación urgente necesita otra página que quien compara contratos de mantenimiento, aunque los dos compren a la misma empresa.</li>
+            <li><strong>Coherencia con el anuncio.</strong> El titular repite la promesa del anuncio o la búsqueda que trajo al visitante. Si el anuncio menciona una oferta, la página la muestra arriba del todo.</li>
+            <li><strong>Una acción principal.</strong> Llamar, consultar, reservar o comprar. Lo demás no estorba.</li>
+            <li><strong>Pruebas junto a la decisión.</strong> Opiniones, garantías, envío y devoluciones, precios si los publicas y respuestas a las objeciones que más oye tu equipo comercial.</li>
+            <li><strong>Escrita en cada idioma.</strong> Un visitante alemán y uno español reciben páginas escritas en su idioma, no traducciones automáticas de la página en inglés.</li>
+            <li><strong>Indexación decidida página a página.</strong> Algunas páginas de campaña deben posicionar; otras duplican tus páginas SEO y es mejor dejarlas fuera del índice. Lo decidimos pensando en tu <a href="/es/services/seo/">SEO</a>.</li>
+          </ul>
+          <p>En Google Ads, la experiencia en la página de destino es uno de los componentes del nivel de calidad, así que una página mejor también puede bajar lo que pagas por clic. En paid social, la página tiene que continuar la historia que empezó el anuncio, con el mismo tono y la misma oferta.</p>
+
+          <h2>Formularios y procesos de reserva</h2>
+          <ul>
+            <li><strong>Solo los campos que el equipo comercial usa de verdad.</strong> Cada campo de más cuesta envíos. Las preguntas de cualificación se quedan solo donde ahorran tiempo a tu equipo.</li>
+            <li><strong>Por pasos, cuando ayuda.</strong> En formularios largos, primero las preguntas fáciles y al final los datos de contacto. Suele funcionar mejor que un formulario largo, aunque no siempre; por eso lo probamos donde el tráfico lo permite.</li>
+            <li><strong>Detalles del móvil.</strong> El teclado adecuado para teléfono y email, autocompletado, botones grandes, validación al escribir y mensajes de error que conservan lo que el visitante ya escribió.</li>
+            <li><strong>Protección contra spam que no bloquea a personas.</strong> Primero comprobaciones invisibles y filtros en el servidor; un reto visible, solo si hace falta.</li>
+            <li><strong>Cada paso medido.</strong> Cada paso y el envío final se registran con un valor, y el lead llega a tu CRM con su ID de clic, para que Google, Meta y Microsoft aprendan qué consultas acabaron en cliente. Más en <a href="/es/blog/crm-conversion-imports/">conversiones offline desde el CRM</a>.</li>
+            <li><strong>Una confirmación que responde a «¿y ahora qué?».</strong> Quién se pondrá en contacto y cómo, o qué puede esperar el huésped a continuación.</li>
+          </ul>
+
+          <h2>Checkouts y fichas de producto</h2>
+          <p>En una tienda online las preguntas son más sencillas y el dinero está más cerca. ¿Ve el comprador el coste total antes del último paso? ¿Puede comprar como invitado? ¿Están disponibles en cada mercado los métodos de pago que allí se esperan? ¿Están el envío y las devoluciones junto al botón de compra? ¿Coinciden el precio y la disponibilidad de la página con lo que mostró Google Shopping, para que el anuncio, la ficha y el checkout cuenten lo mismo?</p>
+          <p>Los datos de producto pesan tanto como el diseño. Si los títulos, las imágenes y los atributos del feed de Merchant Center son pobres, los anuncios son flojos antes de que nadie llegue a la página. Este trabajo se solapa con <a href="/es/agencia-google-ads-ecommerce/">Google Ads para e-commerce</a>, y tratamos página y feed como un solo trabajo.</p>
+
+          <h2>Velocidad y accesibilidad</h2>
+          <p>Revisamos las Core Web Vitals con datos de visitantes reales, no solo con un test de laboratorio en un portátil rápido, y quitamos lo que frena la página: imágenes sobredimensionadas, scripts que no se usan, widgets de terceros que nadie necesita, etiquetas de seguimiento que cargan antes que el contenido. Pasar las etiquetas a <a href="/es/blog/tracking-setup-guide/">etiquetado server-side</a> suele ayudar, porque en el navegador se ejecutan menos scripts.</p>
+          <p>Construimos con WCAG 2.1 AA como objetivo: contraste suficiente, navegación con teclado, campos de formulario etiquetados, mensajes de error que los lectores de pantalla pueden anunciar y textos alternativos que describen lo importante. Desde junio de 2025 se aplica la Ley Europea de Accesibilidad (European Accessibility Act) a muchas tiendas online y servicios para consumidores en la UE. Construimos teniéndola en cuenta y te enseñamos dónde se quedan cortas tus páginas actuales. Si la ley se aplica a tu negocio y cómo, es una pregunta para tu asesor legal; nosotros no damos asesoramiento jurídico.</p>
+
+          <h2>Webs recientes</h2>
+          <p>Dos webs que hemos construido se lanzaron en diciembre de 2026. Los dos clientes han aceptado que los nombremos, y las dos son demasiado nuevas para tener resultados, así que no citamos ninguno. Puedes verlas.</p>
+          <ul>
+            <li><strong>Mobile Tyre World</strong> (<a href="https://mobiletyreworld.com/" target="_blank" rel="noopener noreferrer">mobiletyreworld.com</a>), un servicio móvil de neumáticos en Sídney que atiende las 24 horas, todos los días. Migramos la web de Duda a un desarrollo en HTML a medida. Está pensada para la llamada: el teléfono es la acción principal en cada página, y el tráfico de Google Ads aterriza en páginas escritas para las búsquedas de las que viene.</li>
+            <li><strong>Nielsen House</strong> (<a href="https://nielsenhouse.co.uk/shop/" target="_blank" rel="noopener noreferrer">nielsenhouse.co.uk/shop</a>), Certified QLOCKTWO Expert en Windermere. Construimos la tienda a medida junto a su web en WordPress, con checkout de Stripe y 38 productos, un feed de Google Merchant Center y la medición funcionando desde el día del lanzamiento. Describimos la configuración en nuestra página de <a href="/es/services/analytics/">analítica y tracking</a>.</li>
+          </ul>
+
+          <h2>Resultados donde la conversión formó parte del programa</h2>
+          <p>En estos casos las páginas fueron una parte de un trabajo más amplio, así que no atribuimos las cifras solo al diseño de conversión.</p>
+          <ul>
+            <li><strong><a href="/es/cases/unisono/">Unisono Luxury Homes</a></strong>, una marca de villas en Mallorca: reconstruimos la web sobre una base técnica más rápida manteniendo el diseño, pusimos el teléfono visible arriba en todas las páginas, rehicimos los formularios de consulta como formularios por pasos que se envían de forma fiable y arreglamos el cambio de idioma. Junto con SEO, Google Ads y Microsoft Ads, los clics en el número de teléfono subieron un 183 % frente al año anterior.</li>
+            <li><strong><a href="/es/cases/ledxpress/">LEDXpress</a></strong>, una tienda online de iluminación LED: dentro de un programa SEO se reescribieron todas las páginas de categoría y las landing pages clave pensando en la intención de compra, y se aceleraron las plantillas. La tasa de conversión pasó del 1,45 % al 2,30 % (+59 %) en ocho meses.</li>
+            <li><strong><a href="/es/cases/imero/">IMERO e-label</a></strong>, un producto SaaS: las landing pages se rehicieron pensando primero en el móvil y con llamadas a la acción claras, como parte de una reconstrucción de Google Ads que aumentó los registros un 307 % frente al año anterior.</li>
+          </ul>
+
+          <h2>Cuándo te lo desaconsejaríamos</h2>
+          <ul>
+            <li><strong>El problema es la oferta.</strong> Si el precio, el producto o la disponibilidad no convencen a los compradores, una página mejor no lo cambia. Te lo diremos.</li>
+            <li><strong>El tráfico no es el adecuado.</strong> Si las campañas traen a gente que nunca iba a comprar, primero hay que arreglar la segmentación. Una página no convierte un desajuste.</li>
+            <li><strong>El tracking no ve las conversiones.</strong> Entonces nadie puede saber si un cambio ha funcionado. Eso va primero.</li>
+            <li><strong>No tienes tráfico suficiente para un programa de experimentación.</strong> Arreglar errores sigue mereciendo la pena. Pagar meses de A/B tests que no pueden llegar a un resultado, no.</li>
+            <li><strong>Nadie puede publicar cambios.</strong> Si cada cambio necesita un trimestre de aprobaciones, planifica con ese ritmo o arregla antes el proceso.</li>
+            <li><strong>Quieres un diseño nuevo solo por tenerlo.</strong> Un rediseño no es una estrategia de conversión. En Unisono mantuvimos el diseño y cambiamos lo que había debajo.</li>
+          </ul>
+
+          <h2>Qué recibes</h2>
+          <ul>
+            <li><strong>Un diagnóstico por escrito</strong> con los arreglos ordenados por los ingresos en juego, cada uno etiquetado según la evidencia que lo respalda.</li>
+            <li><strong>Páginas, formularios y checkouts diseñados y construidos</strong> en tu CMS, revisados en móviles reales y en cada idioma en el que vendes.</li>
+            <li><strong>Un plan de tests y un registro de tests</strong> donde tu tráfico lo permite, con los tests perdidos anotados con el mismo cuidado que los ganados.</li>
+            <li><strong>Una nota escrita el mismo día laborable</strong> por cada cambio importante (una página publicada, un test que empieza o termina), todas en un registro de cambios compartido que puedes consultar cuando quieras, y una nota de estado breve cada dos semanas, además del informe mensual. <a href="/es/opiniones/">Por qué trabajamos así</a>.</li>
+            <li><strong>Todo a tu nombre.</strong> Tu CMS, tu cuenta en la herramienta de tests, tu analítica. Las plantillas y la documentación se entregan, nada depende de nosotros.</li>
+            <li><strong>Un mismo equipo para la página y el tráfico.</strong> pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, así que quien construye la página también ve qué prometen los anuncios y cuánto cuestan los clics.</li>
+          </ul>
+
+          <h2>Cuánto cuesta</h2>
+          <p>Una tarifa mensual fija, acordada antes de empezar, de entre 1.500 y 5.000 € al mes según el alcance. Nunca un porcentaje de tu inversión publicitaria. Muchos clientes combinan el diseño de conversión con Google Ads o paid social en una misma cuota, porque página y tráfico funcionan mejor cuando un solo equipo se ocupa de los dos. Nuestras propuestas se calculan a partir de una tarifa diaria de 700 €, para que veas cuánto tiempo compra una cuota. Permanencia mínima: tres meses; después, mes a mes. Detalles y cómo comparar ofertas: <a href="/es/precios/">Precios</a>.</p>
+
+          <h2>Cómo empezamos</h2>
+          <p>Envíanos la página que recibe más tráfico de pago y acceso de lectura a tu analítica. Te devolvemos un diagnóstico de una página con las tres mayores fugas que vemos. Gratis y sin presentaciones. Si después trabajamos juntos, empezamos escuchando a tu equipo comercial antes de tocar una sola página. Si antes quieres revisarlo tú: nuestra <a href="/es/blog/conversion-rate-optimisation-checklist/">checklist de optimización de la conversión</a>.</p>
         </>
       ),
       faqs: [
-        { q: '¿Cuál es la diferencia entre CRO y diseño UX?', a: 'El diseño UX apunta a la usabilidad y la experiencia estética. El CRO apunta a resultados de negocio medibles — más compras, más reservas, más solicitudes. Ambos se superponen, pero las decisiones de CRO siempre se validan mediante datos y tests, no por preferencias de diseño.' },
-        { q: '¿Qué herramientas usáis para los A/B tests?', a: 'Trabajamos con Optimizely, VWO y Google Optimize (así como Google Tag Manager para tests más sencillos). La elección depende del stack y el presupuesto. Más importante que la herramienta es la metodología de test — tamaño muestral suficiente, significancia estadística y métricas primarias claramente definidas.' },
-        { q: '¿Cuánto tráfico necesito para el CRO?', a: 'Como regla general: para A/B tests significativos en una página necesitas al menos 100-200 conversiones al mes en esa página. Por debajo de eso, el CRO puede seguir teniendo sentido — mediante métodos cualitativos, auditorías heurísticas y correcciones técnicas que no requieren tests.' },
-        { q: '¿Trabajáis también con tiendas existentes o solo con desarrollos nuevos?', a: 'Con ambos. Típicamente empezamos con una auditoría del setup existente — análisis de funnel, identificación de las mayores fugas. Luego vienen mejoras específicas. Solo recomendamos una reconstrucción si la estructura base es fundamentalmente incorrecta.' },
+        { q: '¿Qué incluye el diseño de conversión?', a: 'Averiguar dónde abandonan los compradores entre el clic y la venta, y arreglarlo: landing pages, formularios de consulta y de reserva, fichas de producto y checkouts. Empieza con un diagnóstico por escrito, sigue con arreglos y páginas nuevas construidas en tu CMS, e incluye A/B tests donde tu tráfico da para llegar a un resultado.' },
+        { q: '¿Cuánto tráfico necesitamos para hacer A/B tests?', a: 'Suficientes conversiones en cada variante para distinguir una diferencia real del azar. Antes de cada test calculamos la muestra que necesita y si tu tráfico puede alcanzarla en un plazo razonable. Si no, te lo decimos, arreglamos sin test los errores evidentes y etiquetamos cualquier comparación de antes y después como evidencia más débil.' },
+        { q: '¿Qué herramientas usáis?', a: 'GA4 para los pasos del embudo, Microsoft Clarity o Hotjar para grabaciones de sesión y mapas de calor, y datos reales de Core Web Vitals para la velocidad. Para los A/B tests elegimos según la web, por ejemplo VWO, AB Tasty o una solución server-side. Construimos sobre todo en WordPress, algo en Shopify y en HTML a medida cuando importan la velocidad y el control. Con otros sistemas, trabajamos con tus desarrolladores.' },
+        { q: '¿Necesitamos una web nueva?', a: 'Normalmente no. La mayor parte de la mejora viene de arreglar páginas, formularios y pasos concretos de la web que ya tienes. Solo recomendamos reconstruirla cuando la propia plataforma es el freno, como en Unisono, donde mantuvimos el diseño y sustituimos la tecnología de debajo.' },
+        { q: '¿Os ocupáis de la accesibilidad?', a: 'Sí. Construimos con WCAG 2.1 AA como objetivo: contraste, navegación con teclado, campos de formulario etiquetados y mensajes de error comprensibles. Desde junio de 2025 se aplica la Ley Europea de Accesibilidad a muchas tiendas online y servicios para consumidores en la UE, y construimos teniéndola en cuenta. Si se aplica a tu negocio es una pregunta para tu asesor legal; nosotros no damos asesoramiento jurídico.' },
+        { q: '¿Cómo decidís si un test ha ganado?', a: 'La hipótesis, la métrica principal y el tamaño de muestra quedan por escrito antes de empezar, y no paramos el test porque una variante vaya por delante. El resultado se presenta con su incertidumbre. Los tests que pierden también van al registro, porque saber qué no funciona con tus compradores vale casi lo mismo.' },
+        { q: '¿Cuánto cuesta el diseño de conversión?', a: 'Una tarifa mensual fija acordada antes de empezar, de entre 1.500 y 5.000 € al mes según el alcance, nunca un porcentaje de la inversión publicitaria. A menudo va junto con Google Ads o paid social en una misma cuota. Nuestras propuestas se calculan a partir de una tarifa diaria de 700 €. La permanencia mínima es de tres meses; después, mes a mes.' },
+        { q: '¿Gestionáis también los anuncios que llevan tráfico a las páginas?', a: 'Sí, si quieres. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, y llevar la página y el tráfico a la vez suele ser donde más se gana. Si tus medios los gestiona otra agencia, trabajamos con ella y compartimos lo que encontramos.' },
+        { q: '¿De quién son las páginas y los datos?', a: 'Tuyos. Las páginas están en tu CMS, las herramientas de tests y la analítica funcionan en tus cuentas, y las plantillas y la documentación se entregan. Si dejamos de trabajar juntos, todo se queda contigo.' },
       ],
+      relatedCase: { slug: 'unisono', variant: 'is-pink', title: 'Unisono Luxury Homes — web reconstruida junto con SEO y búsqueda de pago, +183 % de clics en el teléfono' },
     },
     'analytics': {
-      metaTitle: 'Analítica y tracking: GA4 y GTM server-side | pmax',
-      metaDesc: 'Tracking que sobrevive a iOS y RGPD. GTM server-side, Consent Mode v2, APIs de conversión e importaciones offline desde CRM — datos reales para cada decisión.',
+      metaTitle: 'Analítica y tracking: GA4, server-side, Consent Mode | pmax',
+      metaDesc: 'GA4, etiquetado server-side, Consent Mode v2, APIs de conversiones e importación desde el CRM, para que las plataformas aprendan de clientes reales.',
       headline: <>Analítica y<br />tracking.</>,
-      deck: 'GTM server-side, Consent Mode v2, importación de conversiones desde CRM, dashboards que no mienten. La base sobre la que se apoya todo lo demás.',
+      deck: 'Etiquetado server-side, Consent Mode v2, APIs de conversiones, conversiones offline desde el CRM y GA4 bien configurado, para que Google, Meta y Microsoft aprendan de clientes reales y no de páginas vistas. Todo queda a tu nombre y documentado, para que nada dependa de nosotros.',
       stats: [
-        { num: 'iOS', label: 'sin pérdida de datos por las restricciones de tracking de Apple' },
-        { num: 'RGPD', label: 'medición con Consent Mode v2 sin pérdida de datos' },
-        { num: 'CRM', label: 'conversiones offline desde el CRM de vuelta a las plataformas' },
-        { num: 'Verdad', label: 'dashboards que muestran lo que realmente ocurre' },
+        { num: '2,2×', label: 'leads con el mismo presupuesto, tras rehacer primero el tracking en torno a consultas reales y después la estructura de la cuenta — centro de formación, marzo–julio 2026 frente a 2025' },
+        { num: 'Server-side', label: 'etiquetado en tu propio subdominio, con Consent Mode v2 y conversiones mejoradas' },
+        { num: 'A tu nombre', label: 'cada contenedor, propiedad y cuenta publicitaria sigue siendo tuya, con la documentación entregada' },
+        { num: 'Partner', label: 'Google Partner, Meta Business Partner y Microsoft Advertising Partner' },
       ],
       prose: (
         <>
-          <h2>Por qué la mayoría de dashboards mienten</h2>
-          <p>No intencionadamente — pero la instalación estándar de GA4 que tienen la mayoría de sitios web pierde una parte considerable de los datos reales por culpa de iOS, el rechazo del consentimiento y el tráfico de bots. Si tus decisiones de marketing se basan en esos números, estás optimizando hacia datos que no reflejan la realidad.</p>
-          <p>Construimos la infraestructura de tracking que entrega datos reales: GTM server-side que no se ve afectado por bloqueadores de anuncios o las restricciones de iOS. Consent Mode v2 que, cumpliendo con el RGPD, incluye estimaciones para usuarios sin consentimiento. APIs de conversión para Meta, Google y LinkedIn que envían señales directamente desde el servidor. Y conversiones offline desde CRM que cierran el círculo desde el clic de marketing hasta el negocio cerrado.</p>
-          <p>El resultado: tus plataformas optimizan hacia clientes reales, no hacia el ruido más barato del sistema.</p>
+          <p>Google, Meta y Microsoft optimizan hacia lo que les digas que es una conversión. Diles que cuenta una página vista y te encontrarán más páginas vistas. En la cuenta de un <a href="/es/cases/centro-formacion-google-ads/">centro de formación</a> que asumimos, las páginas vistas contaban como conversión mientras algunas consultas reales ni se registraban, y una campaña nacional gastó cerca de una cuarta parte del presupuesto del año a unos 570 € por conversión, y eso con la definición generosa. Arreglar la medición fue lo primero, antes de tocar una sola puja.</p>
+          <p>Eso es lo que hace este servicio: que las cifras de las que aprenden tus plataformas publicitarias, y con las que tú decides, describan clientes reales. Aquí te contamos qué revisamos, qué construimos, cómo encaja el consentimiento, qué recibes y dónde tiene límites el tracking.</p>
+
+          <h2>Para quién es</h2>
+          <ul>
+            <li><strong>Anunciantes en Google Ads, Meta, Microsoft Ads, LinkedIn o TikTok</strong> cuyas pujas dependen de datos de conversión de los que no terminan de fiarse.</li>
+            <li><strong>Negocios que viven de captar leads</strong>, donde el formulario enviado es solo el principio y las plataformas deberían aprender qué leads acabaron siendo clientes.</li>
+            <li><strong>Tiendas online</strong> que necesitan que los eventos de e-commerce de GA4, las conversiones de compra y el remarketing cuadren con el feed de productos y con los pedidos reales.</li>
+            <li><strong>Empresas que venden en la UE</strong> y necesitan gestionar bien el consentimiento sin perder todas las señales de quien lo rechaza.</li>
+            <li><strong>Equipos que han heredado una configuración de etiquetas</strong> de una agencia o un desarrollador anterior y no saben qué se dispara, dónde ni de quién es.</li>
+          </ul>
+
+          <h2>Lo que solemos encontrar</h2>
+          <ul>
+            <li><strong>Conversiones que no son clientes.</strong> Páginas vistas, clics en botones o visitas a la página de contacto cuentan como conversión, y Smart Bidding se vuelve muy bueno comprando lo que no es.</li>
+            <li><strong>Conversiones duplicadas.</strong> La misma compra la cuenta la etiqueta de Google Ads y otra vez una importación de GA4, o la página de gracias se dispara de nuevo cada vez que alguien la recarga.</li>
+            <li><strong>Un consentimiento que no funciona como se pensó.</strong> Etiquetas que se disparan antes de que el visitante elija, o un banner que lo bloquea todo, incluidas las señales de consentimiento que Google necesita para modelar conversiones.</li>
+            <li><strong>Conversiones sin valor.</strong> Todos los leads valen lo mismo y el algoritmo no distingue una consulta valiosa de una barata.</li>
+            <li><strong>Pasos de pago y de reserva que rompen la atribución.</strong> El visitante sale a una pasarela de pago o a un motor de reservas externo, vuelve, y la venta se atribuye a la pasarela en lugar de a la campaña.</li>
+            <li><strong>Del CRM no vuelve nada.</strong> El ID de clic nunca se guarda con el lead, así que las plataformas nunca saben qué consultas generaron ingresos.</li>
+            <li><strong>El contenedor no es de nadie.</strong> Google Tag Manager, GA4 o el píxel de Meta están en la cuenta de una agencia anterior, sin documentación.</li>
+          </ul>
+
+          <h2>Cómo trabajamos</h2>
+          <h3>1. Auditoría</h3>
+          <p>Mapeamos cada etiqueta, activador y acción de conversión en Google Tag Manager, GA4, Google Ads, Meta, Microsoft Advertising y cualquier otra plataforma que uses, y comparamos lo que reportan con lo que registró tu tienda, tu motor de reservas o tu CRM. Recibes una lista por escrito: qué está roto, qué se cuenta dos veces, qué falta y qué supone cada problema para tus pujas, ordenada por el dinero en juego.</p>
+          <h3>2. Acordar qué cuenta</h3>
+          <p>Antes de construir nada, acordamos contigo qué es una conversión (una compra, una consulta cualificada, una llamada agendada, un registro) y cuánto vale cada una. Eso se convierte en un plan de medición por escrito: cada evento, su nombre, su valor, qué plataforma lo recibe y si se usa para pujar o solo para informes.</p>
+          <h3>3. Construir</h3>
+          <p>Un contenedor web limpio en Google Tag Manager, un contenedor server-side en un subdominio tuyo (normalmente <code>track.tudominio.es</code>), el consentimiento gestionado con tu plataforma de gestión de consentimiento, GA4 configurado según el plan de medición y, en cada plataforma publicitaria, acciones de conversión que encajan con él. Paso a paso en nuestra <a href="/es/blog/tracking-setup-guide/">guía de configuración del tracking</a>.</p>
+          <h3>4. En paralelo y después el cambio</h3>
+          <p>La nueva configuración funciona junto a la antigua hasta que las dos se han cuadrado con tus pedidos o leads reales. Solo entonces cambiamos los objetivos de puja. Cambiar aquello para lo que optimiza una campaña reinicia la fase de aprendizaje de Google, así que lo hacemos una vez, de forma deliberada, y te explicamos antes qué supone para las comparaciones interanuales.</p>
+          <h3>5. Conectar el CRM</h3>
+          <p>En ciclos de venta largos, el ID de clic se guarda con cada lead, y los leads cualificados y las ventas cerradas vuelven a las plataformas con su valor real (detalles más abajo).</p>
+          <h3>6. Documentar y entregar</h3>
+          <p>Un diccionario de datos con cada evento y parámetro, un esquema de qué datos van a dónde y acceso a todo a tu nombre. Tu equipo, o la siguiente agencia, puede mantenerlo sin nosotros.</p>
+
+          <h2>Consentimiento y RGPD</h2>
+          <p>El consentimiento va primero, y el etiquetado server-side no cambia eso. Configuramos tu plataforma de gestión de consentimiento (por ejemplo Cookiebot, Usercentrics u OneTrust, o la que ya uses) para que las etiquetas esperen a la elección del visitante, y pasamos esa elección a Google con Consent Mode v2 y a Microsoft con el modo de consentimiento de su etiqueta UET.</p>
+          <ul>
+            <li><strong>Consent Mode básico o avanzado.</strong> En el modo básico, las etiquetas de Google no cargan hasta que hay consentimiento. En el avanzado, cargan y, si se rechaza, envían pings sin cookies ni identificadores, lo que permite a Google modelar parte de las conversiones que faltan. Te explicamos qué se gana y qué se cede, y lo decides con tu asesor de protección de datos.</li>
+            <li><strong>El server-side no se salta el consentimiento.</strong> El contenedor de servidor respeta el mismo estado de consentimiento que el navegador. Su ventaja es el control: decides exactamente qué campos van a cada plataforma y puedes quitar lo que no necesitan.</li>
+            <li><strong>Cada flujo de datos documentado.</strong> Qué plataforma recibe qué, cifrado con hash o no, y bajo qué consentimiento. Así tu delegado de protección de datos o tu asesor legal tiene algo concreto que revisar.</li>
+          </ul>
+          <p>No somos abogados y no damos asesoramiento jurídico. La política de privacidad, la base legal y los contratos de encargo de tratamiento son cosa de tu asesor legal; nosotros nos aseguramos de que la configuración técnica hace lo que se ha decidido.</p>
+
+          <h2>Etiquetado server-side</h2>
+          <p>En lugar de que el script de cada plataforma se ejecute en el navegador del visitante, el navegador envía los eventos a un contenedor de servidor en tu propio subdominio, y ese servidor los reenvía a Google, Meta, Microsoft y las demás. Menos scripts en el navegador ayudan a la velocidad. Los datos enviados en un contexto propio (first-party) resisten mejor las restricciones de los navegadores. Y como todo pasa por un punto que controlas tú, puedes quitar los datos personales que una plataforma no necesita antes de que salgan.</p>
+          <p>El contenedor de servidor funciona en un proveedor cloud a tu nombre, normalmente Google Cloud o un servicio gestionado de etiquetado server-side. El proveedor te factura el alojamiento directamente y el coste depende de tu tráfico; lo estimamos contigo antes de montarlo. No todas las webs lo necesitan. Para una web pequeña, con pocas conversiones y una sola plataforma publicitaria, puede bastar una configuración limpia en el navegador con Consent Mode y conversiones mejoradas, y te lo diremos.</p>
+
+          <h2>APIs de conversiones y conversiones mejoradas</h2>
+          <ul>
+            <li><strong>Google:</strong> conversiones mejoradas, que envían con consentimiento el email o el teléfono cifrados con hash, para que Google pueda atribuir conversiones que de otro modo perdería.</li>
+            <li><strong>Meta:</strong> la API de conversiones junto al píxel, con IDs de evento para que cada evento cuente una vez y no dos.</li>
+            <li><strong>Microsoft Advertising:</strong> la etiqueta UET con modo de consentimiento, conversiones mejoradas e importación de conversiones offline.</li>
+            <li><strong>LinkedIn y TikTok:</strong> la API de conversiones de LinkedIn y la Events API de TikTok, si usas esas plataformas.</li>
+          </ul>
+          <p>pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, y montamos todo esto en las cuentas que gestionamos a diario, así que el tracking lo construye gente que lo usa para pujar. Cómo funciona en <a href="/es/services/paid-social/">paid social</a> lo explicamos en esa página.</p>
+
+          <h2>Conversiones desde tu CRM</h2>
+          <p>Si le dices a una plataforma que el objetivo es un formulario enviado, te encontrará los formularios más baratos. En ciclos de venta largos, cerramos el círculo:</p>
+          <ol>
+            <li>El ID de clic (gclid, gbraid o wbraid en Google, fbclid en Meta, msclkid en Microsoft, li_fat_id en LinkedIn) se captura con la consulta y se guarda en el lead dentro de tu CRM.</li>
+            <li>Cuando el lead se cualifica o la venta se cierra, ese evento vuelve a la plataforma con su valor real, mediante una subida programada o una integración directa.</li>
+            <li>Los objetivos de puja pasan de «formulario enviado» a «lead cualificado» o «cliente» en cuanto han llegado suficientes de esos eventos.</li>
+          </ol>
+          <p>Lo hemos conectado con HubSpot, Salesforce, Pipedrive, Zoho y Microsoft Dynamics, y con sistemas propios mediante webhooks o una API. En <a href="/es/cases/unisono/">Unisono</a> sirvió para que Google optimizara hacia estancias reservadas y no hacia formularios. El método en detalle: <a href="/es/blog/crm-conversion-imports/">conversiones offline desde el CRM</a>.</p>
+
+          <h2>Un ejemplo de e-commerce: Nielsen House</h2>
+          <p><a href="https://nielsenhouse.co.uk/shop/" target="_blank" rel="noopener noreferrer">Nielsen House</a>, Certified QLOCKTWO Expert en Windermere, lanzó su nueva tienda en diciembre de 2026. La construimos junto a su web en WordPress, con checkout de Stripe, y dejamos la medición lista desde el primer día:</p>
+          <ul>
+            <li>Google Tag Manager con Consent Mode v2.</li>
+            <li>Eventos de e-commerce de GA4 en todo el embudo, desde la vista de producto hasta la compra.</li>
+            <li>Conversiones de compra en Google Ads con conversiones mejoradas.</li>
+            <li>Un feed de Google Merchant Center con los 38 productos, con IDs de producto que coinciden con el tracking, para que el remarketing dinámico muestre a cada persona los productos que de verdad vio.</li>
+          </ul>
+          <p>La tienda es demasiado nueva para tener resultados y no citamos ninguno. La enseñamos porque es una configuración completa que puedes ver, montada antes del primer euro de inversión publicitaria.</p>
+
+          <h2>Informes con los que se puede trabajar</h2>
+          <p>GA4 configurado según tu negocio: eventos con los nombres del plan de medición, eventos clave que coinciden con aquello por lo que se puja, tráfico interno y pasarelas de pago excluidos, y medición entre dominios cuando el motor de reservas o la tienda están en otro dominio. Los errores más habituales están en <a href="/es/blog/ga4-mistakes/">los errores de GA4 que más corregimos</a>.</p>
+          <p>Encima, un dashboard (a menudo en Looker Studio) construido sobre las definiciones acordadas, con marca y no marca por separado y las cifras de las plataformas junto a las tuyas. Una vez al mes comparamos lo que dicen las plataformas con lo que registró tu tienda o tu CRM. Cuando la diferencia crece, algo se ha roto en la cadena, y lo encontramos.</p>
+
+          <h2>Lo que el tracking no puede hacer</h2>
+          <ul>
+            <li><strong>No recupera a quien rechazó el consentimiento.</strong> Las conversiones modeladas son estimaciones, no recuentos, y las etiquetamos como tales.</li>
+            <li><strong>Todas las plataformas se atribuyen de más.</strong> Cada una se apunta ventas en las que también participaron otras. Por eso informamos con tus propios sistemas y usamos las cifras de las plataformas para dirigir, no para juzgar.</li>
+            <li><strong>Un dashboard no toma decisiones.</strong> Preferimos tres cifras con las que tu equipo actúe a treinta que nadie lee.</li>
+            <li><strong>Medir sin cookies tiene límites.</strong> Qué sigue funcionando y qué no, en nuestro artículo sobre <a href="/es/blog/cookieless-tracking/">tracking sin cookies</a>.</li>
+          </ul>
+
+          <h2>Qué recibes</h2>
+          <ul>
+            <li><strong>Una auditoría</strong> de tu configuración actual, ordenada por el dinero en juego.</li>
+            <li><strong>Un plan de medición por escrito</strong>, acordado contigo antes de construir nada.</li>
+            <li><strong>Una configuración que funciona:</strong> consentimiento, contenedores web y de servidor de GTM, GA4, APIs de conversiones y conversiones mejoradas en cada plataforma que uses, e importaciones desde el CRM donde tu ciclo de venta lo pide.</li>
+            <li><strong>Una nota escrita el mismo día laborable</strong> por cada cambio importante, en un registro de cambios compartido que puedes consultar cuando quieras, y una nota de estado breve cada dos semanas, además del informe mensual. <a href="/es/opiniones/">Por qué trabajamos así</a>.</li>
+            <li><strong>Todo a tu nombre.</strong> Contenedores, propiedad de GA4, proyecto cloud y cuentas publicitarias son tuyos. La documentación y el diccionario de datos se entregan, para que la configuración no dependa de nosotros.</li>
+          </ul>
+
+          <h2>Cuánto cuesta</h2>
+          <p>Una tarifa mensual fija, acordada antes de empezar, de entre 1.500 y 5.000 € al mes según el alcance: cuántas plataformas, cuántos dominios y si hay un CRM de por medio. Nunca un porcentaje de tu inversión publicitaria. El tracking suele formar parte de una cuota de Google Ads o paid social, pero también se puede contratar por separado. Nuestras propuestas se calculan a partir de una tarifa diaria de 700 €. Permanencia mínima: tres meses; después, mes a mes. Más en <a href="/es/precios/">Precios</a>.</p>
+
+          <h2>Cómo empezamos</h2>
+          <p>Danos acceso de lectura a Google Tag Manager, GA4 y tus cuentas publicitarias. Te devolvemos un diagnóstico de una página: qué se está contando, qué falta y los tres arreglos que más importan. Gratis y sin presentaciones.</p>
         </>
       ),
       faqs: [
-        { q: '¿Cuál es la diferencia entre tracking client-side y server-side?', a: 'El tracking client-side (estándar) funciona mediante JavaScript en el navegador — vulnerable a bloqueadores de anuncios, las restricciones de iOS y el rechazo del consentimiento. El tracking server-side envía eventos directamente desde tu servidor a las plataformas — más robusto, más compatible con la privacidad y más preciso.' },
-        { q: '¿Qué es el Consent Mode v2 y lo necesito?', a: 'El Consent Mode v2 es la respuesta de Google a los requisitos de privacidad europeos. Permite a Google incluir conversiones estadísticamente modeladas para usuarios que han rechazado el tracking — sin capturar sus datos. Para clientes en la UE, es de facto obligatorio para las campañas de performance desde marzo de 2024.' },
-        { q: '¿Cómo funcionan las conversiones offline desde CRM?', a: 'Importas los acuerdos cerrados de tu CRM (HubSpot, Salesforce, etc.) de vuelta a Google Ads y Meta. Así la plataforma optimiza hacia ingresos reales en lugar de formularios completados. Para empresas B2B, suele ser la acción con mayor palanca.' },
-        { q: '¿Trabajáis con cualquier CRM?', a: 'Con la mayoría de los sistemas habituales: HubSpot, Salesforce, Pipedrive, Zoho, y también con soluciones a medida. Necesitamos acceso de lectura a los acuerdos cerrados y un evento definido para la importación de conversiones.' },
+        { q: '¿Cumple con el RGPD?', a: 'Configuramos tu plataforma de gestión de consentimiento para que las etiquetas esperen a la elección del visitante, pasamos esa elección a Google con Consent Mode v2 y a Microsoft con su modo de consentimiento, y documentamos cada flujo de datos. El etiquetado server-side respeta el mismo consentimiento. Si tu configuración es legal en su conjunto lo confirma tu asesor de protección de datos; nosotros no damos asesoramiento jurídico, pero le damos todo lo que necesita para revisarlo.' },
+        { q: '¿Esto romperá nuestros informes actuales?', a: 'No sin avisar. La nueva configuración funciona junto a la antigua hasta que las dos se han cuadrado con tus pedidos o leads reales, y solo entonces hacemos el cambio. Como las nuevas cifras cuentan de otra forma, las comparaciones interanuales cambian; te explicamos cómo antes del cambio y mostramos las cifras absolutas junto a los porcentajes.' },
+        { q: '¿Necesitamos etiquetado server-side?', a: 'No siempre. Ayuda sobre todo si usas varias plataformas publicitarias, dependes de las pujas automáticas o te importan la velocidad y el control sobre qué datos salen de tu web. Para una web pequeña con una sola plataforma puede bastar una configuración limpia en el navegador con Consent Mode y conversiones mejoradas, y te lo diremos.' },
+        { q: '¿Cuánto cuesta el alojamiento del servidor?', a: 'El contenedor funciona en un proveedor cloud a tu nombre, normalmente Google Cloud o un servicio gestionado de etiquetado server-side, que te factura directamente. El coste depende de tu tráfico, así que lo estimamos contigo antes de montarlo.' },
+        { q: '¿Con qué CRM os conectáis?', a: 'Hemos conectado HubSpot, Salesforce, Pipedrive, Zoho y Microsoft Dynamics, y sistemas propios mediante webhooks o una API. Necesitamos un campo donde guardar el ID de clic con cada lead y un estado que marque un lead como cualificado o ganado.' },
+        { q: '¿El tracking server-side se salta los bloqueadores o el consentimiento?', a: 'El consentimiento no se lo salta, y no lo construimos para eso. Lo que sí hace es que los datos de quien ha dado su consentimiento sean más fiables, porque los eventos se envían en un contexto propio desde tu subdominio y no mediante scripts de terceros en el navegador.' },
+        { q: '¿De quién es la configuración?', a: 'Tuya. Los contenedores de Tag Manager, la propiedad de GA4, el proyecto cloud y las cuentas publicitarias están a tu nombre, y nosotros trabajamos en ellos con nuestro propio acceso. La documentación y el diccionario de datos se entregan. Si dejamos de trabajar juntos, todo se queda contigo y sigue funcionando.' },
+        { q: '¿Cuánto cuesta?', a: 'Una tarifa mensual fija acordada antes de empezar, de entre 1.500 y 5.000 € al mes según el número de plataformas y dominios y si hay un CRM de por medio, nunca un porcentaje de la inversión publicitaria. Nuestras propuestas se calculan a partir de una tarifa diaria de 700 €. La permanencia mínima es de tres meses; después, mes a mes.' },
       ],
+      relatedCase: { slug: 'training-school-google-ads', variant: 'is-violet', title: 'Centro de formación — primero el tracking, después 2,2× leads con el mismo presupuesto' },
     },
     'creative': {
-      metaTitle: 'Producción creativa — vídeo, UGC & estático a escala | pmax',
-      metaDesc: 'Creatividades de anuncio al ritmo del performance — UGC, vídeo y estático en volumen semanal. Briefeado por compradores de medios, construido para convertir.',
-      headline: <>Producción<br />creativa.</>,
-      deck: 'Un flujo constante de anuncios, landing pages y vídeo — construido para probar, no para ganar premios. Porque el creativo es la campaña.',
+      metaTitle: 'Producción creativa: vídeo, UGC y estáticos | pmax',
+      metaDesc: 'Anuncios en vídeo, estáticos y UGC con briefing de quien compra los medios, adaptados a cada plataforma, probados de uno en uno y escritos en ES, EN y DE.',
+      headline: <>Producción creativa.</>,
+      deck: 'Anuncios en vídeo, estáticos y UGC hechos para medios de pago. Con el briefing de quienes compran los medios, adaptados a cada plataforma, probados cambiando una sola variable cada vez y escritos de origen en español, inglés y alemán. Producción semanal, para que tus cuentas siempre tengan algo nuevo que probar.',
       stats: [
-        { num: 'semanal', label: 'nuevas variantes creativas en producción' },
-        { num: 'UGC', label: 'formatos de contenido de usuario auténtico para Meta y TikTok' },
-        { num: 'Datos', label: 'cada brief creativo se basa en datos de rendimiento de medios' },
-        { num: 'rápido', label: 'los perdedores se descartan, los ganadores se escalan' },
+        { num: 'Desde medios', label: 'los briefings salen de los datos de la cuenta: qué gancho probar, con qué prueba abrir' },
+        { num: 'ES · EN · DE', label: 'textos y locuciones escritos de origen en cada idioma, no traducidos' },
+        { num: '+50 %', label: 'de tasa de visualización completa por encima del benchmark global de LinkedIn, con un montaje nuevo por fase — inversor de capital riesgo (2020, dirigida por nuestro fundador antes de pmax)' },
+        { num: 'Derechos', label: 'derechos de uso acordados por escrito antes de publicar nada' },
       ],
       prose: (
         <>
-          <h2>Por qué el creativo es la palanca decisiva</h2>
-          <p>El targeting es hoy en día en gran medida una commodity. Las grandes plataformas — Meta, TikTok, Google — son mejores que nunca encontrando a las personas correctas. Lo que no pueden hacer es producir los creativos correctos por sí solas. El creativo es la campaña. Y la mayoría de empresas producen muy poco, con demasiada poca frecuencia.</p>
-          <p>Construimos sistemas de producción creativa que entregan semanalmente. No estéticamente impresionantes, sino con alta tasa de conversión — briefeados por las personas que compran los medios y conocen los números. Vídeos estilo UGC que parecen auténticos porque lo son. Anuncios estáticos que transmiten un mensaje en 1,5 segundos. Landing pages que forman una unidad coherente con el anuncio que lleva hasta ellas.</p>
-          <p>Los ganadores se escalan. Los perdedores se descartan rápido — no en meses, sino en semanas. Ese es el ritmo que el marketing de performance exige hoy.</p>
+          <p>En Meta y TikTok, y cada vez más en las campañas Performance Max, Demand Gen y YouTube de Google, la segmentación está en gran parte automatizada. Hoy buena parte de la segmentación la hace el propio anuncio: quién se detiene, quién lo mira y quién hace clic le dice al algoritmo a quién enseñárselo después. Eso convierte la creatividad en la palanca que todavía controlas, y la mayoría de los anunciantes producen poca, o la producen por los motivos equivocados.</p>
+          <p>Casi toda la creatividad de agencia está hecha para que la aprueben en una reunión. La creatividad de performance tiene otro trabajo: frenar el scroll, transmitir una sola idea y darle a la plataforma algo nuevo que probar cada semana. Nosotros la producimos desde el lado de los medios, y por eso va muy ligada a nuestro trabajo en <a href="/es/services/paid-social/">paid social</a> y <a href="/es/services/google-ads/">Google Ads</a>.</p>
+
+          <h2>Para quién es</h2>
+          <ul>
+            <li><strong>Marcas en Meta, TikTok, LinkedIn, Pinterest, Performance Max o Demand Gen</strong> a las que les faltan anuncios nuevos para que las cuentas sigan aprendiendo.</li>
+            <li><strong>Equipos con una agencia de marca</strong> cuyo material de vídeo y foto es bueno, pero no está montado para feeds, Reels o Shorts.</li>
+            <li><strong>Marcas que venden en varios idiomas</strong> y necesitan versiones en español, alemán e inglés que suenen escritas allí, porque lo están.</li>
+            <li><strong>Anunciantes cuyos medios gestiona otra empresa</strong> y que quieren creatividad con briefing basado en datos de rendimiento. Trabajamos también con tu agencia de medios.</li>
+          </ul>
+
+          <h2>El briefing sale de los medios</h2>
+          <p>Cada pieza empieza con un briefing escrito por quienes llevan la cuenta, no al revés. El briefing recoge:</p>
+          <ul>
+            <li>la campaña y la audiencia a la que va, y en qué punto de la decisión de compra está esa audiencia;</li>
+            <li>el gancho que se prueba y la única idea que el anuncio tiene que transmitir;</li>
+            <li>la prueba con la que abre: una opinión, una demostración, un dato de tus propios números, una garantía;</li>
+            <li>la objeción que debe responder, tal como la oye tu equipo comercial;</li>
+            <li>qué tiene que conseguir la llamada a la acción y a qué landing page lleva;</li>
+            <li>los formatos y ubicaciones en los que se va a publicar;</li>
+            <li>lo que aprendimos en la ronda anterior.</li>
+          </ul>
+          <p>Las pautas de marca vienen después, a través de las plantillas, para que los anuncios se parezcan a ti sin que cada idea necesite su propia ronda de aprobación.</p>
+
+          <h2>Primero, el gancho</h2>
+          <p>En un feed, los primeros segundos deciden si alguien ve el resto. Por eso probamos los ganchos antes que nada: el mismo cuerpo con varios arranques distintos, una pregunta frente a una afirmación, una cara frente al producto, un problema frente a un resultado. Cuando un gancho gana, construimos nuevos cuerpos y ofertas a su alrededor. Si cambias a la vez el gancho, la imagen y la oferta, no aprendes nada; nosotros cambiamos una cosa cada vez.</p>
+
+          <h2>Formatos adaptados a cada plataforma</h2>
+          <ul>
+            <li><strong>Meta (Facebook e Instagram).</strong> Vídeo vertical para Reels y Stories con el texto dentro de las zonas seguras, una versión para el feed, subtítulos porque mucha gente lo ve sin sonido, y estáticos para ofertas y retargeting. Los anuncios dinámicos de producto de una tienda necesitan imágenes de producto limpias en el feed.</li>
+            <li><strong>TikTok.</strong> Vídeos que parecen de TikTok, normalmente grabados con el móvil por una persona y no en un estudio, y muchas veces publicados como Spark Ads desde la cuenta de un creador o desde la tuya. Más en <a href="/es/blog/tiktok-organic-paid/">por qué los Spark Ads funcionan mejor que las publicaciones promocionadas</a>.</li>
+            <li><strong>YouTube y Google.</strong> Anuncios in-stream que se pueden saltar y que nombran la marca pronto, Shorts en vertical y conjuntos completos de recursos para Performance Max y Demand Gen: imágenes en cada proporción, titulares, descripciones y vídeo. Sin vídeo propio, Google puede generar uno a partir de tus imágenes, y el resultado rara vez muestra tu marca en su mejor versión.</li>
+            <li><strong>LinkedIn.</strong> Imágenes, vídeos cortos y anuncios de documento que transmiten una idea B2B con una prueba que un comprador pueda reenviar a un compañero.</li>
+            <li><strong>Pinterest.</strong> Pines verticales, con poco texto, que llevan a una página que encaja con ellos.</li>
+            <li><strong>Estáticos, carruseles y animaciones.</strong> Formatos de producto, comparación, testimonio y oferta que se producen rápido a partir de plantillas.</li>
+          </ul>
+          <p>Cada anuncio lleva a una landing page que continúa la misma historia. Cuando la página es el eslabón débil, lo arregla nuestro <a href="/es/services/conversion-design/">diseño de conversión</a>.</p>
+
+          <h2>UGC y creadores</h2>
+          <p>Cuando una marca necesita contenido de personas reales, contratamos creadores por proyecto. Buscamos gente a la que tus compradores creerían, les damos los puntos que deben tocar en lugar de un guion para leer y revisamos el material en bruto antes de montar. Los derechos de uso se acuerdan por escrito antes de grabar: qué canales, qué mercados, durante cuánto tiempo y si el contenido puede publicarse como Spark Ad o como anuncio de colaboración desde la cuenta del creador. Las colaboraciones pagadas se señalan como exige cada plataforma.</p>
+          <p>Los honorarios de creadores, rodajes, locuciones y música con licencia te los presupuestamos antes de contratar nada, y los apruebas tú. Si tienes clientes contentos dispuestos a grabarse, ese suele ser el material más convincente de todos.</p>
+
+          <h2>Plantillas que mantienen la marca</h2>
+          <p>Construimos un sistema de plantillas para tu marca: tipografía, colores, posición del logo, cierres, estilo de subtítulos y maquetas para los formatos principales, en archivos editables. Así las variaciones se producen rápido y no se salen de la marca, y tu propio equipo también puede usar las plantillas. Se entregan con documentación.</p>
+
+          <h2>Cómo probamos y qué conservamos</h2>
+          <ul>
+            <li><strong>Una variable por test.</strong> Gancho, imagen, oferta o formato, de uno en uno, para que cada resultado enseñe algo.</li>
+            <li><strong>Una convención de nombres</strong> que recoge el concepto, el gancho y el formato en el nombre de cada anuncio, para poder leer los resultados entre campañas y plataformas.</li>
+            <li><strong>Una revisión semanal.</strong> Lo que queda por debajo del umbral se apaga, y la siguiente ronda se plantea en torno a lo que está ganando.</li>
+            <li><strong>Variedad real.</strong> El sistema de entrega de Meta trata los anuncios casi idénticos en gran medida como uno solo. Diez versiones de color de una misma imagen aportan poco; conceptos y ángulos nuevos aportan más.</li>
+            <li><strong>Una biblioteca de aprendizajes.</strong> Qué ganchos, pruebas y formatos funcionan con tus compradores, por escrito y actualizada cada mes, para que cada ronda empiece más adelante.</li>
+          </ul>
+          <h2>Cómo es una ronda</h2>
+          <ol>
+            <li><strong>Leer los datos.</strong> Qué anuncios se están agotando, qué ganchos retienen la atención, dónde sube el coste por resultado.</li>
+            <li><strong>Briefing.</strong> Un briefing por idea, escrito a partir de esos datos, con el gancho, la prueba y el formato.</li>
+            <li><strong>Producir.</strong> Con plantillas, tu material existente, un rodaje nuevo o contenido de creadores, según lo que pida el briefing.</li>
+            <li><strong>Revisar.</strong> Ves cada pieza antes de que se publique. Se comprueban afirmaciones, precios y textos legales.</li>
+            <li><strong>Publicar.</strong> Con el nombre según la convención y en la campaña adecuada, con una nota de cambio por escrito el mismo día laborable.</li>
+            <li><strong>Aprender.</strong> Los resultados van a la biblioteca y el siguiente briefing parte de ahí.</li>
+          </ol>
+          <p>Más sobre el método: <a href="/es/blog/creative-testing-framework/">tests creativos que se apoyan unos en otros</a> y <a href="/es/blog/meta-creative-volume/">cómo montar una cadena de producción creativa para Meta</a>.</p>
+
+          <h2>Localización en español, inglés y alemán</h2>
+          <p>Escribimos en español, inglés y alemán, y cada versión la escribe o revisa un hablante nativo. Va más allá de las palabras: el comprador alemán suele querer más detalle y más pruebas, un anuncio en español puede ser más cercano y directo, y los ejemplos, precios, fechas y festivos cambian según el mercado. Los textos en pantalla, los subtítulos y las locuciones se producen por idioma. Si un concepto no funciona en un mercado, lo decimos y planteamos otro en lugar de traducirlo.</p>
+
+          <h2>Herramientas de IA, con cuidado</h2>
+          <p>Usamos herramientas de IA donde ahorran tiempo sin engañar a nadie: adaptar formatos, ampliar fondos, transcripciones y subtítulos, primeros borradores de variaciones de texto. No presentamos personas generadas con IA como clientes reales, y etiquetamos el contenido generado con IA cuando una plataforma lo exige. Las reglas de Google están en <a href="/es/blog/google-ads-ai-disclosure-label/">la etiqueta de IA de Google</a>.</p>
+
+          <h2>Sectores regulados</h2>
+          <p>Salud, finanzas, alcohol y sectores parecidos tienen normas sobre lo que un anuncio puede afirmar. Esas restricciones entran en el briefing antes de escribir nada, cada pieza se revisa frente a las políticas publicitarias de la plataforma y tú apruebas las afirmaciones antes de publicar. La responsabilidad final sobre las afirmaciones reguladas sigue siendo tuya y de tu equipo de cumplimiento.</p>
+
+          <h2>Trabajo que nuestro fundador dirigió antes de pmax</h2>
+          <p>Las dos campañas siguientes las llevó en 2020 nuestro fundador, Philipp Enders, antes de fundar pmax en 2023. Las mostramos porque el método creativo es el que seguimos usando.</p>
+          <ul>
+            <li><strong><a href="/es/cases/inversor-capital-riesgo/">Inversor de capital riesgo en fase temprana, LinkedIn</a>.</strong> Una campaña de eventos de seis semanas en tres fases, con un montaje nuevo del vídeo en cada fase y montajes más cortos después del primero. La tasa de visualización completa fue un 50 % superior al benchmark global de LinkedIn, y la tasa de finalización de los vídeos pasó del 7,92 % en la fase de notoriedad al 25,2 % en la fase de conversión. Hay un resultado que todavía no tiene explicación: quienes habían visto el 75 % de un vídeo respondieron mejor que quienes habían visto el 97 %. El caso lo cuenta igualmente.</li>
+            <li><strong><a href="/es/cases/automocion/">Jaguar Land Rover, Meta</a>.</strong> La agencia de la marca grabó el material, y con él se montó una biblioteca de anuncios para el feed de Facebook e Instagram y para Stories, con los formatos probados frente a un grupo de control. En ocho meses, el aumento estimado del recuerdo publicitario fue del +9,4 %.</li>
+          </ul>
+
+          <h2>Cuándo te lo desaconsejaríamos</h2>
+          <ul>
+            <li><strong>El presupuesto de medios no da para probar.</strong> Si una plataforma solo puede mostrar un par de anuncios lo suficiente como para aprender, producir cada semana es tirar el dinero. Haríamos un conjunto más pequeño y lo probaríamos bien.</li>
+            <li><strong>Nadie puede aprobar rápido.</strong> Si cada anuncio necesita semanas de visto bueno, la producción semanal no funciona. Te ayudamos a acordar reglas para que los anuncios hechos con plantilla salgan sin una revisión completa.</li>
+            <li><strong>Necesitas una película de marca o un spot de televisión.</strong> Es otro oficio, y una agencia de marca es mejor opción. Después podemos montar ese material para medios de pago.</li>
+            <li><strong>Nadie ve los resultados.</strong> Si tus medios los gestiona otra empresa y no nos llegan datos, los briefings se debilitan en cada ronda. Por eso pedimos acceso de lectura antes de empezar.</li>
+          </ul>
+
+          <h2>Qué recibes</h2>
+          <ul>
+            <li><strong>Anuncios nuevos con regularidad</strong>, adaptados a cada plataforma que uses y en cada idioma en el que vendas.</li>
+            <li><strong>Los briefings y el registro de tests</strong>, para que veas por qué existe cada anuncio y qué nos enseñó.</li>
+            <li><strong>Un sistema de plantillas</strong> para tu marca, documentado y entregado.</li>
+            <li><strong>Todos los archivos en tu almacenamiento</strong>: anuncios terminados, archivos de proyecto, material en bruto cuando la licencia lo permite y los acuerdos de derechos de uso por escrito.</li>
+            <li><strong>Una nota escrita el mismo día laborable</strong> por cada cambio importante en las cuentas que gestionamos, en un registro de cambios compartido, y una nota de estado breve cada dos semanas, además del informe mensual. <a href="/es/opiniones/">Por qué trabajamos así</a>.</li>
+          </ul>
+
+          <h2>Cuánto cuesta</h2>
+          <p>Una tarifa mensual fija, acordada antes de empezar, de entre 1.500 y 5.000 € al mes según el alcance: cuántas plataformas, formatos e idiomas. Nunca un porcentaje de tu inversión publicitaria. La producción creativa suele ir junto con paid social o Google Ads en una misma cuota, aunque también funciona sola. Nuestras propuestas se calculan a partir de una tarifa diaria de 700 €. Los costes de terceros, como honorarios de creadores, rodajes, locuciones y licencias de música, se presupuestan aparte y los apruebas antes de contratarlos. Permanencia mínima: tres meses; después, mes a mes. Más en <a href="/es/precios/">Precios</a>.</p>
+
+          <h2>Cómo empezamos</h2>
+          <p>Danos acceso de lectura a tus cuentas publicitarias. Miramos qué está funcionando, qué se ha agotado y qué ganchos van bien, y te enviamos un diagnóstico de una página con tres ideas creativas que merece la pena probar primero. Gratis y sin presentaciones.</p>
         </>
       ),
       faqs: [
-        { q: '¿Qué es el UGC y por qué funciona?', a: 'UGC significa User Generated Content — vídeos o imágenes que parecen creados por usuarios reales, no por agencias. Suelen funcionar mejor que la publicidad de alta producción en Meta y TikTok porque parecen más auténticos y se asemejan al contenido nativo del feed. Producimos contenido estilo UGC con creators reales o producciones propias basadas en briefing.' },
-        { q: '¿Cuántos creativos necesito al mes?', a: 'Depende del presupuesto y la plataforma. Como referencia: para cuentas de Meta con €5.000-€20.000 de presupuesto mensual, recomendamos 10-20 variantes creativas nuevas al mes. Por debajo de eso, el algoritmo no tiene suficiente para aprender. Por encima, la producción empieza a crear cuellos de botella.' },
-        { q: '¿Trabajáis con nuestros diseñadores internos?', a: 'Sí, con gusto. Podemos actuar como dirección creativa y creadores de briefing mientras tu equipo se encarga de la producción. O lo entregamos todo nosotros — estrategia, briefing, producción, análisis de datos. Ambas opciones funcionan; nos adaptamos a tu setup.' },
-        { q: '¿Hay un volumen mínimo para la producción creativa?', a: 'No. Pero por debajo de cierto umbral, un programa de producción creativa continuo no tiene sentido económico. Para cuentas más pequeñas puede ser más sensato hacer un sprint creativo cada 4-6 semanas en lugar de producir semanalmente.' },
+        { q: '¿Solo producís creatividad o también gestionáis los medios?', a: 'Las dos cosas. La mayoría de los clientes combinan la producción creativa con nuestro trabajo en paid social o Google Ads, porque el briefing sale de los datos de la cuenta. También producimos para marcas cuyos medios gestiona otra empresa, siempre que tengamos acceso de lectura para ver cómo funcionan los anuncios.' },
+        { q: '¿Cuánta creatividad necesitamos?', a: 'Depende de tu presupuesto, de las plataformas y de lo rápido que se agoten tus anuncios. La idea es que cada campaña tenga siempre candidatos nuevos que probar mientras funcionan los ganadores actuales. Lo dimensionamos en la primera llamada según lo que tu presupuesto puede probar de verdad. Preferimos pocos anuncios que se prueben bien a muchos que nunca se muestren.' },
+        { q: '¿Trabajáis con creadores para UGC?', a: 'Sí, contratados por proyecto cuando una marca necesita contenido de personas reales. Les damos los puntos que deben tocar en lugar de un guion y acordamos por escrito los derechos de uso antes de grabar: canales, mercados, duración y si el contenido puede publicarse desde la cuenta del creador. Sus honorarios te los presupuestamos y los apruebas antes de contratar.' },
+        { q: '¿Podemos usar la creatividad fuera de los medios de pago?', a: 'Lo que hacemos nosotros, sí. En el contenido de creadores y la música con licencia depende de los derechos acordados, así que preguntamos desde el principio dónde quieres usarlo, por ejemplo en tu web, en el email o en redes orgánicas, y acordamos los derechos en consecuencia.' },
+        { q: '¿Cómo hacéis las versiones en español, inglés y alemán?', a: 'Cada versión la escribe o revisa un hablante nativo, adaptada al mercado en ejemplos, precios y tono. Los textos en pantalla, los subtítulos y las locuciones se producen por idioma. Si un concepto no funciona en un mercado, planteamos otro en lugar de traducirlo.' },
+        { q: '¿Podéis trabajar con nuestros diseñadores o nuestra agencia de marca?', a: 'Sí. Podemos escribir los briefings y montar el material de tu agencia para cada plataforma, crear plantillas para que las usen tus diseñadores o producirlo todo nosotros. Muchas marcas lo combinan: material de marca de su agencia y montajes de performance y variaciones nuestros.' },
+        { q: '¿Usáis IA para hacer anuncios?', a: 'Para algunas tareas: adaptar formatos, ampliar fondos, subtítulos y primeros borradores de variaciones de texto. No presentamos personas generadas con IA como clientes reales y etiquetamos el contenido generado con IA cuando una plataforma lo exige. Una persona revisa cada pieza antes de que se publique.' },
+        { q: '¿Cuánto cuesta la producción creativa?', a: 'Una tarifa mensual fija acordada antes de empezar, de entre 1.500 y 5.000 € al mes según plataformas, formatos e idiomas, nunca un porcentaje de la inversión publicitaria. Nuestras propuestas se calculan a partir de una tarifa diaria de 700 €. Los honorarios de creadores, rodajes, locuciones y licencias de música se presupuestan aparte y los apruebas tú. La permanencia mínima es de tres meses; después, mes a mes.' },
       ],
+      relatedCase: { slug: 'vc-investor', variant: 'is-mint', title: 'Inversor de capital riesgo — un montaje de vídeo por fase, visualización completa un 50 % sobre el benchmark de LinkedIn (2020, dirigida por nuestro fundador antes de pmax)' },
     },
     'visibility-engineering': {
       metaTitle: 'Visibility Engineering: SEO, GEO y PR digital | pmax',
