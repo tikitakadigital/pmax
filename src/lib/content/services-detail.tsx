@@ -217,7 +217,7 @@ export const serviceDetails: ServiceDetail[] = [
           <li><strong>Weekly:</strong> budget pacing, targets, negatives and asset performance on Monday. On Friday we pause what&apos;s below threshold and brief next week&apos;s creative, to your team or ours.</li>
           <li><strong>Monthly:</strong> a written report covering what changed and why, what we learned and what&apos;s next. It&apos;s measured against gross profit, not platform ROAS, with brand and non-brand shown separately.</li>
           <li><strong>Quarterly:</strong> a strategy review with your commercial team.</li>
-          <li><strong>A senior person on the account.</strong> Founder Philipp Enders still runs accounts personally. pmax is a Google Partner.</li>
+          <li><strong>A senior person on the account.</strong> Founder Philipp Enders still runs accounts personally. pmax is a Google Partner and a Microsoft Advertising Partner.</li>
           <li><strong>Full transparency.</strong> You own the account and we&apos;re added as a manager. Every change is in the change history, and if you leave, everything stays with you.</li>
         </ul>
 

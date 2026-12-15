@@ -161,7 +161,7 @@ export default function GoogleAdsAgenturEcommercePage() {
                 eigenen Markt: von Spanien aus, mit spanischen Kampagnen, die wir selbst schreiben.
               </p>
               <p>
-                pmax ist Google Partner und Meta Business Partner. Philipp Enders, der die Agentur 2023
+                pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner. Philipp Enders, der die Agentur 2023
                 gegründet hat, betreut Konten weiterhin selbst. Wie wir Google Ads grundsätzlich
                 führen, für jede Art von Unternehmen, steht auf unserer{' '}
                 <Link href="/de/services/google-ads/">Google-Ads-Seite</Link>; hier geht es um

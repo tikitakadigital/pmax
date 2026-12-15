@@ -218,7 +218,7 @@ export default function PricingPage() {
                 <Link href="/services/paid-social/">paid social</Link>, or our{' '}
                 <Link href="/services/visibility-engineering/">Visibility Engineering</Link> programme,
                 which can include paid media within the same fee and includes AI visibility tracking.
-                pmax is a Google Partner and a Meta Business Partner. All services are on the{' '}
+                pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner. All services are on the{' '}
                 <Link href="/services/">services page</Link>.
               </p>
               <p>

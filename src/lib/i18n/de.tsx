@@ -522,7 +522,7 @@ export const de = {
             <li><strong>Wöchentlich:</strong> montags Budget-Pacing, Ziele, ausschließende Keywords und Asset-Leistung. Freitags pausieren wir, was unter der Schwelle liegt, und briefen das Creative der nächsten Woche, an Ihr Team oder unseres.</li>
             <li><strong>Monatlich:</strong> ein schriftlicher Bericht. Was sich geändert hat und warum, was wir gelernt haben, was als Nächstes kommt. Gemessen am Rohertrag, nicht am Plattform-ROAS, mit Brand und Non-Brand getrennt.</li>
             <li><strong>Quartalsweise:</strong> eine Strategiebesprechung mit Ihrem kaufmännischen Team.</li>
-            <li><strong>Eine erfahrene Person im Konto.</strong> Gründer Philipp Enders betreut Konten weiterhin selbst. pmax ist Google Partner.</li>
+            <li><strong>Eine erfahrene Person im Konto.</strong> Gründer Philipp Enders betreut Konten weiterhin selbst. pmax ist Google Partner und Microsoft Advertising Partner.</li>
             <li><strong>Volle Transparenz.</strong> Das Konto gehört Ihnen, wir werden als Verwalter hinzugefügt. Jede Änderung steht im Änderungsverlauf, und wenn Sie gehen, bleibt alles bei Ihnen.</li>
           </ul>
           <h2>Wann wir von Google Ads abraten</h2>
@@ -962,7 +962,7 @@ export const de = {
           <h2>Wie lange es dauert</h2>
           <p>Das hängt von Ihrer Branche ab und davon, mit wie viel Autorität Sie starten. Deshalb versprechen wir keinen Zeitrahmen. Technische Korrekturen und berichtigte Fakten können sich früher zeigen, vor allem in Engines wie Perplexity, die live im Netz suchen. Berichterstattung zu verdienen und zu verändern, was KI-Modelle sagen, dauert länger. Wir lesen den Trend über Monate und geben Ihnen im ersten Gespräch eine ehrliche Einschätzung für Ihre Branche.</p>
           <h2>Was es kostet</h2>
-          <p>Eine feste monatliche Pauschale, vorab vereinbart und abhängig vom Umfang: welche Disziplinen, wie viele Sprachen und Märkte und wie viel Content- und PR-Arbeit. Übliche Retainer liegen bei 1.500–5.000 € im Monat. Das Tracking der KI-Sichtbarkeit ist enthalten. Ist Paid Media Teil des Umfangs, zahlen Sie das Werbebudget aus Ihren eigenen Konten direkt an Google oder Meta, und wir berechnen nie einen Prozentsatz davon. pmax ist Google Partner und Meta Business Partner. Die Mindestlaufzeit beträgt drei Monate, danach ist der Vertrag monatlich kündbar. <a href="/de/blog/agency-pricing-honest/">Warum wir so abrechnen</a>.</p>
+          <p>Eine feste monatliche Pauschale, vorab vereinbart und abhängig vom Umfang: welche Disziplinen, wie viele Sprachen und Märkte und wie viel Content- und PR-Arbeit. Übliche Retainer liegen bei 1.500–5.000 € im Monat. Das Tracking der KI-Sichtbarkeit ist enthalten. Ist Paid Media Teil des Umfangs, zahlen Sie das Werbebudget aus Ihren eigenen Konten direkt an Google oder Meta, und wir berechnen nie einen Prozentsatz davon. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner. Die Mindestlaufzeit beträgt drei Monate, danach ist der Vertrag monatlich kündbar. <a href="/de/blog/agency-pricing-honest/">Warum wir so abrechnen</a>.</p>
           <h2>Weiterlesen</h2>
           <ul>
             <li><a href="/de/blog/what-is-generative-engine-optimisation/">Was ist Generative Engine Optimisation?</a></li>
@@ -983,7 +983,7 @@ export const de = {
         { q: 'Ist pmax eine Agentur für Generative Engine Optimisation?', a: 'Ja. GEO gibt es einzeln als unsere Leistung KI-Sichtbarkeit, und es ist Teil jedes Visibility-Engineering-Programms. Visibility Engineering ergänzt digitale PR, die Sichtbarkeit Ihrer Fachleute und Reputationsarbeit und stimmt SEO und Paid Media auf denselben Plan ab.' },
         { q: 'Brauche ich noch SEO, wenn ich in GEO investiere?', a: 'Ja. Googles AI Overviews und Gemini greifen auf Googles eigenen Index zurück, und KI-Engines zitieren viele derselben glaubwürdigen, gut strukturierten Quellen, die auch in der Suche ranken. Wer SEO zugunsten von GEO aufgibt, schwächt meist beides.' },
         { q: 'Wie messen Sie Ergebnisse?', a: 'KI-Antworten messen wir mit CrunchJunkie, einer Plattform für das Tracking von KI-Zitaten, die unser Gründer Philipp Enders mitgegründet hat: ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews für jeden Kunden, dazu Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek, wo Ihre Käufer sie nutzen, jeweils mit der Zahl der Antworten hinter jedem Prozentwert. Search Console und Ihr Analytics decken den Rest ab, alles in einem Monatsbericht.' },
-        { q: 'Gehören Google Ads und Paid Social zu Visibility Engineering?', a: 'Wo sie demselben Ziel dienen, ja, im selben Plan, und die Pauschale spiegelt diesen Umfang. Das Werbebudget zahlen Sie aus Ihren eigenen Konten an Google oder Meta. Wir berechnen nie einen Prozentsatz davon. pmax ist Google Partner und Meta Business Partner.' },
+        { q: 'Gehören Google Ads und Paid Social zu Visibility Engineering?', a: 'Wo sie demselben Ziel dienen, ja, im selben Plan, und die Pauschale spiegelt diesen Umfang. Das Werbebudget zahlen Sie aus Ihren eigenen Konten an Google oder Meta. Wir berechnen nie einen Prozentsatz davon. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner.' },
         { q: 'Was kostet Visibility Engineering?', a: 'Eine feste monatliche Pauschale, vorab vereinbart, üblicherweise 1.500–5.000 € im Monat, abhängig von den vereinbarten Disziplinen, der Zahl der Sprachen und Märkte und dem Umfang der Content- und PR-Arbeit. Das Tracking der KI-Sichtbarkeit ist enthalten. Die Mindestlaufzeit beträgt drei Monate, danach ist der Vertrag monatlich kündbar.' },
         { q: 'Wie lange dauert es, und können Sie Ergebnisse garantieren?', a: 'Wir versprechen weder einen Zeitrahmen noch eine Platzierung. Technische Korrekturen und berichtigte Fakten können sich früher zeigen. Berichterstattung zu verdienen und zu verändern, was KI-Modelle über Sie sagen, dauert länger, in umkämpften Branchen noch länger. Presseberichte oder eine KI-Empfehlung kann niemand garantieren. Wir beheben, was in Ihrer Hand liegt, und berichten jeden Monat ehrlich über den Trend.' },
       ],
@@ -1211,7 +1211,7 @@ export const de = {
         <>
           <h2>Für wen diese Seite ist</h2>
           <p>Für Online-Shops mit eigenen Produkten oder einem kuratierten Sortiment, meist mit Google als wichtigstem bezahlten Kanal und oft in mehr als einem Land. Zwei unserer veröffentlichten Referenzen sind Online-Shops. <a href="/de/cases/gabionas/">Gabiona</a>, ein deutscher Hersteller von Gabionen, verkauft europaweit; wir haben Google Shopping und dynamisches Remarketing für die fünf Märkte außerhalb Deutschlands betreut. <a href="/de/cases/ledxpress/">LEDXpress</a>, ein europäischer Shop für LED-Beleuchtung, hat seinen Monatsumsatz mit einem SEO-Programm in acht Monaten um 365 % gesteigert. Wenn Sie vor allem über Filialen oder ein Händlernetz verkaufen, passt unsere Seite zum <a href="/de/industries/retail/">Einzelhandel</a> besser. Wie wir Shopping und Performance Max für Shops führen, die nach Spanien und in ganz Europa verkaufen, steht auf der Seite <a href="/de/google-ads-agentur-ecommerce/">Google Ads Agentur für E-Commerce</a>.</p>
-          <p>Das Shopsystem ist weniger wichtig als die Daten, die es liefert. Wir brauchen ein Kauf-Event mit Bestellwert, einen Produktfeed mit aktuellen Preisen und Beständen und Kategorie- und Produkt-Templates, die wir für SEO anpassen dürfen. Philipp Enders, der pmax gegründet hat, betreut Konten weiterhin selbst. pmax ist Google Partner und Meta Business Partner.</p>
+          <p>Das Shopsystem ist weniger wichtig als die Daten, die es liefert. Wir brauchen ein Kauf-Event mit Bestellwert, einen Produktfeed mit aktuellen Preisen und Beständen und Kategorie- und Produkt-Templates, die wir für SEO anpassen dürfen. Philipp Enders, der pmax gegründet hat, betreut Konten weiterhin selbst. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner.</p>
           <h2>Was wir zuerst prüfen</h2>
           <p>Jede Zusammenarbeit beginnt mit einer Zuhörphase: Wir sehen uns die Daten an und sprechen mit Ihrem Team, bevor wir etwas vorschlagen. In einem Online-Shop entscheiden vier Fragen über fast alles Weitere.</p>
           <ol>
@@ -1331,7 +1331,7 @@ export const de = {
             <li>Das Budget ist zu klein, um genug Anfragen zum Lernen zu erzeugen. Unser <a href="/de/blog/google-ads-agency-mallorca/">Leitfaden zur Wahl einer Google-Ads-Agentur auf Mallorca</a> nennt das Mindestbudget, mit dem wir arbeiten.</li>
           </ul>
           <h2>Kosten und Zusammenarbeit</h2>
-          <p>Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz Ihres Werbebudgets. Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner und Meta Business Partner. Für Makler auf dem spanischen Festland behandelt unsere Seite <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a> die regionale Suche; für Immobilienbetriebe auf der Insel, die alles aus einer Hand wollen, gibt es die Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
+          <p>Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz Ihres Werbebudgets. Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner, Meta Business Partner und Microsoft Advertising Partner. Für Makler auf dem spanischen Festland behandelt unsere Seite <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a> die regionale Suche; für Immobilienbetriebe auf der Insel, die alles aus einer Hand wollen, gibt es die Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
         </>
       ),
       faqs: [
@@ -1403,7 +1403,7 @@ export const de = {
             <li><strong>Das Budget reicht für bezahlte Suche in Ihrem Umfeld nicht.</strong> Dann kommen ein starkes Google-Unternehmensprofil und einige gute lokale Seiten zuerst.</li>
           </ul>
           <h2>Zusammenarbeit</h2>
-          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner und Meta Business Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Search Console, Analytics oder Google Ads, und Sie bekommen eine einseitige Diagnose mit drei Punkten, die Sie in diesem Quartal angehen sollten.</p>
+          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Search Console, Analytics oder Google Ads, und Sie bekommen eine einseitige Diagnose mit drei Punkten, die Sie in diesem Quartal angehen sollten.</p>
         </>
       ),
       faqs: [
@@ -1476,7 +1476,7 @@ export const de = {
             <li><strong>Gekaufte Leads liefern bereits Kosten pro Vertrag, mit denen Sie zufrieden sind.</strong> Behalten Sie sie. Wir würden nur Kanäle ergänzen, die diesen Wert schlagen.</li>
           </ul>
           <h2>So arbeiten wir</h2>
-          <p>Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar. Philipp Enders, unser Gründer, betreut Konten weiterhin selbst: Wer mit Ihnen spricht, ändert auch die Kampagnen. pmax ist Google Partner und Meta Business Partner, arbeitet auf Deutsch, Englisch und Spanisch und sitzt in Calvià auf Mallorca.</p>
+          <p>Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar. Philipp Enders, unser Gründer, betreut Konten weiterhin selbst: Wer mit Ihnen spricht, ändert auch die Kampagnen. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner, arbeitet auf Deutsch, Englisch und Spanisch und sitzt in Calvià auf Mallorca.</p>
         </>
       ),
       faqs: [
@@ -1555,7 +1555,7 @@ export const de = {
             <li>Das Budget reicht nur für ein paar Sommerwochen oder ist zu klein, um genug Anfragen zum Lernen zu erzeugen. Unser <a href="/de/blog/google-ads-agency-mallorca/">Leitfaden zur Wahl einer Google-Ads-Agentur auf Mallorca</a> nennt das Mindestbudget, mit dem wir arbeiten.</li>
           </ul>
           <h2>Kosten und Zusammenarbeit</h2>
-          <p>Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz Ihres Werbebudgets. Wir haben also keinen Grund, die Ausgaben im Juli hochzutreiben, wenn die Buchungen es nicht rechtfertigen. Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner und Meta Business Partner. Für Charter- und Bootsbetriebe auf Mallorca, die Suche, Social und SEO aus einer Hand möchten, gibt es unsere Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
+          <p>Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz Ihres Werbebudgets. Wir haben also keinen Grund, die Ausgaben im Juli hochzutreiben, wenn die Buchungen es nicht rechtfertigen. Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner, Meta Business Partner und Microsoft Advertising Partner. Für Charter- und Bootsbetriebe auf Mallorca, die Suche, Social und SEO aus einer Hand möchten, gibt es unsere Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
         </>
       ),
       faqs: [
@@ -1624,7 +1624,7 @@ export const de = {
             <li><strong>Ihr CRM oder Bewerbermanagementsystem kann keine Daten zurückgeben.</strong> Dann laufen Kampagnen trotzdem, optimieren aber auf Formulare, und das sagen wir Ihnen offen.</li>
           </ul>
           <h2>Zusammenarbeit</h2>
-          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner und Meta Business Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Ihre Werbekonten, und Sie bekommen eine einseitige Diagnose mit drei Punkten für dieses Quartal.</p>
+          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Ihre Werbekonten, und Sie bekommen eine einseitige Diagnose mit drei Punkten für dieses Quartal.</p>
         </>
       ),
       faqs: [
@@ -1651,7 +1651,7 @@ export const de = {
         <>
           <h2>Für wen diese Seite ist</h2>
           <p>Für Unternehmen mit mehreren Standorten, bei denen der Abschluss in der Filiale, im Showroom oder am Telefon passiert: Filialketten, Händler- und Franchise-Netze und Showroom-Betriebe mit Maßanfertigung. Unsere Referenz aus dem Handel ist das <a href="/de/cases/luxaflex/">Luxaflex®-Franchise-Netz</a> (Jalousien, Markisen und Rollläden) mit mehr als 60 Franchisenehmern. Sie hatten Paid Search schon einmal versucht, ohne dass es sich gerechnet hätte. Drei Jahre nach unserem Neuaufbau lagen die Kosten pro Lead um 93 % niedriger, die monatlichen Kontaktanfragen um 3.191 % höher, und die Showroom-Besuche im gesamten Netz waren um 184 % gestiegen. Dieselbe standortbasierte Struktur nutzen wir auch für andere Betriebe mit mehreren Standorten, etwa für einen <a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter mit drei Standorten</a>, der bei gleichem Budget 2,2-mal so viele Leads bekam.</p>
-          <p>Wenn Sie vor allem online verkaufen, ist unsere <a href="/de/industries/ecommerce/">E-Commerce-Seite</a> der bessere Einstieg. Philipp Enders, der pmax gegründet hat, betreut Konten weiterhin selbst. pmax ist Google Partner und Meta Business Partner.</p>
+          <p>Wenn Sie vor allem online verkaufen, ist unsere <a href="/de/industries/ecommerce/">E-Commerce-Seite</a> der bessere Einstieg. Philipp Enders, der pmax gegründet hat, betreut Konten weiterhin selbst. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner.</p>
           <h2>Was wir klären, bevor wir die Anzeigen anfassen</h2>
           <p>Bei Luxaflex war in den ersten Wochen im Konto nichts zu sehen. Wir haben uns mit jedem Franchisenehmer zusammengesetzt und verstanden, wie er arbeitet: Fertigung und Lieferzeiten, Bruttomarge je Produktfamilie, Aktionen und was ein typischer Kunde will, wenn er zum Telefon greift. Erst dann haben wir die Kanäle gewählt, und die Antwort war nicht „mehr Kanäle“, sondern Paid Search, richtig gemacht, ausgerichtet auf Leads, die die Händler auch bedienen konnten.</p>
           <p>Für jedes Unternehmen mit mehreren Standorten brauchen wir zuerst Antworten auf vier Fragen:</p>
@@ -1771,7 +1771,7 @@ export const de = {
             <li><strong>Niemand ruft Leads am selben Tag zurück.</strong> Bezahlte Anfragen werden schnell kalt.</li>
           </ul>
           <h2>Zusammenarbeit</h2>
-          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen, Standorten und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner und Meta Business Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Ihre Werbekonten, und Sie bekommen eine einseitige Diagnose mit drei Punkten für dieses Quartal.</p>
+          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen, Standorten und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Ihre Werbekonten, und Sie bekommen eine einseitige Diagnose mit drei Punkten für dieses Quartal.</p>
         </>
       ),
       faqs: [
@@ -1848,7 +1848,7 @@ export const de = {
             <li><strong>Ein einzelner Vertrag ist wenig wert.</strong> Dann rechnen sich LinkedIns Lead-Kosten nicht. Der LinkedIn-Beitrag rechnet das durch.</li>
           </ul>
           <h2>So arbeiten wir</h2>
-          <p>Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar. Philipp Enders, unser Gründer, betreut Konten weiterhin selbst: Wer mit Ihnen spricht, ändert auch die Kampagnen. pmax ist Google Partner und Meta Business Partner, arbeitet auf Deutsch, Englisch und Spanisch und sitzt in Calvià auf Mallorca.</p>
+          <p>Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar. Philipp Enders, unser Gründer, betreut Konten weiterhin selbst: Wer mit Ihnen spricht, ändert auch die Kampagnen. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner, arbeitet auf Deutsch, Englisch und Spanisch und sitzt in Calvià auf Mallorca.</p>
         </>
       ),
       faqs: [
@@ -1932,7 +1932,7 @@ export const de = {
             <li>Das Budget ist zu klein, um genug Buchungen zum Lernen zu erzeugen. Unser <a href="/de/blog/google-ads-agency-mallorca/">Leitfaden zur Wahl einer Google-Ads-Agentur auf Mallorca</a> nennt das Mindestbudget, mit dem wir arbeiten.</li>
           </ul>
           <h2>Kosten und Zusammenarbeit</h2>
-          <p>Eine feste Monatspauschale, meist 1.500–5.000 €, je nach Kanälen und Umfang, und nie ein Prozentsatz Ihres Werbebudgets. So haben wir nichts davon, Ihr Budget in der Hochsaison hochzutreiben, wenn die Buchungen es nicht rechtfertigen (<a href="/de/blog/agency-pricing-honest/">warum wir Pauschalen berechnen</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner und Meta Business Partner. Wenn Sie einen Betrieb auf Mallorca führen und Google, Meta und SEO aus einer Hand möchten, finden Sie alles auf unserer Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
+          <p>Eine feste Monatspauschale, meist 1.500–5.000 €, je nach Kanälen und Umfang, und nie ein Prozentsatz Ihres Werbebudgets. So haben wir nichts davon, Ihr Budget in der Hochsaison hochzutreiben, wenn die Buchungen es nicht rechtfertigen (<a href="/de/blog/agency-pricing-honest/">warum wir Pauschalen berechnen</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner, Meta Business Partner und Microsoft Advertising Partner. Wenn Sie einen Betrieb auf Mallorca führen und Google, Meta und SEO aus einer Hand möchten, finden Sie alles auf unserer Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
         </>
       ),
       faqs: [

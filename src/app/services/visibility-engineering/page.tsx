@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: 'Does Visibility Engineering include Google Ads and paid social?',
-    a: "Where they serve the same goal, yes, inside the same plan, and the fee reflects that scope. Ad budgets are paid to Google or Meta from your own accounts; we never charge a percentage of spend. pmax is a Google Partner and a Meta Business Partner.",
+    a: "Where they serve the same goal, yes, inside the same plan, and the fee reflects that scope. Ad budgets are paid to Google or Meta from your own accounts; we never charge a percentage of spend. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner.",
   },
   {
     q: 'How much does Visibility Engineering cost?',
@@ -276,7 +276,7 @@ export default function VisibilityEngineeringPage() {
 
               <h2>What it costs</h2>
               <p>
-                A flat monthly fee, agreed up front and based on scope: which disciplines, how many languages and markets, and how much content and PR work. Typical retainers run &euro;1,500&ndash;&euro;5,000 a month. AI visibility tracking is included. Where paid media is in scope, ad budgets are paid to Google or Meta from your own accounts, and we never charge a percentage of spend. pmax is a Google Partner and a Meta Business Partner. Minimum term: three months, then monthly. <a href="/blog/agency-pricing-honest/">Why we price this way</a>.
+                A flat monthly fee, agreed up front and based on scope: which disciplines, how many languages and markets, and how much content and PR work. Typical retainers run &euro;1,500&ndash;&euro;5,000 a month. AI visibility tracking is included. Where paid media is in scope, ad budgets are paid to Google or Meta from your own accounts, and we never charge a percentage of spend. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner. Minimum term: three months, then monthly. <a href="/blog/agency-pricing-honest/">Why we price this way</a>.
               </p>
 
               <h2>Further reading</h2>

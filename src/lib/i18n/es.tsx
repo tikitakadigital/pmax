@@ -498,7 +498,7 @@ export const es = {
             <li><strong>Cada semana:</strong> los lunes, ritmo de presupuesto, objetivos, negativas y rendimiento de los recursos. Los viernes pausamos lo que queda por debajo del umbral y preparamos el briefing creativo de la semana siguiente, para tu equipo o el nuestro.</li>
             <li><strong>Cada mes:</strong> un informe escrito con qué ha cambiado y por qué, qué hemos aprendido y qué viene después. Medido contra el beneficio bruto y no contra el ROAS de la plataforma, con marca y genéricas por separado.</li>
             <li><strong>Cada trimestre:</strong> una revisión de estrategia con tu equipo comercial.</li>
-            <li><strong>Una persona con experiencia en tu cuenta.</strong> El fundador, Philipp Enders, sigue llevando cuentas personalmente. pmax es Google Partner.</li>
+            <li><strong>Una persona con experiencia en tu cuenta.</strong> El fundador, Philipp Enders, sigue llevando cuentas personalmente. pmax es Google Partner y Microsoft Advertising Partner.</li>
             <li><strong>Transparencia total.</strong> La cuenta es tuya y nosotros entramos como administradores. Cada cambio queda en el historial, y si te vas, todo se queda contigo.</li>
           </ul>
 
@@ -973,7 +973,7 @@ export const es = {
           <p>Depende de tu sector y de la autoridad de la que partes, así que no prometemos plazos. Las correcciones técnicas y los datos corregidos pueden notarse antes, sobre todo en motores que buscan en directo, como Perplexity; conseguir apariciones y cambiar lo que dicen los modelos de IA lleva más tiempo. Leemos la tendencia a lo largo de los meses y en la primera llamada te damos una visión honesta para tu sector.</p>
 
           <h2>Cuánto cuesta</h2>
-          <p>Una tarifa mensual fija, acordada de antemano y basada en el alcance: qué disciplinas, cuántos idiomas y mercados y cuánto trabajo de contenido y PR. Los retainers habituales van de 1.500 a 5.000 € al mes. El seguimiento de la visibilidad en IA está incluido. Cuando los medios de pago entran en el alcance, la inversión publicitaria se paga a Google o a Meta desde tus propias cuentas, y nunca cobramos un porcentaje de la inversión. pmax es Google Partner y Meta Business Partner. Permanencia mínima: tres meses; después, mes a mes. <a href="/es/blog/agency-pricing-honest/">Por qué cobramos así</a>.</p>
+          <p>Una tarifa mensual fija, acordada de antemano y basada en el alcance: qué disciplinas, cuántos idiomas y mercados y cuánto trabajo de contenido y PR. Los retainers habituales van de 1.500 a 5.000 € al mes. El seguimiento de la visibilidad en IA está incluido. Cuando los medios de pago entran en el alcance, la inversión publicitaria se paga a Google o a Meta desde tus propias cuentas, y nunca cobramos un porcentaje de la inversión. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner. Permanencia mínima: tres meses; después, mes a mes. <a href="/es/blog/agency-pricing-honest/">Por qué cobramos así</a>.</p>
 
           <h2>Para seguir leyendo</h2>
           <ul>
@@ -995,7 +995,7 @@ export const es = {
         { q: '¿Es pmax una agencia de Generative Engine Optimisation?', a: 'Sí. El GEO se puede contratar por separado como nuestro servicio de visibilidad en búsqueda con IA y forma parte de todos los programas de Visibility Engineering. Visibility Engineering añade PR digital, visibilidad de directivos y trabajo de reputación, y coordina el SEO y los medios de pago en torno al mismo plan.' },
         { q: '¿Sigo necesitando SEO si invierto en GEO?', a: 'Sí. Los AI Overviews de Google y Gemini tiran del propio índice de Google, y los motores de IA citan muchas de las mismas fuentes creíbles y bien estructuradas que posicionan en la búsqueda. Dejar el SEO para centrarse en el GEO suele debilitar los dos.' },
         { q: '¿Cómo medís los resultados?', a: 'Las respuestas de la IA las seguimos con CrunchJunkie, una plataforma de seguimiento de citas en IA de la que nuestro fundador, Philipp Enders, es cofundador: ChatGPT, Perplexity, Gemini, Claude y los AI Overviews de Google para todos los clientes, y además Google AI Mode, Microsoft Copilot, Grok, Meta AI y DeepSeek allí donde los usan tus compradores, con el número de respuestas detrás de cada porcentaje. Search Console y tu analítica cubren el resto, todo en un informe mensual.' },
-        { q: '¿Visibility Engineering incluye Google Ads y paid social?', a: 'Cuando sirven al mismo objetivo, sí, dentro del mismo plan, y la tarifa refleja ese alcance. La inversión publicitaria se paga a Google o a Meta desde tus propias cuentas; nunca cobramos un porcentaje de la inversión. pmax es Google Partner y Meta Business Partner.' },
+        { q: '¿Visibility Engineering incluye Google Ads y paid social?', a: 'Cuando sirven al mismo objetivo, sí, dentro del mismo plan, y la tarifa refleja ese alcance. La inversión publicitaria se paga a Google o a Meta desde tus propias cuentas; nunca cobramos un porcentaje de la inversión. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner.' },
         { q: '¿Cuánto cuesta Visibility Engineering?', a: 'Una tarifa mensual fija acordada de antemano, normalmente entre 1.500 y 5.000 € al mes, según las disciplinas incluidas, el número de idiomas y mercados y la cantidad de trabajo de contenido y PR. El seguimiento de la visibilidad en IA está incluido. La permanencia mínima es de tres meses; después, mes a mes.' },
         { q: '¿Cuánto tarda y podéis garantizar resultados?', a: 'No prometemos plazos ni posiciones. Las correcciones técnicas y los datos corregidos pueden notarse antes; conseguir apariciones y cambiar lo que dicen de ti los modelos de IA lleva más tiempo, y más aún en sectores muy competidos. Nadie puede garantizar cobertura en prensa ni una recomendación de la IA. Arreglamos lo que está en tu mano y te contamos la tendencia con honestidad cada mes.' },
       ],
@@ -1234,7 +1234,7 @@ export const es = {
         <>
           <h2>Para quién es</h2>
           <p>Para tiendas online con producto propio o una selección cuidada, normalmente con Google como principal canal de pago y muchas veces en más de un país. Dos de nuestros casos publicados son tiendas online. <a href="/es/cases/gabionas/">Gabiona</a>, fabricante alemán de gaviones, vende en toda Europa; llevamos Google Shopping y el remarketing dinámico en los cinco mercados fuera de Alemania. <a href="/es/cases/ledxpress/">LEDXpress</a>, una tienda europea de iluminación LED, aumentó sus ingresos mensuales un 365 % en ocho meses con un programa de SEO. Si vendes sobre todo en tiendas físicas o a través de una red de distribuidores, te encaja mejor nuestra página de <a href="/es/industries/retail/">retail</a>. Cómo llevamos Shopping y Performance Max para tiendas que venden en España y en Europa lo explicamos en <a href="/es/agencia-google-ads-ecommerce/">agencia de Google Ads para ecommerce</a>.</p>
-          <p>La plataforma de la tienda importa menos que los datos que envía. Necesitamos un evento de compra con el valor del pedido, un feed con precios y stock actualizados, y plantillas de categoría y producto que podamos tocar para el SEO. Philipp Enders, fundador de pmax, sigue llevando cuentas en persona. pmax es Google Partner y Meta Business Partner.</p>
+          <p>La plataforma de la tienda importa menos que los datos que envía. Necesitamos un evento de compra con el valor del pedido, un feed con precios y stock actualizados, y plantillas de categoría y producto que podamos tocar para el SEO. Philipp Enders, fundador de pmax, sigue llevando cuentas en persona. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner.</p>
           <h2>Lo primero que revisamos</h2>
           <p>Cada proyecto empieza con una fase de escucha: miramos los datos y hablamos con tu equipo antes de proponer nada. En una tienda online, cuatro preguntas deciden casi todo lo demás.</p>
           <ol>
@@ -1354,7 +1354,7 @@ export const es = {
             <li>El presupuesto es demasiado pequeño para generar suficientes consultas de las que aprender. Nuestra <a href="/es/blog/google-ads-agency-mallorca/">guía para elegir una agencia de Google Ads en Mallorca</a> da la inversión mínima con la que trabajamos.</li>
           </ul>
           <h2>Precio y forma de trabajar</h2>
-          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según canales y alcance, nunca un porcentaje de tu inversión publicitaria. La permanencia mínima es de tres meses; después, mes a mes. Somos Google Partner y Meta Business Partner. Para agencias de la península, nuestra página de <a href="/es/agencia-google-ads-espana/">agencia de Google Ads en España</a> trata la búsqueda por regiones; si tienes un negocio inmobiliario en la isla y quieres todo con un solo equipo, mira <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing en Mallorca</a>.</p>
+          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según canales y alcance, nunca un porcentaje de tu inversión publicitaria. La permanencia mínima es de tres meses; después, mes a mes. Somos Google Partner, Meta Business Partner y Microsoft Advertising Partner. Para agencias de la península, nuestra página de <a href="/es/agencia-google-ads-espana/">agencia de Google Ads en España</a> trata la búsqueda por regiones; si tienes un negocio inmobiliario en la isla y quieres todo con un solo equipo, mira <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing en Mallorca</a>.</p>
         </>
       ),
       faqs: [
@@ -1426,7 +1426,7 @@ export const es = {
             <li><strong>El presupuesto no da para búsqueda de pago</strong> en tu zona. Entonces van primero un buen perfil de empresa en Google y unas cuantas páginas locales bien hechas.</li>
           </ul>
           <h2>Trabajar con nosotros</h2>
-          <p>Cobramos una tarifa fija mensual, normalmente entre 1.500 y 5.000 € según canales y alcance, y nunca un porcentaje de tu inversión en medios (<a href="/es/blog/agency-pricing-honest/">por qué</a>). La permanencia mínima es de tres meses; después, mes a mes. pmax es Google Partner y Meta Business Partner, y nuestro fundador, Philipp Enders, sigue llevando cuentas personalmente. Para empezar, danos acceso de lectura a Search Console, Analytics o Google Ads y te enviamos un diagnóstico de una página con tres cosas que arreglar este trimestre.</p>
+          <p>Cobramos una tarifa fija mensual, normalmente entre 1.500 y 5.000 € según canales y alcance, y nunca un porcentaje de tu inversión en medios (<a href="/es/blog/agency-pricing-honest/">por qué</a>). La permanencia mínima es de tres meses; después, mes a mes. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, y nuestro fundador, Philipp Enders, sigue llevando cuentas personalmente. Para empezar, danos acceso de lectura a Search Console, Analytics o Google Ads y te enviamos un diagnóstico de una página con tres cosas que arreglar este trimestre.</p>
         </>
       ),
       faqs: [
@@ -1499,7 +1499,7 @@ export const es = {
             <li><strong>Los leads comprados ya te dan un coste por contrato que te convence.</strong> Quédatelos. Solo añadiríamos canales que mejoren esa cifra.</li>
           </ul>
           <h2>Cómo trabajamos</h2>
-          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según cuántos canales gestionemos, nunca un porcentaje de tu inversión en medios. Permanencia mínima de tres meses y después mes a mes. Philipp Enders, nuestro fundador, sigue llevando cuentas personalmente: quien está en tus llamadas es quien cambia las campañas. pmax es Google Partner y Meta Business Partner, trabaja en español, inglés y alemán y está en Calvià, Mallorca.</p>
+          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según cuántos canales gestionemos, nunca un porcentaje de tu inversión en medios. Permanencia mínima de tres meses y después mes a mes. Philipp Enders, nuestro fundador, sigue llevando cuentas personalmente: quien está en tus llamadas es quien cambia las campañas. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, trabaja en español, inglés y alemán y está en Calvià, Mallorca.</p>
         </>
       ),
       faqs: [
@@ -1578,7 +1578,7 @@ export const es = {
             <li>El presupuesto solo llega para unas semanas de verano, o es demasiado pequeño para generar suficientes consultas de las que aprender. Nuestra <a href="/es/blog/google-ads-agency-mallorca/">guía para elegir una agencia de Google Ads en Mallorca</a> da la inversión mínima con la que trabajamos.</li>
           </ul>
           <h2>Precio y forma de trabajar</h2>
-          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según canales y alcance, nunca un porcentaje de tu inversión publicitaria, así que no tenemos ningún motivo para subir el gasto en julio si las reservas no lo justifican. La permanencia mínima es de tres meses; después, mes a mes. Somos Google Partner y Meta Business Partner. Si tienes una empresa náutica en Mallorca y quieres búsqueda, redes y SEO con un solo equipo, mira nuestra página de <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing en Mallorca</a>.</p>
+          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según canales y alcance, nunca un porcentaje de tu inversión publicitaria, así que no tenemos ningún motivo para subir el gasto en julio si las reservas no lo justifican. La permanencia mínima es de tres meses; después, mes a mes. Somos Google Partner, Meta Business Partner y Microsoft Advertising Partner. Si tienes una empresa náutica en Mallorca y quieres búsqueda, redes y SEO con un solo equipo, mira nuestra página de <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing en Mallorca</a>.</p>
         </>
       ),
       faqs: [
@@ -1647,7 +1647,7 @@ export const es = {
             <li><strong>Tu CRM o tu ATS no pueden devolver datos.</strong> Podemos lanzar campañas igualmente, pero optimizarán para formularios, y te lo decimos claramente.</li>
           </ul>
           <h2>Trabajar con nosotros</h2>
-          <p>Cobramos una tarifa fija mensual, normalmente entre 1.500 y 5.000 € según canales y alcance, y nunca un porcentaje de tu inversión en medios (<a href="/es/blog/agency-pricing-honest/">por qué</a>). La permanencia mínima es de tres meses; después, mes a mes. pmax es Google Partner y Meta Business Partner, y nuestro fundador, Philipp Enders, sigue llevando cuentas personalmente. Para empezar, danos acceso de lectura a tus cuentas publicitarias y te enviamos un diagnóstico de una página con tres cosas que arreglar este trimestre.</p>
+          <p>Cobramos una tarifa fija mensual, normalmente entre 1.500 y 5.000 € según canales y alcance, y nunca un porcentaje de tu inversión en medios (<a href="/es/blog/agency-pricing-honest/">por qué</a>). La permanencia mínima es de tres meses; después, mes a mes. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, y nuestro fundador, Philipp Enders, sigue llevando cuentas personalmente. Para empezar, danos acceso de lectura a tus cuentas publicitarias y te enviamos un diagnóstico de una página con tres cosas que arreglar este trimestre.</p>
         </>
       ),
       faqs: [
@@ -1674,7 +1674,7 @@ export const es = {
         <>
           <h2>Para quién es</h2>
           <p>Para negocios con varias ubicaciones físicas en los que la venta se cierra en la tienda, en el showroom o por teléfono: cadenas de tiendas, redes de distribuidores y franquicias, y showrooms que venden producto a medida. Nuestro caso de retail es la <a href="/es/cases/luxaflex/">red de franquicias de Luxaflex®</a> (estores, toldos y persianas), con más de 60 franquiciados. Ya habían probado el paid search sin que les saliera rentable. Tres años después de reconstruirlo, el coste por lead había bajado un 93 %, las solicitudes de contacto mensuales habían subido un 3.191 % y las visitas a showrooms en toda la red, un 184 %. Usamos la misma estructura por ubicación en otros negocios con varias sedes, como un <a href="/es/cases/centro-formacion-google-ads/">centro de formación con tres sedes</a> que consiguió 2,2 veces más leads con el mismo presupuesto.</p>
-          <p>Si vendes sobre todo online, empieza por nuestra página de <a href="/es/industries/ecommerce/">e-commerce</a>. Philipp Enders, fundador de pmax, sigue llevando cuentas en persona. pmax es Google Partner y Meta Business Partner.</p>
+          <p>Si vendes sobre todo online, empieza por nuestra página de <a href="/es/industries/ecommerce/">e-commerce</a>. Philipp Enders, fundador de pmax, sigue llevando cuentas en persona. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner.</p>
           <h2>Lo que preguntamos antes de tocar los anuncios</h2>
           <p>Con Luxaflex, las primeras semanas no se notaron en la cuenta. Nos sentamos con cada franquiciado para entender cómo trabajaba: fabricación y plazos de entrega, margen bruto por familia de producto, promociones y qué quiere el cliente típico cuando coge el teléfono. Solo entonces elegimos canales, y la respuesta no fue «más canales», sino paid search bien hecho, orientado a leads que los distribuidores pudieran atender.</p>
           <p>En cualquier negocio con varias ubicaciones necesitamos primero respuesta a cuatro preguntas:</p>
@@ -1794,7 +1794,7 @@ export const es = {
             <li><strong>Nadie llama a los leads el mismo día.</strong> Las consultas de pago se enfrían rápido.</li>
           </ul>
           <h2>Trabajar con nosotros</h2>
-          <p>Cobramos una tarifa fija mensual, normalmente entre 1.500 y 5.000 € según canales, sedes y alcance, y nunca un porcentaje de tu inversión en medios (<a href="/es/blog/agency-pricing-honest/">por qué</a>). La permanencia mínima es de tres meses; después, mes a mes. pmax es Google Partner y Meta Business Partner, y nuestro fundador, Philipp Enders, sigue llevando cuentas personalmente. Para empezar, danos acceso de lectura a tus cuentas publicitarias y te enviamos un diagnóstico de una página con tres cosas que arreglar este trimestre.</p>
+          <p>Cobramos una tarifa fija mensual, normalmente entre 1.500 y 5.000 € según canales, sedes y alcance, y nunca un porcentaje de tu inversión en medios (<a href="/es/blog/agency-pricing-honest/">por qué</a>). La permanencia mínima es de tres meses; después, mes a mes. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, y nuestro fundador, Philipp Enders, sigue llevando cuentas personalmente. Para empezar, danos acceso de lectura a tus cuentas publicitarias y te enviamos un diagnóstico de una página con tres cosas que arreglar este trimestre.</p>
         </>
       ),
       faqs: [
@@ -1871,7 +1871,7 @@ export const es = {
             <li><strong>Un contrato suelto vale poco.</strong> Entonces el coste por lead de LinkedIn no se recupera. El artículo de LinkedIn hace las cuentas.</li>
           </ul>
           <h2>Cómo trabajamos</h2>
-          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según cuántos canales gestionemos, nunca un porcentaje de tu inversión en medios. Permanencia mínima de tres meses y después mes a mes. Philipp Enders, nuestro fundador, sigue llevando cuentas personalmente: quien está en tus llamadas es quien cambia las campañas. pmax es Google Partner y Meta Business Partner, trabaja en español, inglés y alemán y está en Calvià, Mallorca.</p>
+          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según cuántos canales gestionemos, nunca un porcentaje de tu inversión en medios. Permanencia mínima de tres meses y después mes a mes. Philipp Enders, nuestro fundador, sigue llevando cuentas personalmente: quien está en tus llamadas es quien cambia las campañas. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner, trabaja en español, inglés y alemán y está en Calvià, Mallorca.</p>
         </>
       ),
       faqs: [
@@ -1955,7 +1955,7 @@ export const es = {
             <li>El presupuesto es demasiado pequeño para generar suficientes reservas de las que aprender. Nuestra <a href="/es/blog/google-ads-agency-mallorca/">guía para elegir una agencia de Google Ads en Mallorca</a> da la inversión mínima con la que trabajamos.</li>
           </ul>
           <h2>Precio y forma de trabajar</h2>
-          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según canales y alcance, y nunca un porcentaje de tu inversión publicitaria. Así no ganamos nada subiendo tu presupuesto en temporada alta si las reservas no lo justifican (<a href="/es/blog/agency-pricing-honest/">por qué cobramos tarifa fija</a>). La permanencia mínima es de tres meses; después, mes a mes. Somos Google Partner y Meta Business Partner. Si tienes un negocio de hostelería en Mallorca y quieres Google, Meta y SEO con un solo equipo, mira nuestra página de <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing en Mallorca</a>.</p>
+          <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según canales y alcance, y nunca un porcentaje de tu inversión publicitaria. Así no ganamos nada subiendo tu presupuesto en temporada alta si las reservas no lo justifican (<a href="/es/blog/agency-pricing-honest/">por qué cobramos tarifa fija</a>). La permanencia mínima es de tres meses; después, mes a mes. Somos Google Partner, Meta Business Partner y Microsoft Advertising Partner. Si tienes un negocio de hostelería en Mallorca y quieres Google, Meta y SEO con un solo equipo, mira nuestra página de <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing en Mallorca</a>.</p>
         </>
       ),
       faqs: [

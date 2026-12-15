@@ -38,7 +38,7 @@ export const industryDetails: IndustryDetail[] = [
       <>
         <h2>Who this is for</h2>
         <p>Online shops selling their own products or a curated range, usually with Google as the main paid channel and often in more than one country. Two of our published cases are online shops. <a href="/cases/gabionas/">Gabiona</a>, a German manufacturer of gabions, sells across Europe; we ran Google Shopping and dynamic remarketing for the five markets outside Germany. <a href="/cases/ledxpress/">LEDXpress</a>, a European shop for LED lighting, grew monthly revenue by 365% in eight months from an SEO programme. If you sell mainly through physical stores or a dealer network, our <a href="/industries/retail/">retail page</a> is the better place to start. How we run Shopping and Performance Max for shops selling in Spain and across Europe is on our page on <a href="/google-ads-agency-ecommerce-spain/">Google Ads for e-commerce in Spain</a>.</p>
-        <p>The shop system matters less than what it sends. We need a purchase event with the order value, a product feed with current prices and stock, and category and product templates we&apos;re allowed to edit for SEO. Philipp Enders, who founded pmax, still runs accounts himself. pmax is a Google Partner and a Meta Business Partner.</p>
+        <p>The shop system matters less than what it sends. We need a purchase event with the order value, a product feed with current prices and stock, and category and product templates we&apos;re allowed to edit for SEO. Philipp Enders, who founded pmax, still runs accounts himself. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner.</p>
         <h2>What we check first</h2>
         <p>Every engagement starts with a listening phase: we look at the data and talk to your team before we suggest anything. In an online shop, four questions decide most of what follows.</p>
         <ol>
@@ -165,7 +165,7 @@ export const industryDetails: IndustryDetail[] = [
           <li>The budget is too small to produce enough enquiries to learn from. Our <a href="/blog/google-ads-agency-mallorca/">guide to choosing a Google Ads agency in Mallorca</a> gives the minimum ad spend we work to.</li>
         </ul>
         <h2>Cost and how we work</h2>
-        <p>A flat monthly fee, typically €1,500–€5,000 depending on channels and scope, never a percentage of your ad spend. The minimum term is three months, then monthly. We&apos;re a Google Partner and a Meta Business Partner. For agencies across mainland Spain, our <a href="/google-ads-agency-spain/">Google Ads in Spain</a> page covers regional search; for property businesses on the island that want everything under one retainer, see <a href="/marketing-agency-mallorca/">marketing agency in Mallorca</a>.</p>
+        <p>A flat monthly fee, typically €1,500–€5,000 depending on channels and scope, never a percentage of your ad spend. The minimum term is three months, then monthly. We&apos;re a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner. For agencies across mainland Spain, our <a href="/google-ads-agency-spain/">Google Ads in Spain</a> page covers regional search; for property businesses on the island that want everything under one retainer, see <a href="/marketing-agency-mallorca/">marketing agency in Mallorca</a>.</p>
       </>
     ),
     faqs: [
@@ -244,7 +244,7 @@ export const industryDetails: IndustryDetail[] = [
           <li><strong>Your budget is too small for paid search</strong> in a competitive area. Then a strong Google Business Profile and a handful of good local pages come first.</li>
         </ul>
         <h2>Working with us</h2>
-        <p>We charge a flat monthly fee, typically €1,500–€5,000 depending on channels and scope, and never a percentage of your media spend (<a href="/blog/agency-pricing-honest/">why</a>). The minimum term is three months, then it runs monthly. pmax is a Google Partner and a Meta Business Partner, and our founder Philipp Enders still runs accounts himself. To start, share read access to Search Console, Analytics or Google Ads and we&apos;ll send back a one-page diagnosis with three things to fix this quarter.</p>
+        <p>We charge a flat monthly fee, typically €1,500–€5,000 depending on channels and scope, and never a percentage of your media spend (<a href="/blog/agency-pricing-honest/">why</a>). The minimum term is three months, then it runs monthly. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner, and our founder Philipp Enders still runs accounts himself. To start, share read access to Search Console, Analytics or Google Ads and we&apos;ll send back a one-page diagnosis with three things to fix this quarter.</p>
       </>
     ),
     faqs: [
@@ -324,7 +324,7 @@ export const industryDetails: IndustryDetail[] = [
           <li><strong>Bought leads already give you a cost per signed contract you&apos;re happy with.</strong> Keep them. We&apos;d only add channels that beat that number.</li>
         </ul>
         <h2>Working with us</h2>
-        <p>A flat monthly fee, typically €1,500–€5,000 depending on how many channels we run, never a percentage of your media spend. Three months minimum, then monthly. Philipp Enders, our founder, still runs accounts himself, so the person on your calls is the person changing the campaigns. pmax is a Google Partner and a Meta Business Partner, works in English, German and Spanish, and is based in Calvià, Mallorca.</p>
+        <p>A flat monthly fee, typically €1,500–€5,000 depending on how many channels we run, never a percentage of your media spend. Three months minimum, then monthly. Philipp Enders, our founder, still runs accounts himself, so the person on your calls is the person changing the campaigns. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner, works in English, German and Spanish, and is based in Calvià, Mallorca.</p>
       </>
     ),
     faqs: [
@@ -410,7 +410,7 @@ export const industryDetails: IndustryDetail[] = [
           <li>The budget only covers a few summer weeks, or is too small to produce enough enquiries to learn from. Our <a href="/blog/google-ads-agency-mallorca/">guide to choosing a Google Ads agency in Mallorca</a> gives the minimum ad spend we work to.</li>
         </ul>
         <h2>Cost and how we work</h2>
-        <p>A flat monthly fee, typically €1,500–€5,000 depending on channels and scope, never a percentage of your ad spend, so we have no reason to push spend up in July unless the bookings justify it. The minimum term is three months, then monthly. We&apos;re a Google Partner and a Meta Business Partner. For charter and boating businesses based in Mallorca that want paid search, social and SEO under one retainer, see our <a href="/marketing-agency-mallorca/">marketing agency in Mallorca</a> page.</p>
+        <p>A flat monthly fee, typically €1,500–€5,000 depending on channels and scope, never a percentage of your ad spend, so we have no reason to push spend up in July unless the bookings justify it. The minimum term is three months, then monthly. We&apos;re a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner. For charter and boating businesses based in Mallorca that want paid search, social and SEO under one retainer, see our <a href="/marketing-agency-mallorca/">marketing agency in Mallorca</a> page.</p>
       </>
     ),
     faqs: [
@@ -486,7 +486,7 @@ export const industryDetails: IndustryDetail[] = [
           <li><strong>Your CRM or ATS can&apos;t give data back.</strong> We can still run campaigns, but they&apos;ll optimise on form fills, and we&apos;ll tell you that&apos;s the limit.</li>
         </ul>
         <h2>Working with us</h2>
-        <p>We charge a flat monthly fee, typically €1,500–€5,000 depending on channels and scope, and never a percentage of your media spend (<a href="/blog/agency-pricing-honest/">why</a>). The minimum term is three months, then it runs monthly. pmax is a Google Partner and a Meta Business Partner, and our founder Philipp Enders still runs accounts himself. To start, share read access to your ad accounts and we&apos;ll send back a one-page diagnosis with three things to fix this quarter.</p>
+        <p>We charge a flat monthly fee, typically €1,500–€5,000 depending on channels and scope, and never a percentage of your media spend (<a href="/blog/agency-pricing-honest/">why</a>). The minimum term is three months, then it runs monthly. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner, and our founder Philipp Enders still runs accounts himself. To start, share read access to your ad accounts and we&apos;ll send back a one-page diagnosis with three things to fix this quarter.</p>
       </>
     ),
     faqs: [
@@ -520,7 +520,7 @@ export const industryDetails: IndustryDetail[] = [
       <>
         <h2>Who this is for</h2>
         <p>Businesses with several physical locations where the sale closes in the store, in a showroom or on the phone: retail chains, dealer and franchise networks, and showroom businesses selling made-to-measure products. Our retail case is the <a href="/cases/luxaflex/">Luxaflex® franchise network</a> (blinds, awnings and shutters), with more than 60 franchisees. They had tried paid search before and it hadn&apos;t paid back. Three years after we rebuilt it, cost per lead was down 93%, monthly contact requests were up 3,191% and showroom visits across the network were up 184%. We use the same location-first structure for other multi-location businesses, such as a <a href="/cases/training-school-google-ads/">training school with three locations</a> that got 2.2 times the leads on the same budget.</p>
-        <p>If you sell mainly online, start with our <a href="/industries/ecommerce/">e-commerce page</a>. Philipp Enders, who founded pmax, still runs accounts himself. pmax is a Google Partner and a Meta Business Partner.</p>
+        <p>If you sell mainly online, start with our <a href="/industries/ecommerce/">e-commerce page</a>. Philipp Enders, who founded pmax, still runs accounts himself. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner.</p>
         <h2>What we ask before touching the ads</h2>
         <p>With Luxaflex, the first weeks produced nothing you could see in the account. We sat with each franchisee and learned how they worked: production and lead times, gross margin per product family, their promotions, and what a typical customer wants when they pick up the phone. Only then did we choose channels, and the answer wasn&apos;t more channels. It was paid search done properly, aimed at leads the dealers could actually fulfil.</p>
         <p>For any multi-location business, we want answers to four questions first:</p>
@@ -647,7 +647,7 @@ export const industryDetails: IndustryDetail[] = [
           <li><strong>Nobody follows up leads the same day.</strong> Paid enquiries go cold fast.</li>
         </ul>
         <h2>Working with us</h2>
-        <p>We charge a flat monthly fee, typically €1,500–€5,000 depending on channels, locations and scope, and never a percentage of your media spend (<a href="/blog/agency-pricing-honest/">why</a>). The minimum term is three months, then it runs monthly. pmax is a Google Partner and a Meta Business Partner, and our founder Philipp Enders still runs accounts himself. To start, share read access to your ad accounts and we&apos;ll send back a one-page diagnosis with three things to fix this quarter.</p>
+        <p>We charge a flat monthly fee, typically €1,500–€5,000 depending on channels, locations and scope, and never a percentage of your media spend (<a href="/blog/agency-pricing-honest/">why</a>). The minimum term is three months, then it runs monthly. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner, and our founder Philipp Enders still runs accounts himself. To start, share read access to your ad accounts and we&apos;ll send back a one-page diagnosis with three things to fix this quarter.</p>
       </>
     ),
     faqs: [
@@ -731,7 +731,7 @@ export const industryDetails: IndustryDetail[] = [
           <li><strong>A single contract isn&apos;t worth much.</strong> Then LinkedIn&apos;s cost per lead won&apos;t pay back. The LinkedIn post works through the maths.</li>
         </ul>
         <h2>Working with us</h2>
-        <p>A flat monthly fee, typically €1,500–€5,000 depending on how many channels we run, never a percentage of your media spend. Three months minimum, then monthly. Philipp Enders, our founder, still runs accounts himself, so the person on your calls is the person changing the campaigns. pmax is a Google Partner and a Meta Business Partner, works in English, German and Spanish, and is based in Calvià, Mallorca.</p>
+        <p>A flat monthly fee, typically €1,500–€5,000 depending on how many channels we run, never a percentage of your media spend. Three months minimum, then monthly. Philipp Enders, our founder, still runs accounts himself, so the person on your calls is the person changing the campaigns. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner, works in English, German and Spanish, and is based in Calvià, Mallorca.</p>
       </>
     ),
     faqs: [
@@ -822,7 +822,7 @@ export const industryDetails: IndustryDetail[] = [
           <li>The budget is too small to produce enough bookings to learn from. Our <a href="/blog/google-ads-agency-mallorca/">guide to choosing a Google Ads agency in Mallorca</a> gives the minimum ad spend we work to.</li>
         </ul>
         <h2>Cost and how we work</h2>
-        <p>A flat monthly fee, typically €1,500–€5,000 depending on channels and scope, and never a percentage of your ad spend. That way we gain nothing from pushing your budget up in peak season unless the bookings justify it (<a href="/blog/agency-pricing-honest/">why we charge flat fees</a>). The minimum term is three months, then monthly. We&apos;re a Google Partner and a Meta Business Partner. If you run a hospitality business in Mallorca and want Google, Meta and SEO under one retainer, see our <a href="/marketing-agency-mallorca/">marketing agency in Mallorca</a> page.</p>
+        <p>A flat monthly fee, typically €1,500–€5,000 depending on channels and scope, and never a percentage of your ad spend. That way we gain nothing from pushing your budget up in peak season unless the bookings justify it (<a href="/blog/agency-pricing-honest/">why we charge flat fees</a>). The minimum term is three months, then monthly. We&apos;re a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner. If you run a hospitality business in Mallorca and want Google, Meta and SEO under one retainer, see our <a href="/marketing-agency-mallorca/">marketing agency in Mallorca</a> page.</p>
       </>
     ),
     faqs: [

@@ -213,7 +213,7 @@ export default function PreisePage() {
                 <Link href="/de/services/paid-social/">Paid Social</Link> oder unser Programm{' '}
                 <Link href="/de/services/visibility-engineering/">Visibility Engineering</Link>, das Paid
                 Media in derselben Pauschale enthalten kann und das Tracking der KI-Sichtbarkeit
-                einschließt. pmax ist Google Partner und Meta Business Partner. Alle Leistungen finden
+                einschließt. pmax ist Google Partner, Meta Business Partner und Microsoft Advertising Partner. Alle Leistungen finden
                 Sie auf der <Link href="/de/services/">Leistungsseite</Link>, unsere Arbeit vor Ort auf
                 der Seite <Link href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</Link>.
               </p>

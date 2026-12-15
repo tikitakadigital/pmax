@@ -160,7 +160,7 @@ export default function AgenciaGoogleAdsEcommercePage() {
                 montar campañas en alemán para Alemania, Austria o Suiza, eso es justo lo que hacemos.
               </p>
               <p>
-                pmax es Google Partner y Meta Business Partner. Philipp Enders, que fundó la agencia
+                pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner. Philipp Enders, que fundó la agencia
                 en 2023, sigue llevando cuentas en persona. Cómo trabajamos Google Ads en general, para
                 cualquier tipo de negocio, lo explicamos en nuestro{' '}
                 <Link href="/es/services/google-ads/">servicio de Google Ads</Link>; esta página trata

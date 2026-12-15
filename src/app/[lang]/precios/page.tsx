@@ -214,7 +214,7 @@ export default function PreciosPage() {
                 <Link href="/es/services/paid-social/">paid social</Link> o nuestro programa{' '}
                 <Link href="/es/services/visibility-engineering/">Visibility Engineering</Link>, que puede
                 incluir los medios de pago dentro de la misma cuota e incluye el seguimiento de la
-                visibilidad en IA. pmax es Google Partner y Meta Business Partner. Todos los servicios
+                visibilidad en IA. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner. Todos los servicios
                 están en la <Link href="/es/services/">página de servicios</Link>.
               </p>
               <p>

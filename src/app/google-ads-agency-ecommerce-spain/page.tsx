@@ -157,7 +157,7 @@ export default function GoogleAdsEcommerceSpainPage() {
                 home.
               </p>
               <p>
-                pmax is a Google Partner and a Meta Business Partner. Philipp Enders, who founded the
+                pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner. Philipp Enders, who founded the
                 agency in 2023, still runs accounts himself. Our general approach to Google Ads, for
                 every kind of business, is on the <Link href="/services/google-ads/">Google Ads
                 service page</Link>; this page is about online shops.
