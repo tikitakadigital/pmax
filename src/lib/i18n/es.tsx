@@ -66,23 +66,41 @@ export const es = {
       </>
     ),
     statLangs: '3 idiomas — inglés, alemán, español',
+    facts: [
+      { num: '2023', label: 'Fundada en Calvià' },
+      { num: '0 %', label: 'De tu inversión publicitaria como honorario' },
+      { num: '700 €', label: 'Tarifa diaria' },
+    ],
+    partners: 'Google Partner, Meta Business Partner y Microsoft Advertising Partner.',
     svcKicker: '01 — Qué hacemos',
-    svcTitle: <>Siete servicios.<br />Una forma de trabajar.</>,
+    svcTitle: <>Nueve servicios.<br />Una forma de trabajar.</>,
     svcAside: <>Todo lo que hacemos responde a la misma pregunta: <em>¿realmente está haciendo crecer el negocio?</em> Si no, lo dejamos.</>,
     svcCta: 'Ver metodología',
+    spotlight: {
+      kicker: 'En foco · Búsqueda con IA',
+      headline: <>Si ChatGPT no te menciona,<br />puede que tus clientes&nbsp;tampoco.</>,
+      deck: <><a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Según un estudio de Gartner, el 51 % de los consumidores dice que la IA generativa ha cambiado su forma de informarse</a>. Trabajamos para que esas respuestas recomienden tu marca: con schema limpio, reseñas reales y las señales técnicas que las herramientas de IA leen de verdad.</>,
+      cta: 'Así lo hacemos',
+      engineDate: 'Perplexity · 14 dic 2026',
+      question: 'Pregunta: «Performance Max Agentur Mallorca»',
+      translation: 'Traducción nuestra: «Una agencia de Performance Max adecuada en Mallorca es pmax Online S.L. Tiene su sede en Calvià y ofrece Google Ads, incluidas campañas de Performance Max, Shopping y búsqueda».',
+      note: <>La misma respuesta citó además a otras cuatro agencias de Mallorca. Seguimiento con <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, cofundada por nuestro fundador.</>,
+      pill: 'Respuesta real',
+    },
     workKicker: '02 — Trabajo seleccionado',
     workTitle: 'Resultados reales.',
-    workAside: 'Once proyectos con los números por delante. Sin métricas de vanidad — solo lo que apareció en la cuenta bancaria.',
+    workAside: 'Proyectos de clientes con las cifras de cada caso — nueve de pmax y dos que nuestro fundador dirigió en 2020, antes de pmax.',
     workCta: 'Todos los casos →',
+    reviewsLink: { href: '/es/opiniones/', label: 'Leer todas las opiniones, críticas incluidas' },
     industriesCta: 'Ver los 10 sectores en detalle',
     processKicker: '03 — Cómo trabajamos',
     processTitle: <>Cuatro pasos.<br />Sin sorpresas.</>,
     processAside: 'La mayoría de agencias te venden presentaciones. Nosotros te vendemos soluciones. Así es el orden.',
     processSteps: [
-      { step: '01', word: 'Listen', time: '2w', desc: 'Primero entendemos el negocio. Luego los datos, luego los canales. Las presentaciones vienen al final.' },
-      { step: '02', word: 'Fix', time: '6w', desc: 'Tracking, feeds, datos estructurados, fundamentos. El trabajo poco glamuroso del que depende todo lo demás.' },
-      { step: '03', word: 'Grow', time: '12w+', desc: 'Las campañas escalan, los creativos encuentran su ritmo, el dashboard empieza a decir la verdad.' },
-      { step: '04', word: 'Defend', time: '∞', desc: 'SEO, visibilidad en IA, protección de marca. Un trabajo silencioso que se acumula durante años.' },
+      { step: '01', word: 'Listen', desc: 'Primero entendemos el negocio: las cuentas, las personas que venden, los márgenes. Luego los datos y los canales. La propuesta llega después.' },
+      { step: '02', word: 'Fix', desc: 'Tracking, feeds, datos estructurados, fundamentos. El trabajo poco glamuroso del que depende todo lo demás, hecho antes de tocar pujas o presupuestos.' },
+      { step: '03', word: 'Grow', desc: 'Las campañas y los creativos crecen. Cada cambio relevante lleva una nota escrita en un registro de cambios compartido, además de una nota de estado cada dos semanas y un informe mensual.' },
+      { step: '04', word: 'Defend', desc: 'SEO, visibilidad en IA, protección de marca. Un trabajo silencioso que se acumula con el tiempo.' },
     ],
     journalKicker: '04 — Blog',
     journalTitle: 'Lo que estamos escribiendo.',
@@ -106,11 +124,16 @@ export const es = {
       },
       {
         q: '¿Con qué tipo de empresas trabajáis normalmente en Mallorca?',
-        a: 'Normalmente trabajamos con empresas de gestión propia en Mallorca —en inmobiliaria, hostelería, e-commerce, sanidad, náutica y yates, y servicios profesionales— ayudándolas a crecer mediante anuncios de pago, SEO y visibilidad en la búsqueda con IA.',
+        a: 'Sobre todo con empresas gestionadas por sus propietarios en la isla, además de marcas de toda Europa. Nuestras páginas de sectores cubren diez: e-commerce, inmobiliaria, sanidad, energías renovables, náutica y yachting, RR. HH. y selección de personal, retail, automoción, energía y hostelería. Les ayudamos a crecer con anuncios de pago, SEO y visibilidad en la búsqueda con IA.',
+        links: [
+          { href: '/es/industries/', label: 'Los diez sectores en detalle →' },
+          { href: '/es/agencia-google-ads-ecommerce/', label: 'Google Ads para e-commerce →' },
+        ],
       },
       {
         q: '¿Cómo facturáis?',
-        a: 'pmax trabaja con una tarifa mensual fija, no con un porcentaje de la inversión publicitaria. La tarifa se acuerda por adelantado, de modo que el coste es previsible independientemente de cuánto invirtáis en anuncios.',
+        a: 'Con una tarifa mensual fija, normalmente de 1.500 a 5.000 € según los canales y el alcance que acordemos, y nunca con un porcentaje de vuestra inversión publicitaria. Nuestra tarifa diaria es de 700 €; es la base de cada propuesta. El plazo mínimo es de tres meses y después mes a mes.',
+        link: { href: '/es/precios/', label: 'Precios en detalle →' },
       },
     ],
     promo: {
@@ -263,7 +286,7 @@ export const es = {
 
   services: {
     metaTitle: 'Servicios de marketing digital — Google Ads, SEO & IA | pmax',
-    metaDesc: 'Google Ads, Meta, LinkedIn, SEO, visibilidad en IA, diseño de conversión, analítica y auditoría GEO — nueve servicios para un crecimiento medible y rentable.',
+    metaDesc: 'Nueve servicios: Google Ads, paid social, SEO, visibilidad en IA (GEO), tracking, CRO y creatividades. Tarifa fija, nunca un % de la inversión.',
     eyebrow: '01 — Qué hacemos',
     title: <>Marketing de performance,<br />construido como <em>ingeniería</em>.</>,
     deck: 'Nueve servicios. Un sistema. No vendemos canales de forma aislada — gestionamos un sistema donde Google Ads, Meta, SEO, búsqueda con IA y analítica trabajan con los mismos datos y el mismo objetivo: crecimiento rentable que puedes medir.',
@@ -273,27 +296,65 @@ export const es = {
     seeResults: 'Ver resultados →',
     learnMore: 'Ver la metodología',
     ctaTitle: '¿Quieres hablar sobre algún servicio?',
-    ctaDeck: 'La primera llamada es de 30 minutos, a nuestra costa. Miramos dónde estás ahora y te decimos con honestidad qué uno o dos servicios moverían más la aguja para tu negocio.',
+    ctaDeck: 'La primera llamada dura 30 minutos y es gratuita. Miramos dónde estás ahora y te decimos con honestidad qué uno o dos servicios marcarían más la diferencia, o si somos la agencia adecuada para ti.',
     ctaBtn: 'Reservar llamada',
+    startKicker: 'Por dónde empezar',
+    startTitle: <>Qué servicio encaja con tu&nbsp;situación.</>,
+    startProse: (
+      <>
+        <p>No necesitas los nueve. Empieza donde está la mayor fuga. Estas son las situaciones que más oímos en una primera llamada, y por dónde solemos empezar.</p>
+        <ul>
+          <li><strong>No sabes qué campañas traen clientes.</strong> Empieza por <a href="/es/services/analytics/">analítica y tracking</a>. Mientras Google y Meta no cuenten consultas y ventas reales, cualquier otro servicio optimiza a ciegas.</li>
+          <li><strong>Inviertes en Google Ads, pero los leads o las ventas no cuadran.</strong> <a href="/es/services/google-ads/">Google Ads</a>: primero las conversiones, después la estructura de la cuenta y luego las pujas. Si tus campañas se dirigen a España, tienen su propia página: <a href="/es/agencia-google-ads-espana/">Google Ads en España</a>.</li>
+          <li><strong>Tienes una tienda online.</strong> <a href="/es/agencia-google-ads-ecommerce/">Google Ads para e-commerce</a> cubre Shopping, Performance Max y el feed de producto, con objetivos fijados sobre el margen y no sobre la facturación.</li>
+          <li><strong>Necesitas crear demanda, no solo captar la que ya existe.</strong> <a href="/es/services/paid-social/">Paid social</a>, en la plataforma que encaja con cómo compran tus clientes, con <a href="/es/services/creative/">producción creativa</a> si tu equipo no puede preparar anuncios nuevos cada semana.</li>
+          <li><strong>Llegan visitas, pero no consultan ni compran.</strong> <a href="/es/services/conversion-design/">Diseño de conversión</a> antes que más presupuesto: la landing page, el formulario, el proceso de reserva o el checkout.</li>
+          <li><strong>El hueco está en la búsqueda orgánica.</strong> <a href="/es/services/seo/">SEO</a>, empezando por una auditoría técnica y un backlog con el que puedan trabajar tus desarrolladores.</li>
+          <li><strong>Las respuestas de la IA se equivocan contigo o no te mencionan.</strong> Empieza por la <a href="/es/services/geo-audit/">auditoría GEO</a> gratuita. Si merece la pena cerrar esos huecos, sigue el trabajo continuo de <a href="/es/services/ai-visibility/">visibilidad en IA</a>.</li>
+          <li><strong>Quieres SEO, visibilidad en IA y PR en un solo plan.</strong> <a href="/es/services/visibility-engineering/">Visibility Engineering</a> lo lleva todo con un backlog y un informe mensual, en lugar de tres proveedores con tres informes.</li>
+        </ul>
+        <p>¿Prefieres buscar por sector? Nuestras <a href="/es/industries/">páginas de sectores</a> muestran cómo trabajamos en diez de ellos, del e-commerce y el inmobiliario a la salud y la hostelería. ¿No lo tienes nada claro? Para eso está la primera llamada.</p>
+      </>
+    ),
+    howKicker: 'Cómo trabajamos',
+    howTitle: <>Igual en cada servicio.</>,
+    howProse: (
+      <>
+        <ul>
+          <li><strong>Empezamos escuchando.</strong> Leemos tus cuentas y hablamos con quienes venden, con quienes gestionan la web y con quien conoce tus márgenes. Después recibes un plan por escrito con un alcance cerrado.</li>
+          <li><strong>Primero la medición, luego las pujas.</strong> Acordamos contigo qué cuenta como conversión y arreglamos cómo se mide antes de tocar pujas o presupuestos.</li>
+          <li><strong>Una nota por cada cambio importante:</strong> qué ha cambiado, por qué, qué esperamos y cuándo comprobaremos si ha funcionado. Todas las notas van a un registro de cambios compartido que puedes abrir cuando quieras.</li>
+          <li><strong>Una nota de estado breve cada dos semanas</strong> y un <strong>informe mensual</strong> sobre leads, reservas o ingresos de tus propios sistemas, contrastado con lo que dicen las plataformas publicitarias.</li>
+          <li><strong>Cuentas a tu nombre.</strong> Google Ads, Meta, Merchant Center y la analítica son tuyos, y la inversión publicitaria la pagas directamente a las plataformas. Nunca gestionamos tu presupuesto de medios.</li>
+        </ul>
+        <h2>Cuánto cuesta</h2>
+        <p>Una tarifa mensual fija, normalmente entre 1.500 y 5.000 €, según el número de canales y el alcance que acordemos por escrito. Nunca un porcentaje de tu inversión publicitaria. Nuestra tarifa diaria, 700 €, es la base de cada propuesta, así puedes calcular cuántas horas compra una cuota. La permanencia mínima es de tres meses; después, mes a mes. Los detalles, con precios publicados por otras agencias para comparar, están en nuestra <a href="/es/precios/">página de precios</a>.</p>
+        <p>pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner. Nuestros clientes nos han valorado en Sortlist, Google y Clutch; en nuestra <a href="/es/opiniones/">página de opiniones</a> aparece cada reseña con su fuente y su fecha, críticas incluidas.</p>
+      </>
+    ),
     faqKicker: 'FAQ',
     faqTitle: 'Preguntas, respondidas.',
     faqs: [
       {
         q: '¿Qué servicios ofrece pmax?',
-        a: 'pmax ofrece nueve servicios principales: Visibility Engineering (nuestro programa estrella de GEO, SEO, PR digital y reputación), auditoría GEO (análisis gratuito de qué dicen ChatGPT, Perplexity y Gemini sobre tu marca), visibilidad en IA (GEO), Google Ads (Search, Shopping, Performance Max, YouTube), paid social (Meta, TikTok, LinkedIn, Microsoft Ads), SEO (técnico, contenido, digital PR, local), diseño de conversión (CRO y A/B testing), analítica y tracking (GA4, GTM server-side, Consent Mode v2, conversiones offline desde CRM) y producción creativa (creatividades de performance, landing pages, vídeo UGC a escala).',
+        a: 'pmax ofrece nueve servicios: Visibility Engineering (nuestro programa estrella, que lleva GEO, SEO, PR digital y reputación como un solo plan), auditoría GEO (análisis inicial gratuito de qué dicen ChatGPT, Perplexity, Gemini y los AI Overviews de Google sobre tu marca), visibilidad en IA (GEO), Google Ads (Search, Shopping, Performance Max, Demand Gen y YouTube, además de Microsoft Advertising para búsqueda), paid social (Meta, LinkedIn, TikTok, Pinterest), SEO (técnico, contenido, multilingüe, local), diseño de conversión (landing pages, formularios, checkouts y A/B testing), analítica y tracking (GA4, etiquetado server-side, Consent Mode v2, conversiones offline desde el CRM) y producción creativa (anuncios en vídeo, estáticos y UGC para medios de pago).',
+      },
+      {
+        q: '¿Puedo empezar con un solo servicio?',
+        a: 'Sí, y es lo que hacen la mayoría de clientes. Quien tiene problemas de tracking empieza por la analítica, una tienda online a menudo por Google Ads, y una marca que la IA describe mal, por la auditoría GEO gratuita. Añadimos servicios cuando los números muestran que compensan, no porque lo diga un paquete.',
       },
       {
         q: '¿Con qué tamaño de empresa trabaja pmax?',
-        a: 'Con todos. Algunos de nuestros mejores trabajos han sido para pequeñas empresas de Mallorca con sus primeras campañas de Google o Meta. También gestionamos programas para marcas europeas con presupuestos de seis cifras mensuales. Lo que importa más que el presupuesto es si el trabajo puede mover realmente el negocio — eso te lo decimos con honestidad en la primera llamada.',
+        a: 'Con empresas gestionadas por sus dueños en Mallorca y con marcas de toda Europa que venden en español, inglés o alemán, desde una sola tienda online hasta una red de franquicias con decenas de puntos de venta. Más que el tamaño, importa si el trabajo puede mover tu negocio. No somos la agencia adecuada si tu inversión publicitaria mensual es menor que nuestra tarifa, si necesitas consultas en pocas semanas a través del SEO o la visibilidad en IA (la búsqueda de pago es el camino rápido) o si nadie en tu equipo puede hacer cambios en la web. Te lo decimos en la primera llamada.',
       },
       {
         q: '¿Por qué cobráis tarifas fijas y no un porcentaje de la inversión?',
-        a: 'Porque los porcentajes crean incentivos perversos — las agencias acaban recomendando presupuestos mayores para aumentar sus propios ingresos. Una tarifa fija nos alinea con lo que es realmente correcto para tu negocio, aunque eso signifique recomendar gastar menos.',
+        a: 'Cobramos una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según los canales y el alcance acordados. Un porcentaje de la inversión crea el incentivo equivocado: la agencia gana más si recomienda un presupuesto mayor. Una tarifa fija nos permite recomendar lo que de verdad le conviene a tu negocio, aunque a veces signifique gastar menos. La inversión publicitaria la pagas directamente a Google, Meta y las demás plataformas.',
         link: { href: '/es/precios/', label: 'Precios y cómo comparar agencias →' },
       },
       {
         q: '¿Dónde está pmax y en qué mercados trabajáis?',
-        a: 'Tenemos sede en Calvià, Mallorca, España. Trabajamos en inglés, alemán y español y atendemos clientes en la región DACH, la Península Ibérica, Reino Unido, Benelux y los países nórdicos.',
+        a: 'Estamos en Calvià, Mallorca. Trabajamos para empresas de Mallorca y Baleares y para compañías de toda España y Europa, en español, inglés y alemán. Entre nuestros casos hay clientes en Alemania y en Mallorca, una tienda online que se anuncia en cinco mercados europeos y una empresa de software con campañas en 11 idiomas.',
       },
       {
         q: '¿Cuánto duran los contratos con pmax?',
@@ -301,14 +362,15 @@ export const es = {
       },
     ],
     serviceItems: [
-      { slug: 'ai-visibility', num: '01', badge: 'Nuevo 2026', title: 'Visibilidad en IA (GEO)', deck: 'Cada vez más personas preguntan a ChatGPT, Perplexity o Gemini antes de abrir Google. Nos aseguramos de que tu marca sea la recomendación — a través de bases técnicas limpias, datos estructurados y contenido que los modelos de IA pueden leer.', tags: ['Entidades', 'Schema', 'llms.txt', 'Seguimiento de citas'], variant: 'is-mint', featured: true },
-      { slug: 'google-ads', num: '02', title: 'Google Ads & Performance Max', deck: 'Search, Shopping, Performance Max y YouTube — construidos sobre un setup de conversión limpio y un feed de producto que realmente vende. Sin cajas negras.', tags: ['Search', 'PMax', 'Shopping', 'YouTube'], variant: 'is-slate' },
-      { slug: 'paid-social', num: '03', title: 'Paid social', deck: 'Meta, TikTok y LinkedIn — conectados a tu CRM, alimentados por un pipeline creativo constante, medidos contra la métrica que paga las facturas.', tags: ['Meta', 'TikTok', 'LinkedIn', 'Microsoft'], variant: 'is-outlined' },
-      { slug: 'seo', num: '04', title: 'SEO', deck: 'SEO técnico, contenido y relaciones públicas digitales. Ganamos posicionamiento de la forma lenta y honesta — y el mismo trabajo también suma en la búsqueda con IA.', tags: ['Técnico', 'Contenido', 'SEO local', 'Digital PR'], variant: 'is-violet' },
-      { slug: 'conversion-design', num: '05', title: 'Diseño de conversión (CRO)', deck: 'Más ingresos del mismo tráfico. Diseñamos, probamos y publicamos los cambios que mueven la tasa de conversión — no los que ganan premios de diseño.', tags: ['A/B testing', 'UX research', 'Diseño de funnel'], variant: 'is-yellow' },
-      { slug: 'analytics', num: '06', title: 'Analítica y tracking', deck: 'GTM server-side, Consent Mode v2, importación de conversiones desde CRM, dashboards que no mienten. La base sobre la que se apoya todo lo demás.', tags: ['GA4', 'Server-side', 'Consent Mode', 'Dashboards BI'], variant: 'is-outlined' },
-      { slug: 'creative', num: '07', title: 'Producción creativa', deck: 'Un flujo constante de anuncios, landing pages y vídeo — construido para probar, no para ganar premios. Porque el creativo es la campaña.', tags: ['Estático', 'Motion', 'UGC', 'Landers'], variant: 'is-pink' },
+      { slug: 'ai-visibility', num: '01', badge: 'Nuevo 2026', title: 'Visibilidad en IA (GEO)', deck: 'Cuando un comprador pide una recomendación a ChatGPT, Perplexity, Gemini, Claude o a los AI Overviews de Google, trabajamos para que tu marca forme parte de la respuesta. Acceso de los rastreadores, datos de entidad y pruebas en las que confían los motores de IA, medido motor a motor.', tags: ['Entidades', 'Schema', 'llms.txt', 'Seguimiento de citas'], variant: 'is-mint', featured: true },
+      { slug: 'google-ads', num: '02', title: 'Google Ads & Performance Max', deck: 'Search, Shopping, Performance Max, Demand Gen y YouTube. Primero nos aseguramos de que Google cuenta clientes reales, después reconstruimos la estructura y luego Smart Bidding escala lo que funciona. La cuenta sigue a tu nombre.', tags: ['Search', 'PMax', 'Shopping', 'YouTube'], variant: 'is-slate' },
+      { slug: 'paid-social', num: '03', title: 'Paid social', deck: 'Meta, LinkedIn, TikTok y Pinterest, elegidos según cómo compran tus clientes. Conectados a tu CRM para que cada plataforma aprenda de ventas reales, con creatividades nuevas cada semana, medidos en leads, reservas o margen.', tags: ['Meta', 'LinkedIn', 'TikTok', 'Pinterest'], variant: 'is-outlined' },
+      { slug: 'seo', num: '04', title: 'SEO', deck: 'SEO técnico, de contenidos y multilingüe en español, inglés y alemán. Un backlog priorizado en lugar de un PDF de 90 páginas, enlaces ganados y no comprados, y un trabajo que también suma en la búsqueda con IA.', tags: ['Técnico', 'Contenido', 'Multilingüe', 'SEO local'], variant: 'is-violet' },
+      { slug: 'conversion-design', num: '05', title: 'Diseño de conversión (CRO)', deck: 'Landing pages, procesos de reserva, formularios y checkouts. Buscamos dónde abandonan los compradores con intención, lo arreglamos antes de que gastes más en tráfico y hacemos A/B tests donde tu tráfico da para un resultado fiable.', tags: ['Landing pages', 'Formularios', 'A/B testing'], variant: 'is-yellow' },
+      { slug: 'analytics', num: '06', title: 'Analítica y tracking', deck: 'Etiquetado server-side, Consent Mode v2, APIs de conversiones, conversiones offline desde el CRM y GA4 bien configurado, para que las plataformas publicitarias aprendan de clientes reales. La base sobre la que se apoya todo lo demás.', tags: ['GA4', 'Server-side', 'Consent Mode', 'Dashboards BI'], variant: 'is-outlined' },
+      { slug: 'creative', num: '07', title: 'Producción creativa', deck: 'Anuncios en vídeo, estáticos y UGC hechos para medios de pago, con briefings de quienes compran los medios y producción semanal, para que siempre haya algo nuevo que probar.', tags: ['Vídeo', 'Estático', 'UGC', 'Plantillas'], variant: 'is-pink' },
       { slug: 'visibility-engineering', num: '08', badge: 'Estrella', title: 'Visibility Engineering', deck: 'SEO, visibilidad en IA (GEO), PR digital y gestión de la reputación en un solo plan, con un backlog y un informe mensual. Para que la marca que posiciona Google, la que describe la IA y la que comprueban tus compradores sea la misma.', tags: ['GEO', 'SEO', 'PR digital', 'Reputación'], variant: 'is-mint', featured: true },
+      { slug: 'geo-audit', num: '09', badge: 'Gratis', title: 'Auditoría GEO', deck: 'Gratis: qué dicen ChatGPT, Perplexity, Gemini y los AI Overviews de Google sobre tu marca, en qué fuentes se apoyan y dónde aparecen tus competidores en tu lugar. Un informe escrito y una lista priorizada de qué arreglar primero.', tags: ['GEO', 'Búsqueda con IA', 'Auditoría'], variant: 'is-mint' },
     ],
   },
 
@@ -1127,6 +1189,7 @@ export const es = {
           { href: '/es/industries/ecommerce/', label: 'Marketing para e-commerce' },
           { href: '/es/cases/ledxpress/', label: 'LEDXpress: +365 % de facturación mensual en ocho meses con SEO' },
           { href: '/es/cases/gabionas/', label: 'Gabiona: +27 % de ingresos en Google Ads con el mismo presupuesto' },
+          { href: '/es/agencia-google-ads-ecommerce/', label: 'Google Ads para tiendas online' },
         ],
       },
       {
@@ -1213,7 +1276,8 @@ export const es = {
     faqs: [
       { q: '¿Solo trabajáis con estos diez sectores?', a: 'No. Son los sectores que hemos explicado en detalle. El mismo método funciona en SaaS, software B2B y formación: mira IMERO, PREO y el centro de formación en nuestros casos de éxito.' },
       { q: 'Mi empresa encaja en dos páginas. ¿Cuál me corresponde?', a: 'Depende de quién compra. Si vendes placas solares o aerotermia a particulares, es la página de renovables; si vendes contratos de energía a empresas, la de energía. Retail es vender en tiendas físicas; e-commerce, vender online.' },
-      { q: '¿Cobráis distinto según el sector?', a: 'No. Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según cuántos canales gestionemos, nunca un porcentaje de tu inversión en medios. Permanencia mínima de tres meses y después mes a mes.' },
+      { q: '¿Cobráis distinto según el sector?', a: 'No. Una tarifa mensual fija, normalmente entre 1.500 y 5.000 € según cuántos canales gestionemos, nunca un porcentaje de tu inversión en medios. Permanencia mínima de tres meses y después mes a mes. Nuestra tarifa por día es de 700 €.', link: { href: '/es/precios/', label: 'Precios en detalle →' } },
+      { q: '¿Sois Google Partner?', a: 'Sí. pmax es Google Partner, Meta Business Partner y Microsoft Advertising Partner. Lo que dicen los clientes de trabajar con nosotros, críticas incluidas, está en nuestra página de opiniones.', link: { href: '/es/opiniones/', label: 'Leer las opiniones →' } },
       { q: '¿Una página de sector significa que aplicáis un playbook fijo?', a: 'No. Las primeras semanas son comprobaciones, no campañas: qué cuentan las cuentas como conversión, si se pueden devolver las fases del CRM, dónde está la intención y qué permiten las normas. Las páginas de sector muestran lo que esas comprobaciones suelen encontrar.' },
     ],
   } satisfies IndustriesOverview,

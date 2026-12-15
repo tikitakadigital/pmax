@@ -86,6 +86,10 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
               </div>
               <aside className="hero-deck-side" aria-label="Quick facts">
                 <StatCounter value={3} suffix={lang === 'de' ? ' Sprachen' : ' idiomas'} label={h.statLangs} />
+                <ul className="hero-deck-facts">
+                  {h.facts.map(f => <li key={f.num}><strong>{f.num}</strong> {f.label}</li>)}
+                </ul>
+                <p className="hero-deck-partners">{h.partners}</p>
               </aside>
             </div>
           </div>
@@ -110,6 +114,42 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
                 </Link>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* AI FEATURE */}
+        <section className="section" aria-labelledby="geo-title">
+          <div className="container">
+            <article className="feature reveal">
+              <div className="feature-text">
+                <span className="feature-kicker">{h.spotlight.kicker}</span>
+                <h2 className="feature-headline" id="geo-title">{h.spotlight.headline}</h2>
+                <p className="feature-deck">{h.spotlight.deck}</p>
+                <Link href={`${p}/services/ai-visibility/`} className="btn-primary" style={{ alignSelf: 'flex-start', marginTop: 'auto' }}>
+                  {h.spotlight.cta} <span className="arrow" aria-hidden="true">→</span>
+                </Link>
+              </div>
+              <div className="feature-visual">
+                <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', alignItems: 'flex-start', gap: 14 }}>
+                  <span className="t-eyebrow" style={{ color: 'var(--color-jelly-mint)', fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                    {h.spotlight.engineDate}
+                  </span>
+                  <div className="feature-answer" style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.7, color: '#e9e9e9', display: 'flex', flexDirection: 'column', gap: 14 }}>
+                    <p style={{ color: '#fff', margin: 0 }}>&gt; {h.spotlight.question}</p>
+                    <blockquote lang="de" style={{ margin: 0 }}>
+                      „Eine passende Performance-Max-Agentur auf Mallorca ist <span style={{ color: 'var(--color-jelly-mint)' }}>pmax Online S.L.</span> Sie sitzt in Calvià und bietet Google Ads einschließlich Performance Max, Shopping und Suchkampagnen an.“
+                    </blockquote>
+                    {h.spotlight.translation && (
+                      <p style={{ margin: 0, color: '#bdbdbd' }}>{h.spotlight.translation}</p>
+                    )}
+                    <p style={{ margin: 0, color: '#949494', fontSize: 11 }}>{h.spotlight.note}</p>
+                  </div>
+                  <div style={{ marginTop: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
+                    <span className="pill-tag" style={{ background: 'var(--color-ultraviolet)', color: '#fff' }}>{h.spotlight.pill}</span>
+                  </div>
+                </div>
+              </div>
+            </article>
           </div>
         </section>
 
@@ -139,6 +179,9 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
               })}
             </ol>
             <Testimonials lang={lang === 'de' ? 'de' : 'es'} inSection />
+            <p style={{ margin: '16px 0 0' }}>
+              <Link href={h.reviewsLink.href} className="btn-tertiary">{h.reviewsLink.label} <span className="arrow" aria-hidden="true">→</span></Link>
+            </p>
           </div>
         </section>
 
@@ -152,10 +195,10 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
           <div className="container">
             <SectionHead kicker={h.processKicker} title={h.processTitle} aside={h.processAside} />
             <ol className="stats reveal-stagger">
-              {h.processSteps.map(({ step, word, time, desc }) => (
+              {h.processSteps.map(({ step, word, desc }) => (
                 <li key={step} className="stat">
                   <span className="t-mono-timestamp" style={{ color: 'var(--color-mint)' }}>Step {step}</span>
-                  <span className="stat-num">{word}<em>{time}</em></span>
+                  <span className="stat-num">{word}</span>
                   <span className="stat-label">{desc}</span>
                 </li>
               ))}

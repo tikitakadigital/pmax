@@ -37,7 +37,7 @@ export interface IndustriesOverview {
   /** Rendered after the grid. */
   more?: ReactNode
   /** Rendered with FaqList, and as FAQPage JSON-LD. */
-  faqs?: { q: string; a: string }[]
+  faqs?: { q: string; a: string; link?: { href: string; label: string }; links?: { href: string; label: string }[] }[]
 }
 
 export const industriesOverviewEn: IndustriesOverview = {
@@ -67,6 +67,7 @@ export const industriesOverviewEn: IndustriesOverview = {
         { href: '/industries/ecommerce/', label: 'E-commerce marketing' },
         { href: '/cases/ledxpress/', label: 'LEDXpress: +365% monthly revenue in eight months from SEO' },
         { href: '/cases/gabionas/', label: 'Gabiona: +27% Google Ads revenue at the same budget' },
+        { href: '/google-ads-agency-ecommerce-spain/', label: 'Google Ads for online shops in Spain' },
       ],
     },
     {
@@ -153,7 +154,8 @@ export const industriesOverviewEn: IndustriesOverview = {
   faqs: [
     { q: 'Do you only work with these ten industries?', a: 'No. These are the industries we\'ve written up in detail. The same method runs for SaaS, B2B software and education: see IMERO, PREO and the training school in our case studies.' },
     { q: 'My business fits two pages. Which one applies?', a: 'Go by who buys. A company selling solar or heat pumps to homeowners belongs on the renewables page; a supplier selling energy contracts to businesses belongs on the energy page. Retail is about selling through physical stores; e-commerce is about selling online.' },
-    { q: 'Do you charge differently by industry?', a: 'No. A flat monthly fee, typically €1,500–€5,000 depending on how many channels we run, never a percentage of your media spend. Three months minimum, then monthly.' },
+    { q: 'Do you charge differently by industry?', a: 'No. A flat monthly fee, typically €1,500–€5,000 depending on how many channels we run, never a percentage of your media spend. Three months minimum, then monthly. Our day rate is €700.', link: { href: '/pricing/', label: 'Pricing in detail →' } },
+    { q: 'Are you a Google Partner?', a: 'Yes. pmax is a Google Partner, a Meta Business Partner and a Microsoft Advertising Partner. What clients say about working with us, criticism included, is on our reviews page.', link: { href: '/reviews/', label: 'Read the reviews →' } },
     { q: 'Does an industry page mean you run a fixed playbook?', a: 'No. The first weeks are checks, not campaigns: what the accounts count as a conversion, whether CRM stages can be sent back, where the intent is and what the rules allow. The industry pages show what those checks usually turn up.' },
   ],
 }

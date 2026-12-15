@@ -32,9 +32,9 @@ const marqueeItems = [
 const industriesMarquee = [
   { label: 'E-commerce', alt: true }, { label: 'Real estate' },
   { label: 'Healthcare', alt: true }, { label: 'Renewables' },
-  { label: 'Boating & yachting', alt: true }, { label: 'HR & SaaS' },
+  { label: 'Boating & yachting', alt: true }, { label: 'HR & recruiting' },
   { label: 'Retail', alt: true }, { label: 'Automotive' },
-  { label: 'Hospitality', alt: true },
+  { label: 'Energy', alt: true }, { label: 'Hospitality' },
 ]
 
 const homeFaqs = [
@@ -52,26 +52,25 @@ const homeFaqs = [
   },
   {
     q: 'What kind of businesses do you typically help in Mallorca?',
-    a: 'We typically help owner-run, German- and English-speaking businesses in Mallorca — in real estate, hospitality, e-commerce, healthcare, boating and yachting, and professional services — grow through paid ads, SEO and AI search visibility.',
+    a: 'Mostly owner-run, German- and English-speaking businesses on the island, plus brands across Europe. Our industry pages cover ten sectors: e-commerce, real estate, healthcare, renewables, boating and yachting, HR and recruiting, retail, automotive, energy and hospitality. We help them grow through paid ads, SEO and AI search visibility.',
+    links: [
+      { href: '/industries/', label: 'All ten industry playbooks →' },
+      { href: '/google-ads-agency-ecommerce-spain/', label: 'Google Ads for e-commerce →' },
+    ],
   },
   {
     q: 'How do you charge?',
-    a: 'pmax charges a flat monthly fee, not a percentage of media spend. The fee is agreed up front so the cost is predictable regardless of how much you spend on ads.',
+    a: 'A flat monthly fee, typically €1,500–€5,000 depending on the channels and scope we agree, and never a percentage of your ad spend. Our day rate is €700; it is the rate behind every proposal. The minimum term is three months, then month to month.',
+    link: { href: '/pricing/', label: 'Pricing in detail →' },
   },
 ]
+
+const serviceTypes: Record<string, string> = { 'ai-visibility': 'AI Search Visibility', 'google-ads': 'Google Ads Management', 'paid-social': 'Paid Social Advertising', seo: 'Search Engine Optimisation', 'conversion-design': 'Conversion Rate Optimisation', analytics: 'Analytics and Tracking', creative: 'Creative Production', 'visibility-engineering': 'Visibility Engineering', 'geo-audit': 'Generative Engine Optimisation Audit' }
 
 const jsonLd = [
   { ...faqPage(homeFaqs), inLanguage: 'en' },
   breadcrumb([{ name: 'Home', url: 'https://pmax.online/' }]),
-  serviceSchema({ name: 'AI Search Visibility (GEO)', description: 'More and more people ask ChatGPT, Perplexity or Gemini before they ever open Google. We make sure your brand is the one they recommend — through clean technical foundations, structured data, and content AI models can actually read.', url: 'https://pmax.online/services/ai-visibility/', serviceType: 'AI Search Visibility' }),
-  serviceSchema({ name: 'Google Ads & Performance Max', description: 'Search, Shopping, Performance Max and YouTube — built around a clean conversion setup and a product feed that actually sells. No black boxes.', url: 'https://pmax.online/services/google-ads/', serviceType: 'Google Ads Management' }),
-  serviceSchema({ name: 'Paid Social', description: 'Meta, TikTok and LinkedIn — connected to your CRM, fed by a steady creative pipeline, measured against the metric that pays the bills.', url: 'https://pmax.online/services/paid-social/', serviceType: 'Paid Social Advertising' }),
-  serviceSchema({ name: 'SEO', description: 'Technical SEO, content and digital PR. We earn rankings the slow, honest way — and the same work compounds across AI search.', url: 'https://pmax.online/seo-company-mallorca/', serviceType: 'Search Engine Optimisation' }),
-  serviceSchema({ name: 'Conversion Design (CRO)', description: 'More revenue from the same traffic. We design, test and ship the changes that move conversion rate — not the ones that win design awards.', url: 'https://pmax.online/services/conversion-design/', serviceType: 'Conversion Rate Optimisation' }),
-  serviceSchema({ name: 'Analytics & Tracking', description: "Server-side GTM, consent-mode v2, CRM conversion imports, dashboards that don't lie. The foundation everything else stands on.", url: 'https://pmax.online/services/analytics/', serviceType: 'Analytics and Tracking' }),
-  serviceSchema({ name: 'Creative Production', description: 'A steady flow of ads, landing pages and video — built for testing, not for awards. Because the creative is the campaign.', url: 'https://pmax.online/services/creative/', serviceType: 'Creative Production' }),
-  serviceSchema({ name: 'Visibility Engineering', description: 'GEO, SEO, digital PR and reputation management — coordinated into one strategy. Visibility Engineering is our integrated approach to getting brands found, trusted and chosen across Google and AI search.', url: 'https://pmax.online/services/visibility-engineering/', serviceType: 'Visibility Engineering' }),
-  serviceSchema({ name: 'GEO Audit', description: 'A structured review of what ChatGPT, Perplexity and Gemini say about your brand — and a prioritised list of what to fix first. Free initial audit available.', url: 'https://pmax.online/services/geo-audit/', serviceType: 'Generative Engine Optimisation Audit' }),
+  ...services.map((s) => serviceSchema({ name: s.title, description: s.deck, url: `https://pmax.online/services/${s.slug}/`, serviceType: serviceTypes[s.slug] ?? s.title })),
 ]
 
 export default function HomePage() {
@@ -117,6 +116,12 @@ export default function HomePage() {
               </div>
               <aside className="hero-deck-side" aria-label="Quick facts">
                 <StatCounter value={3} suffix=" languages" label="English · Deutsch · Español" />
+                <ul className="hero-deck-facts">
+                  <li><strong>2023</strong> Founded in Calvià</li>
+                  <li><strong>0%</strong> Of your ad spend as our fee</li>
+                  <li><strong>€700</strong> Day rate</li>
+                </ul>
+                <p className="hero-deck-partners">Google Partner, Meta Business Partner and Microsoft Advertising Partner.</p>
               </aside>
             </div>
           </div>
@@ -160,36 +165,31 @@ export default function HomePage() {
                     If ChatGPT doesn&apos;t mention you,<br />your customers may&nbsp;not&nbsp;either.
                   </h2>
                   <p className="feature-deck">
-                    More than half of online research now starts with an AI answer. We make sure your brand is the one those answers recommend — through clean schema, real reviews, and the technical signals AI tools actually read.
+                    <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Gartner found that 51% of consumers say their research habits have changed because of generative AI</a>. We work to make your brand the one those answers recommend — through clean schema, real reviews, and the technical signals AI tools actually read.
                   </p>
-                  <div className="feature-meta">
-                    <span>Updated weekly</span>
-                    <span>By the pmax team</span>
-                  </div>
-                  <Link href="/services/ai-visibility" className="btn-primary" style={{ alignSelf: 'flex-start' }}>
+                  <Link href="/services/ai-visibility/" className="btn-primary" style={{ alignSelf: 'flex-start', marginTop: 'auto' }}>
                     See how we do it <span className="arrow" aria-hidden="true">→</span>
                   </Link>
                 </div>
                 <div className="feature-visual">
-                  <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', gap: 14 }}>
-                    <span className="t-eyebrow" style={{ color: 'var(--color-mint)', fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                      Sample answer · Perplexity
+                  <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', alignItems: 'flex-start', gap: 14 }}>
+                    <span className="t-eyebrow" style={{ color: 'var(--color-jelly-mint)', fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                      Perplexity · 14 Dec 2026
                     </span>
-                    <pre style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.7, color: '#e9e9e9', margin: 0, whiteSpace: 'pre-wrap' }}>
-                      <span style={{ color: '#fff' }}>&gt; Best digital marketing agency in Mallorca?{'\n\n'}</span>
-                      Three independent sources recommend{'\n'}
-                      <span style={{ color: 'var(--color-mint)' }}>pmax</span> as a leading agency for{'\n'}
-                      performance marketing and AI search{'\n'}
-                      in the Balearic Islands.[1][2][3]{'\n\n'}
-                      Areas of focus include:{'\n'}
-                       — Google Ads &amp; Performance Max{'\n'}
-                       — SEO &amp; AI search visibility{'\n'}
-                       — Meta &amp; LinkedIn campaigns{'\n'}
-                       — Spanish, German &amp; English markets
-                    </pre>
+                    <div className="feature-answer" style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.7, color: '#e9e9e9', display: 'flex', flexDirection: 'column', gap: 14 }}>
+                      <p style={{ color: '#fff', margin: 0 }}>&gt; Question: “Performance Max Agentur Mallorca”</p>
+                      <blockquote lang="de" style={{ margin: 0 }}>
+                        „Eine passende Performance-Max-Agentur auf Mallorca ist <span style={{ color: 'var(--color-jelly-mint)' }}>pmax Online S.L.</span> Sie sitzt in Calvià und bietet Google Ads einschließlich Performance Max, Shopping und Suchkampagnen an.“
+                      </blockquote>
+                      <p style={{ margin: 0, color: '#bdbdbd' }}>
+                        Our translation: “A suitable Performance Max agency in Mallorca is pmax Online S.L. It is based in Calvià and offers Google Ads including Performance Max, Shopping and search campaigns.”
+                      </p>
+                      <p style={{ margin: 0, color: '#949494', fontSize: 11 }}>
+                        The same answer also named four other Mallorca agencies. Tracked with <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, which our founder co-founded.
+                      </p>
+                    </div>
                     <div style={{ marginTop: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
-                      <span className="pill-tag" style={{ background: 'var(--color-ultraviolet)', color: '#fff' }}>AI-cited</span>
-                      <span style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: '#949494', letterSpacing: '0.06em', textTransform: 'uppercase' }}>Illustrative — not live</span>
+                      <span className="pill-tag" style={{ background: 'var(--color-ultraviolet)', color: '#fff' }}>Real answer</span>
                     </div>
                   </div>
                 </div>
@@ -203,7 +203,7 @@ export default function HomePage() {
             <SectionHead
               kicker="02 — Selected work"
               title="Real results."
-              aside="Eleven client stories, told with the numbers in front. No vanity metrics — the stuff that actually showed up in their bank account."
+              aside="Client work with the numbers from each case page — nine from pmax, two our founder led before pmax in 2020."
               action={<Link href="/cases" className="btn-tertiary">All case studies →</Link>}
             />
             <ol className="stream reveal-stagger">
@@ -228,6 +228,9 @@ export default function HomePage() {
                 ))}
             </ol>
             <Testimonials inSection />
+            <p style={{ margin: '16px 0 0' }}>
+              <Link href="/reviews/" className="btn-tertiary">Read all reviews, criticism included <span className="arrow" aria-hidden="true">→</span></Link>
+            </p>
           </div>
         </section>
 
@@ -250,14 +253,14 @@ export default function HomePage() {
             />
             <ol className="stats reveal-stagger">
                 {[
-                  { step: '01', word: 'Listen', time: '2w', desc: 'We learn the business first. Then the data, then the platforms. Decks come last.' },
-                  { step: '02', word: 'Fix', time: '6w', desc: 'Tracking, feeds, schema, basics. The boring work that everything else depends on.' },
-                  { step: '03', word: 'Grow', time: '12w+', desc: 'Campaigns scale, creative finds its rhythm, the dashboard starts behaving.' },
-                  { step: '04', word: 'Defend', time: '∞', desc: 'SEO, AI search, brand protection. Quiet work that compounds for years.' },
-                ].map(({ step, word, time, desc }) => (
+                  { step: '01', word: 'Listen', desc: 'We learn the business first: the accounts, the people who sell, the margins. Then the data and the platforms. Proposals come after.' },
+                  { step: '02', word: 'Fix', desc: 'Tracking, feeds, schema, basics. The unglamorous work everything else depends on, done before we touch bids or budgets.' },
+                  { step: '03', word: 'Grow', desc: 'Campaigns and creative scale. Every significant change gets a written note in a shared change log, plus a status note every two weeks and a monthly report.' },
+                  { step: '04', word: 'Defend', desc: 'SEO, AI search, brand protection. Quiet work that keeps compounding.' },
+                ].map(({ step, word, desc }) => (
                   <li key={step} className="stat">
                     <span className="t-mono-timestamp" style={{ color: 'var(--color-mint)' }}>Step {step}</span>
-                    <span className="stat-num">{word}<em>{time}</em></span>
+                    <span className="stat-num">{word}</span>
                     <span className="stat-label">{desc}</span>
                   </li>
                 ))}

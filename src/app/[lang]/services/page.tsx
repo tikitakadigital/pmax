@@ -41,7 +41,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ lang:
         <section className="page-intro">
           <div className="container">
             <nav className="page-intro-crumbs" aria-label="Breadcrumb">
-              <Link href={p}>Home</Link><span className="sep">/</span>
+              <Link href={`${p}/`}>Home</Link><span className="sep">/</span>
               <span>{crumbLabel}</span>
             </nav>
             <span className="page-intro-eyebrow">{s.eyebrow}</span>
@@ -59,12 +59,12 @@ export default async function ServicesPage({ params }: { params: Promise<{ lang:
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 12, alignItems: 'flex-end' }}>
                 <p className="section-head-aside" style={{ margin: 0 }}>{s.allAside}</p>
-                <Link href={`${p}/cases`} className="btn-tertiary">{s.seeResults}</Link>
+                <Link href={`${p}/cases/`} className="btn-tertiary">{s.seeResults}</Link>
               </div>
             </header>
             <div className="svc-grid reveal-stagger">
               {s.serviceItems.map(svc => (
-                <Link key={svc.slug} href={`${p}/services/${svc.slug}`} className={`svc-card ${svc.variant}${'featured' in svc && svc.featured ? ' featured' : ''}`}>
+                <Link key={svc.slug} href={`${p}/services/${svc.slug}/`} className={`svc-card ${svc.variant}${'featured' in svc && svc.featured ? ' featured' : ''}`}>
                   <span className="svc-num">{'badge' in svc && svc.badge ? `/ ${svc.num} — ${svc.badge}` : `/ ${svc.num}`}</span>
                   <h3 className="svc-title">{svc.title}</h3>
                   <p className="svc-deck">{svc.deck}</p>
@@ -76,6 +76,30 @@ export default async function ServicesPage({ params }: { params: Promise<{ lang:
           </div>
         </section>
 
+        <section className="section">
+          <div className="container">
+            <header className="section-head reveal">
+              <div style={{ flex: 1, minWidth: 280 }}>
+                <div className="section-head-kicker">{s.startKicker}</div>
+                <h2 className="section-head-title">{s.startTitle}</h2>
+              </div>
+            </header>
+            <div className="prose reveal">{s.startProse}</div>
+          </div>
+        </section>
+
+        <section className="section">
+          <div className="container">
+            <header className="section-head reveal">
+              <div style={{ flex: 1, minWidth: 280 }}>
+                <div className="section-head-kicker">{s.howKicker}</div>
+                <h2 className="section-head-title">{s.howTitle}</h2>
+              </div>
+            </header>
+            <div className="prose reveal">{s.howProse}</div>
+          </div>
+        </section>
+
         <section className="container" style={{ padding: '64px 0 96px' }}>
           <div className="promo reveal">
             <div>
@@ -83,7 +107,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ lang:
               <h2 className="promo-headline">{s.ctaTitle}</h2>
               <p className="promo-deck">{s.ctaDeck}</p>
             </div>
-            <Link href={`${p}/contact`} className="btn-primary" style={{ whiteSpace: 'nowrap' }}>
+            <Link href={`${p}/contact/`} className="btn-primary" style={{ whiteSpace: 'nowrap' }}>
               {s.ctaBtn} <span className="arrow" aria-hidden="true">→</span>
             </Link>
           </div>
