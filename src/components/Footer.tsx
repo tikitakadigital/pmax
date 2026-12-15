@@ -94,6 +94,10 @@ export default function Footer({ locale = 'en' }: { locale?: string }) {
     { href: `${p}/industries/hospitality`, label: locale === 'de' ? 'Hotellerie' : locale === 'es' ? 'Hostelería' : 'Hospitality' },
     { href: `${p}/industries/renewables`, label: locale === 'de' ? 'Erneuerbare Energien' : locale === 'es' ? 'Renovables' : 'Renewables' },
     { href: `${p}/industries/boating`, label: locale === 'de' ? 'Yachting' : locale === 'es' ? 'Náutica' : 'Boating & yachting' },
+    { href: `${p}/industries/hr`, label: locale === 'de' ? 'HR & Recruiting' : locale === 'es' ? 'RRHH y recruiting' : 'HR & recruiting' },
+    { href: `${p}/industries/retail`, label: locale === 'de' ? 'Einzelhandel' : locale === 'es' ? 'Retail' : 'Retail' },
+    { href: `${p}/industries/automotive`, label: locale === 'de' ? 'Automotive' : locale === 'es' ? 'Automoción' : 'Automotive' },
+    { href: `${p}/industries/energy`, label: locale === 'de' ? 'Energie' : locale === 'es' ? 'Energía' : 'Energy' },
     { href: `${p}/industries`, label: locale === 'de' ? 'Alle Branchen →' : locale === 'es' ? 'Todos los sectores →' : 'All industries →' },
   ]
 

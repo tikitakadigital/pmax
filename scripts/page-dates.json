@@ -1,7 +1,7 @@
 {
   "/": {
     "date": "2026-12-15",
-    "hash": "debf4e00c1d27d01"
+    "hash": "e2ef3df0143c16b1"
   },
   "/about/": {
     "date": "2026-12-15",
@@ -21,7 +21,7 @@
   },
   "/de/": {
     "date": "2026-12-15",
-    "hash": "f00687a4b5de063a"
+    "hash": "04538cfef45f882c"
   },
   "/de/about/": {
     "date": "2026-12-15",
@@ -45,47 +45,47 @@
   },
   "/de/industries/": {
     "date": "2026-12-15",
-    "hash": "c305b848146f693d"
+    "hash": "25ec177e0495a4b5"
   },
   "/de/industries/automotive/": {
     "date": "2026-12-15",
-    "hash": "ecc943144ad1df65"
+    "hash": "9c6868cbe11317ef"
   },
   "/de/industries/boating/": {
     "date": "2026-12-15",
-    "hash": "6bd0a00d5e9e77f9"
+    "hash": "8438e01dec1f9bb4"
   },
   "/de/industries/ecommerce/": {
     "date": "2026-12-15",
-    "hash": "e7e1879b0ad153ce"
+    "hash": "42e143115f972128"
   },
   "/de/industries/energy/": {
     "date": "2026-12-15",
-    "hash": "13e6db855f1bc6a2"
+    "hash": "5ec9887ec7152f71"
   },
   "/de/industries/healthcare/": {
     "date": "2026-12-15",
-    "hash": "394a3adb3a784bc6"
+    "hash": "9adfa620df4c77b2"
   },
   "/de/industries/hospitality/": {
     "date": "2026-12-15",
-    "hash": "8fcb30bf18333a93"
+    "hash": "f81ac7a202f880f7"
   },
   "/de/industries/hr/": {
     "date": "2026-12-15",
-    "hash": "2d40949cfc86bb66"
+    "hash": "16965a2c751598d2"
   },
   "/de/industries/real-estate/": {
     "date": "2026-12-15",
-    "hash": "a7a2caee84b5782a"
+    "hash": "f1fa3e4a5de4ba49"
   },
   "/de/industries/renewables/": {
     "date": "2026-12-15",
-    "hash": "45c2afc56f136b47"
+    "hash": "f876a8aeb3bac498"
   },
   "/de/industries/retail/": {
     "date": "2026-12-15",
-    "hash": "002ed56ce595e9e9"
+    "hash": "89ffb2032b7d8902"
   },
   "/de/legal/imprint/": {
     "date": "2026-11-06",
@@ -101,11 +101,11 @@
   },
   "/de/services/": {
     "date": "2026-12-15",
-    "hash": "bf9de6c078aed3c6"
+    "hash": "5d9219dd2467daa6"
   },
   "/de/services/ai-visibility/": {
     "date": "2026-12-15",
-    "hash": "3c3869faa18c7116"
+    "hash": "2e1e49a3e58f9d1e"
   },
   "/de/services/analytics/": {
     "date": "2026-12-15",
@@ -120,28 +120,28 @@
     "hash": "3db6b1c1d9fc8baa"
   },
   "/de/services/geo-audit/": {
-    "date": "2026-08-08",
-    "hash": "670e724beee51217"
+    "date": "2026-12-15",
+    "hash": "ec67daac2e620b04"
   },
   "/de/services/google-ads/": {
     "date": "2026-12-15",
-    "hash": "9680f1a03a07d429"
+    "hash": "1c786a46dcf08742"
   },
   "/de/services/paid-social/": {
     "date": "2026-12-15",
-    "hash": "0f1cafc23aa65c0c"
+    "hash": "352ebfae5f625d95"
   },
   "/de/services/seo/": {
     "date": "2026-12-15",
-    "hash": "3c0f5b812e02ea8f"
+    "hash": "661ec36c78625bab"
   },
   "/de/services/visibility-engineering/": {
     "date": "2026-12-15",
-    "hash": "080cf87237a9d980"
+    "hash": "08325d83cba7e4fc"
   },
   "/es/": {
     "date": "2026-12-15",
-    "hash": "8a3919f4d97fcd4e"
+    "hash": "8722b40425c6dd0b"
   },
   "/es/about/": {
     "date": "2026-12-15",
@@ -173,47 +173,47 @@
   },
   "/es/industries/": {
     "date": "2026-12-15",
-    "hash": "69cf1ab876a326b5"
+    "hash": "ddc9959151393401"
   },
   "/es/industries/automotive/": {
     "date": "2026-12-15",
-    "hash": "54d595af34addda3"
+    "hash": "74bb15a088a19e69"
   },
   "/es/industries/boating/": {
     "date": "2026-12-15",
-    "hash": "7629fb1dcd742cee"
+    "hash": "92082eae7389d492"
   },
   "/es/industries/ecommerce/": {
     "date": "2026-12-15",
-    "hash": "ac75b7718b0b421b"
+    "hash": "e80d50f894d0d885"
   },
   "/es/industries/energy/": {
     "date": "2026-12-15",
-    "hash": "003a6b8e4be626c4"
+    "hash": "1088ed8037fb5105"
   },
   "/es/industries/healthcare/": {
     "date": "2026-12-15",
-    "hash": "398b1df98c39b021"
+    "hash": "e072b00b5d1087cd"
   },
   "/es/industries/hospitality/": {
     "date": "2026-12-15",
-    "hash": "fe956ae1d271be5d"
+    "hash": "27d4c691d032e46b"
   },
   "/es/industries/hr/": {
     "date": "2026-12-15",
-    "hash": "f4297ce025822c0a"
+    "hash": "16015c91de962365"
   },
   "/es/industries/real-estate/": {
     "date": "2026-12-15",
-    "hash": "2481712d3e983f68"
+    "hash": "1dd1a85c073c32e3"
   },
   "/es/industries/renewables/": {
     "date": "2026-12-15",
-    "hash": "093ab01446279c8c"
+    "hash": "85f15f46fc0a5818"
   },
   "/es/industries/retail/": {
     "date": "2026-12-15",
-    "hash": "9379a479035cefd8"
+    "hash": "5aec0bce5b316d9e"
   },
   "/es/legal/imprint/": {
     "date": "2026-11-06",
@@ -221,11 +221,11 @@
   },
   "/es/services/": {
     "date": "2026-12-15",
-    "hash": "b00f277d0eb9e64c"
+    "hash": "acfaadf09f01bc34"
   },
   "/es/services/ai-visibility/": {
     "date": "2026-12-15",
-    "hash": "6f61bdd308130976"
+    "hash": "af271cac2f50b43e"
   },
   "/es/services/analytics/": {
     "date": "2026-12-15",
@@ -240,24 +240,24 @@
     "hash": "cb3a0218111a1a2b"
   },
   "/es/services/geo-audit/": {
-    "date": "2026-08-08",
-    "hash": "6438961a9030e495"
+    "date": "2026-12-15",
+    "hash": "f60ea52938bf864e"
   },
   "/es/services/google-ads/": {
     "date": "2026-12-15",
-    "hash": "2ede562d2ac04f84"
+    "hash": "2fea785c7a358914"
   },
   "/es/services/paid-social/": {
     "date": "2026-12-15",
-    "hash": "8317d62ecc80f12e"
+    "hash": "76b9e4075d655c33"
   },
   "/es/services/seo/": {
     "date": "2026-12-15",
-    "hash": "0ac09f60a2a1ffb4"
+    "hash": "1ccf37c728b2a365"
   },
   "/es/services/visibility-engineering/": {
     "date": "2026-12-15",
-    "hash": "ee55f52e8d7de0b2"
+    "hash": "1dc967676531c323"
   },
   "/google-ads-agency-spain/": {
     "date": "2026-12-15",
@@ -265,47 +265,47 @@
   },
   "/industries/": {
     "date": "2026-12-15",
-    "hash": "2e4d438b035c300e"
+    "hash": "0e7f12474e9e7bd9"
   },
   "/industries/automotive/": {
     "date": "2026-12-15",
-    "hash": "67b8a27732d16d0f"
+    "hash": "bb40a5639ed59eb7"
   },
   "/industries/boating/": {
     "date": "2026-12-15",
-    "hash": "4e0b7cfaa4d99f01"
+    "hash": "525e6b14f260b73a"
   },
   "/industries/ecommerce/": {
     "date": "2026-12-15",
-    "hash": "42bae053c7f27279"
+    "hash": "42d964edf878ff15"
   },
   "/industries/energy/": {
     "date": "2026-12-15",
-    "hash": "c072554af2249ee7"
+    "hash": "4145b6ff347975fd"
   },
   "/industries/healthcare/": {
     "date": "2026-12-15",
-    "hash": "34fc1e18cfd0f3fe"
+    "hash": "28cb7b048f8bb2a5"
   },
   "/industries/hospitality/": {
     "date": "2026-12-15",
-    "hash": "2359e5990866991e"
+    "hash": "5ae566f36e40be1d"
   },
   "/industries/hr/": {
     "date": "2026-12-15",
-    "hash": "65faef0f8bd20f10"
+    "hash": "1809d7496929e9a5"
   },
   "/industries/real-estate/": {
     "date": "2026-12-15",
-    "hash": "23c0ee8d1eca1848"
+    "hash": "f211dacbc51399dc"
   },
   "/industries/renewables/": {
     "date": "2026-12-15",
-    "hash": "fcd386084537c3d0"
+    "hash": "73122721d0675611"
   },
   "/industries/retail/": {
     "date": "2026-12-15",
-    "hash": "f9615ed9f8737751"
+    "hash": "c2e3320b13b1afd4"
   },
   "/legal/imprint/": {
     "date": "2026-11-06",
@@ -321,11 +321,11 @@
   },
   "/services/": {
     "date": "2026-12-15",
-    "hash": "2fdf2c8b76078fa1"
+    "hash": "752ab030dc402ccf"
   },
   "/services/ai-visibility/": {
     "date": "2026-12-15",
-    "hash": "c38bd2aa77570072"
+    "hash": "8114670a2114a071"
   },
   "/services/analytics/": {
     "date": "2026-12-15",
@@ -340,23 +340,23 @@
     "hash": "35b2233d7141fdc0"
   },
   "/services/geo-audit/": {
-    "date": "2026-08-08",
-    "hash": "174cdcee909516f3"
+    "date": "2026-12-15",
+    "hash": "1ec699b918a0d5cf"
   },
   "/services/google-ads/": {
     "date": "2026-12-15",
-    "hash": "1cb383b8b9a85d78"
+    "hash": "d84bab24998d8400"
   },
   "/services/paid-social/": {
     "date": "2026-12-15",
-    "hash": "8541b955b71ec74d"
+    "hash": "0fcd3c9eb5683bea"
   },
   "/services/seo/": {
     "date": "2026-12-15",
-    "hash": "4c07fae8e4ff9e6e"
+    "hash": "66890fe3d57b53f5"
   },
   "/services/visibility-engineering/": {
     "date": "2026-12-15",
-    "hash": "a093f998267e0c04"
+    "hash": "ea7704b6cb0ba9b3"
   }
 }

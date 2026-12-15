@@ -6,6 +6,7 @@ import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import { breadcrumb, serviceSchema, faqPage } from '@/lib/schema'
 import { getT } from '@/lib/i18n'
+import { casePath } from '@/lib/content/case-slugs'
 
 const SLUGS = ['ecommerce','real-estate','healthcare','renewables','boating','hr','retail','automotive','energy','hospitality']
 
@@ -105,6 +106,23 @@ export default async function IndustryPage({ params }: { params: Promise<{ lang:
               </header>
               <FaqList items={detail.faqs} />
             </div>
+          </section>
+        )}
+
+        {detail.relatedCase && (
+          <section className="container" style={{ padding: '48px 0' }}>
+            <header className="section-head reveal">
+              <div style={{ flex: 1, minWidth: 280 }}>
+                <div className="section-head-kicker">{lang === 'de' ? 'Verwandte Referenz' : lang === 'es' ? 'Trabajo relacionado' : 'Related work'}</div>
+                <h2 className="section-head-title">{lang === 'de' ? 'Aus dem Archiv.' : lang === 'es' ? 'Del archivo.' : 'From the archive.'}</h2>
+              </div>
+            </header>
+            <Link href={casePath(detail.relatedCase.slug, lang)} className={`stream-card ${detail.relatedCase.variant}`} style={{ display: 'grid' }}>
+              <div>
+                <span className="stream-kicker">{lang === 'de' ? 'Fallstudie' : lang === 'es' ? 'Caso de estudio' : 'Case study'}</span>
+                <h3 className="stream-head">{detail.relatedCase.title}</h3>
+              </div>
+            </Link>
           </section>
         )}
 

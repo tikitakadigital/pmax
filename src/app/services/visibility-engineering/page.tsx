@@ -7,54 +7,58 @@ import { breadcrumb, serviceSchema, faqPage } from '@/lib/schema'
 import { siteAlternates } from '@/lib/hreflang'
 
 export const metadata: Metadata = {
-  title: 'Generative Engine Optimisation (GEO) Agency | pmax',
-  description: 'Visibility Engineering by pmax: GEO, SEO, digital PR and reputation management. Get discovered, trusted and chosen across Google and AI search.',
+  title: 'Visibility Engineering: SEO, GEO & Digital PR | pmax',
+  description: 'SEO, AI search visibility (GEO), digital PR and reputation run as one plan, with one backlog and one monthly report. Flat fee, €1,500–€5,000 a month.',
   alternates: siteAlternates('/services/visibility-engineering/'),
   openGraph: {
     type: 'website',
     siteName: 'pmax',
-    title: 'Generative Engine Optimisation Agency | Visibility Engineering',
-    description: 'Visibility Engineering by pmax: GEO, SEO, digital PR and reputation management. Get discovered, trusted and chosen across Google and AI search.',
+    title: 'Visibility Engineering: found, trusted and chosen in Google and AI search',
+    description: 'SEO, AI search visibility (GEO), digital PR and reputation, run as one plan by one team, so the brand Google ranks, AI engines describe and buyers check is the same brand.',
     url: 'https://pmax.online/services/visibility-engineering/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'pmax — Visibility Engineering' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@pmaxonline',
-    title: 'Generative Engine Optimisation Agency | Visibility Engineering',
-    description: 'Visibility Engineering by pmax: GEO, SEO, digital PR and reputation management. Get discovered, trusted and chosen across Google and AI search.',
+    title: 'Visibility Engineering: found, trusted and chosen in Google and AI search',
+    description: 'SEO, AI search visibility (GEO), digital PR and reputation, run as one plan by one team, so the brand Google ranks, AI engines describe and buyers check is the same brand.',
     images: ['/og-image.jpg'],
   },
 }
 
 const faqs = [
   {
-    q: 'Is pmax a generative engine optimisation agency?',
-    a: 'Yes — GEO is one of the core disciplines we offer, delivered as part of our wider Visibility Engineering approach, alongside SEO, digital PR and reputation management. We treat AI visibility as one part of a bigger authority strategy, not a standalone service.',
-  },
-  {
-    q: "What's the difference between SEO and generative engine optimisation (GEO)?",
-    a: 'SEO focuses on ranking in traditional search engines like Google, while GEO focuses on how AI platforms such as ChatGPT, Gemini and Perplexity discover, cite and recommend brands. The two aren\'t rivals — strong SEO is one of the foundations GEO builds on, since AI models still draw heavily on well-optimised, authoritative web content.',
-  },
-  {
-    q: 'Do I still need SEO if I\'m investing in GEO?',
-    a: 'Yes. AI search platforms cite and summarise from the same pool of authoritative, well-structured content that ranks well in traditional search. Neglecting SEO to focus solely on GEO typically weakens both.',
-  },
-  {
-    q: 'How do you measure success in generative engine optimisation?',
-    a: 'We use crunchjunkie (crunchjunkie.io) to track AI citation frequency, share-of-voice across AI platforms, sentiment in AI-generated responses, and how often a brand appears when AI tools compare it against competitors. crunchjunkie specialises in AI-visibility tracking and reporting, and its analysis, data and insights are offered free as part of any Visibility Engineering retainer booked through pmax.',
-  },
-  {
     q: 'What is Visibility Engineering?',
-    a: "Visibility Engineering is pmax's integrated approach to modern search visibility, combining SEO, generative engine optimisation (GEO), digital PR and online reputation management. Rather than treating these as separate services, we manage them as one coordinated strategy, because search engines and AI platforms judge brands holistically, not by isolated signals.",
+    a: "pmax's programme that runs SEO, AI search visibility (GEO), digital PR and reputation management as one plan, with one backlog and one monthly report. Paid search, paid social and tracking join in where they serve the same goal, so the brand Google ranks, AI engines describe and buyers check up on is the same, well-evidenced brand.",
   },
   {
-    q: 'Can a business appear in ChatGPT or Google AI Overviews without a strong SEO foundation?',
-    a: "It's unlikely to happen consistently. AI platforms tend to draw on sources that already demonstrate expertise, authority and trust signals online — the same signals traditional SEO and digital PR are built to establish.",
+    q: 'How is it different from buying SEO, GEO and PR separately?',
+    a: "One set of brand facts is used everywhere, PR is aimed at the sources AI engines and Google rely on in your category, paid data feeds organic decisions, and one report shows all channels next to your enquiries. If your gap is in one place only, buy that one service; we'll tell you so.",
   },
   {
-    q: 'How long does generative engine optimisation take to show results?',
-    a: 'Timelines vary by industry and starting point, but because GEO relies on the same trust and authority signals as SEO and digital PR, most brands see meaningful movement in AI citation and visibility over a similar multi-month timeframe to organic SEO gains, rather than overnight.',
+    q: 'Is pmax a generative engine optimisation agency?',
+    a: "Yes. GEO is available on its own as our AI search visibility service and is part of every Visibility Engineering programme. Visibility Engineering adds digital PR, executive visibility and reputation work, and coordinates SEO and paid media around the same plan.",
+  },
+  {
+    q: "Do I still need SEO if I'm investing in GEO?",
+    a: "Yes. Google's AI Overviews and Gemini draw on Google's own index, and AI engines cite many of the same credible, well-structured sources that rank in search. Dropping SEO to focus on GEO usually weakens both.",
+  },
+  {
+    q: 'How do you measure results?',
+    a: "AI answers are tracked with CrunchJunkie, an AI citation tracking platform our founder, Philipp Enders, co-founded: ChatGPT, Perplexity, Gemini, Claude and Google's AI Overviews for every client, plus Google AI Mode, Microsoft Copilot, Grok, Meta AI and DeepSeek where your buyers use them, with the number of answers behind every percentage. Search Console and your analytics cover the rest, all in one monthly report.",
+  },
+  {
+    q: 'Does Visibility Engineering include Google Ads and paid social?',
+    a: "Where they serve the same goal, yes, inside the same plan, and the fee reflects that scope. Ad budgets are paid to Google or Meta from your own accounts; we never charge a percentage of spend. pmax is a Google Partner and a Meta Business Partner.",
+  },
+  {
+    q: 'How much does Visibility Engineering cost?',
+    a: 'A flat monthly fee agreed up front, typically €1,500–€5,000 a month, depending on the disciplines in scope, the number of languages and markets, and the amount of content and PR work. AI visibility tracking is included. The minimum term is three months, then monthly.',
+  },
+  {
+    q: 'How long does it take, and can you guarantee results?',
+    a: "We don't promise a timeline or a placement. Technical fixes and corrected facts can show sooner; earning coverage and changing what AI models say about you takes longer, and longer still in competitive categories. Nobody can guarantee press coverage or an AI recommendation. We fix what's in your control and report the trend honestly every month.",
   },
 ]
 
@@ -68,7 +72,7 @@ const jsonLd = [
   ]),
   serviceSchema({
     name: 'Visibility Engineering',
-    description: 'Visibility Engineering by pmax combines Generative Engine Optimisation (GEO), SEO, digital PR and reputation management to help brands get discovered, trusted and chosen across Google and AI search.',
+    description: 'Visibility Engineering by pmax runs SEO, AI search visibility (GEO), digital PR and reputation management as one plan, with paid media and tracking where they serve the same goal, so brands are found, trusted and chosen across Google and AI search.',
     url: pageUrl,
     serviceType: 'Visibility Engineering',
   }),
@@ -81,7 +85,7 @@ const jsonLd = [
         name: 'AI Search & Discovery Optimisation',
         serviceType: 'Generative Engine Optimisation (GEO)',
         provider: { '@id': 'https://pmax.online/#org' },
-        description: 'As a specialist generative engine optimisation agency, pmax helps brands improve their visibility across AI-powered search platforms including ChatGPT, Google AI Overviews, Gemini, Claude and Perplexity. Services include SEO, GEO, LLM marketing, entity optimisation, structured content strategy, Knowledge Graph optimisation, and AI citation analysis and tracking.',
+        description: "pmax improves how AI platforms find, describe and recommend brands: crawler access, entity facts, structured data and third-party evidence, tracked per engine across ChatGPT, Perplexity, Gemini, Claude and Google's AI Overviews.",
         areaServed: 'Worldwide',
       },
       {
@@ -90,16 +94,16 @@ const jsonLd = [
         name: 'Brand Authority & Online Reputation Management',
         serviceType: 'Online Reputation Management',
         provider: { '@id': 'https://pmax.online/#org' },
-        description: 'pmax combines technical optimisation with strategic communications to build the credibility that influences journalists, customers, analysts and AI models alike, strengthening authority signals across digital PR, news and media, industry publications, executive thought leadership, reviews and brand mentions.',
+        description: 'Digital PR aimed at the sources AI engines and Google cite in a category, corrected brand facts across directories and profiles, executive visibility for named experts, and review management on the platforms buyers read.',
         areaServed: 'Worldwide',
       },
       {
         '@type': 'Service',
         '@id': 'https://pmax.online/#service-search-authority-choice',
-        name: 'Search, Authority & Choice',
+        name: 'Integrated SEO, GEO & Digital PR Programme',
         serviceType: 'Integrated SEO, GEO & Digital PR Programme',
         provider: { '@id': 'https://pmax.online/#org' },
-        description: "pmax's flagship retained programme integrating SEO, GEO marketing, LLM marketing, digital PR, online brand reputation management, executive visibility and authority building into one coordinated strategy.",
+        description: "pmax's flagship retained programme: SEO, GEO, digital PR, reputation management and, where in scope, paid search and paid social, run with one backlog and one monthly report. Flat monthly fee; minimum term three months, then monthly.",
         areaServed: 'Worldwide',
       },
     ],
@@ -109,8 +113,9 @@ const jsonLd = [
 
 const stats = [
   { num: '51%', label: 'of consumers say their research habits have changed because of generative AI — Gartner' },
-  { num: '45%', label: 'less low-quality content in Google results after its largest quality update in years — Google' },
-  { num: '4', label: 'disciplines in one strategy — GEO, SEO, digital PR, reputation management' },
+  { num: '+52%', label: 'paid search conversions alongside +31% organic impressions — B2B energy utility, one search programme' },
+  { num: '+184%', label: 'showroom visits across Luxaflex’s 60+ franchisees, with ads, pages and showrooms telling one story' },
+  { num: '1', label: 'plan, backlog and monthly report across Google, AI search, PR and paid' },
 ]
 
 export default function VisibilityEngineeringPage() {
@@ -128,12 +133,12 @@ export default function VisibilityEngineeringPage() {
               <Link href="/services">Services</Link><span className="sep">/</span>
               <span>Visibility Engineering</span>
             </nav>
-            <span className="page-intro-eyebrow">Generative Engine Optimisation · SEO · Digital PR · Reputation</span>
+            <span className="page-intro-eyebrow">SEO &middot; GEO &middot; Digital PR &middot; Reputation</span>
             <h1 className="page-intro-title">
-              Visibility<br />Engineering.
+              Visibility <br />Engineering.
             </h1>
             <p className="page-intro-deck">
-              We help you build the authority that gets your brand found, trusted and chosen — across Google and every AI search platform that matters.
+              SEO, AI search visibility, digital PR and reputation work, run as one plan by one team, so the brand Google ranks, AI engines describe and buyers check up on is the same brand. Paid media and tracking join in where they serve the same goal.
             </p>
           </div>
         </section>
@@ -155,101 +160,135 @@ export default function VisibilityEngineeringPage() {
           <div className="container">
             <header className="section-head reveal">
               <div style={{ flex: 1, minWidth: 280 }}>
-                <div className="section-head-kicker">The discipline</div>
+                <div className="section-head-kicker">The programme</div>
                 <h2 className="section-head-title">What we&nbsp;do.</h2>
               </div>
             </header>
             <div className="prose">
+
+              <h2>What Visibility Engineering is</h2>
               <p>
-                Creating and maintaining digital brand visibility is an ever-more complex challenge. Just when you have mastered keywords, along come ChatGPT, Claude and Gemini to change the rules. And that change is significant:{' '}
-                <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">research from Gartner finds 51% of consumers say their research habits have changed because of generative AI</a>,
-                while more than half now use AI alongside traditional search — asking longer, more conversational questions and expecting authoritative, trustworthy answers.
+                Visibility Engineering runs the work that decides whether a brand is found, trusted and chosen as one programme instead of four: SEO, AI search visibility (GEO), digital PR and reputation management. Where paid media or tracking serve the same goal, they run inside the same plan.
               </p>
               <p>
-                Today&apos;s customers move seamlessly between search engines, AI assistants, news coverage, review sites, industry publications and trusted recommendations. Every touchpoint influences whether your brand is discovered, trusted and ultimately chosen.
+                The reason is how buyers research now. A buyer searches on Google, asks ChatGPT to compare three suppliers, reads reviews, looks up the founder on LinkedIn, and only then gets in touch. <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Research from Gartner finds 51% of consumers say their research habits have changed because of generative AI</a>.
               </p>
               <p>
-                Traditional search isn&apos;t disappearing. It&apos;s evolving into AI-assisted discovery. And AI-assisted is the word to focus on — your customer will still use Google, and depending on your target audience, Google remains their main discovery channel. The question is whether your brand shows up when it matters.
+                Each touchpoint draws on the same evidence: your website, what others publish about you, your reviews and the profiles that describe your company. Google ranks pages, AI engines build answers from sources they judge credible, and buyers form a view from all of it. If that evidence is thin or contradicts itself, no single channel can make up for it.
               </p>
 
-              <h2>SEO isn&apos;t dead — it&apos;s the foundation of GEO</h2>
-              <p>
-                Despite what you may read on LinkedIn, <a href="/seo-company-mallorca/">SEO is not dead</a>. Customers still use Google, and good SEO is one of the core foundations of <a href="/services/ai-visibility/">Generative Engine Optimisation (GEO)</a> — you cannot do one without the other and expect to dominate digitally.
-              </p>
-              <p>
-                Following its largest quality update in years, Google says search users now see 45% less low-quality, unoriginal content in results. The message is clear: visibility belongs to brands that demonstrate genuine expertise, experience, authority and trust.
-              </p>
-              <div className="prose-callout">
-                <span className="prose-callout-kicker">The shift in search</span>
-                <p>The question is no longer <em>&ldquo;How many keywords do we rank for?&rdquo;</em></p>
-                <p>The better question is: <strong>Why should your brand be chosen?</strong></p>
-                <p>
-                  If ChatGPT is comparing your business with five competitors, if Google is deciding who deserves to rank, if a journalist is looking for an expert opinion, if a prospective customer is researching their options — does your expertise genuinely shine through? Does your reputation support your claims? Do your reviews, media coverage and online presence reinforce your credibility?
-                </p>
-              </div>
+              <h2>What it combines</h2>
+              <p>Each discipline has its own page with the method in full. Here&rsquo;s what each one contributes:</p>
+              <ul>
+                <li><strong><a href="/services/seo/">SEO</a>:</strong> the technical base, content that answers buyer questions, language versions set up properly. Google&rsquo;s AI Overviews and Gemini draw on Google&rsquo;s index, so this is the floor.</li>
+                <li><strong><a href="/services/ai-visibility/">AI search visibility (GEO)</a>:</strong> crawler access, entity facts and structured data, and a fixed set of buyer questions tracked per engine. It starts with our free <a href="/services/geo-audit/">GEO audit</a>.</li>
+                <li><strong>Digital PR and executive visibility:</strong> described below, because it has no page of its own.</li>
+                <li><strong>Reputation management:</strong> also below.</li>
+                <li><strong><a href="/services/google-ads/">Google Ads</a> and <a href="/services/paid-social/">paid social</a>, where they help:</strong> enquiries while authority builds, tests of which messages convert, and proof such as case studies put in front of the right buyers.</li>
+                <li><strong><a href="/services/analytics/">Analytics and tracking</a>:</strong> so enquiries and revenue can be traced back to the work.</li>
+              </ul>
+              <p>Not every client needs every part. The scope is set after the audit.</p>
 
-              <h2>Introducing Visibility Engineering</h2>
+              <h2>Digital PR and executive visibility</h2>
               <p>
-                At pmax, we believe visibility is no longer earned through optimisation alone. It&apos;s engineered through authority. Visibility Engineering brings together everything that influences whether your brand is found, trusted and recommended — not just SEO, not just GEO, not just PR, not just reputation. All of it.
-              </p>
-              <p>
-                Because customers — and increasingly AI systems — don&apos;t judge your website in isolation. They judge your brand. They look at your website, your media coverage, your reviews, your thought leadership, your executive profiles, your social presence, your third-party mentions and the consistency of your digital footprint.
-              </p>
-              <p>These signals don&apos;t exist in silos. Neither should your strategy.</p>
-
-              <h2>Our Visibility Engineering services</h2>
-
-              <h3>AI Search &amp; Discovery Optimisation</h3>
-              <p>
-                As a specialist <a href="/services/ai-visibility/">generative engine optimisation agency</a>, we help brands improve visibility across AI-powered search platforms including ChatGPT, Google AI Overviews, Gemini, Claude and Perplexity.
-                Read our guides on <a href="/blog/how-to-get-mentioned-by-chatgpt/">how to get cited by ChatGPT, Perplexity and Gemini</a> and <a href="/blog/perplexity-visibility/">how to improve your Perplexity visibility specifically</a>.
-                We run a <a href="/services/geo-audit/">free initial GEO audit</a> for every brand considering working with us.
+                Google and AI engines both lean on what others say about you, so PR here is aimed at specific sources, not at reach for its own sake.
               </p>
               <ul>
-                <li>Search Engine Optimisation (SEO)</li>
-                <li>Generative Engine Optimisation (GEO)</li>
-                <li>LLM marketing</li>
-                <li>Entity optimisation</li>
-                <li>Structured content strategy</li>
-                <li>Knowledge Graph optimisation</li>
-                <li>AI citation analysis, tracking and reporting by <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">crunchjunkie</a></li>
-                <li>Search authority development</li>
+                <li><strong>Start from the source map.</strong> Tracking shows which publications, directories, review sites and forums the engines cite for your buyers&rsquo; questions, including those that name competitors and not you. Those are the targets.</li>
+                <li><strong>Correct what&rsquo;s already out there.</strong> Old addresses, wrong founding years and outdated descriptions on directories, Wikidata, Crunchbase, LinkedIn and review platforms. Contradictions between sources are where wrong AI answers start.</li>
+                <li><strong>Give editors something worth using.</strong> Your own data, expert commentary and case studies with checkable numbers, offered to the trade publications in your category, in the languages you sell in.</li>
+                <li><strong>Make your experts visible.</strong> Named authors with author pages and Person markup, LinkedIn profiles that match the website, bylines or talks where they fit. Buyers check people, and AI engines weigh who is behind a claim.</li>
+              </ul>
+              <p>We don&rsquo;t buy links or placements, and we don&rsquo;t promise coverage. No honest agency can.</p>
+
+              <h2>Reputation management</h2>
+              <p>Reviews and ratings are evidence too, for buyers and for the engines that summarise them.</p>
+              <ul>
+                <li><strong>The platforms that matter:</strong> Google Business Profile for anything local, plus the review sites your buyers read and AI engines cite.</li>
+                <li><strong>A steady way to ask for reviews</strong>, built into your process rather than run as a one-off campaign.</li>
+                <li><strong>A reply to every review,</strong> good or bad, in the language it was written in.</li>
+                <li><strong>A watch on the answers.</strong> The accuracy log records what each AI engine says about you: wrong prices, services you don&rsquo;t offer, a mix-up with a similarly named company. Each error is traced to its likely source and fixed there.</li>
               </ul>
 
-              <h3>Brand Authority &amp; Online Reputation Management</h3>
+              <h2>How it differs from buying the services separately</h2>
               <p>
-                AI systems increasingly rely on trusted sources. We combine technical optimisation with strategic communications to build the credibility that influences journalists, customers, analysts and AI models alike — strengthening authority signals across:
+                Buying SEO, GEO, PR and ads from four providers works if someone on your side has time to coordinate them. What changes when they run as one:
               </p>
               <ul>
-                <li>Digital PR</li>
-                <li>News and media coverage</li>
-                <li>Industry publications</li>
-                <li>Executive thought leadership</li>
-                <li>Reviews and reputation management</li>
-                <li>Brand mentions</li>
-                <li>Digital authority building</li>
+                <li><strong>One set of brand facts.</strong> What you do, where, for whom and since when, written once and used on the website, in structured data, directory profiles, press material and ads. Ours is &ldquo;a performance marketing agency in Calvi&agrave;, Mallorca, founded in 2023&rdquo;: short, checkable, easy for an AI engine to quote.</li>
+                <li><strong>PR aimed where it counts for search.</strong> Coverage is chosen for the sources the engines cite and Google trusts in your category.</li>
+                <li><strong>Paid data informs organic.</strong> For <a href="/cases/ledxpress/">LEDXpress</a> the Google Ads account was our test bed for SEO: paid showed which keywords converted, organic built on the winners. Monthly revenue grew 365% in eight months.</li>
+                <li><strong>One backlog.</strong> Technical fixes, content, PR and ads prioritised against each other, each item with an owner and a label for how strong its evidence is.</li>
+                <li><strong>One report.</strong> All channels side by side with enquiries, so overlap is visible, not counted twice. For a <a href="/cases/energy-utility/">B2B energy utility</a>, running organic and paid search as one showed an overlap of at least 5% at the conversion layer; organic impressions rose 31% and paid search conversions 52%.</li>
               </ul>
+              <p>
+                If your gap is in one place only, say an ads account or tracking that doesn&rsquo;t count enquiries, buy that service on its own. We&rsquo;ll tell you on the first call.
+              </p>
 
-              <h3>Search, Authority &amp; Choice</h3>
-              <p>Our flagship retained programme integrates all disciplines into one coordinated strategy — increasing discoverability, strengthening reputation and improving commercial performance.</p>
+              <h2>Who it&rsquo;s for</h2>
               <ul>
-                <li>SEO</li>
-                <li>GEO marketing</li>
-                <li>LLM marketing</li>
-                <li>Digital PR</li>
-                <li>Online brand reputation management</li>
-                <li>Executive visibility</li>
-                <li>Authority building</li>
+                <li><strong>Brands whose buyers research before they buy</strong> and build a shortlist from what others say: B2B software and professional services, real estate, hospitality, healthcare, solar and other considered purchases.</li>
+                <li><strong>Brands selling in more than one language.</strong> We work in English, German and Spanish, and a brand can be well described in one language and missing or wrong in another.</li>
+                <li><strong>Businesses whose people are part of the product:</strong> founders, partners and specialists whose reputation buyers check before they get in touch.</li>
+                <li><strong>Multi-location and franchise businesses</strong>, where every location has to tell the same story. Local paid search across <a href="/cases/luxaflex/">Luxaflex&rsquo;s</a> network of 60+ franchisees worked because ad, landing page, showroom stock and phone team said the same thing; showroom visits rose 184%.</li>
+                <li><strong>Brands after a rebrand, a merger or a move into a new market</strong>, where old facts linger in search results and AI answers.</li>
               </ul>
 
-              <h2>Why pmax?</h2>
+              <h2>Who it&rsquo;s not for</h2>
+              <ul>
+                <li><strong>You need enquiries in the next few weeks.</strong> <a href="/services/google-ads/">Google Ads</a> can produce leads within days. Authority and AI answers can&rsquo;t.</li>
+                <li><strong>You have very little web presence yet.</strong> AI engines can&rsquo;t cite what doesn&rsquo;t exist. Build the site and a basic footprint first; the GEO audit will tell you if that&rsquo;s where you are.</li>
+                <li><strong>Nobody on your side has time.</strong> PR needs input from your experts and someone who can approve quotes and website changes. In large organisations sign-off is often the real constraint, as it was for the energy utility above.</li>
+                <li><strong>You want guaranteed coverage or a guaranteed AI recommendation.</strong> Nobody honest can sell either.</li>
+              </ul>
+
+              <h2>How an engagement runs</h2>
+              <ol>
+                <li><strong>Free audit as the baseline.</strong> Most clients start with our <a href="/services/geo-audit/">GEO audit</a>: what AI platforms say about you, which sources they draw on, and where competitors appear instead of you.</li>
+                <li><strong>Listening phase.</strong> We talk to the people who sell, run the website and could speak for you as experts, and collect the questions buyers ask. That gives the question set we track and your brand fact sheet.</li>
+                <li><strong>Written plan, fixed scope.</strong> Which disciplines, languages and markets, which sources and publications we aim at, and what happens first.</li>
+                <li><strong>Foundations first.</strong> Tracking that counts real enquiries, crawler access, structured data, brand facts corrected across the web. Unglamorous, and everything else depends on it.</li>
+                <li><strong>Evidence, month after month.</strong> Content, PR, reviews and expert visibility, plus paid media if in scope, re-prioritised each month against what tracking shows.</li>
+                <li><strong>Quarterly strategy review</strong> with your team, tied back to enquiries and revenue.</li>
+              </ol>
+
+              <h2>What we report</h2>
+              <p>One report a month, covering:</p>
+              <ul>
+                <li><strong>AI visibility per engine:</strong> share of voice with the number of answers behind every percentage, citations and mentions kept apart, Follow-up Survival (still recommended after the buyer&rsquo;s follow-up?), competitors on the same questions, and the accuracy log of what each engine gets wrong. We track ChatGPT, Perplexity, Gemini, Claude and Google&rsquo;s AI Overviews for every client, and add Google AI Mode, Microsoft Copilot, Grok, Meta AI and DeepSeek where your buyers use them.</li>
+                                <li><strong>Organic search:</strong> clicks, impressions and positions from Search Console, brand and non-brand reported separately.</li>
+                <li><strong>Authority:</strong> coverage, mentions and links earned, profiles corrected, and reviews and ratings on the platforms in scope.</li>
+                <li><strong>Paid media</strong>, if in scope: spend, enquiries and cost per enquiry.</li>
+                <li><strong>Enquiries and revenue by source</strong>, including AI-referred traffic from your analytics.</li>
+                <li><strong>The live backlog</strong>, with status and owner for every item.</li>
+              </ul>
               <p>
-                Most agencies specialise in one discipline — SEO, PR, digital marketing, or brand. We don&apos;t believe today&apos;s search landscape can be solved in silos. Our experience spans search marketing, digital strategy, public relations and brand reputation, and we use all of it to help organisations build lasting authority — not just temporary rankings.
+                We track AI answers with <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, an AI citation tracking platform. In the interest of full disclosure: our founder, Philipp Enders, co-founded it. Tracking is included, and we track pmax.online the same way.
               </p>
               <p>
-                Because visibility is no longer about simply ranking. It&apos;s about becoming the brand that Google trusts, AI cites and customers choose.
+                Rankings get less weight than you might expect: Google reworks results for each person by language, location and history, so one reported position isn&rsquo;t what every buyer sees. See <a href="/blog/google-ranking-not-what-customers-see/">your Google ranking is not what your customer sees</a>.
               </p>
-              <p>That&apos;s Visibility Engineering.</p>
+
+              <h2>How long it takes</h2>
+              <p>
+                It depends on your category and the authority you start with, so we don&rsquo;t promise a timeline. Technical fixes and corrected facts can show sooner, especially in retrieval-first engines like Perplexity; earning coverage and changing what AI models say takes longer. We read the trend across months and give you an honest view for your category on the first call.
+              </p>
+
+              <h2>What it costs</h2>
+              <p>
+                A flat monthly fee, agreed up front and based on scope: which disciplines, how many languages and markets, and how much content and PR work. Typical retainers run &euro;1,500&ndash;&euro;5,000 a month. AI visibility tracking is included. Where paid media is in scope, ad budgets are paid to Google or Meta from your own accounts, and we never charge a percentage of spend. pmax is a Google Partner and a Meta Business Partner. Minimum term: three months, then monthly. <a href="/blog/agency-pricing-honest/">Why we price this way</a>.
+              </p>
+
+              <h2>Further reading</h2>
+              <ul>
+                <li><a href="/blog/what-is-generative-engine-optimisation/">What generative engine optimisation is</a></li>
+                <li><a href="/blog/how-to-get-mentioned-by-chatgpt/">How to get cited by ChatGPT, Perplexity and Gemini</a></li>
+                <li><a href="/blog/perplexity-visibility/">How to improve your Perplexity visibility</a></li>
+                <li><a href="/blog/what-is-a-geo-audit/">What a GEO audit is and how to run one yourself</a></li>
+                <li><a href="/blog/ai-visibility-tracking-tools-2026/">AI visibility tracking: what to check before you pay for a tool</a></li>
+                <li><a href="/blog/performance-marketing-agency-vs-in-house/">Agency or in-house team: our honest view</a></li>
+              </ul>
+
             </div>
           </div>
         </section>
@@ -271,10 +310,10 @@ export default function VisibilityEngineeringPage() {
         <section className="container" style={{ padding: '24px 0 96px' }}>
           <div className="promo reveal">
             <div>
-              <span className="promo-eyebrow">Start with a visibility audit</span>
+              <span className="promo-eyebrow">Start with a free audit</span>
               <h2 className="promo-headline">See where your brand stands today.</h2>
               <p className="promo-deck">
-                We&apos;ll audit your AI citation footprint, technical foundations and authority signals — and tell you, straight, where the biggest gaps are. No deck, no sales pitch.
+                Send us your domain and the questions your buyers ask. You get the free GEO audit as a baseline: what AI says about you, which sources it draws on and where competitors appear instead. We&apos;ll also tell you, straight, which parts of Visibility Engineering you&apos;d actually need. No obligation.
               </p>
             </div>
             <Link href="/contact/?topic=visibility-engineering" className="btn-primary" style={{ whiteSpace: 'nowrap', fontSize: 13, padding: '14px 22px' }}>

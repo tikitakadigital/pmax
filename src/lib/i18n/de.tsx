@@ -10,6 +10,8 @@ export interface ServiceDetail {
   stats: { num: string; label: string }[]
   prose: ReactNode
   faqs: { q: string; a: string }[]
+  /** Optional "From the archive" card. `slug` is the canonical (English) case slug; the template localises the URL via casePath(). Without it the template links the case list. */
+  relatedCase?: { slug: string; variant: string; title: string }
 }
 
 export interface IndustryDetail {
@@ -20,6 +22,8 @@ export interface IndustryDetail {
   stats: { num: string; label: string }[]
   prose: ReactNode
   faqs: { q: string; a: string }[]
+  /** Optional "From the archive" card. `slug` is the canonical (English) case slug; the template localises the URL via casePath(). */
+  relatedCase?: { slug: string; variant: string; title: string }
 }
 
 export interface LocalizedCaseDetail {
@@ -280,113 +284,449 @@ export const de = {
       { slug: 'conversion-design', num: '05', title: 'Conversion Design (CRO)', deck: 'Mehr Umsatz aus demselben Traffic. Wir entwickeln, testen und liefern die Änderungen, die die Conversion Rate bewegen — nicht die, die Design-Preise gewinnen.', tags: ['A/B-Tests', 'UX-Research', 'Funnel-Design'], variant: 'is-yellow' },
       { slug: 'analytics', num: '06', title: 'Analytics & Tracking', deck: 'Server-seitiges GTM, Consent Mode v2, CRM-Conversion-Imports, Dashboards ohne Lügen. Das Fundament, auf dem alles andere steht.', tags: ['GA4', 'Server-side', 'Consent Mode', 'BI-Dashboards'], variant: 'is-outlined' },
       { slug: 'creative', num: '07', title: 'Creative Production', deck: 'Ein stetiger Strom an Anzeigen, Landingpages und Videos — gebaut zum Testen, nicht für Awards. Denn das Creative ist die Kampagne.', tags: ['Static', 'Motion', 'UGC', 'Landers'], variant: 'is-pink' },
-      { slug: 'visibility-engineering', num: '08', badge: 'Flagship', title: 'Visibility Engineering', deck: 'GEO, SEO, digitale PR und Reputationsmanagement — koordiniert zu einer Strategie. Weil Suchmaschinen und KI-Plattformen Marken ganzheitlich beurteilen, nicht anhand isolierter Signale.', tags: ['GEO', 'SEO', 'Digitale PR', 'Reputation'], variant: 'is-mint', featured: true },
+      { slug: 'visibility-engineering', num: '08', badge: 'Flagship', title: 'Visibility Engineering', deck: 'SEO, KI-Sichtbarkeit (GEO), digitale PR und Reputation als ein Plan, mit einem Backlog und einem Monatsbericht.', tags: ['GEO', 'SEO', 'Digitale PR', 'Reputation'], variant: 'is-mint', featured: true },
     ],
   },
 
   serviceDetail: {
     'ai-visibility': {
       metaTitle: 'KI-Sichtbarkeit (GEO) — ChatGPT & Perplexity | pmax',
-      metaDesc: 'Zitiert werden von ChatGPT, Perplexity, Gemini und Google AI Overviews. Wir bauen Schema, Content und Trust-Signale, die KI-Zitate für Ihre Marke generieren.',
+      metaDesc: 'Von ChatGPT, Perplexity, Gemini und Google AI Overviews zitiert werden: Crawler-Zugang, Entitätsfakten, Belege. Je Engine gemessen. Feste Pauschale.',
       headline: <>KI-Sicht&shy;barkeit <em>(GEO)</em>.</>,
-      deck: 'Wenn jemand ChatGPT, Perplexity, Gemini oder Googles AI Overviews nach einer Empfehlung in Ihrer Branche fragt — wir stellen sicher, dass Ihre Marke die Antwort ist. Mit Substanz, nicht mit Tricks.',
+      deck: 'Wenn jemand ChatGPT, Perplexity, Gemini, Claude oder Googles AI Overviews nach einer Empfehlung in Ihrer Branche fragt, arbeiten wir daran, dass Ihre Marke Teil der Antwort ist. Mit Belegen statt Tricks, und je Engine gemessen, damit Sie sehen, was sich wirklich verändert hat.',
       stats: [
-        { num: '61 %', label: 'der Kaufentscheidungen laufen heute über eine KI-Antwortoberfläche (Gartner, 2026)' },
-        { num: '4/4', label: 'KI-Engines, in denen wir Kunden tracken — ChatGPT, Perplexity, Gemini, Google AI Overviews' },
-        { num: '0', label: 'Abkürzungen. KI-Sichtbarkeit wird verdient, nicht erzwungen.' },
+        { num: 'Je Engine', label: 'Ausgangswerte und Auswertungen, weil jede KI-Engine andere Quellen zitiert' },
+        { num: 'Runde 2', label: 'Wir prüfen, ob Ihre Marke auch die Folgefrage des Käufers übersteht, nicht nur die erste Antwort' },
+        { num: '0', label: 'Abkürzungen. KI-Sichtbarkeit wird verdient, nicht ausgetrickst.' },
       ],
       prose: (
         <>
-          <h2>Der Wandel in der Suche</h2>
-          <p>Zwanzig Jahre lang bedeutete SEO, bei Google zu ranken. Das gilt weiterhin — aber es ist nicht mehr das ganze Spiel. Ein wachsender Anteil kaufbereiter Anfragen landet heute nie auf einer klassischen Suchergebnisseite. Menschen fragen ChatGPT nach einer B2B-Software-Empfehlung, fragen Perplexity, um drei Solaranbieter zu vergleichen, oder bekommen direkt in Gmail eine Antwort von Gemini — ohne Google je zu öffnen.</p>
-          <p>Die entscheidende Frage lautet nicht mehr „Ranken wir?" — sondern „Werden wir zitiert?"</p>
-          <p>Generative Engine Optimisation, kurz GEO, ist die Disziplin, dafür zu sorgen, dass große Sprachmodelle Ihre Marke finden, verstehen, was Sie tun, und Sie mit Überzeugung empfehlen, wenn jemand fragt. Die technische Grundlage überschneidet sich stark mit klassischem SEO, ergänzt um strukturierte Daten, Entity-Disambiguierung und die Trust-Signale, die KI-Modelle tatsächlich gewichten.</p>
-          <h2>Was wir tun</h2>
-          <p>Zuerst messen wir Ihre aktuelle KI-Sichtbarkeit: Wir stellen Hunderte von Prompts zu Ihrer Kategorie durch alle vier großen Engines und protokollieren, welche Mitbewerber erwähnt werden, in welchem Kontext und mit welcher Tonalität. Das ist Ihre Ausgangsbasis. Dann beheben wir die technischen Grundlagen — Schema.org-Markup, eine klar lesbare About-Seite, llms.txt, Entity-Abdeckung. Schließlich bauen wir Evidenz auf, der KI-Modelle vertrauen: Case Studies mit verifizierbaren Zahlen, Erwähnungen in relevanten Publikationen, Expertenbeiträge mit Autorenzeilen. Monatlich wiederholen wir dieselben Prompts und berichten, was sich verändert hat.</p>
+          <p>Zwanzig Jahre lang hieß SEO: Links aufbauen und bei Google ranken. Das zählt weiterhin, ist aber nicht mehr alles. Menschen lassen sich von ChatGPT eine B2B-Software empfehlen, bitten Perplexity, drei Solarinstallateure zu vergleichen, und bekommen von Gemini eine Antwort, ohne je eine Ergebnisseite zu öffnen. In jedem dieser Momente fällt eine Kaufentscheidung, die Ihr bisheriges SEO womöglich nicht gewinnt.</p>
+          <p><strong>Die neue Frage lautet nicht mehr „Ranken wir?“, sondern „Werden wir zitiert, und stimmt, was die KI über uns sagt?“</strong></p>
+          <p>Generative Engine Optimisation (GEO, auch KI-Sichtbarkeit oder KI-Suchoptimierung) sorgt dafür, dass große Sprachmodelle Ihre Marke finden, verstehen, was Sie tun, und Sie mit gutem Grund empfehlen. GEO baut auf denselben Grundlagen auf wie SEO und ergänzt sie um Arbeit an Entitätsfakten, strukturierten Daten und den Belegen auf fremden Websites, die KI-Modelle gewichten. Auf dieser Seite steht, wie wir diese Arbeit angehen, wie wir sie messen und wann wir Ihnen davon abraten.</p>
+          <h2>Für wen das ist</h2>
+          <p>KI-Sichtbarkeit zahlt sich am schnellsten aus, wo Käufer recherchieren, bevor sie kaufen:</p>
+          <ul>
+            <li><strong>B2B-Software und professionelle Dienstleistungen</strong>, bei denen die Shortlist immer öfter in einem Chatfenster entsteht.</li>
+            <li><strong>Überlegte Käufe von Privatkunden</strong>: Immobilien, Solar, Gesundheit, Hotellerie, Automotive.</li>
+            <li><strong>Marken, die in mehr als einer Sprache verkaufen.</strong> Wir arbeiten auf Deutsch, Englisch und Spanisch, und eine Marke kann in einer Sprache gut beschrieben sein und in einer anderen fehlen.</li>
+          </ul>
+          <p>Wenn Kunden Ihr Angebot vor dem Kauf googeln, fragen sie inzwischen auch die KI.</p>
+          <h2>Wie eine Zusammenarbeit beginnt</h2>
+          <p>Die meisten Kunden starten mit unserem kostenlosen <a href="/de/services/geo-audit/">GEO-Audit</a>: eine Momentaufnahme dessen, was KI-Plattformen heute über Sie sagen, auf welche Quellen sie sich stützen und wo Wettbewerber auftauchen, Sie aber nicht. Arbeiten wir danach zusammen, hören wir zuerst zu: den Menschen, die verkaufen, denen, die die Website betreuen, und den Fragen, die Ihre Käufer tatsächlich stellen.</p>
+          <p>Daraus entsteht das Prompt-Set, die feste Liste von Fragen, die wir über die gesamte Zusammenarbeit verfolgen. Es deckt jede Phase der Kaufentscheidung ab, in jeder Sprache, in der Sie verkaufen, und zu jedem Prompt gehört eine eigene Folgefrage. Danach bekommen Sie einen schriftlichen Plan und einen festen Leistungsumfang.</p>
+          <h2>Wie wir messen: erst die Methode, dann die Ergebnisse</h2>
+          <p>KI-Sichtbarkeit messen wir mit <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, einer Plattform für das Tracking von KI-Zitaten. Der Transparenz halber: Unser Gründer Philipp Enders hat sie mitgegründet. Das Tracking ist in jedem Retainer für KI-Sichtbarkeit enthalten, und pmax.online messen wir genauso wie unsere Kunden.</p>
+          <p><strong>Die Engines, die wir messen:</strong> ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews, für jeden Kunden. CrunchJunkie deckt außerdem Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek ab, und diese nehmen wir dazu, wo Ihre Käufer sie nutzen.</p>
+          <p>KI-Antworten sind nicht deterministisch: Wer dieselbe Frage zweimal stellt, bekommt womöglich andere Marken genannt. Deshalb zählt die Methode mehr als jede einzelne Messung:</p>
+          <ul>
+            <li><strong>Wiederholte Abfragen, mit ausgewiesener Stichprobe.</strong> Zu jedem Prozentwert in unseren Berichten steht, wie viele Antworten dahinterstehen. Ein Share of Voice aus einer Handvoll Antworten ist ein Hinweis, kein Ergebnis.</li>
+            <li><strong>Zitate und Nennungen getrennt.</strong> In der Antwort genannt zu werden und als Quelle verlinkt zu werden sind zwei verschiedene Dinge, mit verschiedenen Hebeln.</li>
+            <li><strong>Richtigkeit, nicht nur Präsenz.</strong> Wir halten fest, was jede Engine über Sie sagt (Leistungen, Preise, Standorte, Eckdaten zum Unternehmen), und dokumentieren jeden Fehler. Eine selbstbewusste falsche Antwort kann mehr kosten als gar keine.</li>
+            <li><strong>Follow-up Survival.</strong> Käufer grenzen ihre Frage im selben Gespräch weiter ein. Wir stellen zu jedem Prompt die Folgefrage und prüfen, ob Ihre Marke auch in der zweiten Runde noch empfohlen wird. Das sagt mehr voraus als ein Auftritt in der ersten Antwort.</li>
+            <li><strong>Eigene Kanäle als Quelle.</strong> Sie nennen uns Ihre Kanäle (YouTube, LinkedIn, Newsletter), und wir sehen, welche davon KI-Engines zu welchen Themen heranziehen.</li>
+            <li><strong>Wettbewerber auf denselben Prompts.</strong> Wer statt Ihnen genannt wird, in welchem Zusammenhang und mit welcher Tonalität.</li>
+          </ul>
+          <p>Worauf Sie bei jedem Tracking-Tool achten sollten, auch bei unserem: <a href="/de/blog/ai-visibility-tracking-tools-2026/">KI-Sichtbarkeits-Tools: was Sie vor dem Kauf prüfen sollten</a> und <a href="/de/blog/ki-sichtbarkeits-tool-testen/">wie Sie ein Tool in der kostenlosen Testphase prüfen</a>.</p>
+          <h2>Erst die Grundlagen</h2>
+          <p>Die meisten Websites scheitern an der KI-Sichtbarkeit, bevor sie am SEO scheitern. Wir beheben zuerst das Unspektakuläre:</p>
+          <ul>
+            <li><strong>Zugang für Crawler.</strong> Robots.txt und Firewall-Regeln, geprüft für GPTBot, OAI-SearchBot, ClaudeBot und PerplexityBot. KI-Crawler geben sich zu erkennen, und eine Sicherheitsregel, die sie blockiert, macht Ihre Inhalte unsichtbar, egal wie gut sie sind.</li>
+            <li><strong>Lesbare Seiten.</strong> Serverseitig gerenderte Inhalte, saubere 200-Antworten, sinnvolle Canonicals. Stehen die Fakten erst nach dem Ausführen von JavaScript auf der Seite, sehen viele KI-Crawler sie nie.</li>
+            <li><strong>Strukturierte Daten.</strong> Organization-, Service-, Product-, FAQ- und Person-Markup, wo es zutrifft, damit jede Seite sagt, was sie ist.</li>
+            <li><strong>Eine maschinenlesbare Über-uns-Seite</strong> mit geprüften Fakten, die eine KI zitieren kann: was Sie tun, wo, für wen, seit wann.</li>
+            <li><strong>llms.txt</strong>, wo es wenig Aufwand ist. Wir sagen Ihnen offen, dass das eine aufkommende Konvention ist, kein nachgewiesenes Ranking-Signal.</li>
+          </ul>
+          <p>Der letzte Punkt ist Regel, nicht Ausnahme. Jede Empfehlung kennzeichnen wir nach ihrer Beweislage: durch veröffentlichte Forschung gestützt, von der Plattform selbst dokumentiert, aufkommende Konvention oder sinnvolle Faustregel. So entscheiden Sie, wo Sie Aufwand investieren, und wissen, worauf er beruht. Die vollständige Checkliste steht in <a href="/de/blog/what-is-a-geo-audit/">Was ist ein GEO-Audit und wie führen Sie es durch?</a></p>
+          <h2>Belege aufbauen, denen KI vertraut</h2>
+          <p>Große Sprachmodelle zitieren Quellen, die ihnen glaubwürdig erscheinen. Das heißt: eine einheitliche Identität im Netz (Wikidata, LinkedIn, Crunchbase und die Verzeichnisse Ihrer Branche), etablierte Bewertungsplattformen in Ihrer Kategorie, Fachmedien und, vor allem für Perplexity, passende Reddit-Threads. Auf Ihrer eigenen Website heißt es: Inhalte, die die Antwort zuerst geben und sich leicht zitieren lassen, Fallstudien mit überprüfbaren Zahlen und namentlich genannte Autoren mit echter Expertise.</p>
+          <p>Diese Belege bauen wir mit Content und Digital PR auf, gezielt für die Quellen, die die Engines bei Ihren Prompts bereits zitieren. Brauchen Sie das größere Programm aus PR, Sichtbarkeit der Geschäftsführung und Reputationsmanagement, gehört das zu <a href="/de/services/visibility-engineering/">Visibility Engineering</a>.</p>
+          <h2>Jede Engine ist ein eigenes Feld</h2>
+          <p>Die Domains, die die einzelnen Engines zitieren, überschneiden sich erstaunlich wenig. Wer in einer auftaucht, taucht deshalb nicht automatisch in der nächsten auf. Wir führen getrennte Ausgangswerte und oft auch getrennte Maßnahmen:</p>
+          <ul>
+            <li><strong>Perplexity sucht zuerst.</strong> Es durchsucht bei fast jeder Frage das Live-Web und zitiert, was es findet. Crawlbarkeit und zitierfähige Seiten zählen hier am meisten. Mehr dazu: <a href="/de/blog/perplexity-visibility/">Perplexity-Sichtbarkeit verbessern</a>.</li>
+            <li><strong>ChatGPT</strong> stützt sich stärker darauf, was seine Quellen bereits über Sie sagen. Die wichtigsten Hebel sind deshalb Belege auf fremden Websites und eine einheitliche Identität. Mehr dazu: <a href="/de/blog/how-to-get-mentioned-by-chatgpt/">So wird Ihr Unternehmen von ChatGPT, Perplexity und Gemini empfohlen</a>.</li>
+            <li><strong>Googles AI Overviews und Gemini</strong> greifen auf Googles eigenen Index zurück. Klassisches <a href="/de/services/seo/">SEO</a> ist hier die Grundlage.</li>
+          </ul>
+          <h2>Was Sie jeden Monat bekommen</h2>
+          <ul>
+            <li><strong>Einen monatlichen Bericht zur KI-Sichtbarkeit</strong> je Engine: Share of Voice mit Stichprobengröße, Zitate und Nennungen, Follow-up Survival, Tonalität und Wettbewerber auf denselben Prompts.</li>
+            <li><strong>Ein Fehlerprotokoll</strong> dazu, was KI-Engines über Sie falsch sagen, und was wir gegen jeden Fehler unternehmen.</li>
+            <li><strong>Einen offenen Backlog</strong> mit technischen Korrekturen, Content und PR, jeweils mit Status, Verantwortlichem und Beweislage.</li>
+            <li><strong>Traffic aus KI-Antworten</strong> aus Ihrer Webanalyse, damit die Arbeit an Besuchen und Anfragen gemessen wird, nicht nur an Antworten.</li>
+            <li><strong>Ein Strategiegespräch pro Quartal</strong> mit Ihrem Team, damit die Arbeit am Umsatz ausgerichtet bleibt.</li>
+          </ul>
+          <h2>Wie lange es dauert</h2>
+          <p>Das hängt von Ihrer Kategorie ab und davon, wie viel Autorität Ihre Domain bereits hat. Technische Korrekturen, vor allem beim Crawler-Zugang, können sich in Engines, die zuerst suchen, wie Perplexity, früher zeigen. Zu verändern, was Modelle über Sie sagen, dauert über Belege auf fremden Websites länger, und umkämpfte Kategorien (Finanzdienstleistungen, Gesundheit, Unternehmenssoftware) brauchen länger als Nischen. Wir lesen den Trend über Monate, nie eine einzelne Messung, und geben Ihnen im ersten Gespräch eine ehrliche Einschätzung für Ihre Kategorie.</p>
+          <div className="prose-callout">
+            <span className="prose-callout-kicker">Ein Wort zur Ehrlichkeit</span>
+            <p>KI-Sichtbarkeit ist kein Trick, und über Nacht gewinnt hier niemand. Agenturen, die „Platz eins bei ChatGPT in 30 Tagen“ versprechen, lügen entweder oder tun etwas, das Ihnen später schadet. Niemand kann garantieren, was ein Modell sagt. Wir können beheben, was in Ihrer Hand liegt, ehrlich messen und Ihnen die Belege zeigen.</p>
+          </div>
+          <h2>Wann sich KI-Sichtbarkeit nicht lohnt</h2>
+          <ul>
+            <li><strong>Sie sind im Netz noch kaum präsent.</strong> KI-Engines können nicht zitieren, was es nicht gibt. Bauen Sie zuerst die Website und eine Grundpräsenz auf fremden Plattformen auf. Das GEO-Audit zeigt Ihnen, ob Sie an diesem Punkt stehen.</li>
+            <li><strong>Ihre Käufer recherchieren nicht.</strong> Bei Impuls- oder Niedrigpreiskäufen bringen bezahlte Kanäle fürs gleiche Geld meist mehr.</li>
+            <li><strong>Sie brauchen Anfragen in den nächsten Wochen.</strong> <a href="/de/services/google-ads/">Google Ads</a> kann innerhalb weniger Tage Leads bringen. KI-Sichtbarkeit nicht.</li>
+            <li><strong>Ihre Website lässt sich nicht crawlen oder ändern.</strong> Wenn niemand den Crawler-Zugang reparieren oder neue Seiten veröffentlichen kann, klären Sie zuerst diesen Prozess.</li>
+            <li><strong>Sie wollen eine garantierte Platzierung.</strong> Die können wir nicht verkaufen, und niemand, der ehrlich ist, kann das.</li>
+          </ul>
+          <h2>Was es kostet</h2>
+          <p>Eine feste Monatspauschale, vorab vereinbart und am Umfang ausgerichtet: wie viele Sprachen, wie viele Prompts und Engines, wie viel Content- und PR-Arbeit. Übliche Retainer liegen bei 1.500–5.000 € im Monat. Das Tracking ist enthalten. Mindestlaufzeit: drei Monate, danach monatlich kündbar. <a href="/de/blog/agency-pricing-honest/">Warum wir so abrechnen</a>.</p>
         </>
       ),
       faqs: [
-        { q: 'Was ist Generative Engine Optimisation (GEO)?', a: 'GEO ist die Praxis, Ihre Marke, Produkte und Inhalte in KI-Suchantworten auffindbar zu machen — bei ChatGPT, Perplexity, Gemini und Googles AI Overviews. Es überschneidet sich mit klassischem SEO, nutzt aber andere Ranking-Signale: strukturierten Faktcontent, Zitate aus autoritativen Quellen und Schema-Markup.' },
-        { q: 'Wie lange dauert es, bis man von ChatGPT zitiert wird?', a: 'Das hängt von Ihrer Kategorie ab und davon, wie viel Autorität Ihre Domain bereits mitbringt. Stark umkämpfte Kategorien brauchen länger als Nischen. Wir tracken die Mention-Rate monatlich, sodass Sie Fortschritte sehen, statt darüber zu spekulieren.' },
-        { q: 'Unterscheidet sich GEO von klassischem SEO?', a: 'Ja, aber beide teilen dieselbe Basis. Klassisches SEO optimiert für Googles zehn blaue Links. GEO optimiert dafür, die Antwort zu sein, die ein KI-System generiert — Faktgenauigkeit, Quellenzitate, Schema, Markenbekanntheit. Wir betreiben beides zusammen, weil sich die Arbeit gegenseitig verstärkt.' },
-        { q: 'Für welche Unternehmen lohnt sich KI-Sichtbarkeit besonders?', a: 'Am schnellsten zahlt sich GEO für Unternehmen aus, bei denen Käufer vor dem Kauf recherchieren — B2B-Software, professionelle Dienstleistungen, hochpreisige Konsumgüter (Immobilien, Solar, Gesundheit, Hotellerie, Automotive). Wenn jemand etwas googelt, bevor er es kauft, fragt er heute auch KI.' },
+        { q: 'Was ist Generative Engine Optimisation (GEO)?', a: 'Generative Engine Optimisation sorgt dafür, dass Ihre Marke, Ihre Produkte und Ihre Inhalte in KI-Suchmaschinen auftauchen, wenn Käufer Fragen zu Ihrer Kategorie stellen. GEO baut auf denselben Grundlagen auf wie SEO und ergänzt sie um Arbeit an Entitätsfakten, strukturierten Daten und Belegen auf fremden Websites, die KI-Modelle gewichten. So können die Modelle Ihre Marke finden, verstehen, was Sie tun, und Sie mit gutem Grund empfehlen.' },
+        { q: 'Wie lange dauert es, bis ChatGPT oder Perplexity uns zitieren?', a: 'Das hängt von Ihrer Kategorie ab und davon, wie viel Autorität Ihre Domain bereits hat. Technische Korrekturen wie der Crawler-Zugang können sich in Engines, die zuerst suchen, wie Perplexity, früher zeigen. Zu verändern, was Modelle über Sie sagen, dauert über Belege auf fremden Websites länger, und umkämpfte Kategorien brauchen länger als Nischen. Wir lesen den Trend über Monate, nie eine einzelne Messung.' },
+        { q: 'Ist KI-Sichtbarkeit etwas anderes als SEO?', a: 'Ja, aber beides hat dieselbe Grundlage. SEO optimiert auf Rankings in den Google-Ergebnissen. GEO optimiert darauf, in der Antwort einer KI-Engine zitiert und richtig beschrieben zu werden. Googles AI Overviews und Gemini greifen auf Googles eigenen Index zurück, SEO ist also die Grundlage, und wir betreiben beides zusammen, weil sich die Arbeit gegenseitig verstärkt.' },
+        { q: 'Welche KI-Engines messen Sie?', a: 'ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews, für jeden Kunden. CrunchJunkie, die Tracking-Plattform, die wir nutzen, deckt außerdem Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek ab, und diese nehmen wir dazu, wo Ihre Käufer sie nutzen. Jede Engine bekommt einen eigenen Ausgangswert, weil sich die zitierten Quellen erstaunlich wenig überschneiden.' },
+        { q: 'Wie messen Sie Erfolg?', a: 'Mit CrunchJunkie, das unser Gründer mitgegründet hat. Wir stellen ein festes Prompt-Set wiederholt und berichten je Engine: Share of Voice mit der Zahl der Antworten hinter jedem Prozentwert, Zitate und Nennungen getrennt, die Richtigkeit dessen, was jede Engine über Sie sagt, ob Sie die Folgefrage des Käufers überstehen, und Wettbewerber auf denselben Prompts. Traffic aus KI-Antworten in Ihrer Webanalyse verbindet das mit Besuchen und Anfragen.' },
+        { q: 'Können Sie garantieren, dass ChatGPT uns empfiehlt?', a: 'Nein, und niemand, der ehrlich ist, kann das. KI-Antworten sind nicht deterministisch, und die Modelle ändern sich. Wir können beheben, was in Ihrer Hand liegt, vom Crawler-Zugang über strukturierte Daten bis zu den Belegen auf fremden Websites, die KI-Engines zitieren, und das Ergebnis jeden Monat ehrlich messen.' },
+        { q: 'Was kostet die Arbeit an der KI-Sichtbarkeit?', a: 'Eine feste Monatspauschale, vorab vereinbart, je nach Zahl der Sprachen, Prompts und Engines und dem Umfang der Content- und PR-Arbeit. Übliche Retainer liegen bei 1.500–5.000 € im Monat, das Tracking ist enthalten. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
+        { q: 'Wann lohnt sich KI-Sichtbarkeit nicht?', a: 'Wenn Sie im Netz noch kaum präsent sind, wenn Ihre Käufer vor dem Kauf nicht recherchieren, wenn Sie Anfragen innerhalb weniger Wochen brauchen oder wenn niemand Ihre Website ändern kann. Dann empfehlen wir, zuerst die Grundlagen aufzubauen, auf bezahlte Suche zu setzen oder die Website zu reparieren, und sagen Ihnen das im ersten Gespräch.' },
       ],
     },
     'google-ads': {
-      metaTitle: 'Google Ads Agentur — Search, Shopping & PMax | pmax',
-      metaDesc: 'Google Ads auf Gewinn ausgerichtet, nicht auf ROAS. Performance Max, Search, Shopping — margenbewusstes Bidding, CRM-Offline-Conversions, saubere Struktur.',
-      headline: <>Google Ads.</>,
-      deck: 'Performance Max, Search, Shopping und Demand Gen — verwaltet für Gewinn, nicht für das ROAS-Dashboard. Wir erledigen die Arbeit, die die meisten Agenturen überspringen: Feed-Engineering, Brand-Exclusions, Offline-Conversion-Imports und die wöchentliche Account-Pflege, die sich langfristig auszahlt.',
+      metaTitle: 'Google Ads Agentur — PMax & Shopping zum Festpreis | pmax',
+      metaDesc: 'Search, Shopping und Performance Max für Marken in ganz Europa. Erst das Tracking, dann Gebote auf Marge. Festes Honorar, nie ein Prozent Ihres Budgets.',
+      headline: <>Google Ads Agentur.</>,
+      deck: 'Wir betreuen Search, Shopping, Performance Max, Demand Gen und YouTube für Marken in ganz Europa, auf Deutsch, Englisch und Spanisch. Die Reihenfolge ist immer dieselbe: Erst stellen wir sicher, dass Google echte Kunden zählt. Dann bauen wir die Struktur um, und erst danach darf Smart Bidding skalieren, was funktioniert. Festes Monatshonorar, nie ein Prozentsatz Ihrer Ausgaben, und das Konto bleibt auf Ihren Namen.',
       stats: [
-        { num: 'wöchentlich', label: 'Account-Review — nie „einstellen und vergessen"' },
+        { num: '2,2×', label: 'so viele Leads bei gleichem Budget: Schulungsanbieter mit drei Standorten, März–Juli 2026 vs. 2025' },
+        { num: '+27 %', label: 'Google-Ads-Umsatz bei gleichem Budget: Gabiona, fünf europäische Märkte' },
+        { num: '−60 %', label: 'Klickpreis: IMERO, 11 Sprachen' },
+        { num: '0 %', label: 'Ihres Mediabudgets als Honorar' },
       ],
       prose: (
         <>
-          <h2>Warum die meisten Google Ads Accounts underperformen</h2>
-          <p>Fast jeder Account, den wir übernehmen, hat dieselben drei Probleme: Performance Max frisst Brand-Search und kassiert Conversions, die er nicht erzeugt hat. Asset-Groups sind zu breit — Produkte mit hohem und niedrigem Deckungsbeitrag kämpfen um dasselbe Budget. Und das Tracking ist auf Formulareinsendungen optimiert, nicht auf abgeschlossene Aufträge, also sucht der Algorithmus die billigsten Menschen, nicht die wertvollsten.</p>
-          <p>Das sind keine schwierigen Probleme. Sie brauchen jemanden, der wöchentlich in den Account schaut und die unattraktive Arbeit macht.</p>
-          <h2>Was wir tun</h2>
-          <p>In Woche eins liefern wir eine ehrliche Diagnose der drei größten Lecks — kein Deck, nur Befunde. Dann folgen Brand-Exclusions auf PMax, Asset-Groups getrennt nach Margenstufe, Search Themes gezielt gesetzt, Tracking auf Server-side umgestellt mit korrekt implementiertem Consent Mode v2, und Offline-Conversions aus Ihrem CRM, wenn der Sales-Cycle länger als eine Woche ist. Danach: wöchentliche Pflege, monatliche Reports — was sich verändert hat, was wir gelernt haben, was wir als nächstes testen.</p>
+          <h2>Für wen das ist</h2>
+          <p>Wir betreuen Google Ads für drei Arten von Unternehmen, die meisten verkaufen in mehreren Ländern oder Sprachen:</p>
+          <ul>
+            <li><strong>Onlineshops</strong> mit Shopping und Performance Max, bei denen Feed und Marge mehr entscheiden als die Gebote. <a href="/de/cases/gabionas/">Gabiona</a> verkauft in fünf europäischen Märkten.</li>
+            <li><strong>Unternehmen, die Anfragen gewinnen wollen</strong>: Schulungsanbieter, B2B-Dienstleister, Franchise-Netze. Schwierig ist hier, Google beizubringen, welche Anfrage wirklich etwas wert ist.</li>
+            <li><strong>SaaS und regulierte Produkte</strong> mit langem Weg vom Klick zum Kunden. <a href="/de/cases/imero/">IMERO</a> wirbt in 11 Sprachen.</li>
+          </ul>
+          <p>Wir arbeiten von Calvià auf Mallorca aus. Wenn Ihre Kampagnen speziell auf Spanien zielen (regionale Klickpreise, Katalanisch, spanische Merchant-Center-Einstellungen), lesen Sie unsere Seite <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a>. Hier geht es darum, wie wir ein Konto führen, egal wo es verkauft.</p>
+          <h2>Was wir in übernommenen Konten fast immer finden</h2>
+          <ul>
+            <li><strong>Conversions, die keine Kunden sind.</strong> Seitenaufrufe zählen als Conversion, echte Anfragen fehlen teilweise. Smart Bidding wird dann sehr gut darin, das Falsche einzukaufen. Beim <a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter</a> gab eine bundesweite Kampagne rund ein Viertel des Jahresbudgets für etwa 570 € pro Conversion aus. Und das nach der alten, geschönten Definition.</li>
+            <li><strong>Performance Max sammelt Markensuchen ein.</strong> Ohne Brand-Ausschluss kauft PMax Klicks von Menschen, die ohnehin nach Ihrem Namen suchen, und schreibt sich Verkäufe gut, die auch so gekommen wären. Der ROAS sieht stark aus. Neue Kunden findet die Kampagne kaum.</li>
+            <li><strong>Ein Budget für sehr unterschiedliche Produkte.</strong> Hohe und niedrige Marge in derselben Asset-Gruppe, unter einem umsatzbasierten Ziel.</li>
+            <li><strong>Ziele, die niemand mehr ansieht.</strong> Seit Googles <a href="/de/blog/performance-max-bidding-change-august-2026/">Gebotsänderung vom 17. August 2026</a> liefern budgetbegrenzte Kampagnen nahe am gesetzten Ziel, statt es zu unterbieten. Ein Ziel, das seit Monaten niemand angesehen hat, kostet Sie wahrscheinlich gerade Geld.</li>
+          </ul>
+          <p>Nichts davon ist schwer zu beheben. Es braucht nur jemanden, der jede Woche ins Konto schaut und die unspektakuläre Arbeit macht.</p>
+          <h2>Die ersten 90 Tage</h2>
+          <p>Die Reihenfolge zählt mehr als jede einzelne Maßnahme. Wer die Gebote ändert, bevor das Tracking stimmt, wird nur besser im Falschen.</p>
+          <h3>Tag 1–14: Zugang und Diagnose</h3>
+          <p>Sie geben uns Lesezugriff auf Google Ads, Merchant Center, GA4 und, falls vorhanden, Ihr CRM. Wir hören zuerst zu: Wir lesen das Konto und sprechen mit den Leuten, die Ihre Margen kennen und wissen, wie ein Abschluss zustande kommt. Innerhalb von fünf Werktagen erhalten Sie eine Diagnose auf einer Seite, mit den drei größten Lecks und ihrer ungefähren Größe. Ohne Präsentation.</p>
+          <h3>Tag 15–45: erst die Messung, dann die Gebote</h3>
+          <p>Wir legen gemeinsam fest, was als Conversion zählt (Kauf, qualifizierte Anfrage, gebuchter Termin, Anmeldung), und nehmen alles andere aus den Gebotszielen. Dann reparieren wir die Messung (Details unten). Das neue Tracking läuft vier bis sechs Wochen parallel zum alten und wird abgeglichen, bevor wir umstellen. Das Optimierungsziel zu ändern gehört zu den wenigen Eingriffen, die <a href="/de/blog/google-ads-lernphase-black-friday-2026/">die Lernphase neu starten</a>. Deshalb stellen wir einmal und bewusst um.</p>
+          <h3>Tag 15–60: Struktur</h3>
+          <p>Brand und Non-Brand werden getrennt, Performance Max bekommt Leitplanken, und Kampagnen, die nur Geld kosten, werden abgeschaltet. Die alten Kampagnen laufen weiter, bis die neue Struktur genug Conversion-Historie hat. Beim Schulungsanbieter liefen sie bis April auf „Klicks maximieren“, damit der Anfragenfluss nie abriss.</p>
+          <h3>Tag 60–90: echte Ziele, dann die ersten Tests</h3>
+          <p>Ziele setzen wir nach dem, was ein Kunde Ihnen wert ist: Ziel-ROAS auf Basis der Bruttomarge statt des Umsatzes, oder ein Ziel-CPA aus Abschlussquote und Auftragswert. Pro Kampagne gibt es eine Zieländerung je Conversion-Zyklus. Bewertet wird jede Änderung nach zwei Conversion-Zyklen oder zwei Wochen, je nachdem, was länger ist. Erst dann planen wir Tests von PMax-Funktionen oder AI Max. Um Tag 90 folgt die erste Quartalsbesprechung mit Ihrem Team.</p>
+          <h2>Wie wir ein Konto aufbauen</h2>
+          <ul>
+            <li><strong>Brand für sich.</strong> Markensuchen laufen in einer eigenen Search-Kampagne mit gedeckeltem Budget und sind aus Performance Max ausgeschlossen. Brand und Non-Brand berichten wir getrennt, weil der Markentraffic sonst verdeckt, wie der Rest läuft. Beim Schulungsanbieter stiegen die Non-Brand-Leads um 114 %.</li>
+            <li><strong>Performance Max mit Leitplanken.</strong> Brand-Ausschlussliste ab Tag eins. Asset-Gruppen nach Margenstufe oder Kategorie, jede mit eigenem Creative, Zielgruppensignal und Ziel. Kundenlisten als Signal. Suchthemen nur für Anfragen, die Ihre Search-Kampagnen nachweislich nicht abdecken. Das sind die <a href="/de/blog/performance-max-2026/">Einstellungen, die wir zuerst ändern</a>.</li>
+            <li><strong>Neue Kampagnen vor dem Start prüfen.</strong> Seit dem 4. Dezember 2026 holen neue PMax-Kampagnen standardmäßig Bilder von Ihren Landingpages, auch wenn dynamische Bilder auf Kontoebene aus sind. Das prüfen wir bei jeder neuen Kampagne, ebenso <a href="/de/blog/google-ads-ai-disclosure-label/">Googles KI-Label</a>.</li>
+            <li><strong>Search, wo Sie Kontrolle brauchen.</strong> Enge Keyword-Optionen für die Begriffe mit der höchsten Kaufabsicht, wöchentliche Suchbegriff-Reviews, eine wachsende Liste ausschließender Keywords.</li>
+            <li><strong>Der Feed ist die Anzeige.</strong> Bei Shopping und PMax entscheiden die Datenqualität im Merchant Center und die Aufteilung des Sortiments in profitable Segmente, was das Bieten leisten kann. Bei Gabiona floss das Budget in die Produktlinien mit nachgewiesener Nachfrage über die Grenze hinweg, nicht gleichmäßig über das ganze Sortiment.</li>
+            <li><strong>Struktur, die dem Kunden folgt.</strong> Beim Schulungsanbieter: je Standort eine Brand- und eine generische Kampagne. Beim Luxaflex-Händlernetz: Marke, Produktgattung, lokale Begriffe für den nächstgelegenen Händler und Angebote, abgestimmt auf den Händlerbestand.</li>
+          </ul>
+          <h2>Wie wir die Conversion-Daten prüfen</h2>
+          <ol>
+            <li><strong>Was zählt Google?</strong> Jede Conversion-Aktion, was sie auslöst und ob sie Geld bedeutet. Ein abgeschicktes Formular zählt, ein Besuch der Kontaktseite nicht.</li>
+            <li><strong>Übersteht sie Einwilligung und Browser?</strong> Serverseitiges Tagging, Consent Mode v2 und erweiterte Conversions. Die Schritte stehen im <a href="/de/blog/tracking-setup-guide/">Tracking-Leitfaden</a>.</li>
+            <li><strong>Hat jede Conversion einen Wert?</strong> Ohne Werte zählt Smart Bidding Leads, statt sie zu gewichten.</li>
+            <li><strong>Erfährt Google, was nach dem Formular passiert?</strong> Bei längeren Verkaufszyklen speichern wir die Klick-ID in Ihrem CRM und spielen qualifizierte Leads und Abschlüsse täglich zurück, mit dem echten Auftragswert. Angebunden haben wir das an HubSpot, Salesforce, Pipedrive, Zoho und Dynamics. <a href="/de/blog/crm-conversion-imports/">Warum das ändert, was der Algorithmus einkauft</a>.</li>
+            <li><strong>Stimmen Googles Zahlen mit Ihren Büchern überein?</strong> Monatlich vergleichen wir den Plattform-Umsatz mit Ihren tatsächlichen Verkäufen. Unser Ziel ist eine Abweichung unter 15 %. Ist sie größer, ist in der Kette etwas kaputt.</li>
+          </ol>
+          <p>Ändert sich das Tracking, sagen wir, was das für den Vorjahresvergleich heißt. Beim Schulungsanbieter zählten 2025 noch Seitenaufrufe mit. Deshalb sind die Prozentwerte dort eine Richtung, und die absoluten Zahlen stehen daneben.</p>
+          <h2>Wie wir Performance Max und AI Max testen</h2>
+          <p>Für AI Max in Suchkampagnen nennt Google typischerweise 14 % mehr Conversions oder Conversion-Wert bei ähnlichem CPA. Das ist ein Durchschnitt über Werbetreibende, die es freiwillig eingeschaltet haben, keine Prognose für Ihr Konto. Also testen wir zuerst:</p>
+          <ol>
+            <li><strong>Gibt es etwas zu finden?</strong> Brand-Anteil an den Conversions, Keyword-Optionen, neue konvertierende Suchbegriffe der letzten 90 Tage, und ob Ihre Landingpages angrenzende Fragen beantworten. Gibt es nichts zu finden, sagen wir das, und Sie sparen sich sechs Wochen.</li>
+            <li><strong>Kriterien schriftlich, dann alles eingefroren.</strong> Kennzahl und Erfolgsschwelle vorab. Budget, Ziel, Gebotsstrategie, Keywords und Landingpages bleiben unverändert.</li>
+            <li><strong>Anlaufphase herausgerechnet.</strong> Etwa zwei Wochen, die nicht in die Auswertung eingehen, danach mindestens vier Wochen Messung.</li>
+            <li><strong>Eine Funktion, eine Kampagne.</strong> Googles AI-Max-Experiment teilt den Traffic innerhalb einer Kampagne. Das ist sauberer als duplizierte Kampagnen, die gegeneinander bieten. Ohne Experiment bleibt ein eingefrorener Vorher-nachher-Vergleich, und der Bericht nennt ihn schwächere Evidenz.</li>
+            <li><strong>Die wertvollste Suchanfrage separat.</strong> In einem Brand-Kampagnen-Test im Frühjahr 2026 fielen die Conversions auf Kampagnenebene um 9 %, die wertvollste einzelne Suchanfrage verlor 29 % und erklärte damit den gesamten Rückgang. Etwa 60 % des AI-Max-Traffics erschienen nur als „Sonstige Suchbegriffe“. Die Analyse ist also eine Stichprobe, und das schreiben wir dazu.</li>
+            <li><strong>Behalten, was gefunden wurde.</strong> Neue Suchbegriffe, die konvertieren, werden eigene Keywords, egal wie der Test ausgeht.</li>
+          </ol>
+          <p>Smart Bidding Exploration in PMax behandeln wir genauso: in ein, zwei Kampagnen, mit gemessenen zusätzlichen Conversions, nie kontoweit wegen eines gemeldeten Uplifts. Die ganze Methode: <a href="/de/blog/ai-max-richtig-testen/">AI Max richtig testen</a>.</p>
+          <h2>Was Sie bekommen</h2>
+          <ul>
+            <li><strong>Wöchentlich:</strong> montags Budget-Pacing, Ziele, ausschließende Keywords und Asset-Leistung. Freitags pausieren wir, was unter der Schwelle liegt, und briefen das Creative der nächsten Woche, an Ihr Team oder unseres.</li>
+            <li><strong>Monatlich:</strong> ein schriftlicher Bericht. Was sich geändert hat und warum, was wir gelernt haben, was als Nächstes kommt. Gemessen am Rohertrag, nicht am Plattform-ROAS, mit Brand und Non-Brand getrennt.</li>
+            <li><strong>Quartalsweise:</strong> eine Strategiebesprechung mit Ihrem kaufmännischen Team.</li>
+            <li><strong>Eine erfahrene Person im Konto.</strong> Gründer Philipp Enders betreut Konten weiterhin selbst. pmax ist Google Partner.</li>
+            <li><strong>Volle Transparenz.</strong> Das Konto gehört Ihnen, wir werden als Verwalter hinzugefügt. Jede Änderung steht im Änderungsverlauf, und wenn Sie gehen, bleibt alles bei Ihnen.</li>
+          </ul>
+          <h2>Wann wir von Google Ads abraten</h2>
+          <ul>
+            <li><strong>Noch sucht niemand nach Ihrem Angebot.</strong> Google findet günstig Menschen, die Ihr Produkt schon wollen. Nachfrage erzeugt es schlecht. Bei IMERO kamen deshalb Display und YouTube dazu, für Käufer, die ihr Problem noch nicht kannten. Für manche Marken ist Meta der bessere Weg: <a href="/de/blog/google-ads-vs-meta-ads-vs-tiktok-ads-ecommerce-2026/">Google vs. Meta vs. TikTok</a>.</li>
+            <li><strong>Ihr Tracking unterscheidet keinen Lead von einem Seitenaufruf.</strong> Dann zuerst das Tracking, auf Wunsch auch allein über unseren <a href="/de/services/analytics/">Analytics-Service</a>.</li>
+            <li><strong>Das Budget ist zu klein für den Algorithmus.</strong> In einem kleinen lokalen Markt liegt unsere Untergrenze bei etwa 800 € Werbebudget im Monat. Bei 500 € liefern budgetbegrenzte Kampagnen selten genug Daten für Smart Bidding. Was welches Budget bringt, steht in unserem <a href="/de/blog/was-kostet-google-ads/">Kostenleitfaden</a>.</li>
+            <li><strong>Die Landingpage setzt den Klick nicht um.</strong> Manchmal muss <a href="/de/services/conversion-design/">Conversion Design</a> vor mehr Media kommen.</li>
+            <li><strong>Performance Max passt nicht zum Sortiment.</strong> Bei stark schwankenden Margen, nötiger Keyword-Kontrolle oder reinen Formular-Conversions fahren wir Search und Shopping mit engerer Steuerung.</li>
+            <li><strong>Weniger auszugeben ist richtig.</strong> Verschwendetes PMax-Budget streichen, margenschwache Kampagnen pausieren, Budget zu SEO verschieben: Das kostet eine Agentur mit Prozenthonorar Geld. Uns nicht, also sagen wir es.</li>
+          </ul>
+          <h2>Ergebnisse aus Konten, die wir führen</h2>
+          <ul>
+            <li><strong><a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter mit drei Standorten, Deutschland</a>:</strong> 250 Leads von März bis Juli 2026 statt 115 im Vorjahreszeitraum, bei fast gleichen Ausgaben (10.272 € gegenüber 10.552 €). Kosten pro Lead von 92 € auf 41 € (−55 %).</li>
+            <li><strong><a href="/de/cases/gabionas/">Gabiona, Garten und Outdoor, E-Commerce</a>:</strong> +27 % Google-Ads-Umsatz, +33 % durchschnittlicher Bestellwert, +79 % Klicks im Vorjahresvergleich, bei gleichem Budget, in fünf europäischen Märkten.</li>
+            <li><strong><a href="/de/cases/imero/">IMERO e-label, SaaS</a>:</strong> −60 % CPC und +307 % Anmeldungen im Vorjahresvergleich, in 11 Sprachen.</li>
+            <li><strong><a href="/de/cases/luxaflex/">Luxaflex-Händlernetz</a>:</strong> über drei Jahre Kosten pro Lead −93 % und monatliche Kontaktanfragen +3.191 %, dazu +184 % Showroom-Besuche in einem Netz mit mehr als 60 Franchisenehmern.</li>
+          </ul>
+          <p>Mehr unter <a href="/de/cases/">Referenzen</a>.</p>
+          <h2>Was es kostet</h2>
+          <p>Ein festes Monatshonorar, vor dem Start vereinbart, nie ein Prozentsatz Ihres Mediabudgets. Übliche Retainer liegen je nach Umfang und Anzahl der Kanäle bei 1.500–5.000 € im Monat. Das Werbebudget zahlen Sie direkt an Google, wir fassen es nicht an. Weil unser Honorar mit Ihren Ausgaben nicht steigt, haben wir keinen Grund, ein größeres Budget zu empfehlen, und manchmal empfehlen wir ein kleineres. <a href="/de/blog/agency-pricing-honest/">Warum wir so abrechnen</a>.</p>
+          <p>Mindestlaufzeit: drei Monate, danach monatlich kündbar.</p>
         </>
       ),
       faqs: [
-        { q: 'Wie optimieren Sie Google Ads auf Gewinn statt auf ROAS?', a: 'Wir setzen tROAS-Ziele auf Basis des Rohertrags, nicht des Umsatzes. Customer Match Lists werden monatlich mit CRM-Daten gespeist. Für B2B wird langfristige Attribution eingebunden. Die Plattform optimiert dann auf die Kunden, die Sie wirklich wollen — nicht auf die günstigsten.' },
-        { q: 'Funktioniert Performance Max — oder ist es eine Black Box?', a: 'PMax funktioniert, wenn es richtig strukturiert ist. Die meisten Accounts haben PMax zu breit aufgesetzt — alle Produkte in einer Asset-Group, ohne Brand-Exclusions. Wir trennen Asset-Groups nach Margenstufe, schließen Brand-Traffic aus und setzen Search Themes gezielt. So wird PMax zu einem kalkulierbaren Kanal.' },
-        { q: 'Wie hoch sollte mein Google Ads Budget sein?', a: 'Das hängt vom Markt, dem Wettbewerb und Ihrem Deckungsbeitrag pro Auftrag ab. Wir geben Ihnen eine ehrliche Einschätzung im ersten Gespräch — und wenn Ihr Budget für den gewünschten Kanal nicht ausreicht, sagen wir das.' },
-        { q: 'Wie lange bis zu ersten Ergebnissen?', a: 'Zuerst kommen die Aufräumarbeiten, danach beginnt die eigentliche Optimierung. Schnelle Wins gibt es in vielen Accounts — aber nachhaltiges Wachstum braucht Geduld. Was für Ihren Account realistisch ist, sagen wir Ihnen im ersten Gespräch.' },
+        { q: 'Was kostet die Google-Ads-Betreuung bei pmax?', a: 'Ein festes Monatshonorar, vor dem Start vereinbart. Übliche Retainer liegen je nach Umfang und Anzahl der Kanäle bei 1.500–5.000 € im Monat. Wir berechnen nie einen Prozentsatz Ihres Mediabudgets, und das Werbebudget zahlen Sie direkt an Google. Weil unser Honorar nicht mit Ihrem Budget steigt, haben wir keinen Grund, mehr Ausgaben zu empfehlen.' },
+        { q: 'Bleibt das Google-Ads-Konto unser Eigentum?', a: 'Immer. Das Konto gehört vom ersten Tag an Ihnen, wir werden als Verwalter hinzugefügt. Jede Änderung steht im Änderungsverlauf. Wenn Sie gehen, behalten Sie alles: Struktur, Daten und Erkenntnisse.' },
+        { q: 'Wann sehen wir Ergebnisse?', a: 'Die Diagnose auf einer Seite erhalten Sie innerhalb von fünf Werktagen. Zuerst kommen die strukturellen Korrekturen (Tracking, Brand-Ausschlüsse, Budget nach Marge), und sie bringen meist den größten Effekt. Jede Änderung bewerten wir nach zwei Conversion-Zyklen oder zwei Wochen, je nachdem, was länger ist. Nachhaltiges Wachstum braucht länger. Was für Ihr Konto realistisch ist, sagen wir Ihnen im ersten Gespräch.' },
+        { q: 'Setzen Sie Performance Max ein, und wie verhindern Sie, dass es sich Markensuchen gutschreibt?', a: 'Ja, mit Leitplanken. Jede PMax-Kampagne bekommt ab dem ersten Tag eine Brand-Ausschlussliste, Markensuchen laufen in einer eigenen Search-Kampagne. Asset-Gruppen werden nach Margenstufe oder Kategorie getrennt, jede mit eigenem Ziel, und Ziele rechnen wir auf Basis der Bruttomarge, nicht des Umsatzes. Brand und Non-Brand berichten wir getrennt, damit der Markentraffic die Zahlen nicht schönt.' },
+        { q: 'Sollten wir AI Max für unsere Suchkampagnen einschalten?', a: 'Erst nach einem Test. Zuerst prüfen wir, ob es außerhalb Ihrer Keyword-Liste unentdeckte Nachfrage gibt. Kommen die meisten Conversions über Markenbegriffe, gibt es meist keine. Wenn doch, legen wir Erfolgskriterien schriftlich fest, frieren Budget und Ziele ein, rechnen etwa zwei Wochen Anlaufphase heraus, messen mindestens vier Wochen und berichten Ihre wertvollste Suchanfrage separat. Gefundene Suchbegriffe, die konvertieren, werden in jedem Fall zu Keywords.' },
+        { q: 'Gibt es ein Mindestbudget oder eine Mindestlaufzeit?', a: 'Die Mindestlaufzeit beträgt drei Monate, danach ist der Vertrag monatlich kündbar. Beim Budget liegt unsere Untergrenze in einem kleinen lokalen Markt bei etwa 800 € Werbebudget im Monat, weil Smart Bidding darunter zu wenige Conversion-Daten bekommt. Wenn Ihr Budget für Ihr Ziel zu knapp ist, sagen wir Ihnen das im ersten Gespräch.' },
+        { q: 'Wann raten Sie von Google Ads ab?', a: 'Wenn noch niemand nach Ihrem Angebot sucht, denn Google bedient Nachfrage besser, als es sie erzeugt. Wenn Ihr Tracking keinen echten Lead von einem Seitenaufruf unterscheidet. Wenn das Budget für Smart Bidding zu klein ist oder die Landingpage den Klick nicht umsetzen kann. Dann sagen wir das und sagen Ihnen, was zuerst zu reparieren ist oder welcher Kanal sich eher lohnt.' },
       ],
+      relatedCase: { slug: 'training-school-google-ads', variant: 'is-violet', title: 'Schulungsanbieter — 2,2× so viele Leads bei gleichem Budget' },
     },
     'paid-social': {
-      metaTitle: 'Paid Social Agentur — Meta, TikTok & LinkedIn | pmax',
-      metaDesc: 'Meta, TikTok und LinkedIn Ads mit wöchentlichem Creative-Volumen. Wir betreiben die Produktionskadenz, die Accounts frisch und konversionsstark hält.',
-      headline: <>Paid Social.</>,
-      deck: 'Meta, TikTok und LinkedIn — an Ihr CRM angebunden, mit einer soliden Creative-Pipeline versorgt, gemessen an der Kennzahl, die die Rechnungen bezahlt.',
+      metaTitle: 'Paid Social Agentur — Meta, LinkedIn & TikTok | pmax',
+      metaDesc: 'Paid Social Agentur für Meta, LinkedIn, TikTok und Pinterest: Kanalwahl nach Geschäftsmodell, CRM-Tracking, wöchentliche Creative-Tests, feste Pauschale.',
+      headline: <>Paid Social Agentur.</>,
+      deck: 'Meta, LinkedIn, TikTok und Pinterest, ausgewählt danach, wie Ihre Kunden kaufen. Wir binden jede Plattform an Ihr CRM an, damit sie aus echten Verkäufen lernt, und versorgen sie jede Woche mit neuen Creatives. Gemessen an Leads, Buchungen oder Marge, nicht an Reichweite.',
       stats: [
-        { num: 'wöchentlich', label: 'neue Creative-Varianten — nie statische Accounts' },
-        { num: 'CAPI', label: 'server-seitige Conversion-API-Integration auf allen Accounts' },
-        { num: 'CRM', label: 'Custom Audiences aus echten Kundendaten, keine Lookalikes ins Blaue' },
+        { num: 'Pauschale', label: 'nie ein Prozentsatz Ihres Mediabudgets' },
+        { num: '+9,4 %', label: 'geschätzter Werbeerinnerungslift, Meta-Markenkampagne für Jaguar Land Rover (2020, von unserem Gründer vor pmax geleitet)' },
+        { num: '−48 %', label: 'CPM unter LinkedIns globalem Benchmark, Event-Kampagne für einen VC-Investor (2020, von unserem Gründer vor pmax geleitet)' },
+        { num: '3', label: 'Conversion-APIs, die wir auf den Plattformen anbinden, die wir betreuen: Meta, LinkedIn, TikTok' },
       ],
       prose: (
         <>
-          <h2>Warum Creative-Volumen entscheidet</h2>
-          <p>Die Algorithmen von Meta und TikTok sind besser als je zuvor im Targeting — aber sie können nur aus dem auswählen, was Sie ihnen geben. Wenn Ihr Account seit Wochen dieselben vier Creatives läuft, verlieren Sie nicht wegen des Targetings. Sie verlieren, weil der Algorithmus keine neuen Gewinner findet.</p>
-          <p>Wir bauen Produktionssysteme, die wöchentlich neue Creatives liefern — UGC-Style, statische Anzeigen, kurze Videos — briefed von den Menschen, die das Media einkaufen, nicht von Kreativabteilungen, die Preise gewinnen wollen. Gewinner werden skaliert, Verlierer werden schnell aussortiert.</p>
-          <h2>LinkedIn für B2B</h2>
-          <p>Für B2B-Kunden ist LinkedIn oft der wichtigste Kanal. Wir betreiben Conversation Ads, Lead-Scoring-Integrationen, CRM-basierte Offline-Conversions und das Creative-Volumen, das einen B2B-Account langfristig frisch hält. Thought-Leadership-Anzeigen, die tatsächlich von echten Experten stammen, konvertieren besser — und das zeigen wir in den Daten.</p>
+          <p>Die meisten Paid-Social-Accounts, die wir prüfen sollen, scheitern nicht am Budget, sondern an der Struktur. Die Plattform passt nicht dazu, wie der Kunde kauft. Das Tracking meldet dem Algorithmus ein ausgefülltes Formular als Verkauf. Und es gibt zu wenig neue Creatives, mit denen die Plattform neue Käufer finden könnte. Hier steht, wie wir mit allen drei Punkten umgehen und wann wir Ihnen von Paid Social ganz abraten.</p>
+          <p>Wir sitzen in Calvià auf Mallorca. Unser Gründer Philipp Enders betreut Accounts weiterhin selbst und schreibt den Großteil unseres Journals. Die verlinkten Beiträge gehen tiefer, als eine Leistungsseite es kann.</p>
+          <h2>Welche Plattform für welches Geschäft</h2>
+          <p>Wir gehen davon aus, wie Ihre Kunden kaufen, nicht davon, wohin das Budget im letzten Jahr geflossen ist. Google fängt Nachfrage ab, die schon existiert. Meta, TikTok und Pinterest erzeugen sie. LinkedIn ist die einzige Plattform, auf der Sie nach Jobtitel ausspielen und sicher sein können, diese Person auch zu erreichen.</p>
+          <div className="cmp-table-wrap">
+          <table className="cmp-table">
+            <thead><tr><th>Ihr Geschäft</th><th>Wo wir meist anfangen</th><th>Meist nicht</th></tr></thead>
+            <tbody>
+              <tr><th>Onlineshop, Impuls- oder Niedrigpreisprodukte</th><td>Meta und TikTok, neben Google</td><td>Pinterest</td></tr>
+              <tr><th>Onlineshop, Warenkorb über ca. 200 €</th><td>Erst Google, Meta fürs Remarketing</td><td>TikTok</td></tr>
+              <tr><th>Hotel, Charter oder Erlebnisanbieter auf Mallorca</th><td>Meta vor der Saison; TikTok, wenn Sie filmen können</td><td>—</td></tr>
+              <tr><th>B2B-Dienstleistung, ein Kunde ist 5.000 €+ wert</th><td>LinkedIn, neben Google Search</td><td>TikTok</td></tr>
+              <tr><th>Interior, Sonnenschutz, Hochzeiten</th><td>Pinterest als eine Ebene im Retargeting</td><td>—</td></tr>
+              <tr><th>Lokaler Dienstleister für Residenten (Zahnarzt, Fitnessstudio, Kanzlei)</th><td>Meta mit Umkreis-Targeting, ganzjährig</td><td>—</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <h3>Meta (Facebook und Instagram)</h3>
+          <p>Auf Meta erzeugen Konsumentenmarken Nachfrage in großem Maßstab, vorausgesetzt, es kommen laufend neue Creatives nach. Meta ist außerdem nach wie vor der stärkste Remarketing-Kanal im E-Commerce: Dynamic Product Ads, gespeist mit First-Party-Daten über die Conversions API.</p>
+          <p>Im Mallorca-Tourismus zählt das Timing mehr als das Targeting. Deutschsprachige Urlauber sind vier bis acht Wochen vor der Abreise auf Instagram aktiv. Kampagnen für Touristen starten deshalb im Februar und März, haben ihren Höhepunkt im Mai und Juni und laufen bis Oktober. Wer Residenten bedient, braucht stattdessen Umkreis-Targeting und ein gleichmäßiges Budget über das ganze Jahr.</p>
+          <h3>LinkedIn</h3>
+          <p>LinkedIn spielt nach dem aus, was Mitglieder selbst angeben: Jobtitel, Hierarchieebene, Unternehmensgröße, Branche. Wer Managing Partner in spanischen Kanzleien anspricht, erreicht genau diese. Diese Präzision kostet. Die CPMs liegen in Spanien bei etwa 25–65 €, gegenüber 8–15 € für eine vergleichbare B2B-Zielgruppe auf Meta. Entscheidend sind also die Kosten pro <em>qualifiziertem</em> Lead. Unsere Faustregel: Ist ein Neukunde 5.000 € oder mehr wert, rechnet sich LinkedIn meist. Unter etwa 2.000 € pro Abschluss selten, dann ist Google Search der bessere Einstieg. Mehr dazu in <a href="/de/blog/linkedin-ads-b2b-spain/">LinkedIn Ads für B2B in Spanien</a>.</p>
+          <h3>TikTok</h3>
+          <p>TikTok verteilt Videos danach, was jemand bisher angesehen hat, nicht danach, wem er folgt. Das macht TikTok stark für Entdeckung: 20 Sekunden Katamaran vor Anker bringen jemanden auf eine Reiseidee, der gar nicht gesucht hat. TikTok hat den günstigsten CPM der großen Plattformen und ist zugleich der Ort, an dem man am schnellsten Geld verliert, wenn man Videos nicht im Takt produzieren kann. Für Onlineshops mit einem Warenkorb über etwa 200 € rechnet es sich selten; die Zahlen dazu stehen in unserem <a href="/de/blog/google-ads-vs-meta-ads-vs-tiktok-ads-ecommerce-2026/">Vergleich Google vs. Meta vs. TikTok</a>. Siehe auch <a href="/de/blog/tiktok-ads-mallorca-tourism/">TikTok Ads für den Mallorca-Tourismus</a> und <a href="/de/blog/tiktok-organic-paid/">warum Spark Ads besser sind als beworbene Posts</a>.</p>
+          <h3>Pinterest</h3>
+          <p>Pinterest funktioniert für Käufe, die Menschen über Wochen visuell planen: Interior und Sonnenschutz, Möbel, Hochzeiten, Mode, Food und DIY. Die Klicks sind günstig, mit CPCs von etwa 0,10–1,50 €, und genau das ist die Falle: Man kauft leicht Reichweite, die nie konvertiert. Wir bewerten Pinterest ausschließlich nach Kosten pro Abschluss oder pro qualifiziertem Showroom-Besuch. Mehr dazu: <a href="/de/blog/pinterest-ads-home-interiors-local-2026/">für wen Pinterest Ads wirklich funktionieren</a>.</p>
+          <h2>Wann Paid Social der falsche Kanal ist</h2>
+          <p>Wir verlieren lieber einen Auftrag, als einen Kanal zu betreiben, der sich nicht rechnet. Wir raten ab, wenn:</p>
+          <ul>
+            <li><strong>Ihre Kunden bereits nach Ihrem Angebot suchen.</strong> Dann fängt <a href="/de/services/google-ads/">Google Ads</a> diese Absicht günstiger ab. Eine Suche nach „Immobilienanwalt Palma“ ist ein stärkeres Kaufsignal als jede LinkedIn-Impression.</li>
+            <li><strong>Niemand Creatives liefern kann.</strong> Meta-Anzeigen nutzen sich in Wochen ab, TikTok-Anzeigen in Tagen. Wenn weder Sie noch wir noch Ihre Agentur jede Woche neue Assets produzieren können, fangen Sie nicht an.</li>
+            <li><strong>Das Budget zu klein ist, als dass die Plattform lernen könnte.</strong> Gerade LinkedIn braucht genug Mediabudget, um verwertbare Daten zu liefern. Darunter ist es ein Lernprojekt, kein Performance-Kanal, und das sagen wir Ihnen im ersten Gespräch.</li>
+            <li><strong>Sie auf TikTok nur im Sommer werben wollen.</strong> Der Algorithmus vergisst zwischen den Saisons alles. Ein kleines Dauerbudget ab Februar funktioniert, acht Wochen im Juli nicht.</li>
+            <li><strong>Sie B2B verkaufen und jemand TikTok vorschlägt.</strong> Entscheider sind dort, aber nicht im Kaufmodus.</li>
+            <li><strong>Ihr Tracking einen Lead nicht von einem Verkauf unterscheiden kann.</strong> Das kommt zuerst. Bis dahin ist jedes Urteil über einen Kanal geraten.</li>
+          </ul>
+          <p>Dieselbe Ehrlichkeit gilt für die Frage, ob Sie uns brauchen. Bei kleinem Werbebudget lohnt sich ein Agentur-Retainer für keine Seite, dann steuern Sie besser selbst. Bei einem sehr großen Meta-Budget arbeitet ein eigenes Team meist schneller. Dazwischen ist eine Agentur meist die wirtschaftlichere Wahl, denn ein Meta-Account braucht 8–12 Stunden Arbeit pro Woche. Was davon auf Sie zutrifft, sagen wir Ihnen im ersten Gespräch.</p>
+          <h2>Wie wir die Accounts aufbauen</h2>
+          <h3>Meta</h3>
+          <p>Wir trennen Neukundengewinnung und Retargeting, jeweils mit eigenen Zielgruppen, Creatives und Frequenzgrenzen. Bei Onlineshops heißt das meist Advantage+ Shopping für die Neukundengewinnung und Dynamic Product Ads fürs Retargeting. Zielgruppen trennen wir nach Lead-Quelle, Region und Sprache. Deutschsprachige Zielgruppen bekommen Creatives, die auf Deutsch geschrieben sind, nicht übersetzt. Retargeting läuft als Sequenz, damit die Botschaft zur jeweiligen Phase der Buchung oder des Kaufs passt.</p>
+          <p>Als ein Boutique-Hotel in Calvià seinen Meta-Account vom eigenen Team zu uns gab, fanden wir Zielgruppen, die nie aktualisiert worden waren, aus Instagram-Posts recycelte Creatives, ein Pixel, das OTA-gestützte Buchungen doppelt zählte, und keine Frequenzgrenzen. Teil der Lösung war die Conversions API, angebunden an das Property-Management-System des Hotels. <a href="/de/blog/meta-ads-agency-vs-in-house/">Der ganze Bericht</a>.</p>
+          <h3>LinkedIn</h3>
+          <ul>
+            <li><strong>Kampagnenziel Lead-Generierung</strong>, mit LinkedIns vorausgefüllten Lead-Gen-Formularen. Nicht „Website-Besuche“, die Einstellung, die wir in übernommenen Accounts am häufigsten finden.</li>
+            <li><strong>Zielgruppen von etwa 80.000–400.000 Mitgliedern für Spanien.</strong> Über einer Million wird der Lead fast immer zu teuer. Unter 50.000 wird die Frequenz schnell zum Problem.</li>
+            <li><strong>Zum Start drei bis fünf präzise Jobtitel.</strong> Director-Ebene und höher läuft getrennt von Managern, weil Creative und Handlungsaufforderung sich unterscheiden.</li>
+            <li><strong>Ausschlüsse:</strong> Ihre Kundenliste als Ausschlusszielgruppe, dazu Studierende und Einstiegspositionen.</li>
+            <li><strong>Jobtitel-Targeting und eine Matched Audience</strong> (Website-Besucher oder CRM-Liste) laufen parallel. Die bessere Variante bestimmt, wie wir skalieren.</li>
+            <li><strong>Getrennte Kampagnen für Awareness, Consideration und Conversion</strong>, jeweils mit eigener Zielgruppe und eigenem Format.</li>
+          </ul>
+          <p>Mallorca allein ist eine kleine Zielgruppe auf Führungsebene. Deshalb kombinieren wir die Insel mit ganz Spanien und sprechen deutsch- und englischsprachige Entscheider über die Profilsprache getrennt an.</p>
+          <h3>TikTok</h3>
+          <p>Bevor wir auf TikTok Geld einsetzen, muss organischer Content zeigen, was funktioniert: vier Wochen, drei Videos pro Woche. Dann wählen wir die drei besten nach durchschnittlicher Wiedergabezeit und Abschlussrate aus, nicht nach Likes, und schalten sie als Spark Ads mit etwa 50 € pro Tag für alle drei zusammen. Ein vierwöchiger Test kostet so rund 1.400 €. In den ersten drei Wochen ändern wir nichts, während die Kampagne lernt. Creator-Videos mit geklärten Nutzungsrechten laufen genauso. Sobald das Pixel Buchungen oder Käufe erfasst, optimieren wir darauf, nicht auf Traffic.</p>
+          <h3>Pinterest</h3>
+          <p>Das Pinterest-Tag (oder die Conversions API) ist installiert, bevor der erste Euro fließt. Ohne Tag gibt es keine Website-Besucher-Zielgruppen und keine Möglichkeit festzustellen, ob etwas funktioniert hat. Bei einem Showroom spielen wir nur im Einzugsgebiet aus und setzen die Adresse ins Creative. Pins sind hochformatig (2:3), mit wenig Text, und führen auf eine Seite, die zum Pin passt.</p>
+          <h2>Tracking: der Plattform beibringen, was ein Verkauf ist</h2>
+          <p>Wer einer Plattform ein ausgefülltes Formular als Ziel vorgibt, bekommt die billigsten Formulare: die geringste Kaufabsicht, die kleinsten Firmen, die falschen Jobtitel. Deshalb kommt das Tracking vor dem Skalieren:</p>
+          <ul>
+            <li><strong>Server-side Tagging</strong> auf einer Subdomain Ihrer Website (typischerweise track.ihredomain.de). So kommen die Daten von Ihrem Server bei den Plattformen an und nicht von einem Browser, der sie blockiert.</li>
+            <li><strong>Conversion-APIs</strong> (Metas Conversions API, LinkedIns Conversions API, TikToks Events API), die gehashte First-Party-Daten senden, mit Einwilligung.</li>
+            <li><strong>Conversions aus Ihrem CRM.</strong> Die Klick-ID (fbclid bei Meta, li_fat_id bei LinkedIn) wird mit dem Lead gespeichert. Wird der Lead qualifiziert oder abgeschlossen, geht dieses Ereignis mit seinem echten Wert an die Plattform zurück. Dann sucht der Algorithmus Käufer statt Formularausfüller.</li>
+            <li><strong>Ein monatlicher Abgleich</strong> des gemeldeten Umsatzes mit Ihrer Buchhaltung. Wir peilen weniger als 15 % Abweichung an. Mehr heißt, dass irgendwo in der Kette etwas kaputt ist.</li>
+          </ul>
+          <p>Jede Plattform rechnet sich Erfolge zu, die nicht ihre sind. In unseren eigenen Quartalsvergleichen überschätzt sich Meta um etwa 25–40 % und TikTok um 35–55 %. Wir berichten deshalb auf Basis Ihrer CRM-Zahlen und nutzen die Plattformwerte zum Steuern, nicht zum Bewerten. Die technische Umsetzung gehört zu unserem <a href="/de/services/analytics/">Analytics- und Tracking-Service</a>. Die Methode beschreibt der Beitrag zu <a href="/de/blog/crm-conversion-imports/">CRM-Offline-Conversions</a>.</p>
+          <h2>Creatives: was wir testen und wie oft</h2>
+          <ul>
+            <li><strong>Das Media-Team brieft die Creatives, nicht umgekehrt.</strong> Das Briefing nennt die Anzeigengruppe, den Hook, der getestet wird, den Beleg, mit dem die Anzeige einsteigt, und was die Handlungsaufforderung erreichen muss. Markenvorgaben kommen danach.</li>
+            <li><strong>Eine Variable pro Test.</strong> Wer Hook, Bild und Angebot gleichzeitig ändert, lernt nichts. Hooks kommen zuerst, weil die ersten Sekunden über den größten Teil des Ergebnisses entscheiden. Oft testen wir denselben Hauptteil mit verschiedenen Einstiegen.</li>
+            <li><strong>Jeden Freitag</strong> schalten wir ab, was unter dem Schwellenwert liegt. <strong>Einmal im Monat</strong> wählen wir die drei stärksten Muster aus und briefen die Creatives für den nächsten Monat darauf. Die Bibliothek dessen, was für Ihre Marke funktioniert, wird mit jeder Runde wertvoller.</li>
+            <li><strong>Die Abnutzung gibt das Tempo vor.</strong> Meta-Anzeigen lassen meist nach zwei bis vier Wochen nach, TikTok-Anzeigen nach fünf bis vierzehn Tagen. Deshalb müssen jede Woche neue Creatives kommen.</li>
+            <li><strong>Wir testen dort, wo es am günstigsten ist.</strong> Ein Hook, der auf TikTok gewinnt, funktioniert meist auch auf Meta.</li>
+          </ul>
+          <p>Die Creatives können wir über unsere <a href="/de/services/creative/">Creative Production</a> selbst herstellen (Marken-Templates, Creator mit geklärten Nutzungsrechten, Schnitt) oder Ihr Team beziehungsweise Ihre Agentur briefen. Bei der Kampagne für Jaguar Land Rover, die unser Gründer 2020 vor der Gründung von pmax geleitet hat, drehte die Agentur der Marke das Material, und er machte daraus eine Anzeigenbibliothek für Facebook- und Instagram-Feed sowie Stories. Mehr zur Methode: <a href="/de/blog/creative-testing-framework/">Creative-Tests, die aufeinander aufbauen</a> und <a href="/de/blog/meta-creative-volume/">eine Creative-Pipeline für Meta aufbauen</a>.</p>
+          <h2>Zwei Kampagnen, die unser Gründer vor pmax geleitet hat</h2>
+          <p>Beide Kampagnen hat unser Gründer Philipp Enders 2020 betreut, bevor er pmax 2023 gegründet hat. Wir zeigen sie, weil wir nach derselben Methode noch heute arbeiten.</p>
+          <p><strong><a href="/de/cases/automobil/">Jaguar Land Rover: Meta-Markenkampagne</a>.</strong> Acht Monate Awareness-Kampagnen auf Facebook und Instagram, April bis November 2020. Die Messgröße stand vor dem Start fest: Werbeerinnerung, wobei jede Zielgruppe und jedes Format gegen eine Kontrollgruppe lief. Metas automatische Platzierungen liefen, und das Budget folgte dann dorthin, wo Erinnerung am günstigsten war. Am Ende waren das etwa 60/40 zugunsten von Facebook. Ergebnis: <strong>+9,4 %</strong> geschätzter Werbeerinnerungslift, <strong>−8,5 %</strong> Kosten pro Werbeerinnerungslift pro Person und <strong>−68 %</strong> Kosten pro Landingpage-Aufruf.</p>
+          <p><strong><a href="/de/cases/vc-investor/">Frühphasen-VC-Investor: Event-Anmeldungen über LinkedIn</a>.</strong> Sechs Wochen in drei Phasen: Bekanntheit bei CTOs, CEOs und Gründern plus den eigenen Kontaktlisten des Fonds, dann erneute Ansprache aller, die 50 % oder 75 % des ersten Videos gesehen hatten, dann die engste Gruppe. Die View-through-Rate lag <strong>50 % über</strong> LinkedIns globalem Benchmark, der CPM <strong>48 % darunter</strong>. Die Klickrate der Conversion-Phase lag <strong>250 % über</strong> der Awareness-Phase. Ein Ergebnis ist bis heute nicht erklärt: Wer 75 % des Videos gesehen hatte, reagierte besser als die Gruppe mit 97 %. Die Fallstudie berichtet es trotzdem.</p>
+          <h2>Was Sie jeden Monat bekommen</h2>
+          <ul>
+            <li><strong>Ein wöchentlicher Arbeitstermin</strong>, in dem Sie sehen, was sich im Account geändert hat und warum.</li>
+            <li><strong>Der Creative-Review am Freitag:</strong> was abgeschaltet wurde, was gewinnt, was als Nächstes gebrieft wird.</li>
+            <li><strong>Ein monatlicher schriftlicher Bericht</strong> zu Leads, Buchungen oder Umsatz aus Ihrem CRM, abgeglichen mit den Plattformzahlen: was sich geändert hat, was wir gelernt haben, was wir als Nächstes testen.</li>
+            <li><strong>Ein Quartalsgespräch</strong> mit Ihrem Vertriebs- oder Geschäftsführungsteam.</li>
+            <li><strong>Eine feste monatliche Pauschale</strong>, vor dem Start vereinbart, typischerweise 1.500–5.000 € je nach Anzahl der Kanäle und Umfang. Nie ein Prozentsatz des Mediabudgets, also haben wir nichts davon, Ihnen mehr Budget zu empfehlen. Das Mediabudget zahlen Sie direkt an die Plattformen; wir verwalten es nie.</li>
+            <li><strong>Ihr Meta Business Manager gehört weiter Ihnen.</strong> Wir arbeiten darin als Verwalter, nicht als Inhaber des Kontos.</li>
+            <li><strong>Mindestlaufzeit:</strong> drei Monate, danach monatlich kündbar.</li>
+            <li><strong>Meta Business Partner.</strong> pmax ist Meta Business Partner.</li>
+          </ul>
+          <h2>So fangen wir an</h2>
+          <p>Geben Sie uns Lesezugriff auf Ihre Werbekonten, und Sie bekommen eine einseitige Diagnose mit drei konkreten Punkten, die Sie beheben sollten. Kostenlos, ohne Präsentation. Arbeiten wir danach zusammen, hören wir zuerst zu: erst das Geschäft, dann die Daten, dann die Plattformen. Danach schreiben wir einen Plan mit festem Umfang. Meist wird zuerst das Tracking repariert. Die meisten Accounts liefern zwei bis vier Wochen nach dem Start aussagekräftige Daten. Ein vollständiges Bild von Kosten pro Abschluss und Zielgruppensättigung braucht sechs bis zwölf Wochen, bei langen Verkaufszyklen länger.</p>
         </>
       ),
       faqs: [
-        { q: 'Was ist CAPI und warum ist es wichtig?', a: 'CAPI (Conversions API) ist Metas server-seitige Tracking-Lösung. Sie sendet Conversion-Ereignisse direkt von Ihrem Server an Meta, ohne auf Browser-Cookies angewiesen zu sein. In einer Welt mit iOS-Tracking-Beschränkungen und Consent-Anforderungen ist CAPI die Grundlage für genaue Messung.' },
-        { q: 'Wie viel Creative brauche ich pro Woche?', a: 'Das hängt vom Budget und der Plattform ab. Für Meta-Accounts mit €5.000–€20.000 monatlichem Budget empfehlen wir 3–5 neue Creatives pro Woche. Für TikTok eher 5–8. Weniger als das bedeutet, der Algorithmus lernt zu langsam.' },
-        { q: 'Betreiben Sie TikTok-Werbung für B2B-Unternehmen?', a: 'Für die meisten B2B-Kategorien ist TikTok noch nicht die erste Wahl — LinkedIn oder YouTube arbeiten besser. Für B2C und E-Commerce ist TikTok oft einer der effizientesten Kanäle. Wir sagen Ihnen ehrlich, was für Ihre Kategorie Sinn macht.' },
-        { q: 'Wie unterscheidet sich Ihr Ansatz für LinkedIn von anderen Agenturen?', a: 'Wir verbinden LinkedIn-Leads mit CRM-Daten und importieren Offline-Conversions zurück in die Plattform. So optimiert LinkedIn auf abgeschlossene Deals, nicht auf ausgefüllte Formulare. Dazu betreiben wir Lead-Scoring und Thought-Leadership mit nachweisbarem Business-Impact.' },
+        { q: 'Mit welcher Plattform sollten wir anfangen?', a: 'Das hängt davon ab, wie Ihre Kunden kaufen. Konsumentenmarken und Gastgeber auf Mallorca beginnen meist mit Meta. B2B-Dienstleister, bei denen ein Kunde 5.000 € oder mehr wert ist, beginnen mit LinkedIn. TikTok lohnt sich nur, wenn Sie Videos im Takt produzieren können. Pinterest eignet sich für visuell geplante Käufe wie Interior, Sonnenschutz und Hochzeiten. Suchen Ihre Kunden bereits nach Ihrem Angebot, kommt oft zuerst Google Ads.' },
+        { q: 'Welches Werbebudget brauchen wir?', a: 'Das hängt von Plattform und Ziel ab. Ein sinnvoller TikTok-Test kostet etwa 50 € pro Tag über vier Wochen, also rund 1.400 €. Für Meta und LinkedIn richten wir das Budget nach Ihrem Ziel aus und sagen Ihnen im ersten Gespräch, wenn es zu knapp ist, um verwertbare Daten zu liefern. Das Mediabudget zahlen Sie direkt an die Plattformen, getrennt von unserem Honorar.' },
+        { q: 'Was kostet die Betreuung durch Ihre Paid Social Agentur?', a: 'Eine feste monatliche Pauschale, vorab vereinbart, typischerweise 1.500–5.000 € je nach Anzahl der Kanäle und Umfang. Wir berechnen nie einen Prozentsatz Ihres Mediabudgets und haben deshalb keinen Grund, Ihnen ein höheres Budget zu empfehlen. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
+        { q: 'Produzieren Sie auch die Creatives oder schalten Sie nur?', a: 'Beides ist möglich. Wir können sie über unsere Creative Production herstellen (Marken-Templates, Creator mit geklärten Nutzungsrechten, Schnitt) oder Ihr Team beziehungsweise Ihre Agentur briefen. In jedem Fall kommt das Briefing aus den Mediadaten: welcher Hook getestet wird, mit welchem Beleg die Anzeige einsteigt, was die Handlungsaufforderung erreichen soll.' },
+        { q: 'Woher wissen Sie, dass die Ergebnisse stimmen, wenn jede Plattform zu viel meldet?', a: 'Wir senden Conversions server-seitig über Metas Conversions API, LinkedIns Conversions API und TikToks Events API und spielen qualifizierte Leads und Verkäufe mit ihrem echten Wert aus Ihrem CRM zurück. Einmal im Monat gleichen wir den gemeldeten Umsatz mit Ihrer Buchhaltung ab und peilen unter 15 % Abweichung an. In unseren Messungen überschätzt sich Meta um etwa 25–40 % und TikTok um 35–55 %. Deshalb berichten wir auf Basis Ihrer CRM-Zahlen.' },
+        { q: 'Wie lange dauert es bis zu ersten Ergebnissen?', a: 'Die meisten Accounts liefern nach zwei bis vier Wochen aussagekräftige Daten. Ein vollständiges Bild von Kosten pro Abschluss und Zielgruppensättigung braucht sechs bis zwölf Wochen, bei langen Verkaufszyklen länger. Auf TikTok posten wir zuerst vier Wochen organisch und lassen die ersten Spark Ads dann drei Wochen unverändert laufen.' },
+        { q: 'Sollten wir lieber intern jemanden einstellen?', a: 'Manchmal. Bei kleinem Werbebudget steuern Sie besser selbst, statt einen Retainer zu zahlen. Bei einem sehr großen Meta-Budget arbeitet ein eigenes Team meist schneller. Dazwischen ist eine Agentur meist die wirtschaftlichere Wahl, denn ein Meta-Account braucht für Creative-Tests, Frequenz, Zielgruppen und Attribution 8–12 Stunden pro Woche.' },
       ],
+      relatedCase: { slug: 'automotive', variant: 'is-mint', title: 'Jaguar Land Rover — +9,4 % Werbeerinnerung über Meta (2020, von unserem Gründer vor pmax geleitet)' },
     },
     'seo': {
-      metaTitle: 'SEO Agentur — technisch, lokal & Content-SEO | pmax',
-      metaDesc: 'Technisches SEO, Content nach Kaufabsicht und internationale Skalierung. Organische Suche als messbarer Umsatzkanal, keine Eitelkeitsmetriken.',
-      headline: <>SEO.</>,
-      deck: 'Technisches SEO, Content und digitale PR. Wir erarbeiten Rankings auf dem langsamen, ehrlichen Weg — und dieselbe Arbeit zahlt sich auch in der KI-Suche aus.',
+      metaTitle: 'SEO-Agentur — technisch, mehrsprachig & Content-SEO | pmax',
+      metaDesc: 'SEO für Marken in ganz Europa: technische Audits, Content mit Ihren Fachleuten, sauberes hreflang in DE, EN und ES. Feste Monatspauschale, keine Tricks.',
+      headline: <>SEO-Agentur.</>,
+      deck: 'Technisches SEO, Content und mehrsprachiges SEO für Marken in ganz Europa, betreut aus Calvià auf Mallorca. Hier lesen Sie, was wir prüfen, was Sie jeden Monat bekommen, wie lange es dauert und wann SEO der falsche Kanal für Sie ist.',
       stats: [
-        { num: '+365 %', label: 'Monatsumsatz in 8 Monaten — Fallstudie LEDXpress' },
-        { num: 'DE+EN+ES', label: 'mehrsprachige SEO-Strukturen für internationale Kunden' },
-        { num: '0', label: 'Shortcuts. Ehrliches SEO braucht Zeit.' },
+        { num: '+365 %', label: 'Monatsumsatz in acht Monaten für LEDXpress (E-Commerce, DACH)' },
+        { num: '193', label: 'Keywords auf Seite 1 für PRIMUNDUS nach dem Umbau auf regionales SEO' },
+        { num: '0,8 % → 1,9 %', label: 'organische Klickrate für Unisono Luxury Homes im Jahresvergleich' },
+        { num: 'DE · EN · ES', label: 'Sprachen, in denen wir SEO schreiben, umsetzen und messen (auf Mallorca auch Katalanisch)' },
       ],
       prose: (
         <>
-          <h2>SEO, das tatsächlich Umsatz bringt</h2>
-          <p>Die meisten SEO-Programme scheitern nicht an der Strategie — sie scheitern an der Ausführung. Technische Grundlagen, die nie wirklich behoben werden. Inhalte, die für Google geschrieben sind, nicht für Menschen. Linkbuilding aus Massenprogrammen, das mehr schadet als nutzt. Wir beginnen immer mit dem Technischen: Indexierung, Core Web Vitals, Crawl-Budget, strukturierte Daten. Dann Inhalte, die auf Kaufabsicht ausgerichtet sind — nicht weil Google es mag, sondern weil Ihre Kunden die Antworten suchen.</p>
-          <p>Für <a href="/de/seo-agentur-mallorca/">Mallorca-Unternehmen</a> und DACH-Marken, die internationale Kunden ansprechen wollen, bauen wir mehrsprachige SEO-Strukturen, die auf Englisch, Deutsch und Spanisch ranken — mit korrektem hreflang-Setup, getrennten Sitemaps und inhaltlich eigenständigen Seiten pro Sprache.</p>
+          <p>Fast jede SEO-Agentur nennt dieselben vier Bereiche: Technik, Content, Links, Local. Wir auch. Der Unterschied liegt darin, was unter jeder Überschrift steht, und in den Fällen, in denen wir Ihnen raten würden, das Geld anders einzusetzen.</p>
+          <p>Wir sitzen in Calvià auf Mallorca und arbeiten für Marken in ganz Europa. Die meisten unserer SEO-Kunden verkaufen in deutsch-, englisch- oder spanischsprachige Märkte, oft in alle drei. Jedes Ergebnis auf dieser Seite stammt aus einer Fallstudie, die Sie vollständig nachlesen können.</p>
+          <h2>Wie eine Zusammenarbeit beginnt</h2>
+          <p>Jedes Projekt beginnt mit Zuhören. Wir bekommen Lesezugriff auf die Google Search Console und Analytics (und auf Google Ads, falls Sie dort werben). Wir sprechen mit den Menschen, die verkaufen, und mit denen, die die Website pflegen. Danach bekommen Sie einen schriftlichen Plan und einen festen Leistungsumfang.</p>
+          <h2>Das technische Audit: was wir prüfen und wie</h2>
+          <p>Wir crawlen die Website so, wie eine Suchmaschine es tut. Dann vergleichen wir das Ergebnis mit dem, was laut Search Console tatsächlich im Google-Index ist. In der Lücke zwischen beidem stecken meist die Probleme. Auf einer typischen Website gehen wir diese Punkte durch:</p>
+          <ul>
+            <li><strong>Crawling und Indexierung.</strong> Parameter-URLs, Filternavigationen, die Tausende fast identischer Seiten erzeugen, Canonical-Ketten und Seiten, die Crawl-Budget verbrauchen, ohne je zu konvertieren.</li>
+            <li><strong>Ladezeit pro Template.</strong> Core Web Vitals je Seitentyp (Kategorie, Produkt, Artikel), denn ein langsames Template bremst Hunderte Seiten. Die üblichen Ursachen sind die Bildverarbeitung und Tags von Drittanbietern.</li>
+            <li><strong>Interne Verlinkung.</strong> Ob Autorität von den Seiten, die Links bekommen, zu den Seiten fließt, die Umsatz bringen. Im E-Commerce ist das meist der Weg von der Kategorie zum Produkt.</li>
+            <li><strong>Strukturierte Daten.</strong> Product-, Offer-, BreadcrumbList-, Organization- und Review-Markup, wo es zutrifft und nützt, geprüft mit Googles Test für Rich-Suchergebnisse.</li>
+            <li><strong>Sprachversionen.</strong> Hreflang-Tags, eine eigene URL pro Sprache und die Frage, ob eine automatische Weiterleitung nach Standort Google einzelne Versionen vorenthält.</li>
+            <li><strong>Formulare und Tracking.</strong> Wenn ein Anfrageformular unbemerkt ausfällt, wird kein Ranking-Gewinn je zu Umsatz. Wir prüfen, ob die Ereignisse, über die wir berichten werden, tatsächlich ausgelöst werden.</li>
+          </ul>
+          <p>Das Ergebnis ist ein priorisierter Backlog, kein 90-seitiges PDF. Jeder Punkt hat einen Verantwortlichen, eine erwartete Wirkung und einen Status, und Ihre Entwickler arbeiten mit derselben Liste.</p>
+          <p>Manchmal lautet der ehrliche Befund: Die Plattform selbst ist die Bremse. Bei <a href="/de/cases/unisono/">Unisono Luxury Homes</a>, einer Luxusvilla-Marke auf Mallorca, hatte das alte System schwache Core Web Vitals und Formulare, die unter Last versagten. Dazu kam ein hreflang, das gegen die eigene Spracherkennung der Website arbeitete. Wir haben das Design pixelgenau beibehalten, die Website auf ein schnelleres System umgezogen und erst danach optimiert.</p>
+          <h2>Keyword-Recherche: erst Umsatz, dann Suchvolumen</h2>
+          <p>Ein Keyword-Tool sagt Ihnen, wie viele Menschen suchen, aber nicht, ob sie kaufen. Deshalb bewerten wir jedes Ziel nach drei Kriterien: Kaufabsicht, Traffic-Potenzial und die Marge dessen, was die Seite verkaufen würde. Dann bündeln wir Suchanfragen nach Absicht. So deckt eine starke Seite ein ganzes Themencluster ab, statt dass fünf dünne Seiten sich gegenseitig Konkurrenz machen.</p>
+          <p>Wenn Sie Google Ads nutzen, dient uns das Konto als dauerhaftes Testfeld für SEO. Die Suchbegriffe, die dort bereits konvertieren, zeigen uns innerhalb weniger Wochen, welche organischen Ziele Monate an Arbeit wert sind. So haben wir die Roadmap für <a href="/de/cases/ledxpress/">LEDXpress</a> priorisiert.</p>
+          <p>Zwei weitere Lehren aus der Kundenarbeit:</p>
+          <ul>
+            <li><strong>Wer sucht, ist nicht immer der Kunde.</strong> Bei <a href="/de/cases/primundus/">PRIMUNDUS</a>, einem Anbieter von 24-Stunden-Pflege, sucht fast nie die pflegebedürftige Person selbst. Es sucht die Tochter, der Sohn oder der Ehepartner, mit anderen Worten und anderen Sorgen. Die alte Website war für den Patienten geschrieben, also haben wir sie für die Familie neu geschrieben.</li>
+            <li><strong>Manche Kategorien haben noch keine Suchnachfrage.</strong> <a href="/de/cases/preo/">PREO Software AG</a> handelt mit gebrauchten Softwarelizenzen, einer Kategorie, die viele Einkaufsabteilungen gar nicht kennen. Nach dem Produkt sucht kaum jemand. Also beginnt der Content bei den Problemen, die es löst, und führt Schritt für Schritt zu den kaufnahen Suchanfragen.</li>
+          </ul>
+          <h2>Content mit den Menschen, die das Fach kennen</h2>
+          <p>Wir ermitteln die Fragen, die Käufer in jeder Phase stellen, legen fest, welche Seite welche Frage beantwortet, und briefen die Fachleute in Ihrem Unternehmen, die die Antworten wirklich kennen. SEO, Briefing, Redaktion und Veröffentlichung übernehmen wir. Ihr Team bringt das Wissen ein. Jeder Beitrag trägt einen echten Autor und ein Datum.</p>
+          <p>Content heißt nicht nur neue Artikel:</p>
+          <ul>
+            <li>Bei LEDXpress hieß es, Kategorieseiten um das herum neu zu schreiben, was ein Käufer dieses Produkts sehen muss. Wo ganze kaufrelevante Themencluster fehlten, kamen neue Kategorien hinzu.</li>
+            <li>Bei PRIMUNDUS hieß es, ein Netz regionaler Seiten aufzubauen. Diese entstanden nur für Orte mit echter Suchnachfrage, denn eine Seite für jeden Ort hätte sich selbst Konkurrenz gemacht.</li>
+            <li>Bei Unisono hieß es, dünne Seiten ohne passende Suchabsicht zu entfernen. Die Impressionen sanken bewusst, und die verbliebenen Seiten rankten besser.</li>
+          </ul>
+          <p>Wir ändern kein Datum auf einer Seite, die sich nicht geändert hat. Googles Leitfaden zu hilfreichen Inhalten nennt das ausdrücklich als Warnsignal. Ändert sich etwas Echtes (Preise, Regeln, die Saison), aktualisieren wir die Seite und zeigen ein sichtbares „Zuletzt aktualisiert“.</p>
+          <h2>Internationales und mehrsprachiges SEO</h2>
+          <p>Hier haben wir die meiste praktische Erfahrung. Unsere eigene Website läuft auf Deutsch, Englisch und Spanisch, die von Unisono ebenfalls.</p>
+          <p>Die Grundlagen:</p>
+          <ul>
+            <li>eine eigene URL pro Sprache</li>
+            <li>hreflang-Tags, die Google sagen, welche Seiten Versionen voneinander sind</li>
+            <li>ein sichtbarer Sprachumschalter auf jeder Seite</li>
+            <li>keine automatische Weiterleitung nach IP-Adresse (Google nennt die Standortbestimmung per IP „schwierig und im Allgemeinen nicht zuverlässig“)</li>
+            <li>jede Sprachversion von Muttersprachlern geschrieben oder redigiert, nie automatisch übersetzt</li>
+          </ul>
+          <p>Was die meisten Agenturen auslassen: zu prüfen, was Google daraus macht, denn hreflang ist ein Hinweis, keine Anweisung. Am 9. November 2026 lief unser eigener wöchentlicher Ranking-Check aus Spanien mit englischer Google-Oberfläche. pmax.online erschien achtmal für englische Keywords, und sechs dieser Treffer waren unsere spanischen Seiten. Unsere hreflang-Tags waren korrekt. Ein normaler Ranking-Report hätte acht ordentliche Positionen gezeigt und verschwiegen, dass die meisten in der falschen Sprache waren.</p>
+          <p>Deshalb messen wir jeden Sprachmarkt getrennt und prüfen, welche Seite rankt, nicht nur wo. Die ganze Auswertung steht in <a href="/de/blog/google-ranking-was-kunden-sehen/">Ihr Google-Ranking ist nicht das, was Ihre Kunden sehen</a>. Bei Shopify kann Markets das hreflang übernehmen, aber die Standardeinstellungen stimmen meist nicht (mehr in <a href="/de/blog/shopify-seo-2026/">unserer Shopify-SEO-Checkliste</a>).</p>
+          <h2>Lokales SEO</h2>
+          <p>Für Unternehmen mit Standorten oder Einzugsgebieten leistet das Google-Unternehmensprofil einen großen Teil der Arbeit. Wir halten Kategorien, Öffnungszeiten und Einzugsgebiete aktuell. Wir sorgen dafür, dass Name, Adresse und Telefonnummer in allen Verzeichnissen gleich sind, und beantworten Bewertungen in der Sprache, in der sie geschrieben wurden. Bei mehreren Standorten bauen wir Standortseiten nur dort, wo echte Nachfrage besteht, so wie bei PRIMUNDUS. Wenn Ihr Unternehmen auf der Insel sitzt, beschreibt unsere Seite <a href="/de/seo-agentur-mallorca/">SEO-Agentur Mallorca</a> den viersprachigen Markt Mallorcas.</p>
+          <h2>Links und Autorität: verdient, nicht gekauft</h2>
+          <p>Links verdienen wir über Digital PR, Partnerschaften und Inhalte, die man gern zitiert, und zwar aus Quellen, die in Ihrer Branche zählen. Bei PRIMUNDUS waren das Quellen aus dem deutschen Gesundheits- und Seniorenbereich, bei PREO die deutsche B2B-Softwarelandschaft. Keine privaten Blognetzwerke, keine gekauften Links: Damit verliert man am schnellsten Monate an Arbeit beim nächsten Core Update.</p>
+          <p>Autorität entsteht auch auf Ihrer eigenen Website: namentlich genannte Autoren mit echter Expertise, echte Bewertungen, verlässliche Datumsangaben. Laut Google ist E-E-A-T selbst kein Ranking-Faktor. Deshalb verstehen wir es als Beschreibung einer vertrauenswürdigen Seite, nicht als Checkliste zum Austricksen.</p>
+          <h2>Was Sie jeden Monat bekommen</h2>
+          <ul>
+            <li><strong>Eine erfahrene SEO-Leitung</strong>, die Ihr Programm führt, mit wöchentlichen Arbeitsterminen, in denen Sie sehen, was entsteht.</li>
+            <li><strong>Einen offenen Backlog</strong>, den Ihr Team einsehen kann: jede Korrektur und jeder Inhalt, mit Status und Verantwortlichem.</li>
+            <li><strong>Content-Produktion</strong>, durch uns oder gemeinsam mit Ihrem Team, ganz wie Sie möchten.</li>
+            <li><strong>Einen schriftlichen Monatsbericht</strong>: was umgesetzt wurde, was sich bewegt hat, was als Nächstes kommt.</li>
+            <li><strong>Ein Quartalsgespräch</strong>, das organisches Wachstum mit Umsatz verbindet, nicht nur mit Rankings.</li>
+          </ul>
+          <h2>Wie wir über Ergebnisse berichten</h2>
+          <p>Wir berichten jeden Monat über drei Ebenen und sagen klar, welche zählt:</p>
+          <ol>
+            <li><strong>Rankings: ein Frühindikator.</strong> Getrennt nach Sprachmarkt gemessen und als Wochentrend gelesen, mit der rankenden URL neben der Position.</li>
+            <li><strong>Traffic und seine Qualität:</strong> Klicks, Klickrate und was diese Besucher tun, aus Search Console und Analytics, gefiltert nach Land und Suchanfrage. Wenn Search Console und Ranking-Tool sich widersprechen, liegt Search Console näher an dem, was Ihre Kunden gesehen haben.</li>
+            <li><strong>Anfragen, Pipeline und Umsatz aus der organischen Suche: das eigentliche Ziel.</strong> Das funktioniert nur mit sauberem Tracking, deshalb prüft das Audit es mit. Die tiefere Einrichtung übernimmt unser Bereich <a href="/de/services/analytics/">Analytics &amp; Tracking</a>.</li>
+          </ol>
+          <p>Wir vergleichen Gleiches mit Gleichem: denselben Zeitraum im Vorjahr oder die letzten sechs Monate gegen die sechs davor. Und wir sagen es, wenn eine Zahl klein ist. Die organischen Klicks von Unisono stiegen nur von 354 auf 381. Die eigentliche Veränderung lag bei Klickrate und Position (siehe unten), und das in einer Luxuskategorie, in der jeder Klick vierstellig wert ist.</p>
+          <h2>Ergebnisse aus unseren SEO-Programmen</h2>
+          <ul>
+            <li><strong><a href="/de/cases/ledxpress/">LEDXpress</a></strong>, E-Commerce für LED-Beleuchtung: +365 % Monatsumsatz in acht Monaten. Die organischen Klicks stiegen von 1.030 auf 3.430 pro Monat, die Conversion-Rate von 1,45 % auf 2,30 % und die durchschnittliche Position von 41,6 auf 22,3.</li>
+            <li><strong><a href="/de/cases/primundus/">PRIMUNDUS</a></strong>, 24-Stunden-Pflege in Deutschland: +535 % Impressionen und +182 % Klicks in den letzten sechs Monaten gegenüber den sechs davor. 193 Keywords auf Seite 1, 79 in den Top 3, 22 auf Position 1.</li>
+            <li><strong><a href="/de/cases/preo/">PREO Software AG</a></strong>, B2B-Software: +72,2 % organische Klicks im Jahresvergleich und +143 % Keywords auf Seite 1. 132 Keywords auf Seite 1, 41 in den Top 5, 25 in den Top 3.</li>
+            <li><strong><a href="/de/cases/energieversorger/">B2B-Energieversorger</a></strong>, Deutschland: +31 % organische Impressionen im Jahresvergleich und 24,4 % bessere durchschnittliche Ranking-Position.</li>
+            <li><strong><a href="/de/cases/unisono/">Unisono Luxury Homes</a></strong>, Mallorca: organische Klickrate von 0,8 % auf 1,9 % und durchschnittliche Position von 34,9 auf 20,2 im Jahresvergleich, mit hreflang für Englisch, Deutsch und Spanisch.</li>
+          </ul>
+          <h2>Wie lange es dauert</h2>
+          <p>Technische Korrekturen können innerhalb weniger Wochen etwas bewegen. Content-Programme brauchen Monate, bis sie wirken, und stabiles, belastbares organisches Wachstum braucht noch länger.</p>
+          <p>Die Fälle oben passen dazu: Die Zahlen von LEDXpress gelten nach acht Monaten, die von PRIMUNDUS für sechs Monate, die von PREO und dem Energieversorger im Jahresvergleich.</p>
+          <p>Am stärksten bremsen Änderungen, die nicht live gehen können. Beim Energieversorger waren die technischen Korrekturen der einfache Teil. Die eigentliche Hürde war die Freigabe in einem börsennotierten, regulierten Konzern, und das Tempo bestimmte die langsamste Freigabe. Wer Ihnen Seite 1 in wenigen Wochen verspricht, flunkert entweder oder geht ein Risiko ein.</p>
+          <h2>Wann SEO der falsche Kanal ist</h2>
+          <p>Das sagen wir Ihnen lieber vor Vertragsbeginn als nach sechs Monaten. SEO ist wahrscheinlich nicht die richtige erste Investition, wenn:</p>
+          <ul>
+            <li><strong>Sie in den nächsten Wochen Anfragen brauchen.</strong> Bezahlte Suche kann wenige Tage nach dem Start Leads bringen, wenn das Konto sauber aufgesetzt ist. SEO kann das nicht. Starten Sie mit <a href="/de/services/google-ads/">Google Ads</a> und bauen Sie die organische Suche parallel auf.</li>
+            <li><strong>Ihre Saison beginnt, bevor Inhalte ranken können.</strong> Rankings müssen stehen, bevor die Nachfrage ihren Höhepunkt erreicht. Ist die Hauptsaison zwei Monate entfernt, arbeitet SEO für die Saison im nächsten Jahr.</li>
+            <li><strong>Noch niemand nach Ihrem Angebot sucht und Sie sich nicht auf ein Jahr Content festlegen können.</strong> Dann muss der Content den Markt erst aufklären. So wurde die Kategorie von PREO erschlossen, und die Ergebnisse dort messen wir im Jahresvergleich.</li>
+            <li><strong>Niemand die Website ändern kann.</strong> Wenn jede Änderung ein Quartal bis zur Freigabe braucht, planen Sie mit diesem Tempo oder klären Sie zuerst den Prozess.</li>
+            <li><strong>Die Website selbst kaputt ist.</strong> Wenn Formulare versagen oder Seiten unter Last einbrechen, reparieren Sie zuerst die Plattform, bevor Sie SEO obendrauf bezahlen.</li>
+          </ul>
+          <p>Oft lautet die Antwort: beides. Paid für die Nachfrage, die es heute gibt, organisch für die Marge der nächsten zwei Jahre. Welcher Fall auf Sie zutrifft, sagen wir Ihnen im ersten Gespräch.</p>
           <h2>SEO und KI-Suche</h2>
-          <p>Dieselbe technische Arbeit, die Google-Rankings verbessert, verbessert auch Ihre Zitierbarkeit in ChatGPT und Perplexity. Saubere Strukturen, verifizierbare Fakten, klare Entity-Signale — das ist sowohl SEO als auch GEO. Wir betreiben beides als ein Programm.</p>
+          <p>ChatGPT, Perplexity, Gemini und Googles AI Overviews stützen sich auf weitgehend dieselben Grundlagen: crawlbare Seiten, klare Fakten, strukturierte Daten und ein im Netz einheitliches Bild Ihrer Marke. Das technische Audit oben hilft auch dort. Was SEO nicht abdeckt: zu prüfen, was diese KI-Systeme tatsächlich über Ihre Marke sagen, und es zu korrigieren. Das ist ein eigenes Programm, siehe <a href="/de/services/ai-visibility/">KI-Sichtbarkeit</a> und <a href="/de/blog/what-is-generative-engine-optimisation/">Was ist Generative Engine Optimisation (GEO)?</a>.</p>
+          <h2>Was es kostet</h2>
+          <p>Eine feste Monatspauschale, vorab vereinbart und am Umfang ausgerichtet: wie viele Sprachen, wie groß die Website ist und wie viel Content wir produzieren. Übliche Retainer liegen bei 1.500–5.000 € im Monat. Nie ein Prozentsatz Ihres Mediabudgets. Mindestlaufzeit: drei Monate, danach monatlich kündbar. Warum wir so abrechnen: <a href="/de/blog/agency-pricing-honest/">Warum wir Festpreise berechnen</a>.</p>
         </>
       ),
       faqs: [
-        { q: 'Wie lange dauert es, bis SEO Ergebnisse zeigt?', a: 'Technische Fixes können Rankings innerhalb weniger Wochen bewegen, wenn die Grundlagen stimmen. Spürbare Traffic- und Umsatzwirkung braucht Monate, nicht Wochen. Das ist kein Fehler — es ist die Natur eines compounding-Kanals.' },
-        { q: 'Betreiben Sie auch lokales SEO für Mallorca?', a: 'Ja. Für lokale Unternehmen auf Mallorca — Hotels, Immobilienmakler, Dienstleister — optimieren wir Google Business Profile, bauen lokale Landingpages und arbeiten an deutschen und englischen Suchbegriffen, die die tatsächlichen Kunden eingeben.' },
-        { q: 'Was ist der Unterschied zwischen technischem SEO und Content-SEO?', a: 'Technisches SEO stellt sicher, dass Google Ihre Seiten crawlen und indexieren kann — Ladezeiten, Core Web Vitals, Sitemaps, Canonicals, strukturierte Daten. Content-SEO sorgt dafür, dass Sie für die richtigen Suchanfragen gefunden werden — durch inhaltlich starke, auf Kaufabsicht ausgerichtete Seiten. Beide sind notwendig; keines allein reicht.' },
-        { q: 'Bauen Sie auch Links?', a: 'Ja, aber selektiv. Wir verdienen Links durch echte inhaltliche Qualität, digital PR und Erwähnungen in relevanten Fachpublikationen — keine Massenprogramme, keine privaten Blog-Netzwerke. Qualität sticht Quantität, besonders seit den neuesten Google-Updates.' },
+        { q: 'Wie lange dauert es, bis SEO Ergebnisse zeigt?', a: 'Technische Korrekturen können innerhalb weniger Wochen etwas bewegen. Content-Programme brauchen Monate, bis sie wirken, und stabiles organisches Wachstum braucht noch länger. Unsere Fallstudien messen nach acht Monaten (LEDXpress), über sechs Monate (PRIMUNDUS) und im Jahresvergleich (PREO). Wer Seite 1 in wenigen Wochen verspricht, flunkert entweder oder geht ein Risiko ein.' },
+        { q: 'Was macht eine SEO-Agentur eigentlich jeden Monat?', a: 'Bei uns führt eine erfahrene SEO-Leitung das Programm und arbeitet jede Woche mit Ihrem Team. Technische Korrekturen und Inhalte laufen über einen Backlog, den Sie einsehen können. Jeden Monat bekommen Sie einen schriftlichen Bericht: was umgesetzt wurde, was sich bewegt hat, was als Nächstes kommt. Jedes Quartal folgt ein Gespräch, das die organischen Ergebnisse mit dem Umsatz verbindet.' },
+        { q: 'Was kostet SEO bei pmax?', a: 'Eine feste Monatspauschale, vorab vereinbart und am Umfang ausgerichtet: Zahl der Sprachen, Größe der Website und Menge an Content. Übliche Retainer liegen bei 1.500–5.000 € im Monat, einen Prozentsatz des Mediabudgets berechnen wir nie. Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar.' },
+        { q: 'Machen Sie SEO auf Deutsch, Englisch und Spanisch?', a: 'Ja. Unsere eigene Website läuft in allen drei Sprachen. Wir bauen pro Sprache eine eigene Seite mit korrektem hreflang, und jede Version wird von Muttersprachlern geschrieben oder redigiert. Rankings messen wir getrennt nach Sprachmarkt, weil Google nicht immer die erwartete Sprachversion zeigt. In unserem eigenen Check aus Spanien lieferten englische Suchen überwiegend unsere spanischen Seiten.' },
+        { q: 'Kaufen Sie Links?', a: 'Nein. Links verdienen wir über Digital PR, Partnerschaften und zitierwürdige Inhalte. Gekaufte Links und private Blognetzwerke sind der schnellste Weg, Monate an Arbeit beim nächsten Core Update zu verlieren.' },
+        { q: 'Wie messen Sie SEO-Erfolg?', a: 'Auf drei Ebenen, jeden Monat. Rankings sind ein Frühindikator und werden getrennt nach Sprachmarkt gemessen. Traffic und seine Qualität kommen aus Search Console und Analytics. Anfragen, Pipeline und Umsatz aus der organischen Suche sind das eigentliche Ziel.' },
+        { q: 'Wann ist SEO die falsche Investition?', a: 'Wenn Sie in wenigen Wochen Anfragen brauchen, wenn Ihre Saison beginnt, bevor Inhalte ranken können, oder wenn niemand die Website ändern kann. Dann empfehlen wir zuerst bezahlte Suche oder die Reparatur der Website, und das sagen wir im ersten Gespräch.' },
       ],
+      relatedCase: { slug: 'ledxpress', variant: 'is-mint', title: 'LEDXpress — +365 % Umsatz durch SEO in acht Monaten' },
     },
     'conversion-design': {
       metaTitle: 'Conversion Design & CRO — Landingpages | pmax',
@@ -465,334 +805,1081 @@ export const de = {
       ],
     },
     'visibility-engineering': {
-      metaTitle: 'GEO-Agentur für Sichtbarkeit in KI-Antworten | pmax',
-      metaDesc: 'Visibility Engineering von pmax: GEO, SEO, digitale PR und Reputationsmanagement. Entdeckt, vertraut und gewählt werden — in Google und KI-Suche.',
+      metaTitle: 'Visibility Engineering: SEO, GEO & digitale PR | pmax',
+      metaDesc: 'SEO, KI-Sichtbarkeit (GEO), digitale PR und Reputation als ein Plan: ein Backlog, ein Monatsbericht. Feste Pauschale, 1.500–5.000 € im Monat.',
       headline: <>Visibility<br />Engineering.</>,
-      deck: 'Wir helfen Ihnen, die Autorität aufzubauen, durch die Ihre Marke gefunden, vertraut und gewählt wird — in Google und auf allen relevanten KI-Suchplattformen.',
+      deck: 'SEO, KI-Sichtbarkeit, digitale PR und Reputationsarbeit, als ein Plan aus einer Hand. Damit die Marke, die Google rankt, die KI-Engines beschreiben und Käufer überprüfen, auch wirklich dieselbe ist. Paid Media und Tracking kommen dazu, wo sie demselben Ziel dienen.',
       stats: [
-        { num: '51 %', label: 'der Verbraucher sagen, generative KI hat ihre Recherche-Gewohnheiten verändert — Gartner' },
-        { num: '45 %', label: 'weniger minderwertige Inhalte in Google nach dem größten Qualitäts-Update seit Jahren — Google' },
-        { num: '4', label: 'Disziplinen in einer Strategie — GEO, SEO, digitale PR, Reputationsmanagement' },
+        { num: '51 %', label: 'der Verbraucher sagen, generative KI hat ihr Rechercheverhalten verändert — Gartner' },
+        { num: '+52 %', label: 'Paid-Search-Conversions bei +31 % organischen Impressionen — B2B-Energieversorger, ein gemeinsames Suchprogramm' },
+        { num: '+184 %', label: 'Showroom-Besuche im Luxaflex-Netz mit mehr als 60 Franchisenehmern, weil Anzeige, Seite und Showroom dasselbe erzählen' },
+        { num: '1', label: 'Plan, ein Backlog und ein Monatsbericht für Google, KI-Suche, PR und Paid Media' },
       ],
       prose: (
         <>
-          <p>
-            Digitale Markensichtbarkeit aufzubauen und zu halten wird immer komplexer. Kaum haben Sie Keywords gemeistert, verändern ChatGPT, Claude und Gemini die Spielregeln grundlegend.{' '}
-            <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Laut Gartner haben 51 % der Verbraucher ihre Recherche-Gewohnheiten wegen generativer KI geändert</a> — mehr als die Hälfte nutzt KI heute parallel zur klassischen Suche und erwartet fundierte, vertrauenswürdige Antworten.
-          </p>
-          <p>
-            Ihre Kunden bewegen sich nahtlos zwischen Suchmaschinen, KI-Assistenten, Medienberichten, Bewertungsportalen, Fachpublikationen und Weiterempfehlungen. Jeder Touchpoint beeinflusst, ob Ihre Marke gefunden, vertraut und letztendlich gewählt wird.
-          </p>
-          <p>
-            Die klassische Suche verschwindet nicht. Sie entwickelt sich zu KI-gestützter Entdeckung. Und genau das ist der entscheidende Punkt: Ihre Kunden werden Google weiterhin nutzen — die Frage ist, ob Ihre Marke präsent ist, wenn es darauf ankommt.
-          </p>
-          <h2>SEO ist nicht tot — SEO ist das Fundament von GEO</h2>
-          <p>
-            Entgegen mancher LinkedIn-Posts ist <a href="/de/seo-agentur-mallorca/">SEO nicht tot</a>. Kunden nutzen weiterhin Google, und gutes SEO ist eine der tragenden Säulen der <a href="/de/services/ai-visibility/">Generative Engine Optimisation (GEO)</a> — beides lässt sich nicht isoliert betreiben, wenn man digital dominieren will.
-          </p>
-          <p>
-            Nach seinem größten Qualitäts-Update seit Jahren meldet Google, dass Nutzer 45 % weniger minderwertige, unoriginelle Inhalte sehen. Die Botschaft ist klar: Sichtbarkeit gehört Marken, die echte Expertise, Erfahrung, Autorität und Vertrauen nachweisen.
-          </p>
-          <div className="prose-callout">
-            <span className="prose-callout-kicker">Die neue Kernfrage</span>
-            <p>Die Frage lautet nicht mehr: <em>„Für wie viele Keywords ranken wir?"</em></p>
-            <p>Die bessere Frage ist: <strong>Warum sollte man Ihre Marke wählen?</strong></p>
-            <p>
-              Wenn ChatGPT Ihr Unternehmen mit fünf Wettbewerbern vergleicht, wenn Google entscheidet, wer verdient zu ranken, wenn ein Journalist eine Expertenmeinung sucht, wenn ein potenzieller Kunde seine Optionen recherchiert — leuchtet Ihre Expertise wirklich hervor? Stützt Ihr Ruf Ihre Aussagen? Bestätigen Bewertungen, Medienberichte und Online-Präsenz Ihre Glaubwürdigkeit?
-            </p>
-          </div>
-          <h2>Visibility Engineering — der pmax-Ansatz</h2>
-          <p>
-            Bei pmax sind wir überzeugt: Sichtbarkeit wird heute nicht mehr allein durch Optimierung verdient. Sie wird durch Autorität engineered. Visibility Engineering vereint alles, was beeinflusst, ob Ihre Marke gefunden, vertraut und empfohlen wird — nicht nur SEO, nicht nur GEO, nicht nur PR, nicht nur Reputation. Alles zusammen.
-          </p>
-          <p>
-            Denn Kunden — und zunehmend auch KI-Systeme — beurteilen Ihre Website nicht isoliert. Sie beurteilen Ihre Marke. Sie sehen sich Ihre Website an, Ihre Medienberichte, Ihre Bewertungen, Ihre Thought Leadership, Ihre Executive Profile, Ihre Social-Media-Präsenz, Erwähnungen durch Dritte und die Konsistenz Ihres digitalen Fußabdrucks.
-          </p>
-          <p>Diese Signale existieren nicht in Silos. Ihre Strategie sollte es auch nicht.</p>
-          <h2>Unsere Visibility Engineering Leistungen</h2>
-          <h3>KI-Suche &amp; Discovery-Optimierung</h3>
-          <p>
-            Als spezialisierte <a href="/de/services/ai-visibility/">Generative Engine Optimisation Agentur</a> helfen wir Marken, ihre Sichtbarkeit auf KI-gestützten Suchplattformen wie ChatGPT, Google AI Overviews, Gemini, Claude und Perplexity zu verbessern.
-            Unsere Guides: <a href="/de/blog/how-to-get-mentioned-by-chatgpt/">Wie Sie von ChatGPT, Perplexity und Gemini zitiert werden</a> und <a href="/de/blog/perplexity-visibility/">wie Sie Ihre Perplexity-Sichtbarkeit gezielt verbessern</a>.
-            Wir führen für jede Marke, die eine Zusammenarbeit erwägt, einen <a href="/de/services/geo-audit/">kostenlosen ersten GEO-Audit</a> durch.
-          </p>
+          <h2>Was Visibility Engineering ist</h2>
+          <p>Visibility Engineering bündelt die Arbeit, die entscheidet, ob eine Marke gefunden, für vertrauenswürdig gehalten und am Ende gewählt wird, in einem Programm statt in vier: SEO, KI-Sichtbarkeit (GEO), digitale PR und Reputationsmanagement. Wo Paid Media oder Tracking demselben Ziel dienen, laufen sie im selben Plan mit.</p>
+          <p>Der Grund ist, wie Käufer heute recherchieren. Sie suchen bei Google, lassen ChatGPT drei Anbieter vergleichen, lesen Bewertungen, schauen sich die Gründerin oder den Gründer auf LinkedIn an und melden sich erst dann. <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Laut einer Gartner-Umfrage sagen 51 % der Verbraucher, dass generative KI ihr Rechercheverhalten verändert hat</a>.</p>
+          <p>Jeder dieser Berührungspunkte speist sich aus denselben Belegen: Ihrer Website, dem, was andere über Sie veröffentlichen, Ihren Bewertungen und den Profilen, die Ihr Unternehmen beschreiben. Google rankt Seiten, KI-Engines bauen Antworten aus Quellen, die sie für glaubwürdig halten, und Käufer machen sich aus allem zusammen ein Bild. Sind diese Belege dünn oder widersprechen sie sich, kann das kein einzelner Kanal ausgleichen.</p>
+          <h2>Was dazugehört</h2>
+          <p>Jede Disziplin hat ihre eigene Seite mit der vollständigen Methode. Hier steht, was sie jeweils beiträgt:</p>
           <ul>
-            <li>Search Engine Optimisation (SEO)</li>
-            <li>Generative Engine Optimisation (GEO)</li>
-            <li>LLM-Marketing</li>
-            <li>Entity-Optimierung</li>
-            <li>Strukturierte Content-Strategie</li>
-            <li>Knowledge-Graph-Optimierung</li>
-            <li>KI-Zitatanalyse, -Tracking und Reporting durch <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">crunchjunkie</a></li>
-            <li>Search-Authority-Aufbau</li>
+            <li><strong><a href="/de/services/seo/">SEO</a>:</strong> die technische Basis, Inhalte, die die Fragen von Käufern beantworten, sauber eingerichtete Sprachversionen. Googles AI Overviews und Gemini greifen auf Googles Index zurück, deshalb ist das die Untergrenze.</li>
+            <li><strong><a href="/de/services/ai-visibility/">KI-Sichtbarkeit (GEO)</a>:</strong> Zugang für KI-Crawler, Entitätsfakten und strukturierte Daten sowie ein fester Satz von Käuferfragen, je Engine gemessen. Am Anfang steht unser kostenloses <a href="/de/services/geo-audit/">GEO-Audit</a>.</li>
+            <li><strong>Digitale PR und Sichtbarkeit Ihrer Köpfe:</strong> weiter unten beschrieben, weil es dafür keine eigene Seite gibt.</li>
+            <li><strong>Reputationsmanagement:</strong> ebenfalls weiter unten.</li>
+            <li><strong><a href="/de/services/google-ads/">Google Ads</a> und <a href="/de/services/paid-social/">Paid Social</a>, wo sie helfen:</strong> Anfragen, während die Autorität wächst, Tests, welche Botschaften konvertieren, und Belege wie Fallstudien vor den richtigen Käufern.</li>
+            <li><strong><a href="/de/services/analytics/">Analytics und Tracking</a>:</strong> damit sich Anfragen und Umsatz auf die Arbeit zurückführen lassen.</li>
           </ul>
-          <h3>Markenautorität &amp; Online-Reputationsmanagement</h3>
-          <p>KI-Systeme vertrauen zunehmend auf etablierte Quellen. Wir kombinieren technische Optimierung mit strategischer Kommunikation, um die Glaubwürdigkeit aufzubauen, die Journalisten, Kunden, Analysten und KI-Modelle gleichermaßen überzeugt.</p>
+          <p>Nicht jeder Kunde braucht alle Bausteine. Den Umfang legen wir nach dem Audit fest.</p>
+          <h2>Digitale PR und Sichtbarkeit Ihrer Köpfe</h2>
+          <p>Google und KI-Engines stützen sich beide darauf, was andere über Sie sagen. PR zielt hier deshalb auf bestimmte Quellen, nicht auf Reichweite um ihrer selbst willen.</p>
           <ul>
-            <li>Digitale PR</li>
-            <li>Nachrichten- und Medienberichterstattung</li>
-            <li>Fachpublikationen</li>
-            <li>Executive Thought Leadership</li>
-            <li>Bewertungen und Reputationsmanagement</li>
-            <li>Markenerwähnungen</li>
-            <li>Aufbau digitaler Autorität</li>
+            <li><strong>Ausgangspunkt ist die Quellenkarte.</strong> Das Tracking zeigt, welche Publikationen, Verzeichnisse, Bewertungsportale und Foren die Engines bei den Fragen Ihrer Käufer zitieren, auch die, in denen Wettbewerber vorkommen und Sie nicht. Das sind die Ziele.</li>
+            <li><strong>Korrigieren, was schon im Netz steht.</strong> Alte Adressen, falsche Gründungsjahre und veraltete Beschreibungen in Verzeichnissen, auf Wikidata, Crunchbase, LinkedIn und Bewertungsplattformen. Widersprüche zwischen Quellen sind der Punkt, an dem falsche KI-Antworten entstehen.</li>
+            <li><strong>Redaktionen etwas bieten, das sie verwenden können.</strong> Eigene Daten, Einschätzungen von Fachleuten und Fallstudien mit überprüfbaren Zahlen, angeboten den Fachmedien Ihrer Branche, in den Sprachen, in denen Sie verkaufen.</li>
+            <li><strong>Ihre Fachleute sichtbar machen.</strong> Namentlich genannte Autorinnen und Autoren mit Autorenseiten und Person-Markup, LinkedIn-Profile, die zur Website passen, Fachbeiträge oder Vorträge, wo es passt. Käufer prüfen Menschen, und KI-Engines gewichten, wer hinter einer Aussage steht.</li>
           </ul>
-          <h3>Suche, Autorität &amp; Entscheidung</h3>
-          <p>Unser Flagship-Retainer-Programm integriert alle Disziplinen in eine koordinierte Strategie — für mehr Auffindbarkeit, stärkere Reputation und bessere Geschäftsergebnisse.</p>
+          <p>Wir kaufen keine Links und keine Platzierungen, und wir versprechen keine Berichterstattung. Das kann keine ehrliche Agentur.</p>
+          <h2>Reputationsmanagement</h2>
+          <p>Bewertungen und Sterne sind ebenfalls Belege, für Käufer und für die Engines, die sie zusammenfassen.</p>
           <ul>
-            <li>SEO</li>
-            <li>GEO-Marketing</li>
-            <li>LLM-Marketing</li>
-            <li>Digitale PR</li>
-            <li>Online-Reputationsmanagement</li>
-            <li>Executive Visibility</li>
-            <li>Authority Building</li>
+            <li><strong>Die Plattformen, die zählen:</strong> Google Unternehmensprofil für alles Lokale, dazu die Bewertungsportale, die Ihre Käufer lesen und KI-Engines zitieren.</li>
+            <li><strong>Ein fester Ablauf, um Bewertungen einzuholen</strong>, eingebaut in Ihre Prozesse statt als einmalige Aktion.</li>
+            <li><strong>Eine Antwort auf jede Bewertung,</strong> ob gut oder schlecht, in der Sprache, in der sie geschrieben wurde.</li>
+            <li><strong>Ein Auge auf die Antworten.</strong> Das Fehlerprotokoll hält fest, was jede KI-Engine über Sie sagt: falsche Preise, Leistungen, die Sie nicht anbieten, eine Verwechslung mit einem Unternehmen ähnlichen Namens. Jeder Fehler wird zu seiner wahrscheinlichen Quelle zurückverfolgt und dort korrigiert.</li>
           </ul>
-          <h2>Warum pmax?</h2>
-          <p>
-            Die meisten Agenturen sind Spezialisten in einer Disziplin — SEO, PR, digitales Marketing oder Brand. Wir glauben nicht, dass die heutige Suchlandschaft in Silos gelöst werden kann. Unsere Erfahrung reicht von Suchmarketing und digitaler Strategie bis zu Public Relations und Marken-Reputation — und all das setzen wir ein, um Unternehmen beim Aufbau nachhaltiger Autorität zu helfen, nicht kurzfristiger Rankings.
-          </p>
-          <p>
-            Denn Sichtbarkeit bedeutet heute nicht mehr nur Ranking. Es geht darum, die Marke zu werden, der Google vertraut, die KI zitiert und die Kunden wählen.
-          </p>
-          <p>Das ist Visibility Engineering.</p>
+          <h2>Was anders ist, als die Leistungen einzeln einzukaufen</h2>
+          <p>SEO, GEO, PR und Anzeigen bei vier Dienstleistern einzukaufen funktioniert, wenn bei Ihnen jemand die Zeit hat, alles zu koordinieren. Das ändert sich, wenn alles als ein Programm läuft:</p>
+          <ul>
+            <li><strong>Ein Satz Markenfakten.</strong> Was Sie tun, wo, für wen und seit wann, einmal formuliert und überall verwendet: auf der Website, in strukturierten Daten, Verzeichnisprofilen, Pressematerial und Anzeigen. Unserer lautet „eine Performance-Marketing-Agentur in Calvià, Mallorca, gegründet 2023“: kurz, überprüfbar und leicht für eine KI-Engine zu zitieren.</li>
+            <li><strong>PR dort, wo es für die Suche zählt.</strong> Berichterstattung wird nach den Quellen ausgewählt, die die Engines in Ihrer Branche zitieren und denen Google vertraut.</li>
+            <li><strong>Paid-Daten steuern Organic.</strong> Bei <a href="/de/cases/ledxpress/">LEDXpress</a> war das Google-Ads-Konto unser Testfeld für SEO: Paid zeigte, welche Keywords konvertieren, Organic baute auf den Gewinnern auf. Der Monatsumsatz stieg in acht Monaten um 365 %.</li>
+            <li><strong>Ein Backlog.</strong> Technische Korrekturen, Inhalte, PR und Anzeigen werden gegeneinander priorisiert, jeder Punkt mit einer verantwortlichen Person und einer Kennzeichnung, wie gut er belegt ist.</li>
+            <li><strong>Ein Bericht.</strong> Alle Kanäle nebeneinander mit den Anfragen, sodass Überschneidungen sichtbar werden statt doppelt gezählt. Bei einem <a href="/de/cases/energieversorger/">B2B-Energieversorger</a> zeigte sich, als organische und bezahlte Suche als ein Programm liefen, eine Überschneidung von mindestens 5 % auf Conversion-Ebene. Die organischen Impressionen stiegen um 31 %, die Paid-Search-Conversions um 52 %.</li>
+          </ul>
+          <p>Liegt Ihre Lücke nur an einer Stelle, etwa bei einem Werbekonto oder einem Tracking, das keine Anfragen zählt, kaufen Sie diese eine Leistung einzeln. Das sagen wir Ihnen im ersten Gespräch.</p>
+          <h2>Für wen es passt</h2>
+          <ul>
+            <li><strong>Marken, deren Käufer vor dem Kauf recherchieren</strong> und ihre Shortlist danach bilden, was andere sagen: B2B-Software und professionelle Dienstleistungen, Immobilien, Hotellerie, Gesundheit, Solar und andere überlegte Anschaffungen.</li>
+            <li><strong>Marken, die in mehr als einer Sprache verkaufen.</strong> Wir arbeiten auf Deutsch, Englisch und Spanisch, und eine Marke kann in einer Sprache gut beschrieben sein und in einer anderen fehlen oder falsch dargestellt werden.</li>
+            <li><strong>Unternehmen, bei denen die Menschen Teil des Produkts sind:</strong> Gründer, Partnerinnen und Fachleute, deren Ruf Käufer prüfen, bevor sie sich melden.</li>
+            <li><strong>Filial- und Franchisesysteme</strong>, in denen jeder Standort dieselbe Geschichte erzählen muss. Lokale Paid Search im <a href="/de/cases/luxaflex/">Luxaflex-Netz</a> mit mehr als 60 Franchisenehmern funktionierte, weil Anzeige, Landingpage, Ausstellung im Showroom und Telefonteam dasselbe sagten. Die Showroom-Besuche stiegen um 184 %.</li>
+            <li><strong>Marken nach einem Rebranding, einer Fusion oder dem Eintritt in einen neuen Markt</strong>, bei denen sich alte Fakten in Suchergebnissen und KI-Antworten halten.</li>
+          </ul>
+          <h2>Für wen es nicht passt</h2>
+          <ul>
+            <li><strong>Sie brauchen Anfragen in den nächsten Wochen.</strong> <a href="/de/services/google-ads/">Google Ads</a> kann innerhalb von Tagen Leads bringen. Autorität und KI-Antworten können das nicht.</li>
+            <li><strong>Sie sind im Netz bisher kaum präsent.</strong> KI-Engines können nicht zitieren, was es nicht gibt. Bauen Sie zuerst die Website und eine Grundpräsenz auf. Ob Sie an diesem Punkt stehen, zeigt Ihnen das GEO-Audit.</li>
+            <li><strong>Bei Ihnen hat niemand Zeit.</strong> PR braucht Input von Ihren Fachleuten und jemanden, der Zitate und Änderungen an der Website freigeben kann. In großen Organisationen ist die Freigabe oft der eigentliche Engpass, so wie beim Energieversorger oben.</li>
+            <li><strong>Sie wollen garantierte Berichterstattung oder eine garantierte KI-Empfehlung.</strong> Beides kann niemand ehrlich verkaufen.</li>
+          </ul>
+          <h2>Wie eine Zusammenarbeit abläuft</h2>
+          <ol>
+            <li><strong>Kostenloses Audit als Ausgangswert.</strong> Die meisten Kunden starten mit unserem <a href="/de/services/geo-audit/">GEO-Audit</a>: was KI-Plattformen über Sie sagen, auf welche Quellen sie sich stützen und wo Wettbewerber statt Ihnen auftauchen.</li>
+            <li><strong>Zuhören.</strong> Wir sprechen mit den Menschen, die verkaufen, die Website betreuen und als Fachleute für Sie sprechen könnten, und sammeln die Fragen, die Käufer stellen. Daraus entstehen der Fragensatz, den wir messen, und Ihr Markenfaktenblatt.</li>
+            <li><strong>Schriftlicher Plan, fester Umfang.</strong> Welche Disziplinen, Sprachen und Märkte, welche Quellen und Publikationen wir ansteuern und was zuerst passiert.</li>
+            <li><strong>Zuerst das Fundament.</strong> Tracking, das echte Anfragen zählt, Crawler-Zugang, strukturierte Daten, korrigierte Markenfakten im ganzen Netz. Unspektakulär, und alles andere hängt davon ab.</li>
+            <li><strong>Belege, Monat für Monat.</strong> Inhalte, PR, Bewertungen und die Sichtbarkeit Ihrer Fachleute, dazu Paid Media, wenn vereinbart. Jeden Monat neu priorisiert nach dem, was das Tracking zeigt.</li>
+            <li><strong>Quartalsweise Strategiebesprechung</strong> mit Ihrem Team, gemessen an Anfragen und Umsatz.</li>
+          </ol>
+          <h2>Was wir berichten</h2>
+          <p>Ein Bericht im Monat. Er enthält:</p>
+          <ul>
+            <li><strong>KI-Sichtbarkeit je Engine:</strong> Share of Voice mit der Zahl der Antworten hinter jedem Prozentwert, Zitate und Erwähnungen getrennt, Follow-up Survival (werden Sie nach der Folgefrage des Käufers noch empfohlen?), Wettbewerber bei denselben Fragen und das Fehlerprotokoll mit dem, was jede Engine falsch darstellt. Wir messen ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews für jeden Kunden und nehmen Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek dazu, wo Ihre Käufer sie nutzen.</li>
+            <li><strong>Organische Suche:</strong> Klicks, Impressionen und Positionen aus der Search Console, Marken- und Nicht-Marken-Suchen getrennt ausgewiesen.</li>
+            <li><strong>Autorität:</strong> erreichte Berichterstattung, Erwähnungen und Links, korrigierte Profile sowie Bewertungen und Sterne auf den vereinbarten Plattformen.</li>
+            <li><strong>Paid Media</strong>, wenn vereinbart: Ausgaben, Anfragen und Kosten pro Anfrage.</li>
+            <li><strong>Anfragen und Umsatz nach Quelle</strong>, einschließlich des Traffics, der aus KI-Antworten kommt, aus Ihrem Analytics.</li>
+            <li><strong>Das laufende Backlog</strong>, mit Status und verantwortlicher Person für jeden Punkt.</li>
+          </ul>
+          <p>KI-Antworten messen wir mit <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, einer Plattform für das Tracking von KI-Zitaten. Der Transparenz halber: Unser Gründer Philipp Enders hat sie mitgegründet. Das Tracking ist inklusive, und pmax.online messen wir genauso.</p>
+          <p>Rankings bekommen weniger Gewicht, als Sie vielleicht erwarten: Google passt die Ergebnisse für jede Person nach Sprache, Standort und Verlauf an, eine berichtete Position ist also nicht das, was jeder Käufer sieht. Mehr dazu in <a href="/de/blog/google-ranking-was-kunden-sehen/">Ihr Google-Ranking ist nicht das, was Ihre Kunden sehen</a>.</p>
+          <h2>Wie lange es dauert</h2>
+          <p>Das hängt von Ihrer Branche ab und davon, mit wie viel Autorität Sie starten. Deshalb versprechen wir keinen Zeitrahmen. Technische Korrekturen und berichtigte Fakten können sich früher zeigen, vor allem in Engines wie Perplexity, die live im Netz suchen. Berichterstattung zu verdienen und zu verändern, was KI-Modelle sagen, dauert länger. Wir lesen den Trend über Monate und geben Ihnen im ersten Gespräch eine ehrliche Einschätzung für Ihre Branche.</p>
+          <h2>Was es kostet</h2>
+          <p>Eine feste monatliche Pauschale, vorab vereinbart und abhängig vom Umfang: welche Disziplinen, wie viele Sprachen und Märkte und wie viel Content- und PR-Arbeit. Übliche Retainer liegen bei 1.500–5.000 € im Monat. Das Tracking der KI-Sichtbarkeit ist enthalten. Ist Paid Media Teil des Umfangs, zahlen Sie das Werbebudget aus Ihren eigenen Konten direkt an Google oder Meta, und wir berechnen nie einen Prozentsatz davon. pmax ist Google Partner und Meta Business Partner. Die Mindestlaufzeit beträgt drei Monate, danach ist der Vertrag monatlich kündbar. <a href="/de/blog/agency-pricing-honest/">Warum wir so abrechnen</a>.</p>
+          <h2>Weiterlesen</h2>
+          <ul>
+            <li><a href="/de/blog/what-is-generative-engine-optimisation/">Was ist Generative Engine Optimisation?</a></li>
+            <li><a href="/de/blog/how-to-get-mentioned-by-chatgpt/">So wird Ihr Unternehmen von ChatGPT, Perplexity und Gemini empfohlen</a></li>
+            <li><a href="/de/blog/perplexity-visibility/">Perplexity-Sichtbarkeit verbessern</a></li>
+            <li><a href="/de/blog/what-is-a-geo-audit/">Was ist ein GEO-Audit und wie führen Sie es selbst durch?</a></li>
+            <li><a href="/de/blog/ai-visibility-tracking-tools-2026/">KI-Sichtbarkeits-Tracking: was Sie prüfen sollten, bevor Sie für ein Tool zahlen</a></li>
+            <li><a href="/de/blog/performance-marketing-agency-vs-in-house/">Agentur oder Inhouse-Team: unsere ehrliche Einschätzung</a></li>
+          </ul>
+          <h2>Wo steht Ihre Marke heute?</h2>
+          <p>Schicken Sie uns Ihre Domain und die Fragen, die Ihre Käufer stellen. Sie bekommen das kostenlose GEO-Audit als Ausgangswert: was KI über Sie sagt, auf welche Quellen sie sich stützt und wo stattdessen Wettbewerber auftauchen. Wir sagen Ihnen außerdem offen, welche Teile von Visibility Engineering Sie tatsächlich brauchen. Unverbindlich. <a href="/de/contact/?topic=visibility-engineering">Audit anfragen</a></p>
         </>
       ),
+      relatedCase: { slug: 'energy-utility', variant: 'is-blue', title: 'B2B-Energieversorger: +52 % Paid-Search-Conversions, +31 % organische Impressionen, organische und bezahlte Suche als ein Programm' },
       faqs: [
-        { q: 'Ist pmax eine Generative Engine Optimisation Agentur?', a: 'Ja — GEO ist eine der Kerndisziplinen, die wir anbieten, eingebettet in unseren breiteren Visibility-Engineering-Ansatz gemeinsam mit SEO, digitaler PR und Reputationsmanagement. Wir betrachten KI-Sichtbarkeit als Teil einer umfassenderen Autoritätsstrategie, nicht als isolierte Leistung.' },
-        { q: 'Was ist der Unterschied zwischen SEO und Generative Engine Optimisation (GEO)?', a: 'SEO fokussiert auf das Ranking in klassischen Suchmaschinen wie Google. GEO fokussiert darauf, wie KI-Plattformen wie ChatGPT, Gemini und Perplexity Marken entdecken, zitieren und empfehlen. Beides sind keine Gegensätze — gutes SEO ist eine der Grundlagen von GEO, da KI-Modelle weiterhin stark auf gut optimierte, autoritative Web-Inhalte zurückgreifen.' },
-        { q: 'Brauche ich SEO noch, wenn ich in GEO investiere?', a: 'Ja. KI-Suchplattformen zitieren und fassen dieselbe Gruppe autoritativer, gut strukturierter Inhalte zusammen, die auch in der klassischen Suche ranken. Wer SEO zugunsten von GEO vernachlässigt, schwächt typischerweise beides.' },
-        { q: 'Wie messen Sie Erfolg in der Generative Engine Optimisation?', a: 'Wir nutzen crunchjunkie (crunchjunkie.io), um KI-Zitierungshäufigkeit, Share of Voice auf KI-Plattformen, Sentiment in KI-generierten Antworten und die Häufigkeit zu tracken, mit der eine Marke erscheint, wenn KI-Tools sie mit Wettbewerbern vergleichen. crunchjunkie ist auf KI-Sichtbarkeits-Tracking und -Reporting spezialisiert — Analysen, Daten und Insights sind im Rahmen jedes über pmax gebuchten Visibility-Engineering-Retainers kostenlos enthalten.' },
-        { q: 'Was ist Visibility Engineering?', a: 'Visibility Engineering ist der integrierte pmax-Ansatz für moderne Suchsichtbarkeit, der SEO, Generative Engine Optimisation (GEO), digitale PR und Online-Reputationsmanagement kombiniert. Anstatt diese als separate Leistungen zu behandeln, managen wir sie als eine koordinierte Strategie — denn Suchmaschinen und KI-Plattformen beurteilen Marken ganzheitlich, nicht anhand isolierter Signale.' },
-        { q: 'Kann ein Unternehmen ohne starkes SEO-Fundament in ChatGPT oder Google AI Overviews erscheinen?', a: 'Das ist unwahrscheinlich, zumindest nicht konsistent. KI-Plattformen bevorzugen Quellen, die bereits Expertise, Autorität und Trust-Signale im Web nachweisen — dieselben Signale, die traditionelles SEO und digitale PR aufzubauen anstreben.' },
-        { q: 'Wie lange dauert es, bis Generative Engine Optimisation Ergebnisse zeigt?', a: 'Die Zeiträume variieren je nach Branche und Ausgangspunkt. Da GEO auf denselben Trust- und Autoritätssignalen wie SEO und digitale PR basiert, sehen die meisten Marken spürbare Verbesserungen bei KI-Zitierungen über einen ähnlichen mehrmonatigen Zeitraum wie bei organischen SEO-Gewinnen — nicht über Nacht.' },
+        { q: 'Was ist Visibility Engineering?', a: 'Das Programm von pmax, das SEO, KI-Sichtbarkeit (GEO), digitale PR und Reputationsmanagement als einen Plan steuert, mit einem Backlog und einem Monatsbericht. Paid Search, Paid Social und Tracking kommen dazu, wo sie demselben Ziel dienen. So ist die Marke, die Google rankt, die KI-Engines beschreiben und Käufer überprüfen, dieselbe, gut belegte Marke.' },
+        { q: 'Was ist anders, als SEO, GEO und PR einzeln einzukaufen?', a: 'Ein einziger Satz Markenfakten wird überall verwendet, PR zielt auf die Quellen, auf die sich KI-Engines und Google in Ihrer Branche stützen, Paid-Daten fließen in organische Entscheidungen ein, und ein Bericht zeigt alle Kanäle neben Ihren Anfragen. Liegt Ihre Lücke nur an einer Stelle, kaufen Sie diese eine Leistung. Das sagen wir Ihnen dann auch.' },
+        { q: 'Ist pmax eine Agentur für Generative Engine Optimisation?', a: 'Ja. GEO gibt es einzeln als unsere Leistung KI-Sichtbarkeit, und es ist Teil jedes Visibility-Engineering-Programms. Visibility Engineering ergänzt digitale PR, die Sichtbarkeit Ihrer Fachleute und Reputationsarbeit und stimmt SEO und Paid Media auf denselben Plan ab.' },
+        { q: 'Brauche ich noch SEO, wenn ich in GEO investiere?', a: 'Ja. Googles AI Overviews und Gemini greifen auf Googles eigenen Index zurück, und KI-Engines zitieren viele derselben glaubwürdigen, gut strukturierten Quellen, die auch in der Suche ranken. Wer SEO zugunsten von GEO aufgibt, schwächt meist beides.' },
+        { q: 'Wie messen Sie Ergebnisse?', a: 'KI-Antworten messen wir mit CrunchJunkie, einer Plattform für das Tracking von KI-Zitaten, die unser Gründer Philipp Enders mitgegründet hat: ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews für jeden Kunden, dazu Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek, wo Ihre Käufer sie nutzen, jeweils mit der Zahl der Antworten hinter jedem Prozentwert. Search Console und Ihr Analytics decken den Rest ab, alles in einem Monatsbericht.' },
+        { q: 'Gehören Google Ads und Paid Social zu Visibility Engineering?', a: 'Wo sie demselben Ziel dienen, ja, im selben Plan, und die Pauschale spiegelt diesen Umfang. Das Werbebudget zahlen Sie aus Ihren eigenen Konten an Google oder Meta. Wir berechnen nie einen Prozentsatz davon. pmax ist Google Partner und Meta Business Partner.' },
+        { q: 'Was kostet Visibility Engineering?', a: 'Eine feste monatliche Pauschale, vorab vereinbart, üblicherweise 1.500–5.000 € im Monat, abhängig von den vereinbarten Disziplinen, der Zahl der Sprachen und Märkte und dem Umfang der Content- und PR-Arbeit. Das Tracking der KI-Sichtbarkeit ist enthalten. Die Mindestlaufzeit beträgt drei Monate, danach ist der Vertrag monatlich kündbar.' },
+        { q: 'Wie lange dauert es, und können Sie Ergebnisse garantieren?', a: 'Wir versprechen weder einen Zeitrahmen noch eine Platzierung. Technische Korrekturen und berichtigte Fakten können sich früher zeigen. Berichterstattung zu verdienen und zu verändern, was KI-Modelle über Sie sagen, dauert länger, in umkämpften Branchen noch länger. Presseberichte oder eine KI-Empfehlung kann niemand garantieren. Wir beheben, was in Ihrer Hand liegt, und berichten jeden Monat ehrlich über den Trend.' },
       ],
     },
     'geo-audit': {
-      metaTitle: 'GEO-Audit — KI-Sichtbarkeit Ihrer Marke prüfen | pmax',
-      metaDesc: 'pmax führt GEO-Audits durch: Wir zeigen Ihnen, was ChatGPT, Perplexity und Gemini über Ihre Marke sagen — und was Sie zuerst verbessern sollten. Erster Audit kostenlos.',
+      metaTitle: 'GEO-Audit — kostenloser KI-Sichtbarkeits-Check | pmax',
+      metaDesc: 'Kostenloses GEO-Audit: was ChatGPT, Perplexity, Gemini und Google AI Overviews über Ihre Marke sagen. Fünf Ebenen, schriftlicher Bericht, Ergebnisgespräch.',
       headline: <>GEO&#8209;Audit.</>,
-      deck: 'Finden Sie heraus, was ChatGPT, Perplexity und Gemini über Ihre Marke wissen — und ob davon irgendetwas stimmt.',
+      deck: 'Finden Sie heraus, was ChatGPT, Perplexity, Gemini und Googles AI Overviews über Ihre Marke sagen, ob davon irgendetwas stimmt und was Sie zuerst beheben sollten.',
       stats: [
-        { num: '51 %', label: 'der Verbraucher haben ihr Rechercheverhalten wegen generativer KI verändert — Gartner' },
-        { num: '4', label: 'KI-Plattformen, die wir prüfen: ChatGPT, Perplexity, Claude, Gemini' },
-        { num: '23+', label: 'KI-Assistenten und Suchtools, in denen Markenpräsenz heute zählt' },
-        { num: '0', label: 'Marken, die wissen, was KI über sie sagt — bevor sie es fragen' },
+        { num: '51 %', label: 'der Verbraucher sagen, generative KI hat ihr Rechercheverhalten verändert — Gartner' },
+        { num: '5', label: 'Ebenen, die wir prüfen, vom Crawler-Zugang bis zur Position gegenüber Wettbewerbern' },
+        { num: '5–7', label: 'Werktage von Ihrer Fragenliste bis zum schriftlichen Bericht' },
+        { num: '0 €', label: 'für das Erstaudit, inklusive 30 Minuten Ergebnisgespräch' },
       ],
       prose: (
         <>
           <h2>Was ein GEO-Audit ist</h2>
-          <p>
-            Ein GEO-Audit ist eine strukturierte Analyse der Art und Weise, wie KI-Plattformen Ihre Marke darstellen. Nicht was Ihre Website über Sie sagt &mdash; sondern was <em>ChatGPT, Perplexity, Claude und Gemini</em> über Sie sagen, wenn jemand danach fragt. Das ist nicht dasselbe, und die Lücke dazwischen ist oft größer, als Marken erwarten.
-          </p>
-          <p>
-            Im Unterschied zu einem SEO-Audit, der prüft, ob Suchmaschinen Ihre Seiten finden und ranken können, untersucht ein GEO-Audit, ob KI-Plattformen ein genaues, kohärentes Bild davon haben, wer Sie sind, was Sie tun und warum Sie relevant sind. Eine technisch einwandfreie Website kann trotzdem zu falschen, unvollständigen oder fehlenden KI-Antworten führen, wenn die zugrundeliegenden Autoritätssignale fehlen.
-          </p>
-          <p>
-            Das Ergebnis ist konkret: ein schriftlicher Bericht mit dem, was die KI über Sie sagt, welche Quellen sie heranzieht, wo sie Fehler macht, und eine priorisierte Liste der Maßnahmen. Wir zeigen auch, wo Mitbewerber erscheinen, wo Sie es nicht tun &mdash; das ist meistens der Befund, der am stärksten wirkt.
-          </p>
-
-          <h2>Was wir prüfen</h2>
-
-          <h3>KI-Crawlbarkeit</h3>
-          <p>
-            Können KI-Bots Ihre Inhalte überhaupt abrufen? Wir prüfen <code>robots.txt</code> auf Sperren für die Retrieval-Bots, die Live-KI-Zitate ermöglichen &mdash; <code>OAI-SearchBot</code>, <code>PerplexityBot</code>, <code>Claude-SearchBot</code> &mdash; sowie für Training-Crawler wie <code>GPTBot</code> und <code>Google-Extended</code>. Jede dieser Sperren ist in der Regel ein Fehler, und sie kommt häufiger vor als man denkt.
-          </p>
-
-          <h3>Content-Struktur und Zitierbarkeit</h3>
-          <p>
-            KI-Modelle zitieren, was sich zitieren lässt. Vage Markentexte finden nicht den Weg in KI-Antworten; spezifische, faktische, gut strukturierte Inhalte schon. Wir prüfen Ihre Website auf Definitionsparagraphen, konsistente Markenfakten, FAQ-Inhalte und kritischen Content, der JavaScript-abhängig gerendert wird &mdash; und damit für die meisten KI-Crawler unsichtbar ist.
-          </p>
-
-          <h3>Entity-Abdeckung</h3>
-          <p>
-            Wir prüfen schema.org-Markup (Organisation, Service, FAQPage, Person), NAP-Konsistenz in Verzeichnissen und Drittquellen-Erwähnungen in Quellen, denen KI-Plattformen vertrauen. Widersprüchliche Informationen über verschiedene Kanäle erhöhen das Halluzinationsrisiko. Wir finden, wo sie auftreten.
-          </p>
-
-          <h3>KI-Repräsentation</h3>
-          <p>
-            Wir führen einen strukturierten Prompt-Satz über ChatGPT, Perplexity, Claude und Gemini aus: direkte Markenanfragen, Kategorie-Anfragen, Wettbewerbsvergleiche und problemorientierte Fragen, die Ihre Kunden tatsächlich stellen. Wir dokumentieren, was die KI sagt, wie genau sie Sie beschreibt und welche Quellen sie zitiert. Das ist Ihre Ausgangslinie.
-          </p>
-
-          <h3>Wettbewerbspositionierung</h3>
-          <p>
-            Wo erscheinen Ihre Mitbewerber in KI-Antworten, wo Sie es nicht tun? Welche Drittquellen haben das meiste Gewicht in Ihrer Branche? Wir kartieren die Lücke zwischen Ihrem aktuellen Stand und dem, wo Sie sein sollten, und identifizieren die Maßnahmen mit dem höchsten Hebel.
-          </p>
-
-          <h2>crunchjunkie &mdash; das Tool, das wir nutzen</h2>
-          <p>
-            Wir verwenden <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">crunchjunkie</a> für das KI-Sichtbarkeits-Tracking. Es überwacht die Zitierungshäufigkeit auf KI-Plattformen, verfolgt den Share of Voice gegenüber Wettbewerbern und misst das Brand-Sentiment in KI-generierten Antworten. Es ist das Nächste, was es derzeit zu Search Console für KI-Suche gibt &mdash; vor wenigen Wochen öffentlich verfügbar geworden, und wir setzen es seitdem in der Kundenarbeit ein.
-          </p>
-          <p>
-            Beim kostenlosen ersten Audit führen wir Ihre Domain durch crunchjunkie, bevor wir irgendetwas anderes tun. Das gibt uns einen Sichtbarkeits-Snapshot, der den Rest des Audits auf eine belastbare Grundlage stellt statt auf Eindrücke.
-          </p>
-          <p>
-            Für Kunden, die in ein laufendes Programm wechseln, ist crunchjunkie-Tracking inklusive. Monatliche Berichte zeigen, ob die Maßnahmen wirken, welche Plattformen zuerst reagieren und wo neue Lücken entstehen, wenn KI-Modelle aktualisiert werden.
-          </p>
+          <p>Ein GEO-Audit ist eine strukturierte Prüfung, wie KI-Plattformen Ihre Marke darstellen. Nicht, was Ihre Website über Sie sagt, sondern was <em>ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews</em> antworten, wenn ein Käufer nach Ihnen oder Ihrer Kategorie fragt. Beides liegt oft weiter auseinander, als Marken erwarten. Und die häufigste Überraschung ist nicht, dass die KI etwas falsch sagt, sondern dass sie gar nichts sagt.</p>
+          <p>Ein SEO-Audit fragt, ob Suchmaschinen Ihre Seiten finden und ranken können. Ein GEO-Audit fragt, was KI-Plattformen über Ihre Marke glauben, woher sie das haben und ob es stimmt. KI-Modelle ranken keine Seiten, sie bauen Antworten aus Quellen, die sie für glaubwürdig halten. Beschreiben zu wenige davon Ihr Unternehmen, fehlt auch eine technisch saubere Website in der Antwort.</p>
+          <p>Das ist wichtig, weil Käufer inzwischen fragen. <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Laut einer Gartner-Umfrage sagen 51 % der Verbraucher, dass generative KI ihr Rechercheverhalten verändert hat</a>. Das Audit zeigt, was sie hören, wenn sie nach Ihnen fragen.</p>
+          <h2>Für wen es ist</h2>
+          <p>Am meisten bringt das Audit dort, wo Käufer vor dem Kauf recherchieren: B2B-Software und professionelle Dienstleistungen, Immobilien, Hotellerie, Gesundheit, Solar und andere überlegte Anschaffungen. Gute Zeitpunkte dafür:</p>
+          <ul>
+            <li><strong>Bevor Sie Geld in KI-Sichtbarkeit investieren</strong>, damit der Plan von einem Ausgangswert ausgeht und nicht von einer Vermutung.</li>
+            <li><strong>Nach einem Rebranding, dem Eintritt in einen neuen Markt oder einer wichtigen neuen Leistung.</strong> KI-Antworten spiegeln das Netz, wie es war, und alte Fakten halten sich.</li>
+            <li><strong>Wenn Sie in mehr als einer Sprache verkaufen.</strong> Wir arbeiten auf Deutsch, Englisch und Spanisch, und eine Marke kann in einer Sprache gut beschrieben sein und in einer anderen fehlen.</li>
+          </ul>
+          <h2>Wie es beginnt</h2>
+          <p>Wir brauchen zwei Dinge von Ihnen: Ihre Domain und die fünf bis zehn Fragen, die Ihre Kunden Ihrer Meinung nach stellen, bevor sie kaufen. Alles andere recherchieren wir selbst. Wenn Sie wissen, an welche Wettbewerber Sie Aufträge verlieren, sagen Sie es uns. Wenn nicht, zeigt das Audit, wen die KI stattdessen nennt.</p>
+          <p>Ab dem Moment, in dem wir beides haben, dauert das Audit fünf bis sieben Werktage. Schriftlicher Bericht und Ergebnisgespräch folgen in derselben Woche.</p>
+          <h2>Was wir prüfen: fünf Ebenen</h2>
+          <h3>1. Erreichbarkeit für KI-Crawler</h3>
+          <p>Kommen KI-Bots überhaupt an Ihre Inhalte? Wir prüfen die <code>robots.txt</code> auf die Bots, die Seiten für Live-Antworten abrufen (<code>OAI-SearchBot</code>, <code>PerplexityBot</code>, <code>Claude-SearchBot</code>), auf die Abrufe, die ausgelöst werden, wenn ein Nutzer nach einer Seite fragt (<code>ChatGPT-User</code>, <code>Claude-User</code>), und auf die Trainings-Crawler (<code>GPTBot</code>, <code>ClaudeBot</code>, <code>Google-Extended</code>). Dann prüfen wir, was die <code>robots.txt</code> nicht zeigt: Firewall- und Bot-Management-Regeln, die KI-Crawler blockieren können, ohne dass das Marketing davon weiß. Deshalb rufen wir Ihre wichtigsten Seiten mit dem User-Agent jedes Bots auf, statt nur die Datei zu lesen.</p>
+          <h3>2. Zitierfähigkeit der Inhalte</h3>
+          <p>KI-Modelle zitieren, was sich zitieren lässt. „Eine führende Agentur für innovative Lösungen“ schafft es nie in eine Antwort, „eine Performance-Marketing-Agentur in Calvià auf Mallorca, gegründet 2023“ schon. Wir suchen auf jeder zentralen Leistungsseite nach einem klaren Absatz, der sagt, was Sie sind, nach überprüfbaren Aussagen, nach FAQ-Inhalten, die echte Fragen beantworten, und nach Markenfakten, die auf jeder Seite gleich lauten. Außerdem prüfen wir, ob wichtige Inhalte erst nach dem Ausführen von JavaScript erscheinen. Viele KI-Crawler führen es nicht aus, für sie gibt es diese Inhalte dann nicht.</p>
+          <h3>3. Abdeckung als Entität</h3>
+          <p>Eine Entität ist etwas, das KI-Modelle erkennen und einordnen können: Ihr Unternehmen, Ihre Gründer, Ihre Produkte. Wir prüfen Ihr schema.org-Markup (Organization oder LocalBusiness, Service, FAQPage, Person), ob Name, Adresse und Telefonnummer im Google-Unternehmensprofil und in Verzeichnissen übereinstimmen und wie Sie in den fremden Quellen auftauchen, die KI-Engines in Ihrer Kategorie zitieren: LinkedIn, Wikidata, Crunchbase, Bewertungsplattformen und Fachmedien. Widersprüche zwischen diesen Quellen, etwa zwei verschiedene Gründungsjahre, sind der Ursprung falscher Antworten. Wir listen jeden auf, mit der Stelle, an der er steht.</p>
+          <h3>4. Darstellung in KI-Antworten</h3>
+          <p>Die Ebene, die die meisten Marken auslassen. Aus Ihren Fragen bauen wir ein strukturiertes Prompt-Set und stellen es ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews: Ihr Markenname allein, Kategorie-Anfragen („beste [Leistung] in [Ort]“), Vergleiche mit namentlich genannten Wettbewerbern und die Fragen, die Käufer zum Problem stellen, bevor sie überhaupt Marken kennen. Zu jeder Antwort halten wir fest, ob Sie vorkommen, wie Sie beschrieben werden, welche Fakten genannt und welche Quellen zitiert werden und was falsch ist.</p>
+          <p>Die üblichen Befunde: ein falsches Gründungsjahr oder ein falscher Standort, eine Beschreibung, die Sie mit einer ähnlich heißenden Firma verwechselt, Fähigkeiten, die Ihnen zugeschrieben werden, aber jemand anderem gehören, oder gar keine Erwähnung.</p>
+          <h3>5. Position gegenüber Wettbewerbern</h3>
+          <p>Wer wird genannt, wo Sie fehlen, in welchem Zusammenhang und in welchem Ton? Welche fremden Quellen haben in Ihrer Kategorie das meiste Gewicht? Das zeigt, wie KI-Engines Ihren Markt sehen und wo sich der Aufbau von Belegen zuerst auszahlt. Meist ist das der Befund, der am meisten bewegt.</p>
+          <h2>Wie wir messen</h2>
+          <p>Für die Website-Prüfung und die KI-Antworten nutzen wir <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, eine Plattform für das Tracking von KI-Zitaten. Der Transparenz halber: Unser Gründer Philipp Enders hat sie mitgegründet.</p>
+          <p>Die Website-Prüfung läuft über das GEO-Audit von CrunchJunkie. Es bewertet eine Website von 0 bis 100 in fünf Kategorien, gewichtet danach, wie gut belegt ist, dass sie Zitate beeinflussen: Zugang für KI-Crawler (30), Zugänglichkeit der Inhalte (30), strukturierte Daten (20), technische SEO-Grundlagen (15) und <code>llms.txt</code> (5). Dasselbe Audit lassen wir auch für pmax.online laufen. Ein Score ist ein Ausgangspunkt, kein Urteil. Deshalb prüfen wir jeden Befund von Hand, bevor er in Ihren Bericht kommt.</p>
+          <p>Die KI-Antworten verlangen mehr Sorgfalt, weil sie nicht deterministisch sind: Wer dieselbe Frage zweimal stellt, bekommt womöglich andere Marken genannt. Deshalb gilt:</p>
+          <ul>
+            <li><strong>Wiederholte Abfragen, mit ausgewiesener Stichprobe.</strong> Zu jedem Prozentwert steht, wie viele Antworten dahinterstehen. Ein Wert aus einer Handvoll Antworten ist ein Hinweis, kein Ergebnis.</li>
+            <li><strong>Nennungen und Zitate getrennt.</strong> In der Antwort genannt und als Quelle verlinkt zu werden hat verschiedene Ursachen und verlangt verschiedene Maßnahmen.</li>
+            <li><strong>Datiert und wiederholbar.</strong> Jeder Prompt, jede Engine und jedes Datum wird festgehalten, damit sich das Audit später gegen denselben Ausgangswert wiederholen lässt.</li>
+          </ul>
+          <h2>Was Sie bekommen</h2>
+          <ul>
+            <li><strong>Einen schriftlichen Bericht</strong> mit Befunden zu jeder der fünf Ebenen, so geschrieben, dass Entwickler und Marketing gleichermaßen damit arbeiten können.</li>
+            <li><strong>Ein Fehlerprotokoll:</strong> was jede Engine über Sie sagt, welche Fakten falsch sind und woher die falsche Version wahrscheinlich stammt.</li>
+            <li><strong>Eine Quellenkarte:</strong> die Seiten und Plattformen, auf die KI-Engines für Ihre Marke und Ihre Kategorie zurückgreifen, auch die, die Wettbewerber zitieren und Sie nicht.</li>
+            <li><strong>Eine priorisierte Liste der Maßnahmen.</strong> Jeder Punkt hat einen Verantwortlichen (Entwicklung, Content-Team oder PR) und eine Angabe zur Beweislage: durch veröffentlichte Forschung gestützt, von der Plattform selbst dokumentiert, aufkommende Konvention oder sinnvolle Faustregel. So entscheiden Sie, wo Sie Aufwand investieren, und wissen, worauf er beruht.</li>
+            <li><strong>Eine ehrliche Einschätzung zum Zeitrahmen.</strong> Ein blockierter Crawler oder fehlendes Markup ist schnell behoben. Zu verändern, was Modelle über Sie sagen, dauert über Belege auf fremden Websites deutlich länger, und wie lange, hängt von Ihrer heutigen Autorität ab.</li>
+            <li><strong>Ein 30-minütiges Ergebnisgespräch</strong>, in dem wir die Befunde durchgehen und Ihre Fragen beantworten.</li>
+          </ul>
+          <h2>Was nach dem Audit passiert</h2>
+          <p>Der Ausgangswert gehört Ihnen, egal wie Sie sich entscheiden. Drei Wege sind sinnvoll:</p>
+          <ul>
+            <li><strong>Sie setzen es intern um.</strong> Der Bericht ist so geschrieben, dass Ihr Team ihn ohne uns abarbeiten kann.</li>
+            <li><strong>Sie setzen die Maßnahmen mit uns um.</strong> Das ist unser Programm für <a href="/de/services/ai-visibility/">KI-Sichtbarkeit</a>: Grundlagen, Belege, denen KI-Engines vertrauen, und monatliches Tracking gegen den Ausgangswert aus dem Audit. Eine feste Monatspauschale, vorab vereinbart, meist 1.500–5.000 € im Monat, je nach Sprachen, Prompts, Engines und Umfang der Content- und PR-Arbeit. Das Tracking ist enthalten. Mindestlaufzeit drei Monate, danach monatlich kündbar.</li>
+            <li><strong>Sie gehen breiter vor.</strong> Liegt die Lücke eher bei Reputation und Autorität als bei der Technik, gehören PR, Sichtbarkeit der Geschäftsführung und Reputationsarbeit zu <a href="/de/services/visibility-engineering/">Visibility Engineering</a>.</li>
+          </ul>
+          <p>Modelle werden aktualisiert und das Zitierverhalten verschiebt sich, ein Audit ist also eine Momentaufnahme. Als Faustregel: einmal im Quartal ein gründliches Audit, einmal im Monat ein leichterer Blick auf die KI-Antworten.</p>
+          <h2>Wann ein GEO-Audit nicht der richtige Schritt ist</h2>
+          <ul>
+            <li><strong>Sie sind im Netz noch kaum präsent.</strong> Das Audit würde nur bestätigen, dass die KI nichts über Sie sagt. Bauen Sie zuerst die Website und eine Grundpräsenz auf fremden Plattformen auf. Steht es so bei Ihnen, sagen wir es Ihnen vorab.</li>
+            <li><strong>Ihre Käufer recherchieren nicht.</strong> Bei Impuls- oder Niedrigpreiskäufen bringen bezahlte Kanäle fürs gleiche Geld meist mehr.</li>
+            <li><strong>Sie brauchen Anfragen in den nächsten Wochen.</strong> <a href="/de/services/google-ads/">Google Ads</a> kann innerhalb weniger Tage Leads bringen. Weder das Audit noch die Maßnahmen danach können das.</li>
+            <li><strong>Sie wollen eine garantierte Platzierung.</strong> Kein Audit und keine Agentur kann dafür sorgen, dass ChatGPT Sie empfiehlt. Das Audit zeigt, was in Ihrer Hand liegt.</li>
+          </ul>
+          <h2>Sie wollen erst selbst nachsehen?</h2>
+          <p>Unser Leitfaden <a href="/de/blog/what-is-a-geo-audit/">Was ist ein GEO-Audit und wie führen Sie es durch?</a> enthält die vollständige Checkliste. Für Maßnahmen je Engine lesen Sie <a href="/de/blog/perplexity-visibility/">Perplexity-Sichtbarkeit verbessern</a> und <a href="/de/blog/how-to-get-mentioned-by-chatgpt/">So wird Ihr Unternehmen von ChatGPT, Perplexity und Gemini empfohlen</a>. Für die Disziplin als Ganzes: <a href="/de/blog/what-is-generative-engine-optimisation/">Was ist Generative Engine Optimisation?</a> Und bevor Sie für ein Tracking-Tool zahlen, auch für unseres: <a href="/de/blog/ai-visibility-tracking-tools-2026/">was Sie vor dem Kauf prüfen sollten</a>.</p>
         </>
       ),
       faqs: [
-        { q: 'Was ist in einem GEO-Audit von pmax enthalten?', a: 'Ein GEO-Audit von pmax umfasst fünf Ebenen: KI-Crawlbarkeit (robots.txt, Bot-Zugang), Content-Zitierbarkeit (strukturierte, zitierfähige Inhalte und Schema-Markup), Entity-Abdeckung (konsistente Markenpräsenz in Verzeichnissen und Drittquellen), KI-Repräsentation (was ChatGPT, Perplexity, Claude und Gemini über Sie sagen) und Wettbewerbspositionierung (wo Mitbewerber erscheinen, wo Sie es nicht tun). Der erste Audit umfasst einen schriftlichen Bericht und ein 30-minütiges Gespräch zur Erläuterung der Befunde.' },
-        { q: 'Wie lange dauert ein GEO-Audit?', a: 'Der erste Audit dauert fünf bis sieben Werktage ab dem Zeitpunkt, an dem wir Zugang zu Ihrer Domain und den nötigen Informationen haben. Schriftlicher Bericht und Auswertungsgespräch folgen innerhalb derselben Woche.' },
-        { q: 'Ist der erste Audit wirklich kostenlos?', a: 'Ja. Für jede Marke, die eine Zusammenarbeit mit pmax erwägt, führen wir einen kostenlosen ersten GEO-Sichtbarkeits-Snapshot durch — mit crunchjunkie, unserem eigenen KI-Tracking-Tool. Er zeigt Ihre aktuelle Zitierrate auf den wichtigsten KI-Plattformen, welche Quellen KI über Sie heranzieht und wo die größten Lücken sind. Kein Auftrag, kein Sales-Pitch.' },
-        { q: 'Was benötigen Sie von uns für den Audit?', a: 'Ihren Domainnamen und die fünf bis zehn Suchanfragen, die Ihre Kunden Ihrer Meinung nach stellen, bevor sie kaufen. Den Rest recherchieren wir selbst.' },
-        { q: 'Was passiert nach dem Audit?', a: 'Sie erhalten einen schriftlichen Bericht mit konkreten Befunden für jede Ebene, eine priorisierte Liste der wichtigsten Maßnahmen und eine ehrliche Einschätzung, wie lange eine Verbesserung angesichts Ihrer aktuellen Autoritätsbasis realistischerweise dauert. Falls Sie die Umsetzung gemeinsam angehen möchten, besprechen wir das gerne. Falls Sie die Befunde intern weiterverarbeiten möchten, ist das ebenfalls in Ordnung.' },
-        { q: 'Brauche ich eine laufende Zusammenarbeit, oder reicht ein einmaliger Audit?', a: 'Ein einmaliger Audit ist möglich. Die meisten Kunden, die beim Audit erhebliche Lücken finden, entscheiden sich für ein laufendes Programm — weil der Audit das Problem diagnostiziert und das Retainer es behebt. Eine Verpflichtung entsteht durch den kostenlosen ersten Audit nicht.' },
-        { q: 'Ist ein GEO-Audit für eine junge Marke sinnvoll?', a: 'Das kommt darauf an. Wenn Sie noch kaum Web-Präsenz haben, wird der Audit das bestätigen — und die Priorität liegt dann beim Aufbau dieser Präsenz, nicht bei der KI-Repräsentation. Haben Sie bereits eine etablierte Online-Präsenz und wissen noch nicht, wie KI Sie beschreibt, ist der Audit meist aufschlussreich. Wir sagen Ihnen ehrlich vorab, ob es der richtige Schritt ist.' },
+        { q: 'Was umfasst ein GEO-Audit von pmax?', a: 'Fünf Ebenen: Erreichbarkeit für KI-Crawler (kommen KI-Bots an Ihre Seiten), Zitierfähigkeit der Inhalte (lassen sich Ihre wichtigsten Fakten zitieren), Abdeckung als Entität (werden Sie im Netz einheitlich beschrieben), Darstellung in KI-Antworten (was ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews über Sie sagen) und Position gegenüber Wettbewerbern (wer genannt wird, wo Sie fehlen). Sie bekommen einen schriftlichen Bericht mit Fehlerprotokoll, Quellenkarte und priorisierter Maßnahmenliste sowie ein 30-minütiges Ergebnisgespräch.' },
+        { q: 'Was unterscheidet ein GEO-Audit von einem SEO-Audit?', a: 'Ein SEO-Audit prüft, ob Suchmaschinen Ihre Seiten finden, verstehen und ranken können. Ein GEO-Audit prüft, was KI-Plattformen über Ihre Marke glauben, woher sie das haben und ob es stimmt. Die Grundlagen überschneiden sich, aber auch eine technisch saubere Website kann falsch oder gar nicht beschrieben werden, weil KI-Modelle Antworten aus Quellen bauen, die sie für glaubwürdig halten, nicht aus Rankings.' },
+        { q: 'Wie lange dauert ein GEO-Audit?', a: 'Fünf bis sieben Werktage ab dem Moment, in dem wir Ihre Domain und Ihre Liste mit Kundenfragen haben. Schriftlicher Bericht und 30-minütiges Ergebnisgespräch folgen in derselben Woche.' },
+        { q: 'Ist das erste GEO-Audit wirklich kostenlos?', a: 'Ja. Das Erstaudit kostet einschließlich schriftlichem Bericht und Ergebnisgespräch nichts, ohne Verpflichtung und ohne Verkaufsgespräch. Wir führen es mit CrunchJunkie durch, der Plattform für das Tracking von KI-Zitaten, die wir für unsere gesamte Arbeit an der KI-Sichtbarkeit nutzen. Unser Gründer Philipp Enders hat sie mitgegründet.' },
+        { q: 'Was brauchen Sie von uns für das Audit?', a: 'Ihre Domain und die fünf bis zehn Fragen, die Ihre Kunden Ihrer Meinung nach stellen, bevor sie kaufen. Alles andere recherchieren wir selbst. Hilfreich sind außerdem die Wettbewerber, an die Sie Aufträge verlieren, und die Sprachen, in denen Sie verkaufen.' },
+        { q: 'Welche KI-Engines deckt das Audit ab?', a: 'ChatGPT, Perplexity, Gemini, Claude und Googles AI Overviews, dieselben Engines, die wir für jeden Kunden in der KI-Sichtbarkeit messen. CrunchJunkie deckt außerdem Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek ab, und diese nehmen wir dazu, wo Ihre Käufer sie nutzen.' },
+        { q: 'Was passiert nach dem Audit? Brauche ich einen Retainer?', a: 'Nein. Sie können den Bericht intern umsetzen, er ist so geschrieben, dass Ihr Team ihn ohne uns abarbeiten kann. Wenn wir die Arbeit übernehmen sollen, ist das unser Programm für KI-Sichtbarkeit: eine feste Monatspauschale, vorab vereinbart, meist 1.500–5.000 € im Monat, mit Tracking und dem Audit als Ausgangswert. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
+        { q: 'Ist ein GEO-Audit für eine junge Marke sinnvoll?', a: 'Das kommt darauf an. Mit sehr wenig Präsenz im Netz bestätigt das Audit nur, dass die KI nichts über Sie sagt. Bauen Sie dann zuerst die Website und eine Grundpräsenz auf fremden Plattformen auf. Haben Sie eine etablierte Präsenz, die Sie noch nie geprüft haben, ist das Audit meist aufschlussreich. Wir sagen Ihnen das vorab ehrlich.' },
       ],
     },
   } as Record<string, ServiceDetail>,
 
   industries: {
-    metaTitle: '10 Branchen-Strategien — digitales Marketing | pmax',
-    metaDesc: 'Maßgeschneidertes Digitalmarketing für 10 Branchen: E-Commerce, Immobilien, Gesundheit, Hotellerie, Erneuerbare, Yachting, HR, Einzelhandel, Automotive und Energie.',
+    metaTitle: 'Branchen: wie sich unsere Methode anpasst | pmax',
+    metaDesc: 'Was sich bei Tracking, Kanälen und Messung ändert: für E-Commerce, Immobilien, Gesundheit, Energie, Erneuerbare, Hotellerie und vier weitere Branchen.',
     eyebrow: 'Branchen, mit denen wir arbeiten',
-    title: <>Dieselbe Methode.<br />Zehn <em>Branchen</em>.</>,
-    deck: 'Wir spielen keine Generalisten. Über die Jahre haben wir tiefe Playbooks für zehn Branchen aufgebaut — jede mit eigenem Kaufzyklus, eigenen Regularien, eigener Wettbewerbsdynamik und eigener Definition eines guten Leads.',
+    title: <>Eine Methode.<br />Zehn <em>Branchen</em>.</>,
+    deck: 'Die Methode bleibt gleich: herausfinden, was ein echter Kunde wert ist, sicherstellen, dass die Werbeplattformen das Richtige zählen, und dann dort investieren, wo die Kaufabsicht liegt. Von Branche zu Branche ändert sich, was als echter Kunde gilt, wie lange die Entscheidung dauert, welchen Kanal Käufer nutzen und was die Regeln erlauben.',
+    intro: (
+      <>
+        <h2>Wie sich die Methode je Branche ändert</h2>
+        <p>Bevor eine Kampagne startet, beantworten wir vier Fragen. Die Antworten sind in jeder Branche andere, und sie bestimmen das meiste, was danach kommt.</p>
+        <ol>
+          <li><strong>Was zählt als Conversion?</strong> Für einen Shop ein Verkauf mit seiner Marge. Für einen Makler ein Eigentümer, der eine Bewertung anfragt. Für ein Hotel eine Direktbuchung. Für einen Energieversorger mit Geschäftskunden ein vertriebsqualifizierter Lead. Liegt man hier falsch, kauft Smart Bidding mehr vom Falschen: In unserer <a href="/de/cases/schulungsanbieter-google-ads/">Fallstudie zum Schulungsanbieter</a> zählte das Konto Seitenaufrufe als Leads.</li>
+          <li><strong>Wie lange dauert die Entscheidung?</strong> Im E-Commerce meist Tage, bei Immobilien, Erneuerbaren und B2B-Energie Monate. Lange Entscheidungen brauchen CRM-Phasen, die als Offline-Conversions an die Plattformen zurückgehen, sonst lernen diese aus Formulareinträgen statt aus Kunden. Die Methode steht in <a href="/de/blog/crm-conversion-imports/">Hören Sie auf, auf Formulare zu optimieren</a>.</li>
+          <li><strong>Wo liegt die Kaufabsicht?</strong> In der Suche, wenn Menschen bereits nach einem Anbieter suchen. Auf LinkedIn, wenn der Käufer über seine Funktion definiert ist. Auf Meta, wenn das Produkt gesehen werden muss, und mit Filter, wenn es um Leads geht.</li>
+          <li><strong>Was erlauben die Regeln?</strong> Werberichtlinien im Gesundheitsbereich, regulierte Sprache in der Energiebranche und Einwilligungsregeln fürs Tracking in der EU.</li>
+        </ol>
+        <p>Philipp Enders, unser Gründer, betreut Konten weiterhin selbst. Wir arbeiten auf Deutsch, Englisch und Spanisch von Calvià auf Mallorca aus, zu einer festen Monatspauschale, die sich weder nach Ihrer Branche noch nach Ihrem Werbebudget richtet.</p>
+      </>
+    ),
     items: [
-      { slug: 'ecommerce', num: '01', badge: 'Am aktivsten', title: 'E-Commerce', deck: 'DTC, Marktplatz und Omni-Channel-Handel. Feed-Optimierung, Performance Max, Paid-Social-Creative — der komplette Umsatz-Stack.', variant: 'is-mint', featured: true },
-      { slug: 'real-estate', num: '02', title: 'Immobilien', deck: 'Bewertungs-Lead-Gen, Listing-Portale, CRM-Integration. Für Agenturen, die an internationale Käufer verkaufen.', variant: 'is-slate' },
-      { slug: 'healthcare', num: '03', title: 'Gesundheit', deck: 'DTC-Kliniken, Telemedizin und ästhetische Medizin. Regulatorik-bewusste Texte, DSGVO-konformes Tracking, mehrsprachige Patientenreisen.', variant: 'is-outlined' },
-      { slug: 'renewables', num: '04', title: 'Erneuerbare Energien', deck: 'Solar, Wärmepumpen und EV-Infrastruktur. Lange Kaufzyklen, technische Käufer, sechsstellige Lead-Werte.', variant: 'is-violet' },
-      { slug: 'boating', num: '05', title: 'Yachting & Bootssport', deck: 'Charter, Brokerage und Marinas auf den Balearen und im Mittelmeer. Saisonale Mediaplanung in allen Sprachen, in denen Ihre Gäste buchen.', variant: 'is-yellow' },
-      { slug: 'hr', num: '06', title: 'HR & Recruiting', deck: 'B2B-SaaS, Recruiting-Marketing, Employer Branding. LinkedIn ist meist der Leitkanal; alles andere unterstützt ihn.', variant: 'is-pink' },
-      { slug: 'retail', num: '07', title: 'Einzelhandel', deck: 'Multi-Location-Einzelhandel. Local Inventory Ads, In-Store-Conversion-Tracking, geo-getargeted Meta und Google.', variant: 'is-blue' },
-      { slug: 'automotive', num: '08', title: 'Automotive', deck: 'Neu, gebraucht, EV. Händlergruppen, die mehr Probefahrten erzielen — ohne mehr Headcount.', variant: 'is-orange' },
-      { slug: 'energy', num: '09', title: 'Energie', deck: 'Versorgermarketing, Demand Response, B2B-Energiedienstleistungen. Lange Sales-Cycles, komplexe Value Propositions.', variant: 'is-slate' },
-      { slug: 'hospitality', num: '10', title: 'Hotellerie', deck: 'Hotels, Resorts und Ferienvermietung. Direktbuchungen, OTA-Abhängigkeit reduzieren, mehrsprachige Creatives.', variant: 'is-outlined' },
+      {
+        slug: 'ecommerce', num: '01', title: 'E-Commerce', variant: 'is-mint',
+        deck: 'Das Ziel ist nicht Umsatz, sondern Marge. Wir spielen Produktmargen als Conversion-Werte zurück, behandeln den Produktfeed als Schaufenster und verhindern, dass Performance Max Geld für Markensuchen ausgibt, die Sie ohnehin gewinnen.',
+        links: [
+          { href: '/de/industries/ecommerce/', label: 'E-Commerce-Marketing' },
+          { href: '/de/cases/ledxpress/', label: 'LEDXpress: +365 % Monatsumsatz in acht Monaten durch SEO' },
+          { href: '/de/cases/gabionas/', label: 'Gabiona: +27 % Google-Ads-Umsatz bei gleichem Budget' },
+        ],
+      },
+      {
+        slug: 'real-estate', num: '02', title: 'Immobilien', variant: 'is-slate',
+        deck: 'Die wichtigen Leads sind der Eigentümer, der eine Bewertung anfragt, und der Käufer, der anruft. Mandat oder Buchung folgen Monate später. Formulargestaltung, Anruf-Tracking und CRM-Rückmeldung zählen mehr als Gebote, und auf Mallorca suchen Käufer in mehreren Sprachen.',
+        links: [
+          { href: '/de/industries/real-estate/', label: 'Immobilienmarketing' },
+          { href: '/de/cases/unisono/', label: 'Unisono Luxury Homes: +183 % Klicks auf die Telefonnummer im Jahresvergleich' },
+          { href: '/de/blog/real-estate-lead-gen/', label: 'Warum Ihr Formular das Problem ist' },
+        ],
+      },
+      {
+        slug: 'healthcare', num: '03', title: 'Gesundheit', variant: 'is-outlined',
+        deck: 'Werberichtlinien unterscheiden sich nach Land und Behandlung, Vertrauen ist das Produkt, und Gesundheitsdaten dürfen nie bei einer Werbeplattform landen. Wir schreiben regelkonform, bauen Inhalte, die zeigen, wer dahintersteht, und setzen einwilligungsbasiertes, serverseitiges Tracking auf.',
+        links: [
+          { href: '/de/industries/healthcare/', label: 'Gesundheitsmarketing' },
+          { href: '/de/cases/primundus/', label: 'PRIMUNDUS: regionales SEO für einen deutschen Pflegeanbieter, +182 % Klicks in sechs Monaten' },
+        ],
+      },
+      {
+        slug: 'renewables', num: '04', title: 'Erneuerbare Energien', variant: 'is-violet',
+        deck: 'Photovoltaik, Wärmepumpen und Wallboxen für Eigenheimbesitzer und kleine Betriebe. Käufer überlegen monatelang, vergleichen Angebote und fragen zuerst nach der Förderung. Suche schlägt meist Meta, regionale Seiten schlagen eine bundesweite, und das Konto sollte aus vereinbarten Vor-Ort-Terminen lernen, nicht aus Formulareinträgen.',
+        links: [
+          { href: '/de/industries/renewables/', label: 'Marketing für Erneuerbare' },
+          { href: '/de/blog/solar-marketing-spain/', label: 'Solar-Marketing in Spanien' },
+        ],
+      },
+      {
+        slug: 'boating', num: '05', title: 'Yachting & Bootssport', variant: 'is-yellow',
+        deck: 'Eine Charter-Saison hat klar getrennte Phasen mit eigenen Zielgruppen und Preisen, Gäste buchen lange im Voraus und suchen in ihrer eigenen Sprache. Getrennte Konten pro Sprache, Remarketing-Fenster passend zum Buchungszyklus und Daten aus dem Buchungssystem zurück an die Plattformen.',
+        links: [
+          { href: '/de/industries/boating/', label: 'Yachting-Marketing' },
+          { href: '/de/blog/yachting-marketing/', label: 'Marketing für ein Yachtcharter-Unternehmen' },
+        ],
+      },
+      {
+        slug: 'hr', num: '06', title: 'HR & Recruiting', variant: 'is-pink',
+        deck: 'Zwei Zielgruppen: Unternehmen, die HR-Software oder Recruiting-Leistungen kaufen, und Kandidaten. Für die erste ist LinkedIn meist der Leitkanal, mit CRM-Phasen als Rückmeldung. Für die zweite Employer-Branding-Inhalte je Rolle.',
+        links: [
+          { href: '/de/industries/hr/', label: 'HR- & Recruiting-Marketing' },
+          { href: '/de/blog/b2b-linkedin-playbook/', label: 'Das B2B-LinkedIn-Playbook' },
+          { href: '/de/cases/vc-investor/', label: 'LinkedIn in einer anderen Branche: VC-Investor, +50 % View-Through-Rate über LinkedIns Benchmark (2020 von unserem Gründer geleitet, vor pmax)' },
+        ],
+      },
+      {
+        slug: 'retail', num: '07', title: 'Einzelhandel', variant: 'is-blue',
+        deck: 'Der Verkauf passiert im Geschäft, also muss die Messung dorthin reichen: Anrufe und Kontaktanfragen je Standort. Lokale Suche, sauber umgesetzt, und Angebote, die zu dem passen, was jedes Geschäft tatsächlich liefern kann.',
+        links: [
+          { href: '/de/industries/retail/', label: 'Marketing für den Einzelhandel' },
+          { href: '/de/cases/luxaflex/', label: 'Luxaflex-Händlernetz: −93 % Kosten pro Lead über drei Jahre' },
+        ],
+      },
+      {
+        slug: 'automotive', num: '08', title: 'Automotive', variant: 'is-orange',
+        deck: 'Zwei Aufgaben zugleich: Markenkampagnen für den Hersteller und lokale Leads für die Händler. Markenbudget braucht einen Nachweis über die Reichweite hinaus, und genau den liefert eine Brand-Lift-Studie. Händler-Leads gehören in den Terminkalender des Autohauses, nicht in eine Tabelle.',
+        links: [
+          { href: '/de/industries/automotive/', label: 'Automotive-Marketing' },
+          { href: '/de/cases/automobil/', label: 'Jaguar Land Rover: +9,4 % geschätzter Ad-Recall-Lift auf Meta (2020 von unserem Gründer geleitet, vor pmax)' },
+        ],
+      },
+      {
+        slug: 'energy', num: '09', title: 'Energie', variant: 'is-slate',
+        deck: 'Versorger und Anbieter, die an Unternehmen verkaufen: Der Einkauf sitzt mit am Tisch, es gibt Vertragsfenster, regulierte Sprache und langsame Freigaben. Suche, LinkedIn und SEO laufen als ein Programm und werden an vertriebsqualifizierten Leads gemessen.',
+        links: [
+          { href: '/de/industries/energy/', label: 'B2B-Energiemarketing' },
+          { href: '/de/cases/energieversorger/', label: 'B2B-Energieversorger: +52 % Paid-Search-Conversions, +31 % organische Impressionen' },
+        ],
+      },
+      {
+        slug: 'hospitality', num: '10', title: 'Hotellerie', variant: 'is-outlined',
+        deck: 'Jede OTA-Buchung kostet Provision, also zählt die Direktbuchung: ein kurzer Buchungsablauf, Anzeigen mit einem Grund, direkt zu buchen, und Tracking aus der Buchungsmaschine, das den tatsächlich verkauften Aufenthalt meldet.',
+        links: [
+          { href: '/de/industries/hospitality/', label: 'Hotelmarketing' },
+          { href: '/de/blog/hotel-direct-bookings/', label: 'Wie ein Hotel auf Mallorca seine Direktbuchungen gesteigert hat' },
+        ],
+      },
+    ],
+    more: (
+      <>
+        <h2>Nicht dabei?</h2>
+        <p>Dieselbe Methode funktioniert auch außerhalb dieser zehn Branchen. Eine regulierte SaaS-Lösung: <a href="/de/cases/imero/">IMERO</a>, −60 % Kosten pro Klick und +307 % Anmeldungen in 11 Sprachen. Ein B2B-Software-Nischenmarkt: <a href="/de/cases/preo/">PREO</a>, +72 % organische Klicks durch Content-SEO. Ein Kursanbieter mit drei Standorten: <a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter</a>, 2,2-mal so viele Leads bei gleichem Budget. Alle Ergebnisse, mit Messgröße und Zeitraum, finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
+      </>
+    ),
+    faqs: [
+      { q: 'Arbeiten Sie nur mit diesen zehn Branchen?', a: 'Nein. Das sind die Branchen, die wir ausführlich beschrieben haben. Dieselbe Methode läuft auch für SaaS, B2B-Software und Bildung: siehe IMERO, PREO und den Schulungsanbieter in unseren Referenzen.' },
+      { q: 'Mein Unternehmen passt auf zwei Seiten. Welche gilt?', a: 'Entscheidend ist, wer kauft. Wer Solaranlagen oder Wärmepumpen an Eigenheimbesitzer verkauft, gehört zu den Erneuerbaren; wer Energieverträge an Unternehmen verkauft, auf die Energie-Seite. Einzelhandel heißt Verkauf über Ladengeschäfte, E-Commerce Verkauf online.' },
+      { q: 'Berechnen Sie je nach Branche unterschiedlich?', a: 'Nein. Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar.' },
+      { q: 'Heißt eine Branchenseite, dass Sie ein festes Playbook abarbeiten?', a: 'Nein. Die ersten Wochen sind Prüfungen, keine Kampagnen: was die Konten als Conversion zählen, ob CRM-Phasen zurückgespielt werden können, wo die Kaufabsicht liegt und was die Regeln erlauben. Die Branchenseiten zeigen, was diese Prüfungen meist ergeben.' },
     ],
   },
 
   industryDetail: {
     ecommerce: {
-      metaTitle: 'E-Commerce-Marketing für Shopify- & DTC-Marken | pmax',
-      metaDesc: 'Wachstumssystem für DTC-, Marktplatz- und Omni-Channel-Händler — Feed-Optimierung, Performance Max, Paid Social, SEO und KI-Shopping-Sichtbarkeit.',
-      headline: <>E-Commerce,<br />der wirklich <em>skaliert</em>.</>,
-      deck: 'Ein Wachstumssystem für DTC-, Marktplatz- und Omni-Channel-Händler — aufgebaut auf sauberen Conversion-Daten, margenbewusstem Bidding und Creative-Volumen, das mit dem Algorithmus Schritt hält.',
-      stats: [],
-      prose: (<><p>Die meisten E-Commerce-Accounts verlieren Geld, ohne es zu wissen. PMax optimiert auf Conversions statt Deckungsbeitrag. Feeds haben veraltete Preise oder fehlende Attribute. Creative-Zyklen sind zu langsam für die Plattform-Algorithmen. Tracking erfasst Bestellungen, nicht Retouren. Jedes dieser Probleme ist behebbar — aber nur, wenn jemand wöchentlich hinschaut.</p><p>Wir bauen E-Commerce-Wachstumssysteme, die auf allen Ebenen ansetzen: Feed-Engineering, das jedem Produkt die richtigen Attribute gibt. Performance Max, das nach Margenstufen getrennt ist, nicht nach Produktkategorien. Paid Social mit dem Creative-Volumen, das Meta und TikTok für echtes Lernen brauchen. SEO, das organischen Traffic aufbaut, während Paid skaliert. Und Tracking, das Rückgaben berücksichtigt und echten Gewinn misst.</p></>),
-      faqs: [
-        { q: 'Arbeiten Sie mit Shopify oder auch anderen Plattformen?', a: 'Mit Shopify, WooCommerce, Shopware, Magento und maßgeschneiderten Systemen. Für Feed-Optimierung arbeiten wir direkt mit dem Merchant Center und DataFeedWatch oder ähnlichen Tools.' },
-        { q: 'Was ist Feed-Optimierung und warum ist sie wichtig?', a: 'Ihr Produktfeed ist die Grundlage für Google Shopping und Performance Max. Fehlende Attribute, unklare Produkttitel oder veraltete Preise senken die Sichtbarkeit direkt. Feed-Optimierung bedeutet, jedem Produkt die Attribute zu geben, die Google braucht, um es im richtigen Moment auszuspielen.' },
-        { q: 'Wie gehen Sie mit saisonalen Schwankungen um?', a: 'Durch Budget-Pacing, saisonale Gebotsanpassungen und rechtzeitige Creative-Produktion für Saisonthemen. Für E-Commerce-Kunden planen wir das Jahr voraus und passen Budgets und Creative-Kadenz an bekannte Saisonspitzen an.' },
+      metaTitle: 'E-Commerce-Marketing: Shopping, PMax & SEO, Festpreis | pmax',
+      metaDesc: 'Google Shopping, Performance Max, Meta und SEO für Online-Shops. Erst Tracking und Feed, dann Gebote nach Marge. Pauschale statt % vom Werbebudget.',
+      headline: <>E-Commerce-Marketing,<br />das mit <em>Marge</em> rechnet.</>,
+      deck: 'Wir betreuen Google Shopping, Performance Max, Paid Social und SEO für Online-Shops, die in einem oder mehreren europäischen Märkten verkaufen. Die Reihenfolge ist fast immer dieselbe: Zuerst sorgen wir dafür, dass die Werbeplattformen echte Bestellungen mit echten Werten sehen. Dann bringen wir den Produktfeed in Ordnung, trennen Markensuchen von neuer Nachfrage und skalieren erst danach. Monatliche Pauschale, nie ein Prozentsatz Ihres Werbebudgets.',
+      stats: [
+        { num: '+27 %', label: 'Google-Ads-Umsatz bei gleichem Budget: Gabiona, fünf europäische Märkte' },
+        { num: '+33 %', label: 'Durchschnittlicher Bestellwert im selben Konto, im Vorjahresvergleich' },
+        { num: '+365 %', label: 'Monatsumsatz nach acht Monaten SEO: LEDXpress' },
+        { num: '0 %', label: 'Ihres Werbebudgets als unser Honorar' },
       ],
+      prose: (
+        <>
+          <h2>Für wen diese Seite ist</h2>
+          <p>Für Online-Shops mit eigenen Produkten oder einem kuratierten Sortiment, meist mit Google als wichtigstem bezahlten Kanal und oft in mehr als einem Land. Zwei unserer veröffentlichten Referenzen sind Online-Shops. <a href="/de/cases/gabionas/">Gabiona</a>, ein deutscher Hersteller von Gabionen, verkauft europaweit; wir haben Google Shopping und dynamisches Remarketing für die fünf Märkte außerhalb Deutschlands betreut. <a href="/de/cases/ledxpress/">LEDXpress</a>, ein europäischer Shop für LED-Beleuchtung, hat seinen Monatsumsatz mit einem SEO-Programm in acht Monaten um 365 % gesteigert. Wenn Sie vor allem über Filialen oder ein Händlernetz verkaufen, passt unsere Seite zum <a href="/de/industries/retail/">Einzelhandel</a> besser.</p>
+          <p>Das Shopsystem ist weniger wichtig als die Daten, die es liefert. Wir brauchen ein Kauf-Event mit Bestellwert, einen Produktfeed mit aktuellen Preisen und Beständen und Kategorie- und Produkt-Templates, die wir für SEO anpassen dürfen. Philipp Enders, der pmax gegründet hat, betreut Konten weiterhin selbst. pmax ist Google Partner und Meta Business Partner.</p>
+          <h2>Was wir zuerst prüfen</h2>
+          <p>Jede Zusammenarbeit beginnt mit einer Zuhörphase: Wir sehen uns die Daten an und sprechen mit Ihrem Team, bevor wir etwas vorschlagen. In einem Online-Shop entscheiden vier Fragen über fast alles Weitere.</p>
+          <ol>
+            <li><strong>Sieht Google echte Bestellungen mit echten Werten?</strong> Wir prüfen, ob das Kauf-Event pro Bestellung genau einmal feuert, den Warenkorbwert mitgibt und ob in Google Ads der tatsächliche Wert ankommt. Haben alle Conversions denselben Wert oder gar keinen, hat das Bidding auf die Zahl der Bestellungen optimiert, nicht auf Umsatz. Bei Meta und TikTok prüfen wir, ob Conversions API und Events API angebunden sind, denn reines Browser-Tracking verliert Bestellungen. Wie das Setup aussieht, steht in unserem <a href="/de/blog/tracking-setup-guide/">Tracking-Leitfaden</a>.</li>
+            <li><strong>Was ist eine Bestellung nach Kosten wert?</strong> Wir fragen nach der Bruttomarge je Produktgruppe und, wo Retouren eine Rolle spielen, nach der Retourenquote. Der Break-even-ROAS ist 1 geteilt durch die Bruttomarge: Bei 35 % Marge müssen Anzeigen das 2,86-Fache ihrer Kosten einspielen, bevor sie Geld verdienen. Ziele liegen über dieser Linie und werden nicht aus einem Benchmark übernommen.</li>
+            <li><strong>Stimmt der Feed?</strong> Im Merchant Center sehen wir uns Ablehnungen an, Preise oder Bestände, die nicht zur Landingpage passen (ein häufiger Grund für Kontosperrungen), fehlende GTINs und Titel, die das Produkt nennen, aber Farbe, Größe oder Material weglassen.</li>
+            <li><strong>Wie viel vom Ergebnis ist Ihre eigene Marke?</strong> Wir trennen Markensuchen von allem anderen. Eine Performance-Max-Kampagne ohne Markenausschlüsse rechnet sich Käufer zu, die Ihren Shopnamen eingetippt haben und ohnehin gekauft hätten.</li>
+          </ol>
+          <h2>Wie wir das Konto aufbauen</h2>
+          <p>Die Struktur folgt Marge und Bestand, nicht dem Shopmenü.</p>
+          <ul>
+            <li><strong>Standard Shopping oder Performance Max.</strong> Standard Shopping gibt Kontrolle auf Produktebene und zeigt die Suchbegriffe. Performance Max erreicht mehr Platzierungen, braucht aber gute Conversion-Daten und einen sauberen Feed. Ein junges Konto mit wenigen Bestellungen, ein Feed, an dem noch gearbeitet wird, oder ein Sortiment mit sehr unterschiedlichen Margen startet meist mit Standard Shopping. Die Abwägung steht in unserem <a href="/de/blog/google-shopping-kampagne-leitfaden/">Google-Shopping-Leitfaden</a>.</li>
+            <li><strong>Gruppen nach Margenstufe oder Kategorie,</strong> jede mit eigenem Ziel, damit eine margenstarke Linie nicht in einem Durchschnitt einen Verlustbringer mitfinanziert. Custom Labels im Feed tragen Marge, Saison und Lagerstatus.</li>
+            <li><strong>Die Marke in einer eigenen Suchkampagne</strong> und aus Performance Max ausgeschlossen, damit Sie sehen, was der Non-Brand-Traffic leistet.</li>
+            <li><strong>Remarketing entlang des Entscheidungszyklus.</strong> Bei überlegten Käufen entscheiden der zweite und dritte Besuch. Für Gabiona hat dynamisches Remarketing wiederkehrenden Besuchern genau die Produkte gezeigt, die sie angesehen hatten, mit Zielgruppen, die wir in Google Analytics danach gebildet haben, wo jemand in seiner Entscheidung stand. Der durchschnittliche Bestellwert stieg im Vorjahresvergleich um 33 %, der Google-Ads-Umsatz um 27 % und die Klicks um 79 %, bei gleichem Budget wie im Vorjahr.</li>
+            <li><strong>Paid Social, wenn genug Creative da ist.</strong> Meta kann Nachfrage erzeugen, die es in der Suche noch nicht gibt, aber die Anzeigen nutzen sich schnell ab. Wir betreuen <a href="/de/services/paid-social/">Meta und TikTok</a> für Shops, die jede Woche neue Anzeigen liefern können, über uns oder intern, und sagen es offen, wenn das nicht geht. Wie sich die drei Plattformen für Online-Shops unterscheiden, steht in <a href="/de/blog/google-ads-vs-meta-ads-vs-tiktok-ads-ecommerce-2026/">Google vs. Meta vs. TikTok im E-Commerce</a>.</li>
+            <li><strong>SEO auf Kategorie- und Produkt-Templates.</strong> Crawling und Indexierung bereinigen (Filter-URLs, Canonicals), Kategorien sauber mit Produkten verlinken, vollständiges Product-Schema und Kategorietexte für Käufer. Bei LEDXpress haben wir anhand der Suchbegriffe, die in Google Ads bereits konvertierten, entschieden, welche organischen Keywords zuerst drankommen. Die organischen Klicks stiegen von 1.030 auf 3.430 im Monat, die Conversion Rate von 1,45 % auf 2,30 %. Dieselben Produktdaten nutzen auch KI-Shopping-Antworten: mehr dazu in <a href="/de/blog/gpt-shopping/">Was ChatGPT Shopping für Online-Shops bedeutet</a> und auf unserer <a href="/de/services/seo/">SEO-Seite</a>.</li>
+          </ul>
+          <h2>Was typischerweise schiefläuft</h2>
+          <p>Die gleichen Probleme finden wir in den meisten E-Commerce-Audits:</p>
+          <ul>
+            <li><strong>Ziele ohne Break-even.</strong> Das Konto erreicht seinen Ziel-ROAS und verliert trotzdem Geld.</li>
+            <li><strong>Der ganze Katalog in einer Performance-Max-Gruppe.</strong> Die Bestseller ziehen das Budget, der Rest des Sortiments bekommt nie eine faire Chance.</li>
+            <li><strong>Markennachfrage als Neukunden gezählt,</strong> wodurch Performance Max besser aussieht, als es ist.</li>
+            <li><strong>Feed und Shop laufen im Sale auseinander.</strong> Preise ändern sich im Shop, aber nicht im Feed, und Produkte werden genau an den wichtigsten Tagen abgelehnt.</li>
+            <li><strong>Zu viele Änderungen vor der Saison.</strong> Ein neues Ziel oder Budget für eine laufende Kampagne startet die Lernphase nicht neu, eine neue Kampagne oder ein neues Conversion-Ziel schon. Und jede Änderung braucht ein bis zwei Conversion-Zyklen, bevor man sie bewerten kann. Details in unserem <a href="/de/blog/google-ads-lernphase-black-friday-2026/">Beitrag zur Lernphase vor Black Friday</a>.</li>
+            <li><strong>Einstellungen, die Google selbst ändert.</strong> Seit dem 17. August 2026 werden budgetbegrenzte Kampagnen, die ihr Ziel übertreffen, zurück zum Ziel gesteuert (<a href="/de/blog/performance-max-bidding-change-august-2026/">was sich geändert hat</a>). Seit dem 4. Dezember 2026 verwenden neue Performance-Max-Kampagnen standardmäßig Bilder von Ihren Landingpages. Beides verlangt eine Entscheidung pro Kampagne.</li>
+          </ul>
+          <h2>Woran wir Erfolg messen</h2>
+          <ul>
+            <li><strong>Umsatz und Rohertrag nach Werbekosten,</strong> gemessen am Break-even, nicht am ROAS der Plattform allein. Jede Plattform rechnet sich Verkäufe zu, deshalb gleichen wir einmal im Monat ab, was die Plattformen melden und was in Ihrem Shop tatsächlich bestellt wurde.</li>
+            <li><strong>Brand und Non-Brand getrennt berichtet.</strong></li>
+            <li><strong>Durchschnittlicher Bestellwert sowie Neu- und Bestandskunden,</strong> soweit die Shopdaten das hergeben.</li>
+            <li><strong>Dieselben Monate im Vorjahresvergleich,</strong> weil E-Commerce saisonal ist.</li>
+            <li><strong>Jede Änderung nach zwei Conversion-Zyklen oder zwei Wochen bewertet,</strong> je nachdem, was länger ist. Neue Google-Funktionen wie AI Max testen wir sauber und schreiben das Erfolgskriterium vorher auf (<a href="/de/blog/ai-max-richtig-testen/">wie wir AI Max testen</a>).</li>
+          </ul>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li><strong>Wenn sich Kauf-Tracking oder Feed nicht reparieren lassen,</strong> macht mehr Budget das Problem nur größer. Wir bringen das zuerst in Ordnung, oder wir fangen nicht an.</li>
+            <li><strong>Performance Max auf einem Konto mit sehr wenigen Bestellungen</strong> hat zu wenig, woraus es lernen kann. Erst Standard Shopping.</li>
+            <li><strong>Meta oder TikTok ohne stetigen Nachschub an neuen Anzeigen.</strong> Dann gehört das Geld zu Google, bis das Creative da ist.</li>
+            <li><strong>SEO, wenn Sie nächsten Monat Umsatz brauchen.</strong> Bei LEDXpress hat es acht Monate gedauert, und das mit einem Google-Ads-Konto, das schon zeigte, welche Keywords konvertieren.</li>
+            <li><strong>Anzeigen reparieren kein Angebot, das nicht mithalten kann.</strong> Bei Gabiona lagen Versandkosten, Trusted Shops und Aktionen außerhalb Deutschlands nicht in unserer Hand. Das Briefing war deshalb, mit Google Ads allein und gleichem Budget mehr herauszuholen. Klären Sie, welche dieser Grenzen bei Ihnen gelten, bevor Sie das Budget erhöhen.</li>
+          </ul>
+          <h2>Was es kostet</h2>
+          <p>Eine monatliche Pauschale, typischerweise 1.500 bis 5.000 €, je nachdem, wie viele Kanäle wir betreuen, nie ein Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum wir so abrechnen</a>). Das Werbebudget zahlen Sie direkt an Google und Meta. Die Mindestlaufzeit beträgt drei Monate, danach ist die Zusammenarbeit monatlich kündbar. Die einzelnen Kanäle beschreiben wir auf eigenen Seiten: <a href="/de/services/google-ads/">Google Ads</a>, <a href="/de/services/seo/">SEO</a> und <a href="/de/services/paid-social/">Paid Social</a>.</p>
+        </>
+      ),
+      faqs: [
+        { q: 'Was prüft pmax in den Werbekonten eines Online-Shops zuerst?', a: 'Vier Dinge. Ob Google jede Bestellung genau einmal und mit dem echten Bestellwert erhält. Was eine Bestellung nach Bruttomarge und Retouren wert ist, denn daraus ergibt sich der Break-even-ROAS. Ob der Merchant-Center-Feed bei Preis, Bestand und Attributen zum Shop passt. Und wie viel des gemeldeten Ergebnisses von Menschen kommt, die nach Ihrer Marke suchen. Fast alles, was wir in den ersten Monaten ändern, folgt aus diesen Antworten.' },
+        { q: 'Welcher ROAS ist für einen Online-Shop gut?', a: 'Eine allgemeingültige Zahl gibt es nicht. Der Break-even-ROAS ist 1 geteilt durch die Bruttomarge: Bei 35 % Marge müssen Anzeigen das 2,86-Fache ihrer Kosten einspielen, bevor sie Geld verdienen. Wir setzen Ziele über Ihrem Break-even, berücksichtigen Retouren und berichten Brand und Non-Brand getrennt, damit Käufer, die ohnehin gekauft hätten, die Zahl nicht schönen.' },
+        { q: 'Performance Max oder Standard Shopping: Was passt zu einem Online-Shop?', a: 'Das hängt vom Konto ab. Standard Shopping gibt Kontrolle auf Produktebene und zeigt die Suchbegriffe. Das passt zu jungen Konten mit wenigen Bestellungen, zu Feeds, an denen noch gearbeitet wird, und zu Sortimenten mit sehr unterschiedlichen Margen. Performance Max erreicht mehr Platzierungen, braucht aber gute Conversion-Daten und einen sauberen Feed. Wo wir es einsetzen, schließen wir die Marke aus, führen sie in einer eigenen Suchkampagne und gruppieren Produkte nach Marge oder Kategorie.' },
+        { q: 'Braucht ein Online-Shop neben Google auch Meta und TikTok?', a: 'Nicht immer. Google erreicht Menschen, die schon nach Ihren Produkten suchen. Meta und TikTok können Nachfrage erzeugen, aber die Anzeigen nutzen sich schnell ab. Das rechnet sich nur, wenn jede Woche neues Creative kommt, von uns oder aus Ihrem Team. Wenn nicht, raten wir, das Budget bei Google zu lassen, bis das möglich ist.' },
+        { q: 'Mit welchen Shopsystemen arbeiten Sie?', a: 'Der größte Teil der Arbeit passiert im Merchant Center, in den Werbeplattformen und in Ihrer Analyse, deshalb ist das Shopsystem weniger wichtig als die Daten, die es liefert. Wir brauchen ein Kauf-Event mit Bestellwert, einen Produktfeed mit aktuellen Preisen und Beständen und Kategorie- und Produkt-Templates, die wir für SEO anpassen können.' },
+        { q: 'Was kostet pmax für einen Online-Shop, und wie lange binde ich mich?', a: 'Eine monatliche Pauschale, typischerweise 1.500 bis 5.000 €, je nachdem, wie viele Kanäle wir betreuen, nie ein Prozentsatz Ihres Werbebudgets. Das Mediabudget zahlen Sie direkt an Google und Meta. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
+      ],
+      relatedCase: { slug: 'gabionas', variant: 'is-mint', title: 'Ähnliche Arbeit — Gabiona: +27 % Google-Ads-Umsatz und +33 % durchschnittlicher Bestellwert bei gleichem Budget' },
     },
     'real-estate': {
-      metaTitle: 'Immobilien-Marketing — Bewertungs-Leads & SEO | pmax',
-      metaDesc: 'Performance-Marketing für Immobilienmakler — Bewertungs-Lead-Gen, Listing-Portal-SEO und CRM-Integration. Spezialisten auf Mallorca und in Spanien.',
-      headline: <>Immobilien&shy;marketing.</>,
-      deck: 'Bewertungs-Lead-Gen, Listing-Portale, CRM-Integration. Wir verstehen den Mallorca-Immobilienmarkt und die DACH-Käufer, die auf der Insel suchen.',
-      stats: [],
-      prose: (<><p>Der Immobilienmarkt auf Mallorca ist ein Käufermarkt mit langen Entscheidungszyklen und internationalen Kunden. Ein deutsches Paar, das ein Ferienhaus sucht, verhält sich anders als ein spanischer Investor, der ein Renditeobjekt sucht — beide brauchen andere Botschaften, andere Kanäle und andere Nachfolgeketten im CRM.</p><p>Wir bauen Systeme, die jeden dieser Käufertypen ansprechen: deutschsprachige Google-Kampagnen, die auf Kaufabsichtsbegriffe wie „Finca kaufen Mallorca" ausgerichtet sind. SEO-Strukturen, die für lokale und internationale Suchen ranken. CRM-basierte Nurture-Sequenzen, die Interessenten über Wochen warm halten. Und Tracking, das Anfragen nach Lead-Qualität bewertet, nicht nur nach Volumen.</p><p>Immobilienbüros auf Mallorca, die Google Ads, SEO und Paid Social unter einem Retainer bündeln möchten, finden den Full-Service-Ansatz auf unserer <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a> Seite.</p></>),
-      faqs: [
-        { q: 'Haben Sie Erfahrung mit dem Mallorca-Markt?', a: 'Ja. Unisono Luxury Homes ist einer unserer direkten Kunden auf Mallorca — mit +183 % Anruf-Leads und +138 % organischer Klickrate nach unserem Programm. Wir verstehen den lokalen Markt und die internationalen Käuferprofile, die ihn prägen.' },
-        { q: 'Wie funktioniert Bewertungs-Lead-Gen für Immobilienmakler?', a: 'Wir bauen Landingpages für Bewertungsanfragen, die auf gezielten Suchbegriffen basieren, und verbinden sie mit einem CRM-basierten Nurture-System. Wichtig ist, den Lead nicht nur zu generieren, sondern auch zu qualifizieren — Verkaufsabsicht, Zeitrahmen, Preissegment.' },
-        { q: 'Betreiben Sie auch internationale Kampagnen für Nicht-Mallorca-Märkte?', a: 'Ja. Wir betreuen Immobilienmakler in Deutschland, Österreich und der Schweiz mit denselben Methoden — regionale SEO-Strukturen, CRM-Integration, mehrsprachige Kampagnen.' },
+      metaTitle: 'Immobilienmarketing für Makler und Villenmarken | pmax',
+      metaDesc: 'Wie wir Google Ads, SEO und Meta für Makler und Villenmarken steuern: Anrufe und Anfragen bis ins CRM gemessen, Suche in der Sprache der Käufer.',
+      headline: <>Immobilien&shy;marketing,<br />gemessen an <em>echten</em> Anfragen.</>,
+      deck: 'Für Makler, Bauträger und Villenmarken, deren Käufer oft im Ausland leben und in einer anderen Sprache suchen. Wir messen Anrufe und Anfragen bis in Ihr CRM, schalten Suchkampagnen in der Sprache jedes Käufers und bauen auf Ihrer eigenen Website die Seiten, die Portale nicht haben. Feste Monatspauschale, nie ein Prozentsatz Ihres Werbebudgets.',
+      stats: [
+        { num: '+183 %', label: 'Klicks auf die Telefonnummer im Jahresvergleich, Unisono Luxury Homes' },
+        { num: '0,8 % → 1,9 %', label: 'Organische Klickrate, gleiches Programm' },
+        { num: '34,9 → 20,2', label: 'Durchschnittliche Google-Position, gleiches Programm' },
       ],
+      prose: (
+        <>
+          <h2>Zwei Zielgruppen, zwei Setups</h2>
+          <p>Immobilienmarketing muss meist zwei Menschen gleichzeitig bedienen. Der Käufer lebt oft im Ausland, recherchiert lange und sucht in seiner eigenen Sprache. Der Eigentümer, der über einen Verkauf nachdenkt, lebt vor Ort und will wissen, was sein Haus wert ist. Beide nutzen andere Suchbegriffe, brauchen andere Standorteinstellungen, andere Formulare und eine andere Nachbetreuung. Ein deutsches Paar auf der Suche nach einem Ferienhaus und ein Anleger, der eine Rendite sucht, führen verschiedene Gespräche. In einer gemeinsamen Kampagne mitteln sich die Unterschiede heraus, und beide werden schlecht bedient. Deshalb bauen und berichten wir sie getrennt.</p>
+          <h2>Was wir zuerst prüfen</h2>
+          <ul>
+            <li><strong>Was als Lead zählt.</strong> Anrufe, Klicks auf die Telefonnummer, Formulare und E-Mails, je Sprache. Bei Immobilien ist oft das Telefon die Conversion. Bei <a href="/de/cases/unisono/">Unisono Luxury Homes</a>, einer Villenmarke auf Mallorca mit Verkauf und hochwertiger Saisonvermietung, war der Klick auf die Telefonnummer das Ereignis, das eine Buchung am besten vorhersagte. Also wurden die Kampagnen darum herum gebaut.</li>
+            <li><strong>Ob der Lead mit seiner Klick-ID im CRM landet.</strong> Wird die Klick-ID von Google oder Meta beim Kontakt gespeichert, lassen sich spätere Ergebnisse (Besichtigung, Angebot, Maklerauftrag, Verkauf) als Offline-Conversions mit echtem Wert an die Plattformen zurückspielen. Ohne das optimieren die Plattformen auf die billigsten Formulareinträge. Wie das funktioniert, steht in unserem Beitrag <a href="/de/blog/crm-conversion-imports/">Auf Umsatz optimieren statt auf Formulare</a>.</li>
+            <li><strong>Standorteinstellungen.</strong> Google Ads steht standardmäßig auf „Präsenz oder Interesse“. Für eine lokale Bewertungskampagne heißt das: Geld für Menschen irgendwo in Spanien, die sich einmal für Ihre Gegend interessiert haben. Wir stellen am ersten Tag auf „Präsenz“ um.</li>
+            <li><strong>Die Website unter Last.</strong> Bei Unisono war die alte Plattform die größte Bremse: langsame Objektseiten, Formulare, die unter Last unbemerkt Anfragen verloren, und eine Sprachumschaltung, die gegen den Nutzer arbeitete. Wir haben das Design behalten, die Technik ersetzt, die Telefonnummer auf jeder Seite sichtbar oben platziert und das Anfrageformular neu gebaut.</li>
+            <li><strong>Ihr eigener Name in der Suche.</strong> Wenn Sie nicht selbst auf Ihre Marke werben, kann es ein anderer tun.</li>
+          </ul>
+          <h2>Käufer im Ausland: in ihrer Sprache, dort, wo sie wohnen</h2>
+          <p>Internationale Käufer suchen von zu Hause aus, in ihrer Sprache, lange bevor sie anreisen. Wir zielen per „Präsenz“ auf die Länder, in denen sie leben, und das Ziel steckt im Suchbegriff. Deutsche Suchen wie „Immobilien Mallorca kaufen“ oder „Finca kaufen Mallorca“ haben weniger Konkurrenz als die englischen, und kaum eine Agentur bespielt sie richtig. Jede Sprache bekommt eigene Kampagnen, Anzeigen und Landingpages, mit hreflang, damit Google die richtige Version zeigt. Bei Unisono waren das Englisch, Deutsch und Spanisch.</p>
+          <p>Zwei Kanäle sind hier mehr wert, als die meisten Agenturen annehmen:</p>
+          <ul>
+            <li><strong>Microsoft Ads.</strong> Das Bing-Publikum ist tendenziell älter und einkommensstärker, also genau die Käufer von Luxusimmobilien. Im Konto von Unisono war die Conversion-Rechnung auf Microsoft Ads für mehrere Vermietungssegmente 30–40 % besser als auf Google.</li>
+            <li><strong>LinkedIn</strong>, um Führungskräfte in Deutschland, Österreich und der Schweiz zu erreichen, die im Luxussegment am Mittelmeer kaufen. Das ist teuer und lohnt sich nur, wenn das Budget reicht, um dieselbe kleine Zielgruppe wiederholt zu erreichen. Wann, steht in unserem <a href="/de/blog/how-to-advertise-business-mallorca/">Leitfaden zur Werbung auf Mallorca</a>.</li>
+          </ul>
+          <p>Meta hält Objekte bei Menschen präsent, die die Website schon besucht haben. Von TikTok raten wir bei hochpreisigen Immobilien meist ab: falsches Format, falsches Publikum.</p>
+          <h2>Eigentümer vor Ort: die Bewertungsseite</h2>
+          <p>Bei Verkäufern macht die Bewertungs- oder Anfrageseite die meiste Arbeit, und die meisten verlieren die Leute im Formular. Die Regeln, nach denen wir arbeiten, stehen in unserem Beitrag <a href="/de/blog/real-estate-lead-gen/">Warum Ihr Formular das Problem ist</a>:</p>
+          <ul>
+            <li>Das Formular in kurze Schritte teilen statt einer langen Seite.</li>
+            <li>Erst die leichten Fragen (Objektart, Lage), die Kontaktdaten zuletzt.</li>
+            <li>Den Fortschritt anzeigen, damit Begonnenes zu Ende geführt wird.</li>
+            <li>Das Formular zur Qualifizierung nutzen: Zeitrahmen, Objektart, Preisspanne. Sie bekommen weniger Leads, und Ihre Makler danken es Ihnen.</li>
+            <li>Auf dem Handy die passende Tastatur für E-Mail- und Zahlenfelder öffnen.</li>
+          </ul>
+          <p>Diese Kampagnen sind lokal und laufen das ganze Jahr auf Spanisch, dazu auf Deutsch oder Englisch, wenn Ihre Eigentümer ausländische Residenten sind.</p>
+          <h2>Gegen die Portale antreten</h2>
+          <p>Allgemeine Immobiliensuchen gehören großen Portalen mit Budgets, mit denen kein Makler mithalten kann. Ihre Portal-Inserate betreuen wir nicht. Wir bauen den Kanal, der Ihnen gehört, daneben auf, so wie bei Unisono: Seiten zu konkreten Suchabsichten („Villa in Pollença mit Koch mieten“, nicht „Villa Mallorca“), Objektseiten mit sauberem Schema, echten Fotos und Texten, die die Fragen der Käufer beantworten, dünne Seiten entfernt. Das ist ein Zwölf-Monats-Spiel, und so sehen auch die Ergebnisse aus. Im Jahresvergleich stieg die organische Klickrate von Unisono von 0,8 % auf 1,9 %, die durchschnittliche Position verbesserte sich von 34,9 auf 20,2. Die Gesamtklicks stiegen nur leicht, von 354 auf 381; der Gewinn liegt darin, was jeder Auftritt in Google jetzt bringt. Dieselbe Arbeit macht Sie auch für KI-Suchen zitierfähig, siehe unsere <a href="/de/services/ai-visibility/">KI-Sichtbarkeit</a>.</p>
+          <h2>Budget und Timing</h2>
+          <p>Immobilienverkauf wird das ganze Jahr beworben, mit viel flacherer Saison als der Tourismus. Vermietung folgt dem Urlaubskalender und startet früh im Jahr. Suchanzeigen bringen nach einem sauberen Setup innerhalb von Wochen Anfragen; SEO baut sich über ein Jahr auf. Weil Verkäufe lange dauern, bewerten wir die ersten Monate nach qualifizierten Anfragen und Besichtigungen, die Verkäufe später.</p>
+          <h2>Was meistens schiefläuft</h2>
+          <ul>
+            <li><strong>Optimierung auf Formulareinträge.</strong> Die Plattform findet die billigsten Ausfüller. Die Lösung sind Offline-Conversions mit echten Werten, nicht mit einem festen Platzhalter.</li>
+            <li><strong>Langsame Rückmeldung oder Rückmeldung in der falschen Sprache.</strong> Eine gute Anfrage kühlt schnell ab. Das kann keine Anzeige lösen, und wir sagen Ihnen, wenn es der Engpass ist.</li>
+            <li><strong>Ganz Spanien als Zielgebiet</strong>, mit Klicks von Menschen, die in Ihrer Gegend nie kaufen werden.</li>
+            <li><strong>Berichte, die nach einer Änderung in die Irre führen.</strong> Als bei Unisono die Anfrageformulare zusammengelegt wurden, zeigte das alte englische Kontaktformular −100 %. Das war ein Tracking-Effekt der Zusammenlegung, kein Verlust an Anfragen, und der Bericht sagte das auch. Wir vermerken jede solche Änderung, damit niemand falsche Schlüsse zieht.</li>
+          </ul>
+          <h2>Wie wir messen</h2>
+          <p>Jede Woche: Anrufe, Klicks auf die Telefonnummer und Anfragen nach Sprache und Quelle. Jeden Monat: qualifizierte Leads und Besichtigungen aus Ihrem CRM, an die Plattformen zurückgespielte Aufträge und Verkäufe, Kosten pro qualifiziertem Lead sowie organische Klickrate und Position aus der Search Console. Wir stellen die Plattformzahlen neben Ihr CRM. Laufen sie auseinander, wird zuerst das Tracking repariert. Bei Unisono liefen SEO, Google Ads, Microsoft Ads und die Website über einen gemeinsamen Kalender mit wöchentlicher Prüfung, nicht als vier getrennte Projekte.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li>Niemand geht in der Sprache des Käufers ans Telefon, oder Anfragen warten tagelang auf Antwort.</li>
+            <li>Ihre Objekte stehen nur auf Portalen, und die Website lässt sich nicht ändern. Dann kommt zuerst die Website: Bei Unisono hätte keine Werbung eine Seite gerettet, die Anfragen verlor.</li>
+            <li>Was aus den Leads wird, wird nirgends festgehalten. Wir können Anzeigen schalten, aber nicht auf Verkäufe optimieren; dieses Minimum einzurichten wäre der erste Schritt.</li>
+            <li>Das Budget ist zu klein, um genug Anfragen zum Lernen zu erzeugen. Unser <a href="/de/blog/google-ads-agency-mallorca/">Leitfaden zur Wahl einer Google-Ads-Agentur auf Mallorca</a> nennt das Mindestbudget, mit dem wir arbeiten.</li>
+          </ul>
+          <h2>Kosten und Zusammenarbeit</h2>
+          <p>Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz Ihres Werbebudgets. Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner und Meta Business Partner. Für Makler auf dem spanischen Festland behandelt unsere Seite <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a> die regionale Suche; für Immobilienbetriebe auf der Insel, die alles aus einer Hand wollen, gibt es die Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
+        </>
+      ),
+      faqs: [
+        { q: 'Wie gewinnen Sie Leads für ein Maklerbüro?', a: 'Wir trennen die beiden Zielgruppen. Für Verkäufer eine lokale Bewertungsseite mit einem kurzen mehrstufigen Formular, das Zeitrahmen, Objektart und Preis abfragt, und Standort-Targeting auf „Präsenz“. Für Käufer Suchkampagnen in der Sprache jedes Käufers, ausgerichtet auf die Länder, in denen sie leben. Anrufe und Klicks auf die Telefonnummer zählen als Leads, und Leads landen mit ihrer Klick-ID im CRM, damit die Plattformen lernen, welche zu Besichtigungen und Verkäufen werden.' },
+        { q: 'Wie erreichen Sie deutsche und andere ausländische Käufer?', a: 'Dort, wo sie wohnen, in ihrer Sprache. Wir zielen auf ihre Heimatländer, das Ziel steckt im Suchbegriff („Immobilien Mallorca kaufen“, „Finca kaufen Mallorca“), und deutsche Anzeigen führen auf deutsche Seiten. Außerdem testen wir Microsoft Ads, das ältere, einkommensstarke Suchende erreicht, und LinkedIn für Führungskräfte in Deutschland, Österreich und der Schweiz, wenn das Budget es zulässt.' },
+        { q: 'Kann ein kleiner Makler oder eine Villenmarke bei Google gegen die großen Portale bestehen?', a: 'Nicht bei den allgemeinen Begriffen, und das muss er auch nicht. Gewonnen wird bei konkreten Suchen, die Portale schlecht beantworten, mit Objektseiten mit sauberem Schema, echten Fotos und Texten, die Käuferfragen beantworten, auf einer schnellen Website. Bei Unisono stieg die organische Klickrate in einem Jahr von 0,8 % auf 1,9 %, die durchschnittliche Position verbesserte sich von 34,9 auf 20,2. Es ist ein Zwölf-Monats-Spiel.' },
+        { q: 'Woher wissen Sie, welche Leads zu Verkäufen werden?', a: 'Wir speichern die Klick-ID von Google oder Meta mit jeder Anfrage in Ihrem CRM. Wird aus einem Lead eine Besichtigung, ein Auftrag oder ein Verkauf, geht dieses Ereignis mit seinem echten Wert als Offline-Conversion an die Plattformen zurück. Jeden Monat gleichen wir die Plattformzahlen mit Ihrem CRM ab.' },
+        { q: 'Haben Sie Erfahrung mit Immobilien auf Mallorca?', a: 'Ja. Unisono Luxury Homes, eine Villenmarke auf Mallorca mit Verkauf und hochwertiger Saisonvermietung, ist unser Kunde. Wir betreuen SEO, Google Ads und Microsoft Ads und haben die Website neu gebaut. Die Klicks auf die Telefonnummer stiegen im Jahresvergleich um 183 %, die organische Klickrate um 138 %. Die vollständige Fallstudie steht auf unserer Website.' },
+        { q: 'Was kostet das, und wie lange läuft der Vertrag?', a: 'Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz des Werbebudgets. Das Werbebudget zahlen Sie separat direkt an die Plattformen. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
+      ],
+      relatedCase: { slug: 'unisono', variant: 'is-pink', title: 'Unisono Luxury Homes: +183 % Klicks auf die Telefonnummer, +138 % organische Klickrate — SEO, Paid Search und eine neue Website' },
     },
     healthcare: {
-      metaTitle: 'Healthcare-Marketing — Kliniken, Telemedizin & DTC | pmax',
-      metaDesc: 'Performance-Marketing für Gesundheitsmarken — DTC-Kliniken, Telemedizin, ästhetische Medizin. DSGVO-konformes Tracking und mehrsprachige Patientenreisen.',
-      headline: <>Healthcare-<br /><em>Marketing</em>.</>,
-      deck: 'DTC-Kliniken, Telemedizin und ästhetische Medizin. Regulatorik-bewusste Texte, DSGVO-konformes Tracking, mehrsprachige Patientenreisen.',
-      stats: [],
-      prose: (<><p>Healthcare-Marketing bewegt sich in einem engen regulatorischen Rahmen — besonders in Deutschland und Spanien. Was Sie sagen dürfen und was nicht, unterscheidet sich je nach Fachrichtung, Medium und Zielgruppe. Wir kennen diese Grenzen und bleiben auf der richtigen Seite davon — ohne auf Performance zu verzichten.</p><p>Für DTC-Kliniken bauen wir Patientenreisen, die von der ersten Suchanfrage bis zur Buchung führen. Für Telemedizin-Plattformen skalieren wir Paid Social mit DSGVO-konformer Tracking-Infrastruktur. Für ästhetische Medizin produzieren wir Inhalte, die ehrlich, präzise und ansprechend sind — keine übertriebenen Versprechen, aber klare Botschaften.</p></>),
-      faqs: [
-        { q: 'Was sind die wichtigsten rechtlichen Einschränkungen für Healthcare-Marketing?', a: 'Das Heilmittelwerbegesetz (HWG) in Deutschland regelt, was gezeigt und behauptet werden darf. Vorher-Nachher-Fotos sind in vielen Fällen verboten, Erfolgsversprechen müssen nachweisbar sein, und bestimmte Fachrichtungen unterliegen strengeren Regeln. Wir kennen diese Grenzen und arbeiten immer mit juristisch abgestimmten Templates.' },
-        { q: 'Wie handhaben Sie den Datenschutz für Patienten-Leads?', a: 'Server-seitig. Alle Patientendaten werden über sichere, DSGVO-konforme Server-Infrastruktur verarbeitet — keine pixel-basierten Weitergaben an Meta oder Google ohne explizite Einwilligung. Wir arbeiten mit Data Clean Rooms und aggregierten Matching-Methoden.' },
-        { q: 'Betreiben Sie auch internationales Healthcare-Marketing?', a: 'Ja, besonders für Mallorca-Kliniken mit internationalen Patienten — mehrsprachige Kampagnen auf Deutsch, Englisch und Spanisch, SEO für medizinstudentische Fachbegriffe und Patientenreisen in allen drei Sprachen.' },
+      metaTitle: 'Marketing für Kliniken, Praxen & Pflegedienste | pmax',
+      metaDesc: 'SEO, Google Ads und einwilligungsbasiertes Tracking für Kliniken und Pflegeanbieter. Geschrieben für den, der sucht, gemessen an echten Anfragen.',
+      headline: <>Marketing für Kliniken<br />und <em>Pflege</em>.</>,
+      deck: 'SEO, Google Ads und Tracking für Privatkliniken, Praxen und Pflegeanbieter in Deutschland und Spanien. Ausgerichtet auf die Person, die tatsächlich sucht, auf die Regeln, was Sie versprechen dürfen, und auf Anfragen, die sich zählen lassen.',
+      stats: [
+        { num: '+535 %', label: 'Organische Impressionen für PRIMUNDUS, letzte sechs Monate vs. die sechs davor' },
+        { num: '+182 %', label: 'Organische Klicks für PRIMUNDUS, gleicher Zeitraum' },
+        { num: '193', label: 'Keywords von PRIMUNDUS auf Seite 1 bei Google' },
+        { num: 'Einwilligung zuerst', label: 'Serverseitiges Tagging und Consent Mode v2, bevor eine Kampagne Geld ausgibt' },
       ],
+      prose: (
+        <>
+          <p>Gesundheitsmarketing scheitert meist an denselben Stellen. Die Seite ist für den Patienten geschrieben, obwohl jemand anderes sucht. Die Anzeige verspricht mehr, als erlaubt ist. Das Tracking schickt mehr an Google und Meta, als es sollte, oder zählt Seitenaufrufe als Anfragen. Hier beschreiben wir, wie wir das vermeiden. Unser veröffentlichter Gesundheitsfall ist ein deutscher Anbieter von 24-Stunden-Pflege, <a href="/de/cases/primundus/">PRIMUNDUS</a>. Der Rest dieser Seite ist die Methode, mit der wir für Kliniken, Praxen und Pflegedienste arbeiten.</p>
+          <h2>Wer sucht, ist oft nicht der Patient</h2>
+          <p>Die wichtigste Erkenntnis aus dem PRIMUNDUS-Projekt hat die ganze Strategie verändert. In der 24-Stunden-Pflege sucht fast nie die Person, die Pflege braucht. Es sucht die Tochter, der Ehepartner oder die Nichte, die sich um die Organisation kümmert. Diese Menschen suchen mit anderen Worten, in anderen Momenten und mit anderen Sorgen. Die alte Website war für den Patienten geschrieben, die neue für die Angehörigen.</p>
+          <p>Deshalb steht bei jedem Gesundheitskunden dieselbe Frage am Anfang: Wer tippt die Suche ein, und wovor hat diese Person Angst? Bei einer Privatklinik kann das der Patient selbst sein. Bei Seniorenpflege, Kindergesundheit oder einer Zweitmeinung ist es oft jemand anderes. Die Antwort bestimmt Seitenstruktur, Anzeigentext und Anfrageformular.</p>
+          <h2>Was wir prüfen, bevor etwas läuft</h2>
+          <ul>
+            <li><strong>Was als Anfrage zählt.</strong> Anrufe, Kontaktformular, Online-Terminbuchung, WhatsApp. Wir listen alles auf und sorgen dafür, dass jede dieser Aktionen gemessen wird. Bei einem <a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter mit drei Standorten</a> zählte das Konto Seitenaufrufe als Conversions und übersah echte Anfragen. Das kommt in Gesundheitskonten genauso vor, und ein Algorithmus, der darauf bietet, kauft nur mehr Seitenaufrufe.</li>
+            <li><strong>Was Sie sagen dürfen.</strong> Gesundheitswerbung ist reguliert, in Deutschland wie in Spanien. Heikel sind vor allem Erfolgsversprechen, Vorher-nachher-Bilder, Preise und namentlich genannte Behandlungen. Die Regeln unterscheiden sich nach Land, Region und Behandlung. Wir arbeiten innerhalb dieser Regeln und klären, wer bei Ihnen Texte freigibt: Ohne die Freigabe Ihrer Rechts- oder Compliance-Abteilung läuft nichts.</li>
+            <li><strong>Was die Plattformen erlauben.</strong> Google und Meta haben eigene Richtlinien für Gesundheitswerbung. Sie schränken Werbung für manche Gesundheitsleistungen und Arzneimittel ein und begrenzen Targeting und Remarketing auf Basis von Gesundheitsthemen. Das prüfen wir vor der Kanalplanung, nicht nach der ersten Ablehnung.</li>
+            <li><strong>Was Ihr Tracking heute sendet.</strong> Welche Tags auf welchen Seiten feuern und ob eine Diagnose oder Behandlung in einer URL oder einem Event landet, das an eine Werbeplattform geht.</li>
+            <li><strong>Wer antwortet.</strong> Eine Anfrage, die übers Wochenende liegen bleibt, ist verschwendetes Budget. Wir fragen, wie schnell Sie reagieren und wer abnimmt.</li>
+          </ul>
+          <h2>Welche Kanäle, und warum</h2>
+          <p><strong>Meist fangen wir mit SEO an.</strong> Gesundheitsentscheidungen werden recherchiert, und organischen Ergebnissen und Bewertungen wird mehr vertraut als Anzeigen. Für PRIMUNDUS bedeutete das eine Seite pro Ort oder Einzugsgebiet mit echter Nachfrage statt einer nationalen Seite für „24-Stunden-Pflege“. Vorher haben wir die Nachfrage auf Ortsebene recherchiert, damit sich die Regionalseiten nicht gegenseitig Konkurrenz machen. Darunter lagen die technische Arbeit (Crawling, Indexierung, interne Verlinkung, strukturierte Daten, Ladezeit) und ein langsamer, sorgfältiger Linkaufbau aus Quellen der deutschen Gesundheits- und Seniorenpflege. Den Rest erledigten Vertrauenssignale: echte Autoren, echte Bewertungen, datierte Inhalte. Google legt an Gesundheitsseiten strengere Maßstäbe an. Mehr dazu auf unserer <a href="/de/services/seo/">SEO-Seite</a>.</p>
+          <p><strong>Google Ads für Leistungen mit klarer Suchabsicht,</strong> soweit die Plattform sie zulässt. Wer eine bestimmte Behandlung in einer bestimmten Stadt sucht, ist bereit anzufragen. Wir trennen Marken- und generische Kampagnen, damit sichtbar wird, was neue Patienten bringt. Bei mehreren Standorten bekommt jeder Standort eigene Kampagnen. Siehe <a href="/de/services/google-ads/">Google Ads</a>.</p>
+          <p><strong>Social Media ist im Gesundheitsbereich selten unser erster Kanal.</strong> Targeting nach Gesundheitsmerkmalen ist eingeschränkt, und eine Zielgruppe, die eine sensible Erkrankung errät, wollen wir nicht aufbauen. Für die Bekanntheit einer Klinik, für Personalgewinnung oder für Leistungen ohne Krankheitsbezug kann Social funktionieren. Das sagen wir dann auch.</p>
+          <p><strong>KI-Antworten.</strong> Patienten und Angehörige fragen inzwischen ChatGPT, Perplexity und Gemini nach Pflegeoptionen und Anbietern. Die Grundlagen sind dieselben wie bei SEO: eine sachliche Über-uns-Seite, strukturierte Daten und Erwähnungen in Quellen, denen die Modelle vertrauen. Siehe <a href="/de/blog/how-to-get-mentioned-by-chatgpt/">So wird Ihr Unternehmen von ChatGPT erwähnt</a> und unsere <a href="/de/services/ai-visibility/">KI-Sichtbarkeit</a>.</p>
+          <p><strong>Internationale Patienten.</strong> Bei Kliniken auf Mallorca zeigt Google jedem Suchenden je nach Sprache und Standort ein anderes Ergebnis. Eine deutschsprachige Patientin auf der Insel sieht eine andere Liste als ein spanischer Patient. Wir planen Seiten und Kampagnen deshalb pro Sprache. Hintergrund: <a href="/de/blog/google-ranking-was-kunden-sehen/">Ihr Google-Ranking ist nicht, was Ihr Kunde sieht</a>.</p>
+          <h2>Tracking und Einwilligung</h2>
+          <p>Wir bauen das Tracking so auf, wie es auf unserer <a href="/de/services/analytics/">Analytics-Seite</a> beschrieben ist: serverseitiger Google Tag Manager auf Ihrer eigenen Subdomain, Consent Mode v2 mit einem sauberen Consent-Banner und Conversion-APIs nur auf den Plattformen, die Sie wirklich nutzen. In Gesundheitskonten kommen einige Regeln dazu:</p>
+          <ul>
+            <li>Conversions bekommen neutrale Namen. Die Plattform lernt „Anfrage“, nicht die Behandlung.</li>
+            <li>Keine Diagnose- oder Behandlungsnamen in URLs, Event-Namen oder Parametern, die eine Werbeplattform erreichen.</li>
+            <li>Ob gehashte Kontaktdaten übertragen werden (Enhanced Conversions), entscheiden wir mit Ihrem Datenschutzbeauftragten. Standardmäßig ist das nie aktiv.</li>
+            <li>Das neue Setup läuft parallel zum alten, bevor wir umstellen, und wir dokumentieren jeden Datenfluss.</li>
+          </ul>
+          <p>Einmal im Monat gleichen wir die Plattformzahlen mit Ihrem Terminbuch oder CRM ab. Warum, steht in unserem <a href="/de/blog/tracking-setup-guide/">Leitfaden zum Tracking-Setup</a> und im Beitrag über <a href="/de/blog/cookieless-tracking/">Cookieless Tracking</a>.</p>
+          <h2>Was typischerweise schiefgeht</h2>
+          <ul>
+            <li><strong>Anzeigen werden abgelehnt oder eingeschränkt,</strong> weil sie eine regulierte Behandlung nennen oder ein Ergebnis versprechen.</li>
+            <li><strong>Die Website spricht den falschen Leser an:</strong> den Patienten statt der Angehörigen, die suchen.</li>
+            <li><strong>Eine nationale Seite</strong> statt lokaler Seiten für lokale Nachfrage.</li>
+            <li><strong>Seitenaufrufe zählen als Anfragen,</strong> und das Bidding lernt das Falsche.</li>
+            <li><strong>Remarketing standardmäßig aktiv</strong> auf Seiten zu bestimmten Erkrankungen.</li>
+            <li><strong>Anfragen werden spät beantwortet,</strong> und das Marketing bekommt die Schuld für Leads, die nie zurückgerufen wurden.</li>
+          </ul>
+          <h2>Woran wir Erfolg messen</h2>
+          <p>An qualifizierten Anfragen nach Quelle: Anrufe, Formulare und Buchungen, die Ihr Team als echt bestätigt. Bei SEO kommen zuerst die Frühindikatoren. Bei PRIMUNDUS stiegen die organischen Impressionen in sechs Monaten gegenüber den sechs davor um 535 % und die Klicks um 182 %. Die durchschnittliche Position verbesserte sich um 9,95 Plätze, und 193 Keywords erreichten Seite 1, 22 davon Platz 1. Diese Zahlen zählen, weil sie den Anfragen vorausgehen, nicht weil sie sie ersetzen. In Google Ads berichten wir Marken- und generische Suchen getrennt. Ein wachsender Gesamtwert, der auf Markensuchen beruht, sind meist Menschen, die Sie ohnehin gefunden hätten.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li><strong>Ihr Kalender ist durch Empfehlungen voll</strong> und Sie können keine weiteren Patienten aufnehmen.</li>
+            <li><strong>Die Behandlung darf auf der geplanten Plattform nicht beworben werden.</strong> Dann prüfen wir SEO oder sagen Ihnen, dass es keinen guten Kanal gibt.</li>
+            <li><strong>Niemand kann medizinische Inhalte prüfen.</strong> Ohne fachliche Freigabe veröffentlichen wir keine Gesundheitsaussagen.</li>
+            <li><strong>Das Budget reicht für bezahlte Suche in Ihrem Umfeld nicht.</strong> Dann kommen ein starkes Google-Unternehmensprofil und einige gute lokale Seiten zuerst.</li>
+          </ul>
+          <h2>Zusammenarbeit</h2>
+          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner und Meta Business Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Search Console, Analytics oder Google Ads, und Sie bekommen eine einseitige Diagnose mit drei Punkten, die Sie in diesem Quartal angehen sollten.</p>
+        </>
+      ),
+      faqs: [
+        { q: 'Können Sie garantieren, dass unsere Gesundheitsanzeigen freigegeben werden?', a: 'Nein. Google und Meta schränken Gesundheitswerbung ein, und manche Behandlungen dürfen gar nicht oder nur nach einer Zertifizierung beworben werden. Wir prüfen die Plattformregeln vor der Kanalplanung und schreiben Texte ohne Erfolgsversprechen. Ihr Ansprechpartner für Compliance gibt sie frei, bevor etwas läuft. Wenn ein Kanal für Ihre Leistung nicht erlaubt ist, sagen wir es Ihnen, bevor Geld fließt.' },
+        { q: 'Wie gehen Sie mit DSGVO und Patientendaten im Tracking um?', a: 'Mit serverseitigem Tagging auf Ihrer eigenen Subdomain und Consent Mode v2 mit sauberem Consent-Banner. Conversions heißen neutral, und keine Diagnose- oder Behandlungsnamen gehen an Werbeplattformen. Ob überhaupt gehashte Kontaktdaten übertragen werden, entscheiden wir mit Ihrem Datenschutzbeauftragten. Jeder Datenfluss wird dokumentiert. Die rechtliche Freigabe bleibt bei Ihnen, denn wir sind keine Anwälte.' },
+        { q: 'Mit welchem Kanal sollte eine Privatklinik anfangen?', a: 'Meist mit SEO und einem starken Google-Unternehmensprofil, weil Gesundheitsentscheidungen recherchiert werden und organischen Ergebnissen und Bewertungen mehr vertraut wird. Danach folgt Google Ads für Leistungen mit klarer Suchabsicht, soweit erlaubt. Social Media steht selten am Anfang, weil Targeting nach Gesundheitsmerkmalen eingeschränkt ist.' },
+        { q: 'Wer schreibt und prüft medizinische Inhalte?', a: 'Wir planen und schreiben die Seiten entlang dessen, wonach Patienten oder Angehörige tatsächlich suchen. Ein Arzt oder eine Fachkraft auf Ihrer Seite prüft jede medizinische Aussage vor der Veröffentlichung, und die Seiten tragen einen echten Autor und ein Datum. Ohne diese Prüfung veröffentlichen wir keine Gesundheitsaussagen.' },
+        { q: 'Woran messen Sie Erfolg im Gesundheitsmarketing?', a: 'An qualifizierten Anfragen nach Quelle, also Anrufen, Formularen und Buchungen, die Ihr Team bestätigt. Marken- und generische Suchen weisen wir getrennt aus. Bei SEO verfolgen wir zusätzlich Impressionen, Klicks und Rankings als Frühindikatoren, wie im PRIMUNDUS-Fall. Monatlich gleichen wir mit Terminbuch oder CRM ab.' },
+        { q: 'Was kostet das?', a: 'Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz vom Werbebudget. Die Mindestlaufzeit beträgt drei Monate, danach monatlich. Das Mediabudget zahlen Sie zusätzlich und direkt an Google oder Meta.' },
+      ],
+      relatedCase: { slug: 'primundus', variant: 'is-pink', title: 'PRIMUNDUS: regionales SEO, +535 % Impressionen und +182 % Klicks für einen Anbieter von 24-Stunden-Pflege' },
     },
     renewables: {
-      metaTitle: 'Erneuerbare-Energie-Marketing — Solar, EV & Wärmepumpen | pmax',
-      metaDesc: 'Digitalmarketing für Solar, Wärmepumpen und EV-Marken. Lange Kaufzyklen, technische Käufer, sechsstellige Lead-Werte — für den vollen Funnel gebaut.',
-      headline: <>Erneuerbare<br /><em>Energien</em>.</>,
-      deck: 'Solar, Wärmepumpen und EV-Infrastruktur. Lange Kaufzyklen, technische Käufer, sechsstellige Lead-Werte — wir sind auf den vollen Weg eingestellt.',
+      metaTitle: 'Marketing für Solar, Wärmepumpen & Wallboxen | pmax',
+      metaDesc: 'Leads für PV-, Wärmepumpen- und Wallbox-Installateure: Suche zuerst, vorqualifizierte Formulare, regionale Seiten, CRM-Tracking. Feste Monatspauschale.',
+      headline: <>Erneuerbare-Leads,<br />die Ihr Team <em>abschließen</em> kann.</>,
+      deck: 'Für Installateure und Marken, die Photovoltaik, Batteriespeicher, Wärmepumpen und Wallboxen an Eigenheimbesitzer und kleine Betriebe verkaufen. Die Entscheidung dauert Monate, es werden mehrere Angebote eingeholt, und die erste Frage gilt der Förderung. Wir setzen Suche, Social und Tracking so auf, dass Sie für Vor-Ort-Termine und unterschriebene Verträge zahlen, nicht für billige Formulareinträge.',
       stats: [],
-      prose: (<><p>Der Markt für erneuerbare Energien hat ein Marketing-Problem: lange Kaufzyklen, skeptische Käufer und hohe Investitionswerte machen es schwer, Performance-Metriken sinnvoll zu definieren. Ein Solar-Lead, der heute generiert wird, kauft vielleicht in sechs Monaten — oder gar nicht. Wie misst man das?</p><p>Wir bauen Attribution-Systeme, die den vollen Weg tracken: vom ersten Klick auf eine Google-Anzeige bis zur Unterschrift beim Energieberater. CRM-basierte Offline-Conversions fließen zurück in die Plattformen, sodass die Algorithmen auf echte Abschlüsse optimieren, nicht auf Formulareinsendungen. Für technisch versierte Käufer produzieren wir Inhalte, die wirklich informieren — keine Greenspeak-Versprechen, sondern Fakten über Amortisationszeiten, Einspeisevergütungen und technische Spezifikationen.</p></>),
+      prose: (
+        <>
+          <h2>Für wen diese Seite ist</h2>
+          <p>Diese Seite richtet sich an Installateure, Großhändler und regionale Marken, die Photovoltaik, Batteriespeicher, Wärmepumpen und Wallboxen an Eigenheimbesitzer und kleine Betriebe verkaufen. Jeder Verkauf braucht einen Vor-Ort-Termin, ein Angebot und meist eine Förderung. Wenn Sie Energie oder Energiedienstleistungen über den Einkauf an Industrie- und Gewerbekunden verkaufen, sieht die Arbeit anders aus. Das beschreiben wir auf unserer <a href="/de/industries/energy/">Energie-Seite</a>.</p>
+          <p>Damit es klar ist: Eine veröffentlichte Fallstudie aus dem Bereich erneuerbare Energien haben wir noch nicht. Diese Seite beschreibt, wie wir Leadgenerierung für solche Betriebe aufsetzen. Sie stützt sich auf unseren Beitrag <a href="/de/blog/solar-marketing-spain/">Solar-Marketing in Spanien</a> und auf zwei Fallstudien mit derselben Mechanik: ein Händlernetz, das Rollos, Markisen und Rollläden über lokale Suche an Hausbesitzer verkauft (<a href="/de/cases/luxaflex/">Luxaflex</a>), und eine Bildungseinrichtung mit mehreren Standorten, deren Tracking Seitenaufrufe als Leads zählte (<a href="/de/cases/schulungsanbieter-google-ads/">Bildungseinrichtung</a>).</p>
+          <h2>Was Erneuerbare anders macht</h2>
+          <ul>
+            <li><strong>Eine große, überlegte Anschaffung.</strong> Eigentümer holen mehrere Angebote ein, rechnen die Amortisation nach und fragen die Nachbarn.</li>
+            <li><strong>Die Förderung bestimmt den Zeitpunkt.</strong> Programme von Bund, Ländern und Kommunen ändern sich. Wird eine Förderung angekündigt, gekürzt oder gestoppt, springt die Nachfrage oder bricht ein, und Ihre Seiten müssen in derselben Woche das Richtige sagen.</li>
+            <li><strong>Nicht jeder, der klickt, kann kaufen.</strong> Wer zur Miete wohnt, baut keine Anlage aufs Dach. In der Eigentümergemeinschaft braucht die Wallbox erst einen Beschluss. Die Qualifizierung nach Eigentum, Dach und Stromrechnung ist die halbe Arbeit.</li>
+            <li><strong>Ihre Kapazität ist die Grenze.</strong> Termine und Montageteams sind begrenzt. Wer wochenlang auf einen Vor-Ort-Termin wartet, unterschreibt oft woanders.</li>
+            <li><strong>Jedes Produkt hat seine Saison.</strong> Wärmepumpen-Anfragen folgen der Heizperiode und dem kaputten Kessel, Solar-Anfragen der Stromrechnung und den sonnigen Wochen. Das Budget sollte mitgehen.</li>
+            <li><strong>Sie bieten gegen Lead-Händler.</strong> Vergleichs- und Lead-Portale kaufen dieselben Keywords und verkaufen denselben Eigentümer an mehrere Installateure.</li>
+          </ul>
+          <h2>Was wir zuerst prüfen und aufsetzen</h2>
+          <ol>
+            <li><strong>Was nach dem Formular passiert.</strong> Wie schnell ein Lead angerufen wird, wer qualifiziert und welche Phasen Ihr CRM kennt: qualifiziert, Termin vereinbart, Angebot verschickt, unterschrieben, installiert. Ohne CRM ist eine gemeinsame Pipeline mit diesen Phasen das Minimum.</li>
+            <li><strong>Was die Konten als Conversion zählen.</strong> Bei der Bildungseinrichtung zählten Seitenaufrufe als Leads, also kaufte Smart Bidding Seitenaufrufe. Bei Erneuerbaren ist die übliche Variante, dass jeder Formulareintrag gleich zählt, Mieter und Neugierige eingeschlossen.</li>
+            <li><strong>Woher die Leads kommen und wo Sie installieren.</strong> Wir prüfen, ob die Standortausrichtung Personen <em>in</em> Ihrem Einzugsgebiet erreicht und nicht nur Personen, die sich dafür interessieren, und ob das Gebiet zu den Touren Ihrer Teams passt.</li>
+            <li><strong>Was die Landingpage fragt.</strong> Eine bundesweite „Kostenloses Angebot“-Seite oder regionale Seiten, die mit der passenden Förderung beginnen? Gibt es vor dem Formular eine Vorqualifizierung?</li>
+            <li><strong>Anrufe.</strong> Viele Eigentümer rufen lieber an, als ein Formular auszufüllen. Anrufe zählen als Leads, mit Ergebnis, statt in den Zahlen zu fehlen.</li>
+          </ol>
+          <h2>Kanäle, und warum jeder dabei ist</h2>
+          <p><strong>Zuerst Google-Suche.</strong> Wer „Solaranlage“ plus Ort oder „Wärmepumpe Kosten“ eintippt, ist weiter als jemand, der durch einen Feed scrollt. Unser Solar-Beitrag vertritt die Ansicht, dass die meisten Installateure ihr Budget zu stark auf Meta legen und das Gegenteil testen sollten. Wir trennen Kampagnen nach Region und Produkt und nennen die passende Förderung in der Anzeige, wo die Richtlinien das erlauben. Mehr auf unserer <a href="/de/services/google-ads/">Google-Ads-Seite</a>, für Spanien auf <a href="/de/google-ads-agentur-spanien/">Google Ads in Spanien</a>.</p>
+          <p><strong>Lokale Suche und Google-Unternehmensprofil.</strong> Installateure werden „in der Nähe“ gefunden. Bei Luxaflex war der Wendepunkt eine hyperlokale Keyword-Ebene, die jeder Suche den nächstgelegenen Händler zuordnete, mit Anzeigen, Landingpages und Lagerbestand im Gleichschritt. Dieselbe Logik passt zu Installateuren mit mehreren Standorten oder Partnerbetrieben.</p>
+          <p><strong>Meta, mit Filter.</strong> Meta liefert günstige Solar-Leads und viele unqualifizierte. Sinnvoll ist es für Reichweite, für Remarketing während einer langen Entscheidung und für Videos, die erklären, wie die Anlage funktioniert, aber nur mit einem kurzen Quiz vor dem Formular: Dachart, monatliche Stromrechnung, Eigentum. Wer es abschließt, ist einen Anruf wert. Wer abbricht, erspart Ihrem Vertrieb einen. Siehe <a href="/de/services/paid-social/">Paid Social</a>.</p>
+          <p><strong>Performance Max, später.</strong> In einem Leadgenerierungs-Konto findet PMax, was das Conversion-Signal belohnt. Mit rohen Formulareinträgen gefüttert, findet es die billigsten Formulareinträge. Wir nehmen es erst dazu, wenn das Signal ein qualifizierter Lead oder ein vereinbarter Termin ist.</p>
+          <p><strong>KI-Antworten und Bewertungen.</strong> „Welcher Solarinstallateur in meiner Nähe ist zuverlässig?“ fragen Menschen heute auch ChatGPT und Gemini. Bewertungen, einheitliche Einträge und klare Seiten dazu, was Sie wo installieren, entscheiden, ob Sie genannt werden. Was die Systeme sagen, prüfen wir mit crunchjunkie, dem KI-Zitations-Tracker, den Philipp mitgegründet hat. Siehe <a href="/de/services/ai-visibility/">KI-Sichtbarkeit</a>.</p>
+          <h2>Tracking für Entscheidungen, die Monate dauern</h2>
+          <ul>
+            <li>Wir erfassen die Klick-ID beim Absenden des Formulars oder beim Anruf und speichern sie mit dem Lead.</li>
+            <li>Wir spielen Phasen als Offline-Conversions an Google und Meta zurück: qualifiziert, Termin vereinbart, unterschrieben. Ein unterschriebener Vertrag trägt den erwarteten Deckungsbeitrag des Auftrags, keinen Platzhalterwert.</li>
+            <li>Google nimmt importierte Conversions nur innerhalb eines begrenzten Zeitfensters nach dem Klick an. Weil die Entscheidung Monate dauert, bieten wir auf „Termin vereinbart“ oder „qualifiziert“, was innerhalb von Wochen passiert, und importieren Verträge fürs Reporting.</li>
+            <li>Serverseitiges Tagging und Consent Mode sorgen dafür, dass die Daten, die Sie erheben dürfen, auch ankommen.</li>
+          </ul>
+          <p>Die Methode im Detail: <a href="/de/blog/crm-conversion-imports/">Hören Sie auf, auf Formulare zu optimieren</a> und unsere <a href="/de/services/analytics/">Analytics-Leistung</a>.</p>
+          <h2>Was schiefgeht, und wie wir damit umgehen</h2>
+          <ul>
+            <li><strong>Billige Leads überrollen den Vertrieb.</strong> Der übliche „Kostenloses Solarangebot“-Funnel schickt Ihren Vertrieb zu Menschen, die nie kaufen wollten. Quiz, Gebote auf qualifizierte Leads und ein offenes Gespräch darüber, dass die Lead-Zahl sinkt, bevor die Qualität steigt, lösen das meiste.</li>
+            <li><strong>Eine Förderung ändert sich über Nacht.</strong> Seiten versprechen weiter eine Förderung, die es nicht mehr gibt. Wir halten den Fördertext pro Region an einer Stelle und prüfen ihn, sobald sich ein Programm ändert.</li>
+            <li><strong>Leads außerhalb Ihres Gebiets.</strong> Gelöst über die Standorteinstellungen und eine frühe Frage nach der Postleitzahl.</li>
+            <li><strong>Der Kalender ist voll.</strong> Wir richten das Budget an Ihrer Terminkapazität aus und pausieren Regionen, wenn die Teams ausgebucht sind, statt Leads zu kaufen, die kalt werden. Bei Luxaflex hat genau dieser Abgleich von Angeboten mit dem, was jeder Händler liefern konnte, mehr Verkäufe gebracht als jede Gebotsänderung.</li>
+            <li><strong>Bewertungen hinken hinterher.</strong> Wenige Bewertungen schaden in der lokalen Kartensuche und in KI-Antworten. Jeden Kunden nach der Installation zu fragen, ist die günstigste Lösung überhaupt.</li>
+          </ul>
+          <h2>Wie wir Erfolg messen</h2>
+          <p>Kosten pro qualifiziertem Lead, pro Vor-Ort-Termin und pro unterschriebenem Vertrag, je Region und Kanal. Der Anteil der Leads, die die Qualifizierung bestehen. Die Zeit vom Lead bis zum ersten Anruf. Die Abschlussquote nach Quelle, damit Sie unsere Leads fair mit gekauften Leads und Empfehlungen vergleichen können. Wir berichten monatlich und gehen die Zahlen mit Ihrer Vertriebsleitung durch.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li><strong>Sie sind auf Monate ausgebucht.</strong> Kaufen Sie keine weiteren Leads. Sparen Sie das Budget oder erhöhen Sie die Preise.</li>
+            <li><strong>Niemand kann neue Leads innerhalb von ein, zwei Tagen zurückrufen.</strong> Das zuerst lösen. Es kostet nichts und bringt mehr als jede Kampagnenänderung.</li>
+            <li><strong>Ihr Werbebudget ist klein im Verhältnis zu unserem Honorar.</strong> Dann ist ein sauber aufgesetztes Konto, das Sie selbst führen, oft die bessere Wahl, und das sagen wir Ihnen.</li>
+            <li><strong>Gekaufte Leads liefern bereits Kosten pro Vertrag, mit denen Sie zufrieden sind.</strong> Behalten Sie sie. Wir würden nur Kanäle ergänzen, die diesen Wert schlagen.</li>
+          </ul>
+          <h2>So arbeiten wir</h2>
+          <p>Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar. Philipp Enders, unser Gründer, betreut Konten weiterhin selbst: Wer mit Ihnen spricht, ändert auch die Kampagnen. pmax ist Google Partner und Meta Business Partner, arbeitet auf Deutsch, Englisch und Spanisch und sitzt in Calvià auf Mallorca.</p>
+        </>
+      ),
       faqs: [
-        { q: 'Wie messen Sie Erfolg bei so langen Sales-Cycles?', a: 'Durch CRM-Integration und Offline-Conversion-Imports. Wir definieren mehrere Conversion-Punkte — erste Anfrage, Beratungsgespräch, Angebot, Abschluss — und tracken alle zurück zur ursprünglichen Marketingquelle. Das erlaubt echte Attributionsmodelle auch bei 6–18-monatigen Cycles.' },
-        { q: 'Welche Kanäle funktionieren am besten für Solar-Marketing?', a: 'Google Ads für High-Intent-Suchen wie „Solaranlage installieren [Stadt]". SEO für informationelle Anfragen über Kosten und Amortisation. Meta und YouTube für Awareness und Remarketing. LinkedIn für B2B-Installateure und gewerbliche Kunden. Die richtige Mischung hängt von Ihrem Ticket-Size und Zielmarkt ab.' },
-        { q: 'Betreiben Sie auch Kampagnen auf Mallorca für Solar?', a: 'Ja. Der balearische Markt hat besondere Merkmale — hohe Sonnenintensität, Inselstrompreis und eine mixte internationale Zielgruppe. Wir betreiben mehrsprachige Kampagnen für Mallorca-Solar-Unternehmen auf Deutsch, Englisch und Spanisch.' },
+        { q: 'Google Ads oder Meta: Was funktioniert besser für Solar-Leads?', a: 'Meist die Google-Suche, weil jemand, der einen Installateur in seinem Ort sucht, weiter ist als jemand im Feed. Meta hat trotzdem eine Rolle für Reichweite, Remarketing und Erklärvideos während einer langen Entscheidung, aber nur mit einem kurzen Quiz vor dem Formular (Dachart, Stromrechnung, Eigentum). Unser Solar-Beitrag empfiehlt den meisten Installateuren, Budget von Meta zu Google zu verschieben und das zu testen.' },
+        { q: 'Wie verhindern Sie schlechte Solar- und Wärmepumpen-Leads?', a: 'Mit drei Dingen: einem kurzen Qualifizierungs-Quiz vor dem Formular, einer Standortausrichtung nur auf Menschen in Ihrem Einzugsgebiet und Geboten auf qualifizierte Leads oder vereinbarte Termine statt auf rohe Formulareinträge. Die Lead-Zahl sinkt meist, bevor die Qualität steigt, und das sagen wir vorher.' },
+        { q: 'Wie messen Sie Marketing, wenn Eigentümer monatelang überlegen?', a: 'Wir speichern die Klick-ID mit jedem Lead und spielen CRM-Phasen als Offline-Conversions an Google und Meta zurück: qualifiziert, Termin vereinbart, unterschrieben, mit dem erwarteten Deckungsbeitrag als Wert. Weil Google Importe nur innerhalb eines begrenzten Zeitfensters nach dem Klick annimmt, bieten wir auf die früheren Phasen und importieren Verträge fürs Reporting.' },
+        { q: 'Haben Sie schon mit Unternehmen aus dem Bereich Erneuerbare gearbeitet?', a: 'Unsere veröffentlichte Energie-Fallstudie betrifft einen B2B-Versorger und steht auf unserer Energie-Seite. Für Installateure, die an Eigentümer verkaufen, haben wir noch keine veröffentlichte Fallstudie. Die Methode auf dieser Seite stammt aus unserem Solar-Beitrag und aus Fallstudien mit derselben Mechanik: Luxaflex, lokale Suche für ein Händlernetz im Bereich Sonnenschutz, und eine Bildungseinrichtung mit mehreren Standorten, deren Tracking wir auf echte Anfragen umgebaut haben.' },
+        { q: 'Arbeiten Sie auch mit Energieversorgern, die an Unternehmen verkaufen?', a: 'Ja. Das ist eine andere Aufgabe, rund um Einkauf, Vertragsfenster und regulierte Sprache, und wir beschreiben sie auf unserer Energie-Seite.' },
+        { q: 'Was kostet das?', a: 'Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar.' },
       ],
+      relatedCase: { slug: 'luxaflex', variant: 'is-orange', title: 'Gleiche Mechanik — Luxaflex-Händlernetz: lokale Suche rund ums Wohnen, −93 % Kosten pro Lead' },
     },
     boating: {
-      metaTitle: 'Yachting & Bootssport Marketing | pmax',
-      metaDesc: 'Mehrsprachiges Performance-Marketing für Yacht-Charter, Brokerage und Marinas. Saisonale Mediaplanung im Mittelmeer in allen Sprachen Ihrer Gäste.',
-      headline: <>Yachting &<br /><em>Bootssport</em>.</>,
-      deck: 'Charter, Brokerage und Marinas auf den Balearen und im Mittelmeer. Saisonale Mediaplanung in allen Sprachen, in denen Ihre Gäste buchen.',
-      stats: [],
-      prose: (<><p>Das Yachting-Geschäft hat ein besonderes Timing-Problem: Die Buchungen konzentrieren sich auf einen engen Zeitraum, aber die Entscheidungen fallen oft Monate im Voraus. Wer im März nicht sichtbar ist, verliert die Sommersaison. Gleichzeitig kommen Kunden aus Deutschland, Großbritannien, Russland, dem Nahen Osten — alle mit anderen Sprachen und anderen Buchungsgewohnheiten.</p><p>Wir planen Yachting-Kampagnen auf Basis des Buchungskalenders, nicht auf Basis von Jahresdurchschnitten. Creatives für Frühbucher-Awareness im Februar. Performance-Kampagnen für Last-Minute-Buchungen im Juli. Remarketing für die Stammkunden, die letztes Jahr gebucht haben. Mehrsprachige Landingpages, die in der Sprache des Kunden überzeugen.</p></>),
+      metaTitle: 'Marketing für Yachtcharter & Bootsvermietung | pmax',
+      metaDesc: 'Wie wir Google, Meta und TikTok für Charter, Bootsvermietung und Yachtmakler steuern: Budget nach Saison, eine Kampagne pro Sprache, Anfragen gemessen.',
+      headline: <>Chartermarketing,<br />geplant nach der <em>Saison</em>.</>,
+      deck: 'Für Yachtcharter, Tagestouren, Bootsvermietung und Yachtmakler im Mittelmeer. Wochencharter werden Monate vor dem Ablegen entschieden, die Gäste kommen aus vielen Ländern, und viele Buchungen laufen per Telefon oder E-Mail. Wir planen das Budget nach Ihrer Saison, schalten eine Kampagne pro Sprache und verfolgen Anfragen bis zur bestätigten Buchung.',
+      stats: [
+        { num: '4', label: 'Phasen im Charterjahr, die wir planen: Frühbucher, Hauptbuchungszeit, Last Minute, Randwochen' },
+        { num: 'DE · ES · EN · CA', label: 'Sprachen, in denen wir schreiben, steuern und berichten' },
+        { num: '0 %', label: 'Ihres Werbebudgets berechnen wir als Honorar' },
+      ],
+      prose: (
+        <>
+          <h2>Drei verschiedene Geschäfte</h2>
+          <p>Unter „Bootsbranche“ fallen Betriebe, die sich online sehr unterschiedlich verhalten, und so behandeln wir sie auch.</p>
+          <ul>
+            <li><strong>Tagestouren und Bootsvermietung.</strong> Kurze Entscheidungen. Manche Gäste buchen vor der Reise, viele erst auf der Insel. Visuell, spontan, stark mit kurzen Videos und mit Suchen kurz vor dem Termin und nahe am Hafen.</li>
+            <li><strong>Wochencharter, mit Crew oder bareboat.</strong> Lange Vorlaufzeiten, hoher Wert pro Buchung, Gäste im Ausland. Der Weg führt meist über Anfrage und Angebot zur Buchung per E-Mail oder Telefon. Die Werbeplattformen sehen nur den ersten Schritt, wenn wir ihnen den Rest nicht zurückmelden.</li>
+            <li><strong>Yachtmakler.</strong> Sehr wenige Leads, jeder viel wert, über einen langen Zeitraum. Das ist näher an Immobilien als am Tourismus und läuft wie unsere <a href="/de/industries/real-estate/">Immobilienkonten</a>: zuerst das CRM, dann Offline-Conversions, Suche in der Sprache des Käufers.</li>
+          </ul>
+          <p>Marinas und Bootsservice sind eher lokale Dienstleister; das passende Setup beschreibt unser <a href="/de/blog/google-ads-mallorca/">Google-Ads-Leitfaden für Mallorca</a>.</p>
+          <h2>Was wir zuerst prüfen</h2>
+          <ul>
+            <li><strong>Was als Conversion zählt.</strong> Anfrageformular, Anruf, Klick auf die E-Mail-Adresse, bestätigte Buchung mit Wert. Ein halber Tag auf dem Boot und eine Woche auf einer Crewyacht sind nicht dieselbe Conversion, und das Konto muss den Unterschied kennen.</li>
+            <li><strong>Ob bestätigte Buchungen zurückkommen.</strong> Nutzen Sie ein Charter-Buchungssystem oder ein CRM, prüfen wir, was es an Google und Meta zurückgeben kann und ob die Klick-ID mit jeder Anfrage gespeichert wird, damit die Buchung später zugeordnet werden kann. Die Methode steht in unserem Beitrag <a href="/de/blog/crm-conversion-imports/">Auf Umsatz optimieren statt auf Formulare</a>.</li>
+            <li><strong>Wie schnell eine Anfrage bei einem Menschen ankommt.</strong> Hochwertige Anfragen kühlen schnell ab. Liegt eine neue Anfrage einen Tag im Postfach, wird das zuerst behoben, bevor ein Euro mehr Budget fließt.</li>
+            <li><strong>Standorteinstellungen.</strong> Googles Standard „Präsenz oder Interesse“ zeigt Anzeigen allen, die sich irgendwann für Ihre Gegend interessiert haben. Tagestour-Kampagnen für Menschen auf der Insel stellen wir auf „Präsenz“; Kampagnen vor der Reise zielen auf die Heimatländer der Gäste.</li>
+            <li><strong>Ihr eigener Name.</strong> Wer Sie auf einem Portal findet, sucht danach oft Ihren Namen. Werben Sie nicht selbst darauf, kann ein anderer den Klick bekommen.</li>
+          </ul>
+          <h2>Das Charterjahr hat vier Phasen</h2>
+          <p>Eine Chartersaison ist keine einzelne Kampagne. Sie hat vier Phasen, jede mit eigener Zielgruppe, eigenen Creatives und eigener Gebotslogik, wie in unserem Beitrag <a href="/de/blog/yachting-marketing/">Marketing für ein Yachtcharter-Unternehmen</a> beschrieben:</p>
+          <ul>
+            <li><strong>Frühbucher</strong> im Herbst: Gäste, die das nächste Jahr festmachen, oft Wiederkehrer.</li>
+            <li><strong>Hauptbuchungszeit</strong> vom Winter bis ins Frühjahr: Dann entscheiden die meisten.</li>
+            <li><strong>Last Minute</strong> im Frühsommer: Restwochen, verkauft über Termin und Preis.</li>
+            <li><strong>Randwochen</strong> am Anfang und Ende der Saison: die Lücken, die gefüllt werden müssen.</li>
+          </ul>
+          <p>Tagestouren und Vermietung laufen in einer kürzeren Version. Die Bekanntheitskampagnen starten im Februar und richten sich an Menschen, die eine Reise planen; die Creatives werden im Januar geplant. In der Saison folgen die Anzeigen der Verfügbarkeit: Volle Termine bekommen kein Budget mehr, und die Creatives sagen, wann die letzten freien Tage sind. In der Hochsaison steigen die Anzeigenpreise auf allen Plattformen, ein weiterer Grund, Zielgruppen früh aufzubauen.</p>
+          <h2>Sprachen und Märkte</h2>
+          <p>Chartergäste kommen aus ganz Europa und darüber hinaus. Eine einzige englische Kampagne verpasst die meisten. Wir bauen eine Kampagne pro Sprache, mit Suchbegriffen, Anzeigen und Landingpages in dieser Sprache, und berichten die Kosten pro Anfrage nach Sprache und Monat.</p>
+          <p>Wir arbeiten auf Deutsch, Spanisch, Englisch und Katalanisch. Die Kontostruktur ist nicht die Grenze: Für <a href="/de/cases/imero/">IMERO</a>, einen SaaS-Kunden, steuern wir 11 Sprachen parallel. Die Grenze ist der Text. Sind viele Ihrer Gäste Franzosen, Italiener oder Niederländer, klären wir mit Ihnen, wer für diesen Markt muttersprachlich schreibt, bevor wir dort Geld ausgeben. Maschinell übersetzte Anzeigen sind die Stelle, an der mehrsprachige Budgets versickern.</p>
+          <h2>Remarketing für eine lange Entscheidung</h2>
+          <p>Ein Chartergast schaut sich Ihre Boote an, geht, vergleicht und kommt Wochen später zurück. Die Standard-Remarketing-Fenster der Plattformen sind kürzer als diese Entscheidung, also stellen wir längere ein, mit Frequenzgrenzen, damit niemand jeden Tag dieselbe Anzeige sieht. Die Zielgruppen sind danach getrennt, wie weit ein Gast gekommen ist: Boot angesehen, Anfrage begonnen, Angebot erhalten, schon einmal mitgesegelt. Frühere Gäste bekommen E-Mails und eine eigene Meta-Zielgruppe, damit die Wiederbuchung direkt kommt.</p>
+          <h2>Erst die Marke, dann die Suche</h2>
+          <p>Die meisten Charterunternehmen geben zu viel für die Google-Suche aus und zu wenig für den Markenaufbau. Charter ist eine überlegte Kaufentscheidung: Gäste müssen Sie kennen, bevor sie suchen. Deshalb geht ein Teil des Budgets früh im Jahr in Meta und Video.</p>
+          <p>Bei Tagestouren ist kurzes Video oft der stärkste Kanal. Mit <a href="/de/blog/tiktok-ads-mallorca-tourism/">Boat Escape Mallorca</a>, einem Charteranbieter in Palma mit Tagestouren, Sonnenuntergangsfahrten und Privatcharter, haben wir mit organischem TikTok angefangen: echte Abfahrten, echte Gäste, echte Küste. Erst als einige Videos echte Wiedergabezeit erreicht hatten, kamen Spark Ads auf genau diese Videos, von Februar bis Oktober. TikTok braucht stetigen Video-Nachschub und eine Präsenz, die im Winter nicht abreißt. Fehlt beides, investieren wir das Geld woanders.</p>
+          <h2>Portale und Agenten</h2>
+          <p>Ihre Inserate auf Charterportalen betreuen wir nicht. Portale und Agenten bringen Volumen; auf der eigenen Website und bei der Suche nach Ihrem Namen behalten Sie die Marge. Unsere Aufgabe ist, den direkten Weg so bequem zu machen wie das Portal: Verfügbarkeit und Preise (oder „ab“-Preise) auf der Seite, ein kurzes Anfrageformular und eine sichtbare Telefonnummer auf jeder Seite, in der Sprache des Gastes.</p>
+          <h2>Was meistens schiefläuft</h2>
+          <ul>
+            <li><strong>Eine Kampagne für das ganze Jahr.</strong> Das Budget landet in der falschen Phase.</li>
+            <li><strong>Nur Englisch.</strong> Der Großteil der europäischen Nachfrage spricht andere Sprachen.</li>
+            <li><strong>Jede Anfrage zählt gleich.</strong> Die Plattform findet billige Halbtagsanfragen und übersieht die Wochencharter. Werte je Anfrageart und zurückgemeldete Buchungen lösen das.</li>
+            <li><strong>Budget für ausgebuchte Wochen.</strong></li>
+            <li><strong>Langsame Antworten.</strong> Keine Kampagne übersteht eine Anfrage, die einen Tag wartet.</li>
+            <li><strong>TikTok nur im Sommer.</strong> Der Algorithmus hat kein Gedächtnis; jede Saison beginnt bei null.</li>
+          </ul>
+          <h2>Wie wir messen</h2>
+          <p>Bestätigte Buchungen und Buchungsumsatz laut Ihrem Buchungssystem oder CRM, nicht laut Werbeplattform. Dazu Anfragen nach Sprache, Bootstyp und Phase, Kosten pro bestätigter Buchung, der Anteil direkter Buchungen gegenüber Portalbuchungen und, wenn Sie es teilen, wie lange Anfragen auf Antwort warten. Jeden Monat gleichen wir die Plattformzahlen mit Ihren eigenen ab; laufen sie auseinander, wird zuerst das Tracking repariert.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li>Die Flotte ist über Portale und Agenten ausgebucht, es bleiben keine Wochen für den Direktverkauf.</li>
+            <li>Es gibt keine echten Fotos oder Videos Ihrer Boote und Touren.</li>
+            <li>Niemand kann Anfragen schnell in der Sprache des Gastes beantworten.</li>
+            <li>Das Budget reicht nur für ein paar Sommerwochen oder ist zu klein, um genug Anfragen zum Lernen zu erzeugen. Unser <a href="/de/blog/google-ads-agency-mallorca/">Leitfaden zur Wahl einer Google-Ads-Agentur auf Mallorca</a> nennt das Mindestbudget, mit dem wir arbeiten.</li>
+          </ul>
+          <h2>Kosten und Zusammenarbeit</h2>
+          <p>Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz Ihres Werbebudgets. Wir haben also keinen Grund, die Ausgaben im Juli hochzutreiben, wenn die Buchungen es nicht rechtfertigen. Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner und Meta Business Partner. Für Charter- und Bootsbetriebe auf Mallorca, die Suche, Social und SEO aus einer Hand möchten, gibt es unsere Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
+        </>
+      ),
       faqs: [
-        { q: 'In wie vielen Sprachen können Sie Yachting-Kampagnen betreiben?', a: 'Aktiv und effektiv in Englisch, Deutsch, Spanisch, Französisch und Russisch. Für weitere Sprachen arbeiten wir mit muttersprachlichen Textern zusammen. Die Übersetzung allein reicht nicht — Buchungsverhalten und bevorzugte Kanäle unterscheiden sich je nach Markt.' },
-        { q: 'Was ist der beste Kanal für Yacht-Charter-Buchungen?', a: 'Für Direktbuchungen ist Google Ads der stärkste Kanal. Für Awareness und Inspiration sind Instagram und YouTube besonders effektiv. E-Mail-Marketing für Stammkunden hat oft den höchsten ROI. Die richtige Mischung hängt von Ihrer Bootsgröße und Preissegment ab.' },
-        { q: 'Arbeiten Sie auch mit Charter-Plattformen wie Click & Boat oder YachtCharterFleet?', a: 'Ja. Wir optimieren sowohl den Direktbuchungskanal als auch die Präsenz auf den großen Charter-Portalen — Listings, Bewertungen, Preisstrategie. Direktbuchungen haben höhere Margen, aber Portale bringen Volumen. Beides gehört zur Strategie.' },
+        { q: 'Wann sollte ein Charterunternehmen für den Sommer mit Werbung beginnen?', a: 'Früher als die meisten. Wochencharter folgen vier Phasen: Frühbucher im Herbst, Hauptbuchungszeit vom Winter bis ins Frühjahr, Last Minute im Frühsommer und Randwochen am Anfang und Ende der Saison. Bei Tagestouren starten die Bekanntheitskampagnen im Februar, geplant im Januar. In der Saison folgt das Budget der Verfügbarkeit.' },
+        { q: 'Welche Sprachen und Länder sollte ein Yachtcharter ansprechen?', a: 'Die, aus denen Ihre Gäste kommen, jeweils in ihrer Sprache, mit eigener Kampagne und eigenen Landingpages. Wir arbeiten auf Deutsch, Spanisch, Englisch und Katalanisch; für weitere Märkte klären wir muttersprachliche Texte mit Ihnen, bevor dort Geld fließt. Kampagnen vor der Reise zielen auf die Heimatländer, Tagestour-Kampagnen für Menschen auf der Insel nutzen „Präsenz“.' },
+        { q: 'Ist Google Ads oder Meta besser für Yachtcharter?', a: 'Beides, für verschiedene Aufgaben. Die Google-Suche erreicht Gäste, die schon suchen, auch nach Ihrem Namen. Meta und kurzes Video bauen die Marke auf, Monate bevor gesucht wird, und dort geben die meisten Charterunternehmen zu wenig aus. Bei Tagestouren kann TikTok der stärkste Kanal sein, wenn Sie regelmäßig Videos produzieren können.' },
+        { q: 'Wie messen Sie Anfragen, die per E-Mail oder Telefon zur Buchung werden?', a: 'Anrufe, Klicks auf die E-Mail-Adresse und Anfrageformulare zählen als Conversions. Wir speichern die Klick-ID mit jeder Anfrage und melden bestätigte Buchungen mit ihrem Wert aus Ihrem Buchungssystem oder CRM an Google und Meta zurück. Jeden Monat gleichen wir die Plattformzahlen mit Ihren eigenen ab.' },
+        { q: 'Sollten wir Charterportale weiter nutzen?', a: 'Ja, für das Volumen, das sie bringen. Portal-Inserate betreuen wir nicht. Wir machen den direkten Weg so bequem wie das Portal, mit Verfügbarkeit, Preisen, kurzem Anfrageformular und sichtbarer Telefonnummer, und sichern die Suche nach Ihrem Namen ab, damit Gäste, die Sie auf einem Portal finden, direkt buchen können.' },
+        { q: 'Was kostet das?', a: 'Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz des Werbebudgets. Das Werbebudget zahlen Sie separat direkt an die Plattformen. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
       ],
     },
     hr: {
-      metaTitle: 'Recruiting-Marketing & Employer Branding | pmax',
-      metaDesc: 'LinkedIn Demand Generation für HR-Tech, Recruiting-Plattformen und große Arbeitgeber. CRM-Lead-Scoring, Offline-Conversions und Employer-Brand-Content.',
-      headline: <>HR &<br /><em>Recruiting</em>.</>,
-      deck: 'B2B-SaaS, Recruiting-Marketing, Employer Branding. LinkedIn ist meist der Leitkanal; alles andere unterstützt ihn.',
-      stats: [],
-      prose: (<><p>HR-Tech und Recruiting-Marketing sind B2B-Kategorien mit langen Entscheidungszyklen und mehreren Stakeholdern. Der HR-Manager will eine andere Botschaft als der CFO, der das Budget freigibt. Gleichzeitig ist der Markt hart umkämpft — viele Anbieter, ähnliche Versprechen, wenig Differenzierung.</p><p>Wir bauen LinkedIn-Programme, die auf echte Kaufabsicht optimieren — nicht auf LinkedIn-Metriken wie Impressionen oder Follower-Wachstum. Conversation Ads für Direktansprache. Content-Anzeigen für Thought Leadership. CRM-Integration, die MQLs mit dem SAL-Outcome verknüpft, damit LinkedIn auf abgeschlossene Deals lernt, nicht auf ausgefüllte Formulare.</p></>),
+      metaTitle: 'HR-Tech- & Recruiting-Marketing: LinkedIn & CRM | pmax',
+      metaDesc: 'LinkedIn, Google und Meta für HR-Software, Personalberatungen und Arbeitgeber mit vielen Stellen. Gemessen bis zum Abschluss oder zur Einstellung.',
+      headline: <>HR &amp; Recruiting,<br />gemessen an <em>Abschlüssen und Einstellungen</em>.</>,
+      deck: 'Für Anbieter von HR-Software, Personalberatungen und Arbeitgeber mit vielen offenen Stellen. LinkedIn dort, wo Käufer oder Kandidaten sind, Google dort, wo sie suchen, und Tracking, das jeden Lead bis in Ihr CRM oder Bewerbermanagementsystem verfolgt.',
+      stats: [
+        { num: 'SAL statt MQL', label: 'Woran eine B2B-Kampagne lernt, zurückgespielt aus Ihrem CRM' },
+        { num: 'Klick-ID → CRM', label: 'Bei jedem Lead und jeder Bewerbung gespeichert, damit sich Ergebnisse zuordnen lassen' },
+        { num: 'Pauschale', label: 'Nie ein Prozentsatz Ihres Werbebudgets' },
+      ],
+      prose: (
+        <>
+          <p>Hinter „HR-Marketing“ stecken zwei Aufgaben, die wenig gemeinsam haben. Die eine ist <strong>an HR verkaufen</strong>: HR-Software, Lohn- und Zeiterfassungstools oder Personalberatungen, die Arbeitgeber als Kunden gewinnen wollen. Das ist B2B-Leadgenerierung mit Buying Center und Vertriebszyklus. Die andere ist <strong>einstellen</strong>: Ein Arbeitgeber besetzt Stellen. Das ist Recruiting-Marketing für Kandidaten, gemessen an Bewerbungen und Einstellungen. Wir gehen beides unterschiedlich an, deshalb trennen wir es hier.</p>
+          <p>Einen veröffentlichten HR-Fall haben wir noch nicht. Was folgt, ist die B2B- und LinkedIn-Methode hinter unseren veröffentlichten Projekten, angewendet auf HR.</p>
+          <h2>Was wir zuerst prüfen</h2>
+          <p><strong>Wenn Sie an HR verkaufen:</strong></p>
+          <ul>
+            <li><strong>Wer kauft, beschrieben so, dass LinkedIn es targeten kann.</strong> „HR-Entscheider“ ist keine Zielgruppe. „Head of People in mittelständischen Unternehmen in Deutschland und Spanien“ schon. Jobtitel, Seniorität, Unternehmensgröße, Branche und Region müssen feststehen, bevor wir eine Kampagne bauen. Die ganze Checkliste steht in unserem <a href="/de/blog/linkedin-ads-b2b-spain/">LinkedIn-Ads-Leitfaden</a>.</li>
+            <li><strong>Was nach dem Formular passiert.</strong> Wer den Lead anruft, wie schnell, und was der Vertrieb als akzeptiert zählt.</li>
+            <li><strong>Ob Ihr CRM die Klick-ID speichern kann.</strong> Ohne sie können Sie den Plattformen nicht sagen, aus welchen Leads Abschlüsse wurden.</li>
+          </ul>
+          <p><strong>Wenn Sie einstellen:</strong></p>
+          <ul>
+            <li><strong>Welche Stellen, und wie viele Einstellungen im Jahr.</strong> Eine einzelne Führungsposition ist ein Fall für Personalberater oder Jobbörse, nicht für ein Anzeigenprogramm.</li>
+            <li><strong>Wo die Bewerbungen landen.</strong> Die meisten Bewerbermanagementsysteme laufen auf einer eigenen Domain. Ohne domainübergreifendes Tracking zwischen Karriereseite und Bewerbermanagementsystem sieht jede Bewerbung so aus, als käme sie von Ihrer eigenen Website. Siehe <a href="/de/blog/ga4-mistakes/">die GA4-Fehler, die wir bei jedem neuen Kunden beheben</a>.</li>
+            <li><strong>Was eine qualifizierte Bewerbung ist.</strong> Vorauswahl bestanden, zum Gespräch eingeladen oder eingestellt. Die Definition legen wir mit der Person fest, die vorsortiert.</li>
+          </ul>
+          <h2>Welche Kanäle, und warum</h2>
+          <p><strong>An HR verkaufen: LinkedIn zuerst, Google daneben.</strong> LinkedIn-Targeting beruht auf dem, was Mitglieder selbst angeben: Jobtitel, Seniorität, Unternehmensgröße, Branche. Deshalb erreicht es HR-Entscheider genauer als andere Plattformen. Wir trennen Kampagnen für Bekanntheit, Abwägung und Conversion, jeweils mit eigener Zielgruppe und eigenem Format. Wenn eine Gründerin oder ein Geschäftsführer auf LinkedIn postet, lohnt ein Test mit Thought Leader Ads (beworbenen persönlichen Beiträgen). Der Aufbau steht in unserem <a href="/de/blog/b2b-linkedin-playbook/">B2B-LinkedIn-Playbook</a>.</p>
+          <p>Google-Suche läuft parallel für alle, die aktiv suchen, etwa nach „Zeiterfassung Software“ oder „Lohnabrechnung Software“. Für einen <a href="/de/cases/energieversorger/">B2B-Energieversorger</a> haben wir Google Ads, Bing, LinkedIn und Xing als ein Programm gefahren. Die Marketingleitung hob dabei besonders die Zielgruppenanalyse hervor.</p>
+          <p><strong>Einstellen: Es kommt darauf an, wo die Kandidaten sind.</strong> Für Büro- und Fachstellen funktionieren LinkedIn und Google-Suchen nach Jobtitel und Stadt. Für Stellen, deren Kandidaten kaum auf LinkedIn sind (Pflege, Gastronomie, Logistik, Handwerk), findet man sie auf Meta oft besser. Für Stellenanzeigen gelten eigene Regeln: Die Plattformen schränken ein, wie Stellenanzeigen ausgerichtet werden dürfen, und Stellenanzeigen müssen in jedem Land das jeweilige Antidiskriminierungsrecht einhalten. Wir prüfen beides vor dem Start und arbeiten innerhalb dieser Regeln, mit Freigabe durch Ihre Personal- oder Rechtsabteilung.</p>
+          <p><strong>Employer Branding</strong> stützt beides und wird an der Qualität der Bewerbungen gemessen, nicht an Followern.</p>
+          <h2>Ein Beispiel für LinkedIn-Methode: Kampagnen in Phasen</h2>
+          <p>Bei einer LinkedIn-Kampagne für einen <a href="/de/cases/vc-investor/">deutschen VC-Investor</a>, einem Projekt aus dem Jahr 2020, das unser Gründer vor der Gründung von pmax geleitet hat, ging es um Anmeldungen zu Events nur auf Einladung. Die Kampagne lief sechs Wochen in drei Phasen. Phase eins erreichte Gründer, CTOs und CEOs sowie die eigenen Listen des Kunden. Phase zwei sprach erneut an, wer das Video zur Hälfte oder zu drei Vierteln gesehen hatte. Phase drei ging nur an die engagiertesten Zuschauer. Die Klickrate der Conversion-Phase lag am Ende 250 % über der Awareness-Phase. Kampagnen für HR-Software und Recruiting brauchen dieselbe Logik, denn kaum jemand handelt nach der ersten Anzeige. Wer die Zielgruppe schrittweise verengt, gibt die zweite Budgethälfte nicht für Menschen aus, die schon Nein gesagt haben.</p>
+          <h2>Leads bis zum Abschluss und zur Einstellung verfolgen</h2>
+          <p>Die Klick-ID (gclid bei Google, li_fat_id bei LinkedIn, fbclid bei Meta) wird beim Absenden des Formulars erfasst und in Ihrem CRM oder Bewerbermanagementsystem gespeichert. Dann gehen die entscheidenden Stufen mit echten Werten zurück an die Plattformen: im B2B MQL, SAL, Opportunity und Abschluss, im Recruiting qualifizierte Bewerbung, Gespräch und Einstellung. Die Plattform jagt nicht mehr billigen Formularen hinterher, sondern sucht Menschen, die Ihren besten Leads ähneln. Wie das funktioniert: <a href="/de/blog/crm-conversion-imports/">Optimieren Sie auf Umsatz, nicht auf Formulare</a>.</p>
+          <p>Darunter liegt das übliche Fundament: serverseitiges Tagging, Consent Mode v2 und die LinkedIn Conversions API, wo Sie LinkedIn nutzen (siehe <a href="/de/services/analytics/">Analytics &amp; Tracking</a>). Bewerbungsdaten bleiben im Bewerbermanagementsystem. An die Plattform gehen nur das Ereignis und die Klick-ID.</p>
+          <h2>Was typischerweise schiefgeht</h2>
+          <ul>
+            <li><strong>Falsches LinkedIn-Kampagnenziel.</strong> „Website-Besuche“ bringt der Plattform bei, Klicker zu finden, nicht Interessenten.</li>
+            <li><strong>Zu breite Zielgruppen.</strong> „HR-Fachleute in Deutschland“ enthält Studierende, Assistenzen und Personalberater, die mit Ihnen konkurrieren.</li>
+            <li><strong>Eine Anzeige für alle.</strong> Kalte Zielgruppen brauchen Kontext, warme einen klaren, einfachen nächsten Schritt.</li>
+            <li><strong>Optimierung auf Formulare.</strong> Die Menge steigt, aber die Leads werden kleiner, jünger und kaufen seltener.</li>
+            <li><strong>Jobsuchende in Produktkampagnen.</strong> Eine Suchkampagne für HR-Software fängt auch „HR Jobs“ ein. Karrierebegriffe gehören in die negativen Keywords.</li>
+            <li><strong>Tracking reißt am Domainwechsel ab,</strong> und niemand weiß, welcher Kanal die Einstellung gebracht hat.</li>
+          </ul>
+          <h2>Woran wir Erfolg messen</h2>
+          <p><strong>An HR verkaufen:</strong> Wir messen vom Vertrieb akzeptierte Leads, Opportunities und Pipeline-Wert pro Kanal, und die Kosten pro Opportunity statt pro Lead. Ein MQL erfüllt die Kriterien des Marketings, zum Beispiel ein ausgefülltes Formular. Ein SAL hat der Vertrieb geprüft und akzeptiert. Wir optimieren auf SALs oder spätere Stufen, denn das verändert, welche Kampagnen mehr Budget verdienen.</p>
+          <p><strong>Einstellen:</strong> Wir messen qualifizierte Bewerbungen, Gespräche und Einstellungen pro Kanal und Stelle, direkt aus Ihrem Bewerbermanagementsystem. Einmal im Monat gleichen wir die Plattformzahlen mit CRM oder Bewerbermanagementsystem ab.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li><strong>Sie stellen nur wenige Leute im Jahr ein.</strong> Jobbörse oder Personalberater sind dann günstiger als eine Kampagne.</li>
+            <li><strong>Ihr Auftragswert ist zu niedrig für LinkedIn.</strong> LinkedIn kostet pro Lead mehr als die meisten Plattformen. Wann sich das rechnet, steht in unserem <a href="/de/blog/linkedin-ads-b2b-spain/">LinkedIn-Leitfaden</a>. Wenn nicht, starten wir mit der Google-Suche.</li>
+            <li><strong>Niemand meldet sich innerhalb eines Tages.</strong> Bezahlte Leads werden schnell kalt.</li>
+            <li><strong>Ihr CRM oder Bewerbermanagementsystem kann keine Daten zurückgeben.</strong> Dann laufen Kampagnen trotzdem, optimieren aber auf Formulare, und das sagen wir Ihnen offen.</li>
+          </ul>
+          <h2>Zusammenarbeit</h2>
+          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner und Meta Business Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Ihre Werbekonten, und Sie bekommen eine einseitige Diagnose mit drei Punkten für dieses Quartal.</p>
+        </>
+      ),
       faqs: [
-        { q: 'Warum ist LinkedIn für HR-Marketing besser als andere Kanäle?', a: 'LinkedIn hat die präziseste Berufs- und Unternehmens-Targeting-Option aller Plattformen. Sie können nach Jobtitel, Unternehmensgröße, Branche und Seniorität targeten — und damit genau die People-Leaders, HR-VPs oder Talent-Acquisition-Manager erreichen, die Ihre Entscheider sind.' },
-        { q: 'Was ist der Unterschied zwischen MQL und SAL, und warum ist es wichtig?', a: 'MQL (Marketing Qualified Lead) ist ein Lead, der Marketingkriterien erfüllt — z.B. ein ausgefülltes Formular. SAL (Sales Accepted Lead) ist ein Lead, den der Vertrieb als qualifiziert bestätigt hat. Die meisten Marketing-Programme optimieren auf MQLs; die besten auf SALs oder sogar auf Closed Won. Das verändert, welche Kampagnen wirklich skaliert werden.' },
-        { q: 'Betreiben Sie auch Employer Branding?', a: 'Ja. Employer Branding auf LinkedIn bedeutet: authentischen Content von echten Mitarbeitern, gezielte Sponsored Content-Kampagnen für relevante Kandidaten-Segmente, und Retargeting für Personen, die die Karriereseite besucht haben. Wir messen Employer Branding an Bewerbungsqualität, nicht an Follower-Zahlen.' },
+        { q: 'Ist LinkedIn der richtige Kanal für HR-Tech-Marketing?', a: 'Meist ja, als Leitkanal. Das Targeting beruht auf selbst angegebenem Jobtitel, Seniorität, Unternehmensgröße und Branche und erreicht HR-Leitungen und People-Verantwortliche deshalb genau. Wir kombinieren es mit Google-Suche für Käufer, die bereits nach einem Tool suchen. Bei niedrigem Auftragswert rechnen sich LinkedIns Kosten pro Lead oft nicht, dann starten wir mit Google.' },
+        { q: 'Was ist der Unterschied zwischen MQL und SAL, und warum ist er wichtig?', a: 'Ein MQL (Marketing Qualified Lead) erfüllt die Kriterien des Marketings, etwa ein ausgefülltes Formular. Ein SAL (Sales Accepted Lead) hat der Vertrieb geprüft und akzeptiert. Wer auf SALs oder spätere Stufen optimiert, verteilt Budget anders, weil billige Formulare oft nie zu Abschlüssen werden.' },
+        { q: 'Schalten Sie auch Stellenanzeigen für unsere offenen Positionen?', a: 'Ja, wenn die Menge es rechtfertigt. LinkedIn und Google funktionieren für Büro- und Fachstellen, Meta erreicht Kandidaten, die kaum auf LinkedIn sind. Stellenanzeigen haben eigene Plattform- und Rechtsregeln. Wir prüfen sie vor dem Start und halten sie ein, mit Freigabe durch Ihre Personal- oder Rechtsabteilung. Für ein oder zwei Einstellungen im Jahr sind Jobbörse oder Personalberater meist günstiger.' },
+        { q: 'Wie verfolgen Sie Leads oder Kandidaten bis zum Abschluss oder zur Einstellung?', a: 'Wir erfassen die Klick-ID beim Absenden des Formulars und speichern sie in Ihrem CRM oder Bewerbermanagementsystem. Die entscheidenden Stufen (SAL, Opportunity, Abschluss oder qualifizierte Bewerbung, Gespräch, Einstellung) gehen mit echten Werten zurück an die Plattformen. Das domainübergreifende Tracking zwischen Karriereseite und Bewerbermanagementsystem richten wir so ein, dass Bewerbungen ihre Quelle behalten.' },
+        { q: 'Wann lohnt sich bezahltes HR- oder Recruiting-Marketing nicht?', a: 'Wenn Sie nur wenige Leute im Jahr einstellen, wenn Ihr Auftragswert für LinkedIns Kosten zu niedrig ist, wenn niemand Leads innerhalb eines Tages nachfasst oder wenn Ihr CRM oder Bewerbermanagementsystem keine Daten zurückgeben kann. Dann sagen wir das und schlagen etwas Günstigeres vor.' },
+        { q: 'Was kostet das?', a: 'Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz vom Werbebudget. Die Mindestlaufzeit beträgt drei Monate, danach monatlich. Das Mediabudget zahlen Sie zusätzlich und direkt an LinkedIn, Google oder Meta.' },
       ],
     },
     retail: {
-      metaTitle: 'Marketing für Filialisten mit Local Inventory Ads | pmax',
-      metaDesc: 'Performance-Marketing für Filialbetriebe. Local Inventory Ads, In-Store-Conversion-Tracking, geo-getargeted Meta und Google für jeden Standort.',
-      headline: <>Einzelhandel.</>,
-      deck: 'Multi-Location-Einzelhandel. Local Inventory Ads, In-Store-Conversion-Tracking, geo-getargeted Meta und Google.',
-      stats: [],
-      prose: (<><p>Multi-Location-Einzelhandel hat andere Marketing-Probleme als E-Commerce: Kunden suchen lokal, kaufen in der Filiale, und das Tracking endet oft an der Ladentür. Wir schließen diese Lücke mit In-Store-Conversion-Tracking, das Filialbesuche mit Kampagnen verknüpft.</p><p>Für Filialnetze mit 10+ Standorten bauen wir zentralisierte Performance-Marketing-Systeme mit lokaler Aussteuerung: Google Local Campaigns, Local Inventory Ads mit echten Bestandsdaten, und Meta-Kampagnen, die nach Standort-Einzugsgebieten getrennt sind. Jede Filiale bekommt das richtige Budget auf Basis ihres Potenzials, nicht auf Basis historischer Gewohnheiten.</p></>),
-      faqs: [
-        { q: 'Was sind Local Inventory Ads und wie funktionieren sie?', a: 'Local Inventory Ads zeigen Produktverfügbarkeit in der nächstgelegenen Filiale direkt in den Google-Suchergebnissen. Kunden sehen, ob das Produkt, das sie suchen, in ihrer Nähe auf Lager ist — was die Filialbesuche signifikant steigert. Voraussetzung ist ein aktuell gehaltener Local Inventory Feed.' },
-        { q: 'Wie messen Sie Filialbesuche aus Online-Kampagnen?', a: 'Über Google Store Visits, die auf Basis von Google-Account-Daten und GPS-Signalen modelliert werden. Für genauere Daten setzen wir Point-of-Sale-Integration oder dedizierte Einlösecodes ein, die Kampagnen direkt mit Käufen verknüpfen.' },
-        { q: 'Wie handhaben Sie Budgetverteilung über viele Standorte?', a: 'Wir nutzen standortbasierte Biddingregeln und Performance-Daten pro Filiale. Standorte mit höherem Umsatzpotenzial erhalten proportional mehr Budget. Wir empfehlen, von einer gleichmäßigen Verteilung wegzukommen — nicht alle Standorte haben dasselbe Marktpotenzial.' },
+      metaTitle: 'Filialisten & Franchise-Netze: lokale Google Ads | pmax',
+      metaDesc: 'Lokale Google Ads für Händler, Showrooms und Franchise-Netze: Anrufe und Anfragen als Leads gemessen, Kampagnen je Standort, Angebote passend zur Filiale.',
+      headline: <>Filialen und Franchise-Netze,<br /><em>lokal</em> vermarktet.</>,
+      deck: 'Für Händler, Showroom-Betriebe und Franchise-Netze, deren Kunden in der Nähe suchen und dann anrufen, eine Anfrage schicken oder vorbeikommen. Wir bauen das Konto um die Standorte herum, zählen die Leads, die wirklich in einer Filiale ankommen, und halten Anzeigen, Landingpages und das, was jeder Standort liefern kann, im Gleichschritt. Monatliche Pauschale, nie ein Prozentsatz Ihres Werbebudgets.',
+      stats: [
+        { num: '−93 %', label: 'Kosten pro Lead, Formulare und Anrufe zusammen: Luxaflex®-Franchise-Netz, über drei Jahre' },
+        { num: '+3.191 %', label: 'Monatliche Kontaktanfragen im selben Netz und Zeitraum' },
+        { num: '+184 %', label: 'Showroom-Besuche im gesamten Händlernetz' },
+        { num: '0 %', label: 'Ihres Werbebudgets als unser Honorar' },
       ],
+      prose: (
+        <>
+          <h2>Für wen diese Seite ist</h2>
+          <p>Für Unternehmen mit mehreren Standorten, bei denen der Abschluss in der Filiale, im Showroom oder am Telefon passiert: Filialketten, Händler- und Franchise-Netze und Showroom-Betriebe mit Maßanfertigung. Unsere Referenz aus dem Handel ist das <a href="/de/cases/luxaflex/">Luxaflex®-Franchise-Netz</a> (Jalousien, Markisen und Rollläden) mit mehr als 60 Franchisenehmern. Sie hatten Paid Search schon einmal versucht, ohne dass es sich gerechnet hätte. Drei Jahre nach unserem Neuaufbau lagen die Kosten pro Lead um 93 % niedriger, die monatlichen Kontaktanfragen um 3.191 % höher, und die Showroom-Besuche im gesamten Netz waren um 184 % gestiegen. Dieselbe standortbasierte Struktur nutzen wir auch für andere Betriebe mit mehreren Standorten, etwa für einen <a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter mit drei Standorten</a>, der bei gleichem Budget 2,2-mal so viele Leads bekam.</p>
+          <p>Wenn Sie vor allem online verkaufen, ist unsere <a href="/de/industries/ecommerce/">E-Commerce-Seite</a> der bessere Einstieg. Philipp Enders, der pmax gegründet hat, betreut Konten weiterhin selbst. pmax ist Google Partner und Meta Business Partner.</p>
+          <h2>Was wir klären, bevor wir die Anzeigen anfassen</h2>
+          <p>Bei Luxaflex war in den ersten Wochen im Konto nichts zu sehen. Wir haben uns mit jedem Franchisenehmer zusammengesetzt und verstanden, wie er arbeitet: Fertigung und Lieferzeiten, Bruttomarge je Produktfamilie, Aktionen und was ein typischer Kunde will, wenn er zum Telefon greift. Erst dann haben wir die Kanäle gewählt, und die Antwort war nicht „mehr Kanäle“, sondern Paid Search, richtig gemacht, ausgerichtet auf Leads, die die Händler auch bedienen konnten.</p>
+          <p>Für jedes Unternehmen mit mehreren Standorten brauchen wir zuerst Antworten auf vier Fragen:</p>
+          <ul>
+            <li>Welche Standorte können mehr Kunden aufnehmen, welche sind schon ausgelastet?</li>
+            <li>Was muss ein Lead oder ein Besuch an jedem Standort wert sein, damit sich die Werbung rechnet?</li>
+            <li>Was zählt als echter Lead: ein Formular, ein Anruf, ein gebuchter Termin, ein Besuch? Seitenaufrufe nicht.</li>
+            <li>Wer nimmt Anrufe an und bearbeitet Anfragen, und wie schnell?</li>
+          </ul>
+          <h2>Wie das Konto aufgebaut ist</h2>
+          <ul>
+            <li><strong>Vier Keyword-Ebenen.</strong> Die Marke, verteidigt mit gedeckeltem Budget. Generische Produktbegriffe. Hyperlokale Suchen mit Ortsnamen oder „in meiner Nähe“, dem nächstgelegenen Standort zugeordnet. Und Angebotskampagnen, abgestimmt auf das, was jeder Standort vorrätig hat und liefern kann. So war das Luxaflex-Konto aufgebaut.</li>
+            <li><strong>Kampagnen je Standort.</strong> Beim Schulungsanbieter je Standort eine Marken- und eine generische Kampagne, damit Budget, Gebote und Anzeigentexte der lokalen Nachfrage folgen statt einem Durchschnitt über drei Städte. Eine bundesweite Kampagne ohne Standortbezug, die rund ein Viertel des Jahresbudgets zu etwa 570 € pro Conversion verbraucht hatte, haben wir abgeschaltet, ebenso einen Standort außerhalb des Kerneinzugsgebiets.</li>
+            <li><strong>Budget nach Potenzial, nicht nach Gewohnheit.</strong> Standorte mit mehr Nachfrage und freier Kapazität bekommen mehr Budget. Eine gleichmäßige Verteilung finanziert die schwächsten Einzugsgebiete mit.</li>
+            <li><strong>Ein Konto für das ganze Netz.</strong> Das Luxaflex-Netz lief die vollen drei Jahre über dasselbe Google-Ads-Konto. So bleiben Budgets und Angebote über alle Standorte abgestimmt.</li>
+            <li><strong>Saisonalität je Produkt und Gebiet.</strong> Markisen verkaufen sich im Frühjahr, Rollläden im Herbst, Jalousien das ganze Jahr mit regionalen Spitzen. Budgetsteuerung und Anzeigen haben wir je Produktfamilie und Franchise-Gebiet im Voraus danach geplant.</li>
+            <li><strong>Eine Seite und ein Unternehmensprofil je Standort.</strong> Lokale Ergebnisse hängen davon ab, wo und in welcher Sprache jemand sucht. Jeder Standort braucht deshalb eine eigene Landingpage und ein gepflegtes Google-Unternehmensprofil. Warum Ihr Ranking-Bericht etwas anderes zeigt als Ihre Kunden sehen, erklärt <a href="/de/blog/google-ranking-was-kunden-sehen/">dieser Beitrag</a>.</li>
+          </ul>
+          <h2>Messen, was in der Filiale passiert</h2>
+          <p>Das Schwierige am Marketing für den stationären Handel: Der Verkauf findet oft dort statt, wo die Werbeplattformen nicht hinsehen. Wir nutzen, nach Verlässlichkeit geordnet:</p>
+          <ol>
+            <li><strong>Anrufe und Formulare als Conversions mit Wert.</strong> Bei Luxaflex zählen beide zusammen in die Kosten pro Lead. Beim Schulungsanbieter zählte das alte Setup Seitenaufrufe als Conversions und verpasste manche echte Anfrage. Das haben wir vor jeder Gebotsänderung korrigiert.</li>
+            <li><strong>Offline-Importe.</strong> Wo CRM, Buchungssystem oder Kasse festhalten, welche Anfragen zu Käufen wurden, spielen wir das mit dem Verkaufswert an Google zurück. So lernt das Bidding, welche Leads zu Kunden werden. Wie das funktioniert: <a href="/de/blog/crm-conversion-imports/">Auf Umsatz optimieren statt auf Formulare</a>.</li>
+            <li><strong>Ladenbesuche als Conversion in Google Ads,</strong> wo Google sie für das Konto anbietet. Sie sind modelliert, deshalb lesen wir sie als Trend, nicht als Zählung.</li>
+            <li><strong>Angebote oder Codes, die nur in der Filiale einlösbar sind,</strong> sofern die Kasse sie erfassen kann.</li>
+          </ol>
+          <p>Server-seitiges Tagging hält den Online-Teil dieser Daten auch bei Consent-Bannern und Adblockern zusammen. Das Setup beschreibt unsere <a href="/de/services/analytics/">Analytics-Leistung</a>.</p>
+          <h2>Local Inventory Ads: wann sie sich lohnen</h2>
+          <p>Local Inventory Ads zeigen Produkte, die in einer Filiale in der Nähe vorrätig sind. Sie brauchen einen Produktfeed je Filiale und Bestandsdaten, die oft genug aktualisiert werden, damit die Anzeige nie etwas verspricht, das nicht im Regal liegt. Für Händler mit Standardprodukten und einem verlässlichen Warenwirtschaftssystem lohnt ein Test. Bei Maßanfertigung wie bei Luxaflex gibt es keinen Regalbestand, den man zeigen könnte; dort sind Anfragen und Showroom-Termine das richtige Ziel.</p>
+          <h2>Weitere Kanäle, wenn sie passen</h2>
+          <p>Bei Einrichtung und anderen Käufen, die über Wochen geplant werden, hält Retargeting auf YouTube, Pinterest und im Display-Netzwerk einen Standort im Blick, begrenzt auf das Einzugsgebiet des Showrooms und mit der Adresse im Creative (<a href="/de/blog/pinterest-ads-home-interiors-local-2026/">für wen Pinterest Ads funktionieren</a>). Meta kann das Umfeld jedes Standorts aus einer gemeinsamen Creative-Bibliothek ansprechen. Beides kommt erst, wenn die Suche funktioniert, und nur, wenn es Creative gibt. Mehr auf unserer Seite zu <a href="/de/services/paid-social/">Paid Social</a>.</p>
+          <h2>Was typischerweise schiefläuft</h2>
+          <ul>
+            <li><strong>Angebote, die nicht zur Realität passen.</strong> Verspricht eine Anzeige „20 % auf Außenrollläden an diesem Wochenende“, muss die Landingpage dasselbe sagen, der Händler das Produkt haben und die Person am Telefon davon wissen. Bei Luxaflex haben wöchentliche Abstimmungen mit den Franchisenehmern das sichergestellt, und das hat mehr Verkäufe gebracht als jede Gebotsänderung.</li>
+            <li><strong>Seitenaufrufe als Conversions gezählt,</strong> sodass der Algorithmus mehr Seitenaufrufe einkauft.</li>
+            <li><strong>Bundesweite Kampagnen ohne Standortbezug,</strong> die für Menschen ausgeben, die keinen Standort erreichen.</li>
+            <li><strong>Dasselbe Budget für jeden Standort,</strong> egal wie viel Potenzial er hat.</li>
+          </ul>
+          <h2>Woran wir Erfolg messen</h2>
+          <p>Kosten pro Lead und Zahl der Leads je Standort, Formulare und Anrufe zusammengezählt. Conversion-Wert, wo der Verkaufswert bekannt ist. Dieselben Monate im Vorjahresvergleich, weil lokale Nachfrage saisonal ist: Die Ergebnisse des Schulungsanbieters vergleichen März bis Juli 2026 mit denselben Monaten 2025, bei nahezu gleichen Ausgaben. Jeden Monat stellen wir dieselbe Frage: Hat jeder Standort Kunden bekommen, die er bedienen konnte, zu Kosten, die er tragen kann?</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li><strong>Wenn Anrufe unbeantwortet bleiben oder Anfragen tagelang liegen,</strong> kosten mehr Leads mehr und verkaufen nichts. Erst die Nachverfolgung in Ordnung bringen.</li>
+            <li><strong>Wenn Standorte die Angebote aus den Anzeigen nicht einhalten können,</strong> erzeugen zentrale Kampagnen Beschwerden statt Verkäufe.</li>
+            <li><strong>Für ein einzelnes Geschäft mit kleinem Einzugsgebiet</strong> bringen ein gepflegtes Unternehmensprofil und eine gute Standortseite oft mehr als Paid Search.</li>
+          </ul>
+          <h2>Was es kostet</h2>
+          <p>Eine monatliche Pauschale, typischerweise 1.500 bis 5.000 €, je nachdem, wie viele Kanäle wir betreuen, nie ein Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum wir so abrechnen</a>). Das Werbebudget zahlen Sie direkt an Google und Meta. Die Mindestlaufzeit beträgt drei Monate, danach ist die Zusammenarbeit monatlich kündbar. Die Kanäle im Einzelnen: <a href="/de/services/google-ads/">Google Ads</a>, <a href="/de/services/seo/">SEO</a> und <a href="/de/services/paid-social/">Paid Social</a>.</p>
+        </>
+      ),
+      faqs: [
+        { q: 'Was richtet pmax bei einem Franchise-Netz oder Filialisten zuerst ein?', a: 'Bevor wir Anzeigen ändern, verstehen wir, wie jeder Standort arbeitet: Kapazität, Lieferzeiten, Marge je Produktfamilie, Aktionen und wer Anfragen bearbeitet. Dann legen wir fest, was als echter Lead zählt (Formulare und Anrufe, keine Seitenaufrufe), erfassen ihn mit Wert und bauen die Kampagnen um Standorte und vier Keyword-Ebenen: Marke, generisch, hyperlokal und angebotsbasiert.' },
+        { q: 'Wie messen Sie, ob Online-Anzeigen Kunden in die Filiale bringen?', a: 'Nach Verlässlichkeit geordnet: Anrufe und Formulare als Conversions mit Wert; Offline-Importe, wenn CRM, Buchungssystem oder Kasse festhalten, welche Anfragen gekauft haben; Ladenbesuche als Conversion, wo Google sie anbietet, als Trend gelesen, weil sie modelliert sind; und Angebote oder Codes, die nur in der Filiale einlösbar sind.' },
+        { q: 'Lohnen sich Local Inventory Ads für Händler?', a: 'Für Händler mit Standardprodukten und Bestandsdaten, die je Filiale verlässlich aktualisiert werden, lohnt ein Test. Die Anzeigen zeigen Produkte, die in der Nähe vorrätig sind; ein falscher Bestand schickt Kunden vor ein leeres Regal. Bei Maßanfertigung gibt es keinen Regalbestand, dann sind Anfragen und Showroom-Termine das bessere Ziel.' },
+        { q: 'Wie verteilen Sie das Budget auf die Standorte?', a: 'Nach Potenzial, nicht nach Gewohnheit. Standorte mit mehr Nachfrage und freier Kapazität bekommen mehr, eine gleichmäßige Verteilung finanziert die schwächsten Einzugsgebiete mit. Jeder Standort erhält eigene Marken- und generische Kampagnen; Kampagnen ohne Standortbezug und Standorte außerhalb des Kerneinzugsgebiets schalten wir ab, wenn sie sich nicht rechnen.' },
+        { q: 'Wie halten Sie Franchisenehmer und Zentrale bei Angeboten auf einer Linie?', a: 'Mit regelmäßiger Abstimmung. Beim Luxaflex-Netz war sie wöchentlich, damit jedes Angebot in der Anzeige, auf der Landingpage und am Telefon gleich lautete und der Händler das Produkt verfügbar hatte. Diese Abstimmung hat mehr Verkäufe gebracht als jede Gebotsänderung.' },
+        { q: 'Was kostet pmax für ein Unternehmen mit mehreren Standorten, und wie lange binde ich mich?', a: 'Eine monatliche Pauschale, typischerweise 1.500 bis 5.000 €, je nachdem, wie viele Kanäle wir betreuen, nie ein Prozentsatz Ihres Werbebudgets. Das Mediabudget zahlen Sie direkt an Google und Meta. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
+      ],
+      relatedCase: { slug: 'luxaflex', variant: 'is-orange', title: 'Ähnliche Arbeit — Luxaflex-Franchise-Netz: −93 % Kosten pro Lead, +3.191 % monatliche Kontaktanfragen' },
     },
     automotive: {
-      metaTitle: 'Automotive-Marketing — Neu, Gebraucht & EV | pmax',
-      metaDesc: 'Performance-Marketing für Automobilhersteller, Händlergruppen und EV-Marken. Brand-Lift-Studien, Händlernetzwerk-Konsolidierung und Probefahrt-Lead-Gen.',
-      headline: <>Automotive<br /><em>Marketing</em>.</>,
-      deck: 'Neu, gebraucht, EV. Händlergruppen, die mehr Probefahrten erzielen — ohne mehr Headcount.',
-      stats: [],
-      prose: (<><p>Automobilmarketing spannt sich von Markenbekanntheit bis zum Probefahrt-Lead — ein Funnel, der oft Monate dauert und mehrere Touchpoints umfasst. Die Herausforderung: jeder Kanal misst anders, jeder Händler will eigene Zahlen, und der Hersteller will Konsistenz über das gesamte Netz.</p><p>Für Händlergruppen bauen wir zentralisierte Systeme mit lokaler Aussteuerung: Modell-spezifische Kampagnen auf Händlerebene, Brand-Keyword-Schutz über das gesamte Netz, und gemeinsames Attribution-System, das den Weg vom ersten Impression bis zur Probefahrt-Buchung trackt. Für Hersteller konzipieren und messen wir Brand-Kampagnen mit Brand-Lift-Studien — echte Messung, keine angenommene Wirkung.</p></>),
-      faqs: [
-        { q: 'Wie funktionieren Brand-Lift-Studien?', a: 'Brand-Lift-Studien messen die Wirkung von Brand-Kampagnen durch Umfragen: Nutzer, die der Kampagne ausgesetzt waren, werden mit einer Kontrollgruppe verglichen, die sie nicht gesehen hat. Gemessen wird Markenbekanntheit, Kaufabsicht und Ad Recall. Meta, YouTube und LinkedIn bieten native Brand-Lift-Messungen an.' },
-        { q: 'Wie koordinieren Sie Marketing über ein Händlernetz?', a: 'Durch zentralisierte Kampagnen-Management auf Markenebene mit lokalen Budget-Slots für einzelne Händler. Standardisierte Creative-Templates, die lokal angepasst werden. Gemeinsames Reporting, das sowohl Netz-KPIs als auch Einzelhändler-Performance zeigt.' },
-        { q: 'Haben Sie Erfahrung mit EV-Marketing?', a: 'Ja. EV-Marketing hat besondere Herausforderungen: Reichweiten-Angst, Ladeinfrastruktur-Fragen, höhere Preispunkte und eine Käuferschaft, die intensiv recherchiert. Wir haben Kampagnen für EV-Händler und -hersteller gefahren und kennen die Botschaften, die konvertieren.' },
+      metaTitle: 'Autohaus- & Automotive-Marketing: Google, Meta | pmax',
+      metaDesc: 'Google Ads, Meta und lokales SEO für Autohausgruppen und Automarken. Kampagnen pro Standort, Anzeigen passend zum Bestand, Anfragen bis zum Verkauf.',
+      headline: <>Automotive-Marketing<br />für <em>Autohäuser und Marken</em>.</>,
+      deck: 'Für Autohausgruppen, freie Händler und Gebrauchtwagenhändler sowie Marken mit Awareness-Kampagnen. Lokale Suche für jeden Standort, Anzeigen, die Ihrem Bestand folgen, und Anfragen, die sich bis zur Probefahrt oder zum Verkauf verfolgen lassen.',
+      stats: [
+        { num: '+9,4 %', label: 'Geschätzter Ad-Recall-Lift, Meta-Markenkampagne für Jaguar Land Rover, 2020 von unserem Gründer geleitet, vor pmax' },
+        { num: '−68 %', label: 'Kosten pro Landingpage-Aufruf, gleiche Kampagne' },
+        { num: 'Pro Standort', label: 'Marken- und generische Kampagnen je Autohaus statt einer bundesweiten Sammelkampagne' },
       ],
+      prose: (
+        <>
+          <p>Automotive-Marketing besteht aus zwei Aufgaben. <strong>Markenmarketing</strong> für Hersteller und Importeure soll ein Modell bei Menschen verankern, die in ein, zwei Jahren ein Auto kaufen. Gemessen wird an Erinnerung und Kaufbereitschaft. <strong>Händlermarketing</strong> soll Showroom und Terminkalender füllen: Anfragen, Probefahrten, Inzahlungnahme-Bewertungen und Verkäufe, Standort für Standort. Viele Händler haben noch eine dritte Aufgabe: <strong>Gebrauchtwagen bewegen</strong>, deren Bestand sich jede Woche ändert.</p>
+          <p>Unser einziger Automotive-Fall ist die Markenkampagne weiter unten, ein Projekt aus dem Jahr 2020, das unser Gründer vor der Gründung von pmax geleitet hat. Die Händlerseite dieser Methode stammt aus Projekten mit mehreren Standorten in anderen Branchen: einem Franchise-Händlernetz und einem Schulungsanbieter mit drei Standorten. Beide sind gebaut wie eine Autohausgruppe: eine Marke, mehrere Standorte, lokale Nachfrage und unterschiedlicher Bestand.</p>
+          <h2>Was wir zuerst prüfen</h2>
+          <ul>
+            <li><strong>Was als Lead zählt.</strong> Anrufe, Kontaktformulare, Probefahrt-Buchungen, Inzahlungnahme-Anfragen, WhatsApp. Wir listen alles auf und prüfen, ob jede Aktion gemessen wird, nicht nur das Formular. Bei einem Luxus-Vermietungskunden waren Klicks auf die Telefonnummer das Ereignis, das Buchungen am besten vorhersagte. Auch im Autohandel ist das Telefon oft der wichtigste Kanal.</li>
+            <li><strong>Wohin Leads gehen.</strong> In ein CRM oder Dealer-Management-System, und ob der Lead dort seine Quelle behält.</li>
+            <li><strong>Wie die Standorte aufgesetzt sind.</strong> Ein Konto oder mehrere, gemeinsame oder getrennte Budgets, und ob Ihre Standorte auf dieselben Markenbegriffe gegeneinander oder gegen den Hersteller bieten.</li>
+            <li><strong>Was Sie den Portalen schon zahlen.</strong> Händler zahlen bereits Portalen wie mobile.de, AutoScout24 oder coches.net für Anfragen. Eigene Anzeigen müssen diese Kosten pro Anfrage schlagen, sonst lohnen sie nicht.</li>
+          </ul>
+          <h2>Welche Kanäle, und warum</h2>
+          <p><strong>Google-Suche, aufgebaut pro Standort.</strong> Menschen suchen nach einem Modell, einem Händler oder einem Service in ihrer Nähe. Für das <a href="/de/cases/luxaflex/">Luxaflex-Händlernetz</a> haben wir vier Keyword-Ebenen gebaut: Marke (geschützt, mit gedeckeltem Budget), generisches Produkt, hyperlokale Begriffe, die dem nächstgelegenen Händler zugeordnet sind, und Angebote, die an den Händlerbestand gekoppelt sind. Bei einem <a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter mit drei Standorten</a> haben wir eine bundesweite Sammelkampagne durch je eine Marken- und eine generische Kampagne pro Standort ersetzt, damit Budget und Gebote der lokalen Nachfrage folgen. Eine Autohausgruppe braucht dieselbe Struktur. Mehr unter <a href="/de/services/google-ads/">Google Ads</a>.</p>
+          <p><strong>Ein Google-Unternehmensprofil für jeden Standort,</strong> mit richtigen Öffnungszeiten für Verkauf und Werkstatt und echten Bewertungen. Das erscheint in den lokalen Ergebnissen und auf Maps.</p>
+          <p><strong>Meta für Bestand, Angebote und das Einzugsgebiet.</strong> Das funktioniert für Gebrauchtwagen, neue Modelle und befristete Angebote, ausgespielt im Umkreis, den ein Standort bedienen kann.</p>
+          <p><strong>Markenkampagnen in Herstellergröße.</strong> Meta und YouTube erreichen Menschen lange bevor sie suchen. Sie lohnen sich nur, wenn sie richtig gemessen werden (siehe unten).</p>
+          <h2>Anzeigen, Bestand und Autohaus im Gleichschritt</h2>
+          <p>Das Wichtigste an der Luxaflex-Arbeit war keine Gebotsänderung, sondern die wöchentliche Abstimmung mit den Händlern. Wenn eine Anzeige ein Angebot versprach, stand dasselbe auf der Landingpage, das Produkt war vorrätig, und am Telefon wusste man davon. Laut Fallstudie hat das mehr Verkäufe gebracht als jede Gebotsanpassung.</p>
+          <p>Für Autohäuser heißt das: Verkaufte Fahrzeuge verschwinden schnell aus den Anzeigen, abgelaufene Angebote am letzten Tag, und der Verkauf weiß, was läuft, bevor das Telefon klingelt.</p>
+          <h2>Probefahrten und Verkäufe messen</h2>
+          <p>Wir bauen das Tracking so auf, wie es auf unserer <a href="/de/services/analytics/">Analytics-Seite</a> steht: serverseitiges Tagging, Consent Mode v2 und Conversion-APIs auf den Plattformen, die Sie nutzen. Dazu kommt:</p>
+          <ul>
+            <li><strong>Jede Lead-Art ist eine eigene Conversion</strong> mit eigenem Wert. Eine Probefahrt-Buchung ist mehr wert als ein Prospekt-Download.</li>
+            <li><strong>Die Klick-ID wird mit dem Lead gespeichert,</strong> in Ihrem CRM oder Dealer-Management-System. Stattgefundene Probefahrten und Verkäufe gehen dann zurück an Google und Meta, damit das Bidding von Verkäufen lernt, nicht von Formularen. Wie weit das geht, hängt davon ab, was Ihr System exportieren kann. Siehe <a href="/de/blog/crm-conversion-imports/">Optimieren Sie auf Umsatz, nicht auf Formulare</a>.</li>
+            <li><strong>Einmal im Monat gleichen wir</strong> die Plattformzahlen mit Ihren Verkaufszahlen ab.</li>
+          </ul>
+          <h2>Markenkampagnen richtig messen</h2>
+          <p>Der Fall in unserem Archiv ist eine Meta-Markenkampagne für <a href="/de/cases/automobil/">Jaguar Land Rover</a>, von April bis November 2020 auf Facebook und Instagram. Geleitet hat sie unser Gründer Philipp Enders, bevor er pmax gegründet hat. Leitkennzahl war der Ad Recall, also wie viele Menschen sich an die Anzeige erinnern, ergänzt um die Kosten pro Landingpage-Aufruf als Effizienzkontrolle. Jede Zielgruppe und jedes Format lief gegen eine Kontrollgruppe, damit der Lift belastbar war. Getestet wurden Formate, Gebotsoptionen und Zielgruppen, und das Budget folgte dem günstigsten Recall. Am Ende lag die Verteilung bei etwa 60/40 zugunsten von Facebook. Über acht Monate stieg der geschätzte Ad Recall um 9,4 %, die Kosten pro geschätztem Recall-Lift sanken um 8,5 % und die Kosten pro Landingpage-Aufruf um 68 %.</p>
+          <p>Die Lehre für jedes Markenbudget: Legen Sie vor dem Start fest, was gemessen wird, und messen Sie gegen eine Kontrollgruppe. Reichweite und Impressionen zeigen nur, dass das Geld ausgegeben wurde, nicht, dass sich jemand erinnert.</p>
+          <h2>Was typischerweise schiefgeht</h2>
+          <ul>
+            <li><strong>Eine bundesweite Kampagne für alle Standorte,</strong> die Unterschiede zwischen den Standorten wegmittelt. Beim Schulungsanbieter kostete die bundesweite Kampagne rund ein Viertel des Budgets bei etwa 570 € pro Conversion.</li>
+            <li><strong>Autohäuser bieten gegeneinander</strong> auf dieselben Marken- und Modellbegriffe.</li>
+            <li><strong>Werkstatt-, Teile- und Jobsuchen landen in Verkaufskampagnen.</strong> Diese Suchabsichten brauchen negative Keywords oder eigene Seiten.</li>
+            <li><strong>Anzeigen für längst verkaufte Fahrzeuge</strong> und abgelaufene Angebote.</li>
+            <li><strong>Formulare gelten als Erfolg,</strong> während niemand prüft, wer davon ein Auto gekauft hat.</li>
+            <li><strong>Markenbudgets werden an Klicks gemessen,</strong> obwohl Markenkampagnen nicht für Klicks gebaut sind.</li>
+          </ul>
+          <h2>Woran wir Erfolg messen</h2>
+          <p><strong>Autohäuser:</strong> qualifizierte Anfragen und Probefahrten pro Standort und Kanal, Kosten pro Probefahrt und, wo Verkäufe zurückgespielt werden, Kosten pro Verkauf. Marken- und generische Suchen weisen wir getrennt aus, weil Suchen nach dem eigenen Autohaus meist ohnehin passiert wären.</p>
+          <p><strong>Marken:</strong> Ad Recall und Kaufbereitschaft gegen eine Kontrollgruppe, dazu Effizienzwerte wie die Kosten pro Landingpage-Aufruf.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li><strong>Eine Brand-Lift-Studie für ein einzelnes Autohaus.</strong> Das Budget reicht meist nicht für ein belastbares Ergebnis. Messen Sie stattdessen Anfragen.</li>
+            <li><strong>Der Bestand ist dünn</strong> oder dreht sich schneller, als Anzeigen nachkommen.</li>
+            <li><strong>Die Portale liefern schon genug Anfragen,</strong> günstiger als eigene Anzeigen es könnten.</li>
+            <li><strong>Niemand ruft Leads am selben Tag zurück.</strong> Bezahlte Anfragen werden schnell kalt.</li>
+          </ul>
+          <h2>Zusammenarbeit</h2>
+          <p>Wir arbeiten mit einer festen Monatspauschale, meist zwischen 1.500 und 5.000 € je nach Kanälen, Standorten und Umfang, nie mit einem Prozentsatz Ihres Werbebudgets (<a href="/de/blog/agency-pricing-honest/">warum</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich. pmax ist Google Partner und Meta Business Partner, und Gründer Philipp Enders betreut Konten weiterhin selbst. Für den Einstieg geben Sie uns Lesezugriff auf Ihre Werbekonten, und Sie bekommen eine einseitige Diagnose mit drei Punkten für dieses Quartal.</p>
+        </>
+      ),
+      faqs: [
+        { q: 'Wie betreuen Sie Google Ads für eine Autohausgruppe mit mehreren Standorten?', a: 'Mit Marken- und generischen Kampagnen je Standort statt einer bundesweiten Kampagne, damit Budgets und Gebote der lokalen Nachfrage folgen. Markenbegriffe schützen wir mit gedeckeltem Budget, lokale Suchen ordnen wir dem nächsten Standort zu, und Angebote koppeln wir an den Bestand vor Ort. Jeder Standort bekommt ein eigenes Google-Unternehmensprofil.' },
+        { q: 'Wie messen Sie Probefahrten und Verkäufe aus Online-Anzeigen?', a: 'Jede Lead-Art (Anruf, Formular, Probefahrt-Buchung, Inzahlungnahme-Anfrage) wird als eigene Conversion mit Wert gemessen. Die Klick-ID speichern wir mit dem Lead in Ihrem CRM oder Dealer-Management-System. Stattgefundene Probefahrten und Verkäufe gehen zurück an Google und Meta, damit das Bidding von Verkäufen lernt. Wie weit das geht, hängt davon ab, was Ihr System exportieren kann.' },
+        { q: 'Was ist eine Brand-Lift-Studie, und wann lohnt sie sich?', a: 'Sie vergleicht Menschen, die Ihre Kampagne gesehen haben, mit einer Kontrollgruppe ohne Kontakt und misst Unterschiede bei Ad Recall, Bekanntheit oder Kaufbereitschaft. Sie lohnt sich für Budgets von Herstellern und Importeuren. Für ein einzelnes Autohaus reicht das Budget meist nicht für ein lesbares Ergebnis. Dann messen wir Anfragen und Probefahrten.' },
+        { q: 'Sollten Autohäuser auf Meta werben?', a: 'Ja, für Gebrauchtwagen, neue Modelle und befristete Angebote, ausgespielt im Einzugsgebiet des jeweiligen Standorts. Meta erreicht Menschen, bevor sie suchen. Die Anzeigen müssen dem Bestand folgen: Verkaufte Fahrzeuge und abgelaufene Angebote verschwinden schnell.' },
+        { q: 'Haben Sie Automotive-Kunden?', a: 'Unser Automotive-Fall ist eine Meta-Markenkampagne für Jaguar Land Rover mit einem geschätzten Ad-Recall-Lift von 9,4 %: ein Projekt aus dem Jahr 2020, das unser Gründer vor der Gründung von pmax geleitet hat. Unsere Händlermethode stammt aus Projekten mit mehreren Standorten in anderen Branchen, darunter ein Franchise-Händlernetz, in dem wir Anzeigen, Landingpages und Händlerbestand jede Woche abgestimmt haben. Im ersten Gespräch sagen wir Ihnen, wie sich das auf Ihre Gruppe übertragen lässt.' },
+        { q: 'Was kostet das?', a: 'Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen, Standorten und Umfang, nie ein Prozentsatz vom Werbebudget. Die Mindestlaufzeit beträgt drei Monate, danach monatlich. Das Mediabudget zahlen Sie zusätzlich und direkt an Google oder Meta.' },
+      ],
+      relatedCase: { slug: 'automotive', variant: 'is-slate', title: 'Jaguar Land Rover: +9,4 % geschätzter Ad-Recall-Lift auf Meta (2020 von unserem Gründer geleitet, vor der Gründung von pmax)' },
     },
     energy: {
-      metaTitle: 'Energie & Versorger Marketing — B2B SEO & Search | pmax',
-      metaDesc: 'B2B-Digitalmarketing für Energieversorger. Lange Kaufzyklen, CRM-Attribution, LinkedIn Demand Generation und technischer Content.',
-      headline: <>Energie &<br /><em>Versorger</em>.</>,
-      deck: 'Versorgermarketing, Demand Response, B2B-Energiedienstleistungen. Lange Sales-Cycles, komplexe Value Propositions.',
-      stats: [],
-      prose: (<><p>Energieversorger und B2B-Energiedienstleister haben Marketingprobleme, die Standardlösungen nicht lösen. Kaufzyklen von 12+ Monaten machen Standard-Attribution sinnlos. Technische Entscheider wollen keine Hochglanzversprechen, sondern belastbare Zahlen. Und der Wettbewerb ist oft nur bedingt differenzierbar — alle bieten Strom oder Gas an.</p><p>Wir bauen B2B-SEO-Programme, die auf den tatsächlichen Recherchepfad von Energie-Entscheidern ausgerichtet sind. Content, der echte technische Fragen beantwortet. CRM-Integration, die den Weg vom ersten Content-Konsum bis zum Vertragsabschluss trackt. LinkedIn-Kampagnen, die technische Buying-Center-Mitglieder ansprechen — nicht Einzelpersonen, sondern Entscheider-Gruppen.</p></>),
-      faqs: [
-        { q: 'Wie messen Sie Marketing-Wirkung bei 12+ monatigen Sales-Cycles?', a: 'Durch CRM-Integration und Mehrstufen-Attribution. Wir definieren Micro-Conversions auf dem Weg zum Abschluss — z.B. Content-Downloads, Webinar-Teilnahmen, Anfragen — und tracken jeden Schritt zurück zur Kampagne. So sehen Sie frühzeitig, welche Kanäle qualifizierte Opportunities generieren.' },
-        { q: 'Welche Rolle spielt SEO im B2B-Energie-Marketing?', a: 'Eine große. Energie-Entscheider recherchieren intensiv vor Kaufentscheidungen — technische Whitepapers, Vergleiche, Fallstudien. SEO, das auf informationelle Anfragen in der frühen Recherchephase abzielt, generiert qualifizierte Touchpoints lange vor dem ersten Vertriebsgespräch.' },
-        { q: 'Betreiben Sie auch internationale Energie-Kampagnen?', a: 'Ja. Besonders für den DACH-Markt und Iberia haben wir aktive Programme. Wir kennen die regulatorischen Unterschiede zwischen den Märkten und passen Botschaften und Kanäle entsprechend an.' },
+      metaTitle: 'B2B-Energiemarketing für Versorger & Anbieter | pmax',
+      metaDesc: 'Google Ads, LinkedIn und SEO für Energieversorger mit Geschäftskunden. CRM-Tracking für lange Einkaufszyklen. Pauschale statt Prozent vom Budget.',
+      headline: <>Energiemarketing<br />für <em>Geschäftskunden</em>.</>,
+      deck: 'Für Energieversorger, Stadtwerke mit Gewerbekundengeschäft und Energiedienstleister, die an Unternehmen verkaufen. Lange Entscheidungswege, der Einkauf sitzt mit am Tisch, die Sprache ist reguliert, am Ende steht ein Vertrag. Wir führen Suche, LinkedIn und SEO als ein Programm und messen es an unterschriebenen Verträgen, nicht an Whitepaper-Downloads.',
+      stats: [
+        { num: '+52 %', label: 'Paid-Search-Conversions für einen B2B-Energieversorger' },
+        { num: '+31 %', label: 'Organische Impressionen im Jahresvergleich, gleiches Programm' },
+        { num: '+24,4 %', label: 'Durchschnittliche Rankingposition, gleiches Programm' },
       ],
+      prose: (
+        <>
+          <h2>Für wen diese Seite ist</h2>
+          <p>Diese Seite richtet sich an Unternehmen, die Strom, Gas oder Energiedienstleistungen an andere Unternehmen verkaufen: Versorger mit Industrie- und Gewerbekunden, Stadtwerke mit eigenem Geschäftskundenvertrieb und Energiedienstleister, die Effizienz, Flexibilität oder Eigenerzeugung an Betriebsleiter verkaufen. Wenn Sie Photovoltaik, Wärmepumpen oder Wallboxen an Eigenheimbesitzer und kleine Betriebe verkaufen, sieht die Arbeit ganz anders aus. Das beschreiben wir auf unserer <a href="/de/industries/renewables/">Seite für erneuerbare Energien</a>.</p>
+          <p>Unsere veröffentlichte Energie-Fallstudie stammt von einem börsennotierten deutschen Versorger, der Industriekunden mit Strom und Erdgas beliefert. Wir haben dort Google Ads, Microsoft Ads, LinkedIn und Xing neben einem langen SEO-Programm betreut. Das meiste auf dieser Seite kommt aus diesem Mandat und aus der Art, wie wir bei jedem B2B-Kunden das Lead-Tracking aufsetzen.</p>
+          <h2>Was Energievertrieb an Unternehmen anders macht</h2>
+          <ul>
+            <li><strong>Es kauft eine Gruppe.</strong> Einkauf, Finanzen, Betriebsleitung oder Energiemanager, manchmal ein externer Berater. Alle suchen nach anderen Dingen, und selten füllt dieselbe Person das Formular aus.</li>
+            <li><strong>Den Zeitpunkt bestimmt der Vertrag, nicht die Kampagne.</strong> Ein Unternehmen kann meist nur wechseln, wenn der laufende Vertrag ausläuft oder eine Ausschreibung startet. Den größten Teil des Jahres kann der größte Teil Ihres Markts gar nicht kaufen.</li>
+            <li><strong>Die Sprache ist reguliert.</strong> Aussagen zu Preis, Einsparung oder Ökostrom laufen über Recht oder Compliance. Beim Versorger galt: Selbst die richtige Art von Kundenkommunikation kann als falsch gelten. Jede Änderung wartete auf Freigabe.</li>
+            <li><strong>Von außen sieht das Produkt gleich aus.</strong> Strom ist Strom. Den Unterschied machen Vertragsmodell, Service, Beschaffung und wie verständlich Sie das erklären.</li>
+            <li><strong>Wenig Suchvolumen, aber wertvolles.</strong> Ein paar Dutzend Suchanfragen der richtigen Unternehmen zählen mehr als Tausende Klicks von Haushalten, die einen günstigeren Tarif suchen.</li>
+          </ul>
+          <h2>Was wir zuerst prüfen und aufsetzen</h2>
+          <ol>
+            <li><strong>Was ein guter Lead ist.</strong> Wir legen mit dem Vertrieb die Phasen im CRM fest, etwa Anfrage, qualifiziert, Angebot verschickt, Vertrag unterschrieben, und wer welche Phase setzt. Gibt es diese Phasen noch nicht, definieren wir sie, bevor wir an die Kampagnen gehen.</li>
+            <li><strong>Was die Konten heute zählen.</strong> Whitepaper-Downloads, Newsletter-Anmeldungen und Seitenaufrufe stehen oft gleichberechtigt neben echten Anfragen. In unserer <a href="/de/cases/schulungsanbieter-google-ads/">Fallstudie zur Bildungseinrichtung</a> zählte das Konto Seitenaufrufe als Conversions, und Smart Bidding kaufte fleißig mehr davon. Wir reduzieren auf Aktionen, die Geschäft bedeuten.</li>
+            <li><strong>Für wen Sie bezahlen.</strong> Wir lesen die Suchbegriffe. Allgemeine Energie-Suchen ziehen Haushalte, Studierende und Bewerber an. Geschäftskunden suchen anders. Ausschließende Keywords und engere Keyword-Optionen kommen vor jeder Budgeterhöhung.</li>
+            <li><strong>Wie Freigaben laufen.</strong> Wir klären, wer Texte, Landingpages und Tracking freigibt und wie lange das dauert. Der Plan richtet sich dann nach dem Tempo, in dem sich Ihr Haus tatsächlich bewegen kann.</li>
+          </ol>
+          <h2>Kanäle, und warum jeder dabei ist</h2>
+          <p><strong>Google Ads und Microsoft Ads</strong> erreichen Einkäufer, die schon suchen: Stromlieferverträge für Gewerbe, Unterstützung bei Ausschreibungen, ein bestimmtes Vertragsmodell. Beim Versorger liefen beide. Viele Büro-PCs suchen über Edge, und dort ist Bing voreingestellt. Deshalb lohnt sich Microsoft Ads im B2B öfter als im Privatkundengeschäft. Mehr auf unserer <a href="/de/services/google-ads/">Google-Ads-Seite</a>.</p>
+          <p><strong>LinkedIn</strong> erreicht die Entscheidergruppe, bevor das Vertragsfenster aufgeht; für den Versorger haben wir zusätzlich Xing eingesetzt. Über Funktion, Hierarchiestufe, Branche und Unternehmensgröße erreichen Sie den Energiemanager statt der ganzen Belegschaft. Die Marketing-Leitung des Versorgers hat es so formuliert: „Philipp hat eine sehr sorgfältige Zielgruppenanalyse durchgeführt und wir konnten einige sehr interessante Leads generieren.“ Formate und Aufbau stehen in unserem <a href="/de/blog/b2b-linkedin-playbook/">B2B-LinkedIn-Playbook</a>, die Frage nach den Lead-Kosten im Beitrag zu <a href="/de/blog/linkedin-ads-b2b-spain/">LinkedIn Ads für B2B in Spanien</a>.</p>
+          <p><strong>SEO und Content</strong> beantworten, was Einkäufer recherchieren, bevor sie mit jemandem sprechen: Festpreis, Indexmodell oder strukturierte Beschaffung, was eine Ausschreibung braucht, wie Herkunftsnachweise funktionieren. Beim Versorger haben wir mit technischen Korrekturen begonnen und Inhalte Schritt für Schritt dazugenommen, als das Vertrauen wuchs. <a href="/de/cases/preo/">PREO</a> zeigt dasselbe Prinzip in einem anderen B2B-Nischenmarkt: Inhalte, die die Kategorie erklären, bevor sie verkaufen. Siehe unsere <a href="/de/services/seo/">SEO-Leistung</a>.</p>
+          <p><strong>Paid und Organic als ein Budget.</strong> Beim Versorger überschnitten sich mindestens 5 % der Conversions zwischen bezahlter und organischer Suche. Wir berichten beides zusammen, damit Sie sehen, wo Anzeigen zusätzliche Käufer bringen und wo sie Klicks bezahlen, die Sie ohnehin bekommen hätten.</p>
+          <p>Meta und Display spielen bei Geschäftskunden im Energiemarkt selten eine Rolle. Wir nutzen sie höchstens für Retargeting.</p>
+          <h2>Tracking für Entscheidungen, die länger dauern als ein Cookie</h2>
+          <p>Ein im Browser gesetztes Tracking-Cookie lebt oft nur wenige Tage (warum, steht in unserem Beitrag zu <a href="/de/blog/cookieless-tracking/">Cookieless Tracking</a>). Ein Vertrag, der Monate nach dem ersten Klick unterschrieben wird, ist für Standard-Tracking unsichtbar. Deshalb:</p>
+          <ul>
+            <li>erfassen wir die Klick-ID von Google, Microsoft oder LinkedIn beim Absenden des Formulars und speichern sie im CRM;</li>
+            <li>spielen wir CRM-Phasen als Offline-Conversions an die Werbeplattformen zurück, mit Werten nach erwartetem Deckungsbeitrag des Vertrags, nicht nach Verbrauchsmenge;</li>
+            <li>setzen wir serverseitiges Tagging und Consent Mode auf, damit die Daten, die Sie erheben dürfen, auch ankommen.</li>
+          </ul>
+          <p>Ein Haken, den viele Anleitungen auslassen: Google nimmt importierte Conversions nur innerhalb eines begrenzten Zeitfensters nach dem Klick an, und das ist deutlich kürzer als ein Energievertrieb. Wir bieten deshalb auf eine frühere Phase, die in dieses Fenster fällt, meist „vom Vertrieb qualifiziert“, und importieren unterschriebene Verträge fürs Reporting. Die Methode im Detail: <a href="/de/blog/crm-conversion-imports/">Hören Sie auf, auf Formulare zu optimieren</a> und unsere <a href="/de/services/analytics/">Analytics-Leistung</a>. Neues Tracking läuft einige Wochen parallel zum alten, bevor wir umstellen.</p>
+          <h2>Was schiefgeht, und wie wir damit umgehen</h2>
+          <ul>
+            <li><strong>Die Lead-Zahl sinkt, wenn Downloads nicht mehr zählen.</strong> Das ist erwartbar, und die verbleibenden Leads sind mehr wert. Wir sagen das der Geschäftsführung vor der Umstellung, nicht danach.</li>
+            <li><strong>Änderungen hängen in der Freigabe.</strong> Wir liefern Änderungen freigabefertig, mit vorformulierten Compliance-Texten, gebündelt. Für Wochen, in denen sich die Großhandelspreise bewegen, vereinbaren wir vorab freigegebene Anzeigenvarianten.</li>
+            <li><strong>Der Vertrieb pflegt das CRM nicht.</strong> Ohne Phase kein Signal. Eine verantwortliche Person auf Ihrer Seite und ein kurzer wöchentlicher Blick auf offene Leads lösen das meiste.</li>
+            <li><strong>Zu wenige Abschlüsse zum Lernen.</strong> Bei einer Handvoll Verträgen im Quartal hat Smart Bidding keine Grundlage. Wir halten das Konto einfach, bieten auf die qualifizierte Phase und bauen erst Volumen auf, dann Automatisierung.</li>
+          </ul>
+          <h2>Wie wir Erfolg messen</h2>
+          <p>Die Hauptkennzahlen sind vertriebsqualifizierte Leads, Pipeline-Wert und Kosten pro qualifiziertem Lead, je Kanal. Unterschriebene Verträge zählen auch, mit ausgewiesenem Zeitverzug, weil sie lange nach den Ausgaben kommen. Frühe Signale sind Sichtbarkeit bei den relevanten Suchanfragen, sauberere Suchbegriffe und die Überschneidung zwischen Paid und Organic. Wir berichten monatlich und gehen die Zahlen mit Ihrer Vertriebsleitung durch.</p>
+          <p>Beim Versorger über die Programmlaufzeit: organische Impressionen +31 % im Jahresvergleich, durchschnittliche Rankingposition +24,4 %, Absprungrate −15 % und Paid-Search-Conversions +52 %. Erst langsam, dann stetig. <a href="/de/cases/energieversorger/">Zur Fallstudie Energieversorger</a>.</p>
+          <h2>KI-Antworten</h2>
+          <p>Technische Einkäufer fragen heute auch ChatGPT, Perplexity oder Gemini nach einer Anbieter-Shortlist. Wir prüfen mit crunchjunkie, dem KI-Zitations-Tracker, den Philipp mitgegründet hat, was diese Systeme über Sie sagen und welche Seiten sie zitieren. Die Lösung ist meist dieselbe Content-Arbeit wie oben: klare, zitierfähige Seiten zu Vertragsmodellen und Branchen, die Sie beliefern. Siehe <a href="/de/services/ai-visibility/">KI-Sichtbarkeit</a>.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li><strong>Neugeschäft kommt fast nur über Berater oder Ausschreibungen, zu denen Sie eingeladen werden.</strong> Investieren Sie in diese Beziehungen und halten Sie Suche klein, damit man Sie findet, wenn ein Einkäufer nachschaut.</li>
+            <li><strong>Kein CRM-Ergebnis lässt sich den Anzeigen zuordnen.</strong> Das zuerst lösen, sonst optimiert Paid auf Downloads.</li>
+            <li><strong>Sie brauchen Abschlüsse innerhalb eines Quartals.</strong> Paid Search zeigt früh, wie gut die Leads sind. SEO in einem regulierten Unternehmen braucht länger.</li>
+            <li><strong>Ein einzelner Vertrag ist wenig wert.</strong> Dann rechnen sich LinkedIns Lead-Kosten nicht. Der LinkedIn-Beitrag rechnet das durch.</li>
+          </ul>
+          <h2>So arbeiten wir</h2>
+          <p>Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar. Philipp Enders, unser Gründer, betreut Konten weiterhin selbst: Wer mit Ihnen spricht, ändert auch die Kampagnen. pmax ist Google Partner und Meta Business Partner, arbeitet auf Deutsch, Englisch und Spanisch und sitzt in Calvià auf Mallorca.</p>
+        </>
+      ),
+      faqs: [
+        { q: 'Welche Kanäle funktionieren für Energieversorger mit Geschäftskunden?', a: 'Suche über Google Ads und Microsoft Ads für Einkäufer, die schon suchen, LinkedIn, um die Entscheidergruppe vor dem Vertragsfenster zu erreichen, und SEO für die Recherche, die Einkäufer allein machen. Beim deutschen Versorger aus unserer Fallstudie liefen Google Ads, Microsoft Ads, LinkedIn und Xing zusammen mit SEO als ein Programm, Paid und Organic wurden gemeinsam ausgewertet. Meta und Display spielen bei Geschäftskunden selten eine Rolle.' },
+        { q: 'Wie messen Sie Leads, wenn der Vertrieb viele Monate dauert?', a: 'Wir erfassen die Klick-ID beim Absenden des Formulars, speichern sie im CRM und spielen Phasen wie „qualifiziert“ und „Vertrag unterschrieben“ mit Wert an die Werbeplattformen zurück. Google nimmt Importe nur innerhalb eines begrenzten Zeitfensters nach dem Klick an. Deshalb bieten wir auf eine frühere Phase, meist „vom Vertrieb qualifiziert“, und importieren Verträge fürs Reporting.' },
+        { q: 'Lohnt sich LinkedIn im B2B-Energiemarketing?', a: 'Wenn ein Vertrag viel wert ist und Sie die entscheidenden Rollen benennen können, ja: Über Funktion, Hierarchiestufe und Unternehmensgröße erreichen Sie den Energiemanager, nicht die ganze Firma. Sind einzelne Verträge klein, rechnen sich die Lead-Kosten meist nicht. Unser Beitrag zu LinkedIn Ads für B2B in Spanien rechnet das durch.' },
+        { q: 'Wann sehen wir Ergebnisse?', a: 'Paid Search zeigt in den ersten Monaten, wie gut die Leads sind, sobald das Tracking echte Anfragen zählt. SEO in einem regulierten, börsennotierten Unternehmen ist langsamer, weil Änderungen auf Freigaben warten. Beim Versorger aus unserer Fallstudie ging es erst langsam, dann stetig, bis zu +31 % organischen Impressionen und +52 % Paid-Search-Conversions im Jahresvergleich.' },
+        { q: 'Arbeiten Sie auch mit Solar-, Wärmepumpen- und Wallbox-Anbietern?', a: 'Ja, aber das ist eine andere Aufgabe. Installateure, die an Eigenheimbesitzer und kleine Betriebe verkaufen, brauchen lokale Suche, vorqualifizierende Formulare und Landingpages rund um die Förderung, kein Beschaffungsmarketing. Diese Arbeit beschreiben wir auf unserer Seite für erneuerbare Energien.' },
+        { q: 'Was kostet das?', a: 'Eine feste monatliche Pauschale, typischerweise 1.500–5.000 €, je nach Zahl der Kanäle, nie ein Prozentsatz Ihres Werbebudgets. Mindestlaufzeit drei Monate, danach monatlich kündbar.' },
+      ],
+      relatedCase: { slug: 'energy-utility', variant: 'is-blue', title: 'Die Arbeit ansehen — B2B-Energieversorger: +52 % Paid-Search-Conversions, +31 % organische Impressionen' },
     },
     hospitality: {
-      metaTitle: 'Hotel & Hotellerie Marketing — Direktbuchungen & OTA | pmax',
-      metaDesc: 'Performance-Marketing für Hotels und Resorts mit Fokus auf Direktbuchungen. OTA-Abhängigkeit reduzieren, Google Hotel Ads, Meta, mehrsprachige Creatives.',
-      headline: <>Hotellerie<br /><em>Marketing</em>.</>,
-      deck: 'Hotels, Resorts und Ferienvermietung. Direktbuchungen, OTA-Abhängigkeit reduzieren, mehrsprachige Creatives.',
-      stats: [],
-      prose: (<><p>Booking.com und Expedia nehmen 20–30 % Provision auf jede Buchung. Das ist kein Geheimnis — aber die meisten Hotels haben keine Alternative aufgebaut. Direktbuchungen sind günstiger, ermöglichen direkte Gästekommunikation und schaffen Stammkunden-Loyalität, die OTAs nie liefern können.</p><p>Wir bauen Direktbuchungsprogramme für Hotels: Google Hotel Ads, die neben OTA-Listings erscheinen und oft günstiger konvertieren. Meta-Kampagnen mit saisonalen Botschaften in der Sprache des Gastes. Remarketing für Seitenbesucher, die noch nicht gebucht haben. E-Mail-Programme für bestehende Gäste. Und Tracking, das Direktbuchungen gegen OTA-Buchungen stellt — damit Sie die echte Kosten-pro-Buchung vergleichen können.</p></>),
-      faqs: [
-        { q: 'Was sind Google Hotel Ads und wie funktionieren sie?', a: 'Google Hotel Ads zeigen Ihr Hotel direkt in der Google-Suche mit Preisen und Verfügbarkeit — neben OTA-Angeboten. Sie zahlen entweder per Klick oder als Provision auf abgeschlossene Buchungen. Hotels mit eigenem Buchungssystem können direkt konkurrieren, oft mit besseren Preisen als die OTAs.' },
-        { q: 'Wie stark kann ich OTA-Abhängigkeit realistisch reduzieren?', a: 'In unserer Erfahrung lässt sich der Direktbuchungsanteil mit einem konsequenten Programm deutlich steigern — über Monate, nicht über Nacht. Das ist kein OTA-Ausstieg, aber eine spürbare Verbesserung der Margen und der Gästebeziehung.' },
-        { q: 'Haben Sie Erfahrung mit Hotels auf Mallorca?', a: 'Ja. Wir kennen den Mallorca-Hotelmarkt, die saisonalen Buchungsmuster und die deutschen, britischen und spanischen Gästesegmente.' },
+      metaTitle: 'Hotelmarketing: mehr Direktbuchungen für Ihr Haus | pmax',
+      metaDesc: 'Wie wir Google, Meta und TikTok für Hotels, Fincas und Restaurants steuern: zuerst Buchungen messen, Budget nach Saison, Anzeigen in der Sprache der Gäste.',
+      headline: <>Hotellerie-Marketing<br />für <em>Direkt</em>buchungen.</>,
+      deck: 'Für Hotels, Ferienvermietungen, Restaurants und Erlebnisanbieter, die mehr Buchungen über die eigene Website und das eigene Telefon wollen, nicht nur über Booking.com und Expedia. Wir fangen bei den Buchungsdaten an, planen das Budget nach Ihrer Saison und schalten Kampagnen in den Sprachen, in denen Ihre Gäste suchen. Feste Monatspauschale, nie ein Prozentsatz Ihres Werbebudgets.',
+      stats: [
+        { num: '+183 %', label: 'Klicks auf die Telefonnummer im Jahresvergleich für Unisono Luxury Homes, eine Villenmarke auf Mallorca' },
+        { num: '+25 %', label: 'Anfragen über die deutsche Kontaktseite, gleiches Programm' },
+        { num: '4', label: 'Sprachen, in denen wir arbeiten: Deutsch, Spanisch, Englisch, Katalanisch' },
+        { num: '0 %', label: 'Ihres Werbebudgets berechnen wir als Honorar' },
       ],
+      prose: (
+        <>
+          <h2>Für wen diese Seite ist</h2>
+          <p>Für inhabergeführte Hotels und Landhotels, Villen- und Ferienhausvermieter, Restaurants und Beach Clubs sowie Anbieter von Ausflügen und Erlebnissen. Den Großteil unserer Arbeit in der Hotellerie machen wir auf Mallorca, wo unser Büro ist. Die Methode gilt aber für das ganze Mittelmeer: Die Gäste kommen aus mehreren Ländern, entscheiden Wochen vor der Reise, und das Jahr hat eine scharfe Spitze. Was sich von Betrieb zu Betrieb ändert, ist der Kanal-Mix.</p>
+          <h2>Zuerst: Sehen Sie Ihre eigenen Buchungen?</h2>
+          <p>Bevor wir eine Kampagne anfassen, prüfen wir, was die Werbeplattformen eigentlich zählen. In der Hotellerie läuft die Buchung meist über eine separate Buchungsmaschine, oft auf einer anderen Domain, und genau dort bricht das Tracking. Die Plattform sieht den Klick, verliert den Gast in der Buchungsmaschine und übersieht die Buchung oder zählt sie doppelt.</p>
+          <p>In den ersten Wochen klären wir vier Fragen:</p>
+          <ul>
+            <li>Kommt eine bestätigte Buchung samt Wert bei Google Ads, Meta und GA4 an, oder nur der Klick auf „Jetzt buchen“?</li>
+            <li>Werden Anrufe und E-Mail-Anfragen gezählt? Bei Villen und höherpreisigen Aufenthalten wird oft am Telefon gebucht.</li>
+            <li>Ist Consent Mode v2 eingerichtet, und laufen Enhanced Conversions mit gehashten E-Mail-Adressen (mit Einwilligung)?</li>
+            <li>Werden Buchungen, die eine OTA gebracht oder mitverursacht hat, Ihren Anzeigen gutgeschrieben?</li>
+          </ul>
+          <p>Der letzte Punkt kommt häufig vor. Als die <a href="/de/blog/meta-ads-agency-vs-in-house/">Finca Es Pinar</a>, ein kleines Landhotel in Calvià, ihre Meta-Werbung von der eigenen Betreuung zu uns verlegte, zählte ein falsch eingerichtetes Pixel OTA-gestützte Conversions doppelt. Das Dashboard sah besser aus als das Geschäft. Wir haben die Conversions API von Meta an das Hotelverwaltungssystem angebunden, damit die Plattform aus echten Buchungen lernt. Die vollständige Checkliste steht in unserem <a href="/de/blog/tracking-setup-guide/">Leitfaden zum Tracking-Setup</a>.</p>
+          <h2>Direktbuchungen neben den OTAs, nicht statt ihnen</h2>
+          <p>Wir raten niemandem, Booking.com oder Expedia zu verlassen. Die Portale bringen Gäste, die Sie sonst nicht erreichen. Das Ziel ist, keine Provision mehr für Gäste zu zahlen, die ohnehin nach Ihnen gesucht haben, und mehr von denen zu gewinnen, die vergleichen.</p>
+          <ul>
+            <li><strong>Ihr eigener Name.</strong> Wer Sie auf einem Portal findet, sucht danach oft nach Ihrem Hotelnamen. Werben Sie nicht selbst darauf, kann ein anderer diesen Klick bekommen. Eine Markenkampagne mit einem echten Grund für die Direktbuchung (besserer Preis, Frühstück, flexible Stornierung, was immer Sie ehrlich bieten können) ist meist die günstigste Buchung im ganzen Konto.</li>
+            <li><strong>Preisparität.</strong> Ist Ihre Website für dieselbe Nacht teurer als das Portal, hilft keine Anzeige. Das prüfen wir, bevor wir Budget ausgeben.</li>
+            <li><strong>Googles Hotelsuche.</strong> Wir prüfen, ob Ihre Buchungsmaschine Preise und Verfügbarkeit an Googles Hotel Center übergeben kann. Wenn ja, erscheint Ihr eigener Preis neben denen der Portale, als kostenloser Buchungslink und als bezahlte Hotelanzeige. Wenn nicht, arbeiten wir mit Suchkampagnen und Performance Max.</li>
+            <li><strong>Der Buchungsablauf.</strong> Zählen Sie auf dem Handy die Schritte von „Jetzt buchen“ bis zur Bestätigung. Jeder zusätzliche Schritt und jede langsame Seite kostet Buchungen, für die die Anzeigen schon bezahlt haben. Liegt das Problem dort, gehört <a href="/de/services/conversion-design/">Conversion Design</a> zur Arbeit.</li>
+          </ul>
+          <h2>Das Budget folgt Ihrer Saison, und die Saison beginnt früh</h2>
+          <p>Gäste entscheiden vor der Reise. Wer erst im Juni mit Werbung anfängt, hat den größten Teil der Entscheidung verpasst. Der Kalender, von dem wir meist ausgehen, steht ausführlich in unserem <a href="/de/blog/how-to-advertise-business-mallorca/">Leitfaden zur Werbung auf Mallorca</a>:</p>
+          <ul>
+            <li><strong>Februar bis April, Bekanntheit:</strong> Meta und TikTok auf Deutsch und Englisch, ausgespielt an Menschen in ihren Heimatländern, bevor sie buchen.</li>
+            <li><strong>März bis Juni, Abwägung:</strong> Google-Suche für alle, die schon suchen, dazu Remarketing an Website-Besucher und Videozuschauer.</li>
+            <li><strong>Mai bis August, Buchung:</strong> Suche und Performance Max, mit echten Buchungen als Conversions zurückgespielt. Das Budget für Bekanntheit sinkt.</li>
+            <li><strong>Oktober und November, Wiederkehr:</strong> E-Mails an frühere Gäste und Meta-Zielgruppen aus Ihrer Gästeliste, damit Stammgäste direkt buchen.</li>
+          </ul>
+          <p>Dann passen wir das an Ihre Auslastung an, nicht an eine Vorlage. Die Finca Es Pinar zum Beispiel ist im Mai/Juni und im September/Oktober am stärksten gefragt, nicht im August. In der Hochsaison steigen die Anzeigenpreise auf allen Plattformen, Zielgruppen baut man also günstiger vorher auf. Ist eine Woche ausgebucht, nehmen wir dort Budget heraus. Haben Sie Lücken, sagen die Anzeigen das. Betriebe, die von Einheimischen leben, etwa ein Restaurant mit Winteröffnung, fahren stattdessen ein gleichmäßigeres, lokales Budget.</p>
+          <h2>Sprache und Standort: Gäste dort erreichen, wo sie wohnen</h2>
+          <p>Zwei Einstellungen sind wichtiger als jede Gebotsstrategie.</p>
+          <p><strong>Standort.</strong> Google Ads steht standardmäßig auf „Präsenz oder Interesse“. Damit sehen Ihre Anzeigen alle, die irgendwann Interesse an Ihrer Region gezeigt haben, egal wo sie sind. Für ein Restaurant oder alles, was sich an Menschen auf der Insel richtet, stellen wir am ersten Tag auf „Präsenz“ um. Für Buchungen vor der Reise machen wir es umgekehrt: Wir zielen auf die Heimatländer der Gäste, und das Reiseziel steckt im Suchbegriff und in der Anzeige. Das sind getrennte Kampagnen mit getrennten Budgets. Mehr dazu in unserem <a href="/de/blog/google-ads-mallorca/">Google-Ads-Leitfaden für Mallorca</a>.</p>
+          <p><strong>Sprache.</strong> Eine Kampagne pro Sprache, mit Suchbegriffen, Anzeigen und Landingpages in dieser Sprache, keine maschinell übersetzten Kopien. Deutsch ist die Lücke, die wir am häufigsten sehen: Deutschsprachige Gäste gehören zu den größten Märkten der Insel, trotzdem läuft der Großteil der Werbung auf der Insel auf Spanisch oder Englisch. Wir arbeiten auf Deutsch, Spanisch, Englisch und Katalanisch. Spricht ein großer Teil Ihrer Gäste eine andere Sprache, sagen wir Ihnen, was dieser Markt wirklich braucht, bevor wir dort Geld ausgeben. Unsere Berichte trennen die Kosten pro Buchung nach Sprache und Monat.</p>
+          <h2>Welche Kanäle für welchen Betrieb</h2>
+          <ul>
+            <li><strong>Hotels und Fincas:</strong> Google-Suche auf Ihren Namen und auf das, wonach Gäste suchen, Googles Hotelsuche, wenn die Buchungsmaschine es kann, Meta für die Zeit vor der Reise, danach Remarketing und frühere Gäste.</li>
+            <li><strong>Villen und Ferienhäuser:</strong> Suche in jeder Gästesprache, das Telefon als Conversion gezählt. So betreuen wir <a href="/de/cases/unisono/">Unisono Luxury Homes</a>, eine Villenmarke auf Mallorca mit Verkauf und hochwertiger Saisonvermietung: Klicks auf die Telefonnummer +183 % im Jahresvergleich, Anfragen über die deutsche Kontaktseite +25 %. Die Fallstudie erklärt auch, warum sich Microsoft Ads für diese Zielgruppe gelohnt hat.</li>
+            <li><strong>Restaurants und Beach Clubs:</strong> zuerst Google-Unternehmensprofil und Maps. Niemand sucht Wochen vorher nach einem schönen Restaurant; man entscheidet am Tag, auf Instagram oder in Maps. Suchanzeigen nur für gezielte Nachfrage wie Events, Gruppen oder Exklusivbuchungen.</li>
+            <li><strong>Ausflüge und Bootstouren:</strong> kurze Videos auf TikTok und Instagram, wenn Sie regelmäßig welche produzieren und ab Februar ein kleines Budget laufen lassen; TikTok erinnert sich nicht an den letzten Sommer. Unser <a href="/de/blog/tiktok-ads-mallorca-tourism/">TikTok-Leitfaden für den Tourismus auf Mallorca</a> erklärt das; alles zum Charter steht auf unserer <a href="/de/industries/boating/">Seite für Bootsbranche und Yachting</a>.</li>
+          </ul>
+          <p>Die Creatives zeigen Ihre echten Zimmer, Ausblicke, Gerichte und Gäste. Wiederverwendete Instagram-Posts funktionieren selten als Buchungsanzeigen. Bei der Finca Es Pinar wurden die Creatives für jede Phase der Buchung neu gebaut, mit Frequenzgrenzen und einer Remarketing-Abfolge, die zur Phase des Gastes passt.</p>
+          <h2>Was meistens schiefläuft</h2>
+          <ul>
+            <li><strong>Ein gleiches Budget das ganze Jahr.</strong> Geld fließt in Monate, in denen niemand bucht, und fehlt in den Monaten, in denen entschieden wird.</li>
+            <li><strong>Eine Kampagne für alle Länder und Sprachen.</strong> Die Unterschiede mitteln sich heraus, und beide Zielgruppen werden schlecht bedient.</li>
+            <li><strong>Optimierung auf Klicks auf „Jetzt buchen“.</strong> Die Plattform findet Menschen, die klicken, nicht Menschen, die übernachten.</li>
+          </ul>
+          <h2>Wie wir messen</h2>
+          <p>Entscheidend sind Direktbuchungen und Direktumsatz, und zwar laut Buchungsmaschine oder Hotelverwaltungssystem, nicht laut Werbeplattform. Jeden Monat vergleichen wir Direktbuchungen und -umsatz mit dem Vorjahresmonat, den Anteil der Direktbuchungen an allen Buchungen, die Kosten pro Direktbuchung mit der Provision, die dieselbe Buchung über ein Portal gekostet hätte, sowie Anrufe und Anfragen nach Sprache. Außerdem stellen wir die Zahlen der Plattformen neben die des PMS. Laufen sie auseinander, ist in der Tracking-Kette etwas kaputt, und das wird zuerst repariert.</p>
+          <p>Rechnen Sie damit, dass die ersten Wochen in Tracking und Struktur gehen; ein kleines lokales Konto braucht Wochen, bis die Daten belastbar sind.</p>
+          <h2>Wann es sich nicht lohnt</h2>
+          <ul>
+            <li>Sie sind die ganze Saison über Portale und Reiseveranstalter ausgebucht und haben nichts mehr direkt zu verkaufen. Dann geht es um Preise und Vertriebswege, nicht um mehr Werbung.</li>
+            <li>Die Buchungsmaschine kann keine Buchungen melden und lässt sich nicht ändern. Wir können trotzdem werben, aber Sie bewerten die Anzeigen dann nach Klicks, und das sagen wir vorher.</li>
+            <li>Es gibt keine Fotos oder Videos vom echten Haus. Hotelwerbung verkauft, was der Gast sehen wird.</li>
+            <li>Das Budget ist zu klein, um genug Buchungen zum Lernen zu erzeugen. Unser <a href="/de/blog/google-ads-agency-mallorca/">Leitfaden zur Wahl einer Google-Ads-Agentur auf Mallorca</a> nennt das Mindestbudget, mit dem wir arbeiten.</li>
+          </ul>
+          <h2>Kosten und Zusammenarbeit</h2>
+          <p>Eine feste Monatspauschale, meist 1.500–5.000 €, je nach Kanälen und Umfang, und nie ein Prozentsatz Ihres Werbebudgets. So haben wir nichts davon, Ihr Budget in der Hochsaison hochzutreiben, wenn die Buchungen es nicht rechtfertigen (<a href="/de/blog/agency-pricing-honest/">warum wir Pauschalen berechnen</a>). Die Mindestlaufzeit beträgt drei Monate, danach monatlich kündbar. Wir sind Google Partner und Meta Business Partner. Wenn Sie einen Betrieb auf Mallorca führen und Google, Meta und SEO aus einer Hand möchten, finden Sie alles auf unserer Seite <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
+        </>
+      ),
+      faqs: [
+        { q: 'Wie bekommt ein Hotel mehr Direktbuchungen, ohne Booking.com aufzugeben?', a: 'Behalten Sie die Portale für die Gäste, die sie bringen, und zahlen Sie keine Provision mehr für Gäste, die ohnehin nach Ihnen gesucht haben. Konkret: auf den eigenen Hotelnamen werben, mit einem echten Grund für die Direktbuchung; den Website-Preis auf Portalniveau oder darunter halten; den eigenen Preis in Googles Hotelsuche bringen, wenn die Buchungsmaschine das kann; Schritte im Buchungsablauf streichen; frühere Gäste per E-Mail und Meta-Zielgruppen zurückholen.' },
+        { q: 'Wann sollte ein Saisonbetrieb mit Werbung anfangen?', a: 'Im Januar planen, im Februar mit Bekanntheitskampagnen starten. Gäste entscheiden vor der Reise, und Zielgruppen sind vor der Hochsaison günstiger aufzubauen. Danach wandert das Budget von Bekanntheit über Suche und Remarketing zur Buchung und im Herbst zu den Stammgästen. Wir passen diesen Kalender an Ihre Auslastung an und nehmen Budget aus Wochen, die schon voll sind.' },
+        { q: 'Welche Länder und Sprachen sollte ein Hotel ansprechen?', a: 'Die, aus denen Ihre Gäste kommen, in deren Sprache. Wir bauen eine Kampagne pro Sprache mit eigenen Anzeigen und Landingpages, zielen für Buchungen vor der Reise auf die Heimatländer und nutzen „Präsenz“ für alles, was sich an Menschen auf der Insel richtet. Auf Mallorca ist Deutsch die am wenigsten genutzte Werbesprache, obwohl deutschsprachige Gäste zu den größten Märkten gehören.' },
+        { q: 'Wie messen Sie Buchungen über eine externe Buchungsmaschine oder per Telefon?', a: 'Wir sorgen dafür, dass die bestätigte Buchung samt Wert bei Google Ads, Meta und GA4 ankommt, nicht nur der Klick auf „Jetzt buchen“. Anrufe und E-Mail-Anfragen zählen als Conversions. Consent Mode v2 und Enhanced Conversions werden eingerichtet, und wo möglich verbinden wir Metas Conversions API mit Ihrem Hotelverwaltungssystem. Jeden Monat gleichen wir die Plattformzahlen mit dem PMS ab.' },
+        { q: 'Lohnen sich Google Hotel Ads für ein kleines Hotel?', a: 'Das hängt von Ihrer Buchungsmaschine ab. Wir prüfen, ob sie Preise und Verfügbarkeit an Googles Hotel Center übergeben kann. Wenn ja, erscheint Ihr eigener Preis neben denen der Portale, als kostenloser Buchungslink und als bezahlte Hotelanzeige, und das lohnt sich. Wenn nicht, arbeiten wir mit Suchkampagnen auf Ihren Namen und auf das, wonach Gäste suchen, plus Performance Max.' },
+        { q: 'Was kostet pmax für ein Hotel oder eine Ferienvermietung?', a: 'Eine feste Monatspauschale, meist 1.500–5.000 € je nach Kanälen und Umfang, nie ein Prozentsatz des Werbebudgets. Das Werbebudget zahlen Sie separat direkt an die Plattformen. Die Mindestlaufzeit beträgt drei Monate, danach monatlich.' },
+      ],
+      relatedCase: { slug: 'unisono', variant: 'is-pink', title: 'Unisono Luxury Homes: Villenvermietung, gebucht per Telefon in drei Sprachen — +183 % Klicks auf die Telefonnummer' },
     },
   } as Record<string, IndustryDetail>,
 

@@ -6,6 +6,7 @@ import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import { breadcrumb, serviceSchema, faqPage } from '@/lib/schema'
 import { getT } from '@/lib/i18n'
+import { casePath } from '@/lib/content/case-slugs'
 
 const SLUGS = ['ai-visibility','google-ads','paid-social','seo','conversion-design','analytics','creative','visibility-engineering','geo-audit']
 
@@ -132,12 +133,21 @@ export default async function ServicePage({ params }: { params: Promise<{ lang: 
               <h2 className="section-head-title">{archiveLabel}</h2>
             </div>
           </header>
-          <Link href={`${p}/cases`} className="stream-card is-slate" style={{ display: 'grid' }}>
-            <div>
-              <span className="stream-kicker">{caseStudyLabel}</span>
-              <h3 className="stream-head">{seeResultsLabel} →</h3>
-            </div>
-          </Link>
+          {detail.relatedCase ? (
+            <Link href={casePath(detail.relatedCase.slug, lang)} className={`stream-card ${detail.relatedCase.variant}`} style={{ display: 'grid' }}>
+              <div>
+                <span className="stream-kicker">{caseStudyLabel}</span>
+                <h3 className="stream-head">{detail.relatedCase.title}</h3>
+              </div>
+            </Link>
+          ) : (
+            <Link href={`${p}/cases`} className="stream-card is-slate" style={{ display: 'grid' }}>
+              <div>
+                <span className="stream-kicker">{caseStudyLabel}</span>
+                <h3 className="stream-head">{seeResultsLabel} →</h3>
+              </div>
+            </Link>
+          )}
         </section>
 
         <section className="container" style={{ padding: '24px 0 96px' }}>

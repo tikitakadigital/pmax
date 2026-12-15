@@ -2,8 +2,10 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
-import { breadcrumb, orgRef } from '@/lib/schema'
+import IndustryOverview from '@/components/IndustryOverview'
+import { breadcrumb, orgRef, faqPage } from '@/lib/schema'
 import { getT } from '@/lib/i18n'
+import type { IndustriesOverview } from '@/lib/content/industries-overview'
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params
@@ -21,7 +23,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 export default async function IndustriesPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params
   const t = getT(lang)
-  const ind = t.industries
+  // Typed via the shared shape so the optional intro / more / faqs / card links
+  // render once de.tsx / es.tsx add them; until then the page renders as before.
+  const ind: IndustriesOverview = t.industries
   const p = `/${lang}`
 
   const crumbLabel = lang === 'de' ? 'Branchen' : lang === 'es' ? 'Sectores' : 'Industries'
@@ -36,6 +40,7 @@ export default async function IndustriesPage({ params }: { params: Promise<{ lan
       inLanguage: lang,
     },
     orgRef,
+    ...(ind.faqs && ind.faqs.length > 0 ? [faqPage(ind.faqs)] : []),
   ]
 
   return (
@@ -56,19 +61,11 @@ export default async function IndustriesPage({ params }: { params: Promise<{ lan
           </div>
         </section>
 
-        <section className="section">
-          <div className="container">
-            <div className="svc-grid reveal-stagger">
-              {ind.items.map((item) => (
-                <Link key={item.slug} href={`${p}/industries/${item.slug}`} className={`svc-card ${item.variant}${'featured' in item && item.featured ? ' featured' : ''}`}>
-                  <span className="svc-num">{'badge' in item && item.badge ? `${item.num} · ${item.badge}` : item.num}</span>
-                  <h2 className="svc-title">{item.title}</h2>
-                  <p className="svc-deck">{item.deck}</p>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <IndustryOverview
+          data={ind}
+          prefix={p}
+          faqTitle={lang === 'de' ? 'Fragen, beantwortet.' : lang === 'es' ? 'Preguntas, respondidas.' : 'Questions, answered.'}
+        />
 
       </main>
       <Footer locale={lang} />
