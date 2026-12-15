@@ -88,16 +88,18 @@ export default async function ServicePage({ params }: { params: Promise<{ lang: 
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
-          <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
-            {detail.stats.map(({ num, label }) => (
-              <li key={label} className="stat">
-                <span className="stat-num">{num}</span>
-                <span className="stat-label">{label}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
+        {detail.stats.length > 0 && (
+          <section className="container" style={{ padding: '48px 0' }}>
+            <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
+              {detail.stats.map(({ num, label }) => (
+                <li key={label} className="stat">
+                  <span className="stat-num">{num}</span>
+                  <span className="stat-label">{label}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="section">
           <div className="container">

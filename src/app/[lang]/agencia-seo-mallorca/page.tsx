@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: '¿Cuánto tarda el SEO en funcionar para un negocio en Mallorca?',
-    a: 'Los arreglos técnicos pueden mover el posicionamiento local en pocas semanas. Un perfil de Google Business optimizado correctamente, con reseñas, puede entrar en el pack local en uno o dos meses. El crecimiento orgánico sostenido del contenido suele notarse a partir del mes seis. Quien garantice un primer puesto más rápido, o miente o está haciendo algo que acabará penalizado.',
+    a: 'Los arreglos técnicos pueden mover el posicionamiento local en pocas semanas. Un perfil de Google Business optimizado correctamente, con reseñas, suele llegar al pack local antes que el contenido. El crecimiento orgánico sostenido del contenido tarda meses, no semanas. Quien garantice un primer puesto más rápido, o miente o está haciendo algo que acabará penalizado.',
   },
   {
     q: '¿Posicionáis también en alemán e inglés, no solo en español?',
@@ -142,10 +142,6 @@ export default function AgenciaSeoMallorcaPage() {
             <li className="stat">
               <span className="stat-num">4</span>
               <span className="stat-label">idiomas en los que posicionamos negocios de Mallorca</span>
-            </li>
-            <li className="stat">
-              <span className="stat-num">+218%</span>
-              <span className="stat-label">mediana de clics orgánicos (no marca) en 12 meses</span>
             </li>
             <li className="stat">
               <span className="stat-num">Calvià</span>
@@ -234,8 +230,8 @@ export default function AgenciaSeoMallorcaPage() {
                 <div className="prose-callout-kicker">La versión honesta</div>
                 <p>
                   El SEO no es magia ni es instantáneo. Los arreglos técnicos se mueven en semanas;
-                  un perfil de Google Business puede entrar en el pack local en uno o dos meses; el
-                  contenido se capitaliza a partir del mes seis. Quien te prometa un primer puesto
+                  un perfil de Google Business puede llegar antes al pack local; el contenido se
+                  capitaliza a lo largo de meses. Quien te prometa un primer puesto
                   garantizado para la semana que viene, o miente o está a punto de penalizarte.
                   Preferimos decirte la verdad y conservarte cinco años.
                 </p>
@@ -280,7 +276,7 @@ export default function AgenciaSeoMallorcaPage() {
               <Link href={casePath(ledxpress.slug, 'es')} className={`stream-card ${ledxpress.variant}`}>
                 <div>
                   <span className="stream-kicker">Caso de éxito</span>
-                  <h3 className="stream-head">LEDXpress — +365% de ingresos orgánicos en 14 meses</h3>
+                  <h3 className="stream-head">LEDXpress — +365 % de ingresos gracias al SEO en 8 meses</h3>
                   <p className="stream-deck">{ledxpress.deck}</p>
                   <div className="stream-meta">
                     {ledxpress.meta.map(m => <span key={m}>{m}</span>)}

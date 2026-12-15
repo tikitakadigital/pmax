@@ -161,10 +161,6 @@ export default function AgenciaGoogleAdsEspanaPage() {
         <section className="container" style={{ padding: '48px 0' }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
-              <span className="stat-num">8,4M€</span>
-              <span className="stat-label">inversión anual en Google Ads gestionada en cuentas activas</span>
-            </li>
-            <li className="stat">
               <span className="stat-num">4</span>
               <span className="stat-label">idiomas en los que lanzamos campañas — ES, DE, EN, CA</span>
             </li>

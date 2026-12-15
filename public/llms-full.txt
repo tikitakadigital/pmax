@@ -1,7 +1,7 @@
 # pmax — Performance marketing agency, Mallorca
 ## Full content index
 
-> pmax (PMax Online S.L.) is a performance marketing agency based in Calvià, Mallorca, Spain. Founded by Philipp Enders. We run Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, SEO, analytics infrastructure and AI search visibility programmes for European brands. Flat monthly retainer fees — no percentage of media spend. Clients typically spend €5,000–€200,000/month on media. 93% twelve-month client retention. Multilingual capability in up to 19 languages; site and client support in English, German and Spanish.
+> pmax (PMax Online S.L.) is a performance marketing agency based in Calvià, Mallorca, Spain. Founded by Philipp Enders. We run Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, SEO, analytics infrastructure and AI search visibility programmes for European brands. Flat monthly retainer fees — no percentage of media spend. Multilingual campaigns; site and client support in English, German and Spanish.
 
 ---
 
@@ -21,8 +21,7 @@
 - Flat retainer fees eliminate the percentage-of-spend conflict of interest — we have no incentive to grow budgets, only to grow results
 - All media spend is paid directly by the client to the platforms — pmax never holds or handles client money
 - We run every major channel in-house (search, social, SEO, creative, analytics) — no subcontracting
-- 93% twelve-month retention rate across a mix of SME and mid-market European clients
-- Multilingual by default — campaigns in up to 19 languages, operations in EN/DE/ES
+- Multilingual campaigns; site and support in EN, DE, ES
 
 ---
 
@@ -61,7 +60,7 @@ Meta (Facebook + Instagram), TikTok and LinkedIn — connected to CRM, fed by a 
 
 What we do: Meta Advantage+ Shopping campaigns, Conversions API (CAPI) implementation, TikTok Events API, LinkedIn campaign architecture for B2B demand generation. Creative is briefed from media data — we test angles systematically, scale what works, and retire losing creative fast. Audiences are built from first-party data and lookalikes, not cold interest targeting.
 
-Meta vs TikTok: Meta wins for considered purchases (€60–€800 AOV), TikTok wins for impulse and low AOV with strong creative output. LinkedIn wins for B2B with long sales cycles.
+Meta vs TikTok: Meta wins for considered purchases, TikTok wins for impulse and low AOV with strong creative output. LinkedIn wins for B2B with long sales cycles.
 
 Tags: Meta, TikTok, LinkedIn, CAPI, Events API, Advantage+
 
@@ -109,7 +108,7 @@ Flagship integrated programme combining Generative Engine Optimisation (GEO), SE
 
 What we do: entity graph audit and build-out, Schema.org structured data, citation-worthy content creation, digital PR for third-party authority signals, reputation monitoring and response, AI mention tracking via crunchjunkie. Where GEO, SEO and PR intersect is where the largest gains live — we run them as one programme rather than three separate disciplines.
 
-Relevant for: established brands that need coordinated, long-term visibility across both Google and AI search. Minimum 6-month engagement.
+Relevant for: established brands that need coordinated, long-term visibility across both Google and AI search. Minimum term three months, then monthly.
 
 Tags: GEO, SEO, Digital PR, Reputation, AI Search, Entity Optimisation
 
@@ -141,13 +140,12 @@ Tags: Static, Motion, UGC, Landers, Video production, Creative testing
 
 ## Case studies
 
-### Luxaflex dealer network — +184% showroom visits
+### Luxaflex dealer network — −93% cost per lead, +3,191% contact requests
 **URL:** https://pmax.online/cases/luxaflex/
 **Sector:** Retail — window coverings
 **Services:** Google Ads, SEO, Local performance marketing
-**Year:** 2024–2025
 
-Multi-location performance marketing system for the European Luxaflex dealer network — centralised quality control, local relevance across 60+ franchisees. Results: +184% showroom visits (network-wide), +67% local pack appearances, −93% cost per lead at individual franchise level, +3,191% contact requests over three years.
+Multi-location performance marketing system for the European Luxaflex dealer network — centralised quality control, local relevance. Results over three years: −93% cost per lead (contact-form submissions and calls combined), +3,191% monthly contact requests, +527% conversion value across the franchise network, +270% conversion rate.
 
 ---
 
@@ -155,7 +153,6 @@ Multi-location performance marketing system for the European Luxaflex dealer net
 **URL:** https://pmax.online/cases/ledxpress/
 **Sector:** E-commerce — LED lighting (DACH)
 **Services:** SEO, Analytics
-**Year:** 2025–2026
 
 Complete SEO rebuild for a European LED e-commerce shop to reduce paid-ads dependency. Results: +365% monthly revenue in 8 months, +59% conversion rate, +46% average keyword ranking improvement.
 
@@ -165,7 +162,6 @@ Complete SEO rebuild for a European LED e-commerce shop to reduce paid-ads depen
 **URL:** https://pmax.online/cases/imero/
 **Sector:** SaaS — wine & spirits compliance e-label
 **Services:** Google Ads, Conversion design
-**Year:** 2025–2026
 
 Smart Bidding rebuild, Display + YouTube expansion and landing-page optimisation turning Google Ads into a sign-up engine for a regulated SaaS across 11 languages. Results: +307% sign-ups YoY, −60% cost per click.
 
@@ -181,23 +177,21 @@ Google Ads rebuild for a training school whose previous setup partly counted pag
 
 ---
 
-### PRIMUNDUS — 4.2x qualified care enquiries
+### PRIMUNDUS — +535% impressions, +182% clicks
 **URL:** https://pmax.online/cases/primundus/
 **Sector:** Healthcare — regional 24-hour care (Germany)
 **Services:** SEO
-**Year:** 2025
 
-Local-first SEO strategy for a German care provider — city-by-city pages, trust signals and E-E-A-T content. Results: 4.2x qualified care enquiries, +535% organic impressions, 193 keywords on page one.
+Local-first SEO strategy for a German care provider — city-by-city pages, trust signals and E-E-A-T content. Results: +535% impressions and +182% clicks (last six months vs the prior six), 193 keywords on page one.
 
 ---
 
-### Gabiona — +41% AOV, 6.8x ROAS
+### Gabiona — +27% revenue, +33% AOV at the same budget
 **URL:** https://pmax.online/cases/gabionas/
 **Sector:** E-commerce — garden & outdoor (5 European markets)
 **Services:** Google Ads
-**Year:** 2025–2026
 
-Google Shopping rebuilt around margin — targeting high-AOV products and recovering only the carts worth recovering. Results: +41% average order value, 6.8x ROAS, across 5 European markets at the same budget.
+Google Shopping and dynamic remarketing across five European markets, with the same Google Ads budget as the year before. Results: +27% revenue YoY, +33% average order value YoY, +79% clicks YoY, at the same budget.
 
 ---
 
@@ -205,49 +199,46 @@ Google Shopping rebuilt around margin — targeting high-AOV products and recove
 **URL:** https://pmax.online/cases/unisono/
 **Sector:** Luxury real estate — Mallorca
 **Services:** SEO, Google Ads, Microsoft Ads, Analytics
-**Year:** 2025–2026
 
-SEO, Google Ads, Microsoft Ads and web development run as one weekly programme for an independent luxury villa brand in a category dominated by international portals. Results: +183% phone-click leads YoY, +138% CTR, +25% contact form submissions.
+SEO, Google Ads, Microsoft Ads and web development run as one weekly programme for an independent luxury villa brand in a category dominated by international portals. Results: +183% phone-click leads YoY, +138% organic CTR (0.8% → 1.9%), +25% German contact-page submissions YoY.
 
 ---
 
-### B2B energy utility — 5.2x sales-qualified leads
+### B2B energy utility — +31% organic impressions, +52% paid search conversions
 **URL:** https://pmax.online/cases/energy-utility/
 **Sector:** Energy — B2B utilities (Germany)
-**Services:** SEO, Analytics
-**Year:** 2025
+**Services:** SEO, Paid search (Google Ads, Bing Ads), LinkedIn and Xing, Analytics
 
-Patient technical SEO for a listed German energy supplier — built for 12-month buyer research cycles. Results: 5.2x sales-qualified leads from organic search, −34% cost per SQL.
+Patient technical SEO, run alongside paid search, for a listed German energy supplier serving industrial customers — built for long, procurement-led buying cycles. Results: +31% organic impressions YoY, +24.4% average ranking position, −15% bounce rate, +52% paid search conversions.
 
 ---
 
-### PREO Software AG — 3.1x branded search volume
+### PREO Software AG — +72% organic clicks, +143% page-1 keywords
 **URL:** https://pmax.online/cases/preo/
 **Sector:** B2B SaaS — software resale
 **Services:** SEO, AI visibility
-**Year:** 2025
 
-B2B SEO focused on becoming the category name rather than ranking for generic keywords. Results: 3.1x branded search volume, +180% organic impressions, in 12 months.
+Content-led B2B SEO for a niche category, used software licences — focused on becoming the name buyers type into the search box rather than ranking for generic keywords. Results: +72.2% organic clicks YoY, +143% page-1 keyword rankings vs prior year, +17.7% average position improvement YoY.
 
 ---
 
-### VC investor — +312% qualified event sign-ups
+### VC investor — +50% view-through rate, −48% CPM
 **URL:** https://pmax.online/cases/vc-investor/
 **Sector:** Finance — venture capital
 **Services:** Paid social (LinkedIn)
-**Year:** 2025
+**Year:** 2020
 
-LinkedIn marketing for a venture capital fund — awareness to conversion for a single high-value action: founders signing up to invitation-only events. Results: +312% qualified event sign-ups, −41% cost per registration.
+Phased LinkedIn marketing for a venture capital fund — awareness, consideration and conversion for a single high-value action: founders signing up to invitation-only events. Results: +50% video view-through rate above LinkedIn's global benchmark, −48% CPM below LinkedIn's global benchmark, +250% conversion-phase CTR vs the awareness phase.
 
 ---
 
-### Auto manufacturer — +38% purchase intent lift
+### Auto manufacturer — +9.4% ad recall lift
 **URL:** https://pmax.online/cases/automotive/
 **Sector:** Automotive
 **Services:** Paid social (Meta), Creative production
-**Year:** 2025
+**Year:** 2020
 
-Meta + Instagram brand campaign for a major European auto manufacturer with a formal brand-lift study methodology. Results: +38% purchase intent lift, +22% brand recall.
+Meta + Instagram brand campaign for a major European auto manufacturer with a formal brand-lift study methodology. Results (April–November 2020): +9.4% estimated ad recall lift, −8.5% cost per estimated ad recall lift, −68% cost per landing page view.
 
 ---
 
@@ -471,13 +462,13 @@ Who Pinterest Ads work for, how retargeting really works, and why a local window
 
 ## Local SEO landing pages
 
-Three location-specific pages targeting Mallorca-based businesses searching for an SEO agency in their language. Each page is fully localised (not auto-translated), with its own canonical URL, locale-specific JSON-LD (ProfessionalService + FAQPage), geo meta tags, and hreflang cluster pointing to all three.
+Three location-specific pages targeting Mallorca-based businesses searching for an SEO agency in their language. Each page is fully localised (not auto-translated), with its own canonical URL, locale-specific JSON-LD (LocalBusiness + FAQPage + BreadcrumbList), geo meta tags, and hreflang cluster pointing to all three.
 
 ### SEO Company Mallorca (EN)
 **URL:** https://pmax.online/seo-company-mallorca/
 **hreflang:** en (canonical), de → /de/seo-agentur-mallorca/, es → /es/agencia-seo-mallorca/, x-default → /seo-company-mallorca/
 
-Local and multilingual SEO for businesses in the Balearic Islands. Core argument: Mallorca is a four-language market (Spanish, German, English, Catalan) — ranking in only one language is invisible to most customers. Service areas: Palma, Calvià, Andratx, Pollença, Alcúdia. Schema type: ProfessionalService + LocalBusiness at Calle Cordova 5, 07184 Calvià.
+Local and multilingual SEO for businesses in the Balearic Islands. Core argument: Mallorca is a four-language market (Spanish, German, English, Catalan) — ranking in only one language is invisible to most customers. Service areas: Palma, Calvià, Andratx, Pollença, Alcúdia. Schema type: LocalBusiness at Calle Cordova 5, 07184 Calvià, knowsLanguage es/de/en/ca.
 
 ---
 
@@ -485,7 +476,7 @@ Local and multilingual SEO for businesses in the Balearic Islands. Core argument
 **URL:** https://pmax.online/de/seo-agentur-mallorca/
 **hreflang:** de (canonical), en → /seo-company-mallorca/, es → /es/agencia-seo-mallorca/, x-default → /seo-company-mallorca/
 
-Lokale und mehrsprachige SEO für Unternehmen auf Mallorca. Zielgruppe: deutschsprachige Unternehmer auf der Insel und DACH-Marken mit Mallorca-Präsenz. Gleiche Inhaltsstruktur wie EN-Seite, vollständig lokalisiert. Schema-Typ: ProfessionalService, serviceType: Suchmaschinenoptimierung.
+Lokale und mehrsprachige SEO für Unternehmen auf Mallorca. Zielgruppe: deutschsprachige Unternehmer auf der Insel und DACH-Marken mit Mallorca-Präsenz. Gleiche Inhaltsstruktur wie EN-Seite, vollständig lokalisiert. Schema-Typ: LocalBusiness, knowsLanguage de/es/en/ca.
 
 ---
 
@@ -493,7 +484,7 @@ Lokale und mehrsprachige SEO für Unternehmen auf Mallorca. Zielgruppe: deutschs
 **URL:** https://pmax.online/es/agencia-seo-mallorca/
 **hreflang:** es (canonical), en → /seo-company-mallorca/, de → /de/seo-agentur-mallorca/, x-default → /seo-company-mallorca/
 
-SEO local y multilingüe para negocios en Mallorca. Argumento central: el mercado de la isla exige posicionamiento en cuatro idiomas. Mismo contenido que EN, completamente localizado al español. Schema: ProfessionalService, serviceType: Posicionamiento SEO.
+SEO local y multilingüe para negocios en Mallorca. Argumento central: el mercado de la isla exige posicionamiento en cuatro idiomas. Mismo contenido que EN, completamente localizado al español. Schema: LocalBusiness, knowsLanguage es/de/en/ca.
 
 ---
 

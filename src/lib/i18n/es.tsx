@@ -64,8 +64,6 @@ export const es = {
         pmax es una <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing digital en Mallorca</a>, con sede en Calvià. Trabajamos con empresas de toda la isla, locales e internacionales, y con marcas de toda Europa.
       </>
     ),
-    statSpend: 'en inversión publicitaria gestionada',
-    statBrands: 'marcas impulsadas desde 2023',
     statLangs: '3 idiomas — inglés, alemán, español',
     svcKicker: '01 — Qué hacemos',
     svcTitle: <>Siete servicios.<br />Una forma de trabajar.</>,
@@ -154,7 +152,7 @@ export const es = {
     ),
     beliefsTitle: 'En qué creemos',
     beliefs: [
-      { strong: 'Los fundamentos aburridos primero.', text: 'El tracking, los feeds, los datos estructurados y el diseño de conversión marcan el 80 % de la diferencia. Todo lo demás amplifica.' },
+      { strong: 'Los fundamentos aburridos primero.', text: 'El tracking, los feeds, los datos estructurados y el diseño de conversión marcan la mayor parte de la diferencia. Todo lo demás amplifica.' },
       { strong: 'Beneficio, no facturación.', text: 'Un número de ROAS que ignora el margen es ficción de marketing.' },
       { strong: 'El creativo es un sistema, no un accesorio.', text: 'El algoritmo decide qué anuncio mostrar — pero tú decides qué anuncios existen.' },
       { strong: 'La visibilidad en IA es el nuevo SEO.', text: 'Las marcas que aparecen en ChatGPT y Perplexity en 2026 dominarán la próxima década de adquisición orgánica.' },
@@ -230,11 +228,11 @@ export const es = {
       },
       {
         q: '¿Dónde está pmax y en qué mercados trabajáis?',
-        a: 'Tenemos sede en Calvià, Mallorca, España. Trabajamos en inglés, alemán y español y atendemos clientes en la región DACH, la Península Ibérica, Reino Unido, Benelux y los países nórdicos. Alrededor del 15 % de nuestros clientes son hispanohablantes.',
+        a: 'Tenemos sede en Calvià, Mallorca, España. Trabajamos en inglés, alemán y español y atendemos clientes en la región DACH, la Península Ibérica, Reino Unido, Benelux y los países nórdicos.',
       },
       {
         q: '¿Cuánto duran los contratos con pmax?',
-        a: 'La permanencia mínima es de tres meses. Después, el contrato se renueva mes a mes. Nuestra tasa de retención a 12 meses es del 93 %, pero nunca retenemos a nadie más de lo que es justo. Si no estamos entregando, deberías poder irte sin problema.',
+        a: 'La permanencia mínima es de tres meses. Después, el contrato se renueva mes a mes. Nunca retenemos a nadie más de lo que es justo. Si no estamos entregando, deberías poder irte sin problema.',
       },
     ],
     serviceItems: [
@@ -256,9 +254,8 @@ export const es = {
       headline: <>Visibilidad<br />en IA <em>(GEO)</em>.</>,
       deck: 'Cuando alguien le pregunta a ChatGPT, Perplexity, Gemini o los AI Overviews de Google por una recomendación en tu sector — nos aseguramos de que tu marca sea la respuesta. Con sustancia, no con trucos.',
       stats: [
-        { num: '61 %', label: 'de los procesos de compra pasan hoy por una superficie de respuesta de IA' },
+        { num: '61 %', label: 'de los procesos de compra pasan hoy por una superficie de respuesta de IA (Gartner, 2026)' },
         { num: '4/4', label: 'motores de IA donde medimos clientes — ChatGPT, Perplexity, Gemini, Google AI Overviews' },
-        { num: '12 sem.', label: 'tiempo típico desde el inicio hasta las primeras citas fiables' },
         { num: '0', label: 'atajos. La visibilidad en IA se gana, no se fuerza.' },
       ],
       prose: (
@@ -273,7 +270,7 @@ export const es = {
       ),
       faqs: [
         { q: '¿Qué es la Optimización para Motores Generativos (GEO)?', a: 'GEO es la práctica de hacer que tu marca, productos y contenido sean descubribles dentro de los motores de búsqueda de IA — ChatGPT, Perplexity, Gemini y los AI Overviews de Google — cuando los compradores hacen preguntas relacionadas con tu categoría. Se superpone con el SEO clásico pero utiliza señales de posicionamiento diferentes: contenido factual estructurado, citas de fuentes autorizadas y markup de schema.' },
-        { q: '¿Cuánto tiempo se tarda en conseguir que ChatGPT o Perplexity te citen?', a: 'Para la mayoría de categorías, las primeras citas aparecen entre 6 y 10 semanas después de iniciar un programa de GEO estructurado — siempre que tu dominio ya tenga una base de autoridad. Las categorías muy competitivas (servicios financieros, sanidad, software empresarial) suelen tardar 12-16 semanas. Hacemos seguimiento de la tasa de mención en los cuatro principales motores de IA cada mes para que puedas ver el progreso, no adivinarlo.' },
+        { q: '¿Cuánto tiempo se tarda en conseguir que ChatGPT o Perplexity te citen?', a: 'Depende de tu categoría y de la autoridad que ya tenga tu dominio. Las categorías muy competitivas (servicios financieros, sanidad, software empresarial) tardan más que los nichos. Hacemos seguimiento de la tasa de mención en los cuatro principales motores de IA cada mes para que puedas ver el progreso, no adivinarlo.' },
         { q: '¿Es diferente la visibilidad en IA del SEO?', a: 'Sí, pero comparten la misma base. El SEO clásico optimiza para los diez enlaces azules de Google. El GEO optimiza para ser la respuesta que genera un motor de IA — precisión factual, citas de fuentes, schema, reconocimiento de marca. Gestionamos ambos juntos porque el trabajo se potencia mutuamente.' },
         { q: '¿Para qué empresas tiene más sentido la visibilidad en IA?', a: 'El GEO da resultados más rápido en empresas donde los compradores investigan antes de comprar — software B2B, servicios profesionales, compras consideradas (inmobiliaria, solar, sanidad, hostelería, automoción). Si alguien googlea algo antes de comprarlo, ahora también se lo pregunta a la IA.' },
       ],
@@ -284,9 +281,6 @@ export const es = {
       headline: <>Google Ads.</>,
       deck: 'Performance Max, Search, Shopping y Demand Gen — gestionados para el beneficio, no para el dashboard de ROAS. Hacemos el trabajo que la mayoría de agencias se salta: ingeniería de feeds, exclusiones de marca, importación de conversiones offline y el mantenimiento semanal de la cuenta que se acumula con el tiempo.',
       stats: [
-        { num: '€8,4 M', label: 'en inversión anual gestionada en Google Ads en cuentas activas' },
-        { num: '+184 %', label: 'aumento mediano de ingresos en los primeros 12 meses' },
-        { num: '−31 %', label: 'inversión desperdiciada mediana identificada en la auditoría inicial' },
         { num: 'semanal', label: 'revisión de cuenta — nunca configurar y olvidar' },
       ],
       prose: (
@@ -302,7 +296,7 @@ export const es = {
         { q: '¿Cómo optimizáis Google Ads para beneficio en lugar de ROAS?', a: 'Calculamos los objetivos de tROAS basándonos en el margen bruto, no en los ingresos. Las listas de Customer Match se actualizan mensualmente con datos del CRM. La atribución a largo plazo se integra para B2B. Así la plataforma persigue a los clientes que realmente quieres, no a los más baratos.' },
         { q: '¿Funciona Performance Max o es una caja negra?', a: 'PMax funciona cuando está bien estructurado. La mayoría de cuentas tienen PMax demasiado amplio — todos los productos en un grupo de activos, sin exclusiones de marca. Separamos los grupos de activos por nivel de margen, excluimos el tráfico de marca y configuramos search themes deliberadamente. Así PMax se convierte en un canal calculable.' },
         { q: '¿Cuánto presupuesto necesito para Google Ads?', a: 'Depende del mercado, la competencia y tu margen por pedido. Te damos una valoración honesta en la primera llamada — y si tu presupuesto no es suficiente para el canal que buscas, te lo decimos.' },
-        { q: '¿Cuánto tiempo hasta ver resultados?', a: 'Las primeras 4-6 semanas son de limpieza y estructura. Después empieza la optimización real. Tras 8-12 semanas normalmente ya vemos si vamos en la dirección correcta. Hay ganancias rápidas en muchas cuentas — pero el crecimiento sostenible requiere paciencia.' },
+        { q: '¿Cuánto tiempo hasta ver resultados?', a: 'Las primeras semanas son de limpieza y estructura. Después empieza la optimización real, y al cabo de unos meses normalmente ya vemos si vamos en la dirección correcta. Hay ganancias rápidas en muchas cuentas — pero el crecimiento sostenible requiere paciencia.' },
       ],
     },
     'paid-social': {
@@ -311,7 +305,6 @@ export const es = {
       headline: <>Paid social.</>,
       deck: 'Meta, TikTok y LinkedIn — conectados a tu CRM, alimentados por un pipeline creativo constante, medidos contra la métrica que paga las facturas.',
       stats: [
-        { num: '56 %', label: 'del rendimiento lo determina el creativo, según las propias investigaciones de Meta' },
         { num: 'semanal', label: 'nuevas variantes creativas — nunca cuentas estáticas' },
         { num: 'CAPI', label: 'integración de API de conversiones server-side en todas las cuentas' },
         { num: 'CRM', label: 'audiencias custom desde datos reales de clientes, no lookalikes a ciegas' },
@@ -338,8 +331,7 @@ export const es = {
       headline: <>SEO.</>,
       deck: 'SEO técnico, contenido y relaciones públicas digitales. Ganamos posicionamiento de la forma lenta y honesta — y el mismo trabajo también suma en la búsqueda con IA.',
       stats: [
-        { num: '+365 %', label: 'ingresos mensuales orgánicos para LEDXpress en 8 meses' },
-        { num: '5,2x', label: 'más leads cualificados para una empresa energética alemana' },
+        { num: '+365 %', label: 'crecimiento de los ingresos mensuales de LEDXpress en 8 meses (caso de estudio)' },
         { num: 'ES+EN+DE', label: 'estructuras SEO multilingüe para clientes internacionales' },
         { num: '0', label: 'atajos. El SEO honesto requiere tiempo.' },
       ],
@@ -353,7 +345,7 @@ export const es = {
         </>
       ),
       faqs: [
-        { q: '¿Cuánto tiempo tarda el SEO en dar resultados?', a: 'Los primeros movimientos en los rankings suelen ser visibles a las 8-12 semanas cuando los fundamentos técnicos están en orden. El impacto significativo en tráfico e ingresos llega normalmente a los 4-6 meses. No es un defecto — es la naturaleza de un canal que se acumula con el tiempo.' },
+        { q: '¿Cuánto tiempo tarda el SEO en dar resultados?', a: 'Los primeros movimientos en los rankings llegan antes cuando los fundamentos técnicos están en orden. El impacto significativo en tráfico e ingresos tarda meses, no semanas. No es un defecto — es la naturaleza de un canal que se acumula con el tiempo.' },
         { q: '¿Hacéis también SEO local para empresas en Mallorca?', a: 'Sí. Para empresas locales en Mallorca — hoteles, inmobiliarias, servicios — optimizamos Google Business Profile, construimos páginas de aterrizaje locales y trabajamos con términos de búsqueda en alemán e inglés que usan los clientes reales.' },
         { q: '¿Cuál es la diferencia entre SEO técnico y SEO de contenido?', a: 'El SEO técnico garantiza que Google pueda rastrear e indexar tus páginas — tiempos de carga, Core Web Vitals, sitemaps, canonicals, datos estructurados. El SEO de contenido asegura que aparezcas para las búsquedas correctas — mediante páginas sólidas y orientadas a la intención de compra. Ambas son necesarias; ninguna por sí sola es suficiente.' },
         { q: '¿Hacéis link building?', a: 'Sí, pero de forma selectiva. Ganamos enlaces a través de calidad de contenido real, digital PR y menciones en publicaciones del sector relevantes — sin programas masivos, sin redes de blogs privados. La calidad supera a la cantidad, especialmente con las últimas actualizaciones de Google.' },
@@ -365,8 +357,7 @@ export const es = {
       headline: <>Diseño de<br />conversión <em>(CRO)</em>.</>,
       deck: 'Más ingresos del mismo tráfico. Diseñamos, probamos y publicamos los cambios que mueven la tasa de conversión — no los que ganan premios de diseño.',
       stats: [
-        { num: '+59 %', label: 'tasa de conversión para LEDXpress tras la optimización del checkout' },
-        { num: '11,2 %', label: 'conversión de formulario para PRIMUNDUS tras el rediseño UX' },
+        { num: '+59 %', label: 'tasa de conversión de LEDXpress en el caso de SEO (1,45 % → 2,30 %)' },
         { num: 'A/B', label: 'tests estadísticamente válidos — sin decisiones basadas en instintos' },
         { num: 'Datos', label: 'cada cambio se basa en comportamiento real de usuarios, no en opiniones' },
       ],
@@ -398,7 +389,7 @@ export const es = {
       prose: (
         <>
           <h2>Por qué la mayoría de dashboards mienten</h2>
-          <p>No intencionadamente — pero la instalación estándar de GA4 que tienen la mayoría de sitios web pierde entre el 30 y el 50 % de los datos reales por culpa de iOS, el rechazo del consentimiento y el tráfico de bots. Si tus decisiones de marketing se basan en esos números, estás optimizando hacia datos que no reflejan la realidad.</p>
+          <p>No intencionadamente — pero la instalación estándar de GA4 que tienen la mayoría de sitios web pierde una parte considerable de los datos reales por culpa de iOS, el rechazo del consentimiento y el tráfico de bots. Si tus decisiones de marketing se basan en esos números, estás optimizando hacia datos que no reflejan la realidad.</p>
           <p>Construimos la infraestructura de tracking que entrega datos reales: GTM server-side que no se ve afectado por bloqueadores de anuncios o las restricciones de iOS. Consent Mode v2 que, cumpliendo con el RGPD, incluye estimaciones para usuarios sin consentimiento. APIs de conversión para Meta, Google y LinkedIn que envían señales directamente desde el servidor. Y conversiones offline desde CRM que cierran el círculo desde el clic de marketing hasta el negocio cerrado.</p>
           <p>El resultado: tus plataformas optimizan hacia clientes reales, no hacia el ruido más barato del sistema.</p>
         </>
@@ -442,9 +433,8 @@ export const es = {
       headline: <>Visibility<br />Engineering.</>,
       deck: 'Te ayudamos a construir la autoridad que hace que tu marca sea encontrada, confiable y elegida — en Google y en todas las plataformas de búsqueda con IA que importan.',
       stats: [
-        { num: '51 %', label: 'de los consumidores dice que la IA generativa ha cambiado sus hábitos de búsqueda' },
-        { num: '45 %', label: 'menos contenido de baja calidad en Google tras la mayor actualización de calidad en años' },
-        { num: '60+', label: 'años de experiencia combinada en SEO, PR digital y reputación de marca' },
+        { num: '51 %', label: 'de los consumidores dice que la IA generativa ha cambiado sus hábitos de búsqueda — Gartner' },
+        { num: '45 %', label: 'menos contenido de baja calidad en Google tras la mayor actualización de calidad en años — Google' },
         { num: '4', label: 'disciplinas en una sola estrategia — GEO, SEO, PR digital, gestión de reputación' },
       ],
       prose: (
@@ -522,7 +512,7 @@ export const es = {
           </ul>
           <h2>¿Por qué pmax?</h2>
           <p>
-            La mayoría de las agencias se especializan en una sola disciplina — SEO, PR, marketing digital o marca. No creemos que el panorama actual de búsqueda pueda resolverse en silos. Con más de 60 años de experiencia combinada en marketing de búsqueda, estrategia digital, relaciones públicas y reputación de marca, ayudamos a las organizaciones a construir una autoridad duradera — no solo rankings temporales.
+            La mayoría de las agencias se especializan en una sola disciplina — SEO, PR, marketing digital o marca. No creemos que el panorama actual de búsqueda pueda resolverse en silos. Nuestra experiencia abarca el marketing de búsqueda, la estrategia digital, las relaciones públicas y la reputación de marca, y la ponemos al servicio de organizaciones que quieren construir una autoridad duradera — no solo rankings temporales.
           </p>
           <p>
             Porque la visibilidad ya no consiste únicamente en posicionar. Se trata de convertirse en la marca en la que Google confía, que la IA cita y que los clientes eligen.
@@ -620,16 +610,16 @@ export const es = {
     metaDesc: 'Marketing digital adaptado a 10 sectores: e-commerce, inmobiliaria, sanidad, hostelería, energías renovables, náutica, RRHH, retail, automoción y energía.',
     eyebrow: 'Sectores con los que trabajamos',
     title: <>El mismo método.<br />Diez <em>sectores</em>.</>,
-    deck: 'No fingimos ser generalistas. En seis años hemos construido playbooks profundos para diez sectores — cada uno con su propio ciclo de compra, regulación, dinámica competitiva y definición de un buen lead.',
+    deck: 'No fingimos ser generalistas. Con los años hemos construido playbooks profundos para diez sectores — cada uno con su propio ciclo de compra, regulación, dinámica competitiva y definición de un buen lead.',
     items: [
       { slug: 'ecommerce', num: '01', badge: 'Más activo', title: 'E-commerce', deck: 'DTC, marketplace y retail omnicanal. Optimización de feeds, Performance Max, creatividades para paid social — el stack completo de ingresos.', variant: 'is-mint', featured: true },
-      { slug: 'real-estate', num: '02', title: 'Inmobiliaria', deck: 'Lead gen de valoraciones, portales de listados, integración CRM. Agencias en Mallorca, Madrid, Berlín y Viena.', variant: 'is-slate' },
+      { slug: 'real-estate', num: '02', title: 'Inmobiliaria', deck: 'Lead gen de valoraciones, portales de listados, integración CRM. Para agencias que venden a compradores internacionales.', variant: 'is-slate' },
       { slug: 'healthcare', num: '03', title: 'Sanidad', deck: 'Clínicas DTC, telemedicina y medicina estética. Textos conscientes de la regulación, tracking compatible con RGPD, journeys multilingüe de pacientes.', variant: 'is-outlined' },
       { slug: 'renewables', num: '04', title: 'Energías renovables', deck: 'Solar, bombas de calor e infraestructura de VE. Ciclos de compra largos, compradores técnicos, valores de lead de seis cifras.', variant: 'is-violet' },
-      { slug: 'boating', num: '05', title: 'Náutica & yachting', deck: 'Charter, brokerage y marinas en las Baleares y el Mediterráneo. Planificación de medios estacional en once idiomas.', variant: 'is-yellow' },
+      { slug: 'boating', num: '05', title: 'Náutica & yachting', deck: 'Charter, brokerage y marinas en las Baleares y el Mediterráneo. Planificación de medios estacional en todos los idiomas en los que reservan tus clientes.', variant: 'is-yellow' },
       { slug: 'hr', num: '06', title: 'RRHH & recruiting', deck: 'SaaS B2B, marketing de recruiting, employer branding. LinkedIn suele ser el canal principal; todo lo demás lo apoya.', variant: 'is-pink' },
       { slug: 'retail', num: '07', title: 'Retail', deck: 'Retail físico multilocación. Local Inventory Ads, tracking de conversiones en tienda, Meta y Google con targeting geográfico.', variant: 'is-blue' },
-      { slug: 'automotive', num: '08', title: 'Automoción', deck: 'Nuevo, usado, VE. Grupos de concesionarios en tres países — más pruebas de conducción sin más personal.', variant: 'is-orange' },
+      { slug: 'automotive', num: '08', title: 'Automoción', deck: 'Nuevo, usado, VE. Grupos de concesionarios que consiguen más pruebas de conducción sin más personal.', variant: 'is-orange' },
       { slug: 'energy', num: '09', title: 'Energía', deck: 'Marketing de utilities, demand response, servicios energéticos B2B. Ciclos de venta largos, propuestas de valor complejas.', variant: 'is-slate' },
       { slug: 'hospitality', num: '10', title: 'Hostelería', deck: 'Hoteles, resorts y alquileres vacacionales. Crecimiento de reservas directas, reducción de dependencia de las OTA, creatividades multilingüe.', variant: 'is-outlined' },
     ],
@@ -641,7 +631,7 @@ export const es = {
       metaDesc: 'Sistema de crecimiento para retailers DTC, marketplace y omnicanal — optimización de feeds, Performance Max, paid social, SEO y visibilidad IA en shopping.',
       headline: <>E-commerce que<br /><em>realmente</em> escala.</>,
       deck: 'Un sistema de crecimiento para retailers DTC, marketplace y omnicanal — construido sobre datos de conversión limpios, pujas conscientes del margen y el volumen creativo que sigue el ritmo al algoritmo.',
-      stats: [{ num: '42+', label: 'marcas de e-commerce impulsadas' }, { num: '€38 M', label: 'en inversión publicitaria gestionada en 2025' }, { num: '+365 %', label: 'ingresos mensuales orgánicos para LEDXpress en 8 meses' }, { num: 'DACH', label: 'mercado principal — pero escalamos a 14 países' }],
+      stats: [],
       prose: (<><p>La mayoría de cuentas de e-commerce pierden dinero sin saberlo. PMax optimiza hacia conversiones en lugar de margen. Los feeds tienen precios desactualizados o atributos que faltan. Los ciclos creativos son demasiado lentos para los algoritmos de las plataformas. El tracking captura pedidos pero no devoluciones. Cada uno de estos problemas tiene solución — pero solo si alguien lo revisa cada semana.</p><p>Construimos sistemas de crecimiento para e-commerce que actúan en todos los niveles: ingeniería de feeds que da a cada producto los atributos correctos. Performance Max separado por niveles de margen, no por categorías de producto. Paid social con el volumen creativo que Meta y TikTok necesitan para aprender de verdad. SEO que construye tráfico orgánico mientras el paid escala. Y tracking que tiene en cuenta las devoluciones y mide el beneficio real.</p></>),
       faqs: [
         { q: '¿Trabajáis con Shopify o también con otras plataformas?', a: 'Con Shopify, WooCommerce, Shopware, Magento y sistemas a medida. Para la optimización de feeds trabajamos directamente con el Merchant Center y DataFeedWatch u herramientas similares.' },
@@ -654,7 +644,7 @@ export const es = {
       metaDesc: 'Marketing de performance para agencias inmobiliarias — lead gen de valoraciones, SEO de portales y CRM integrado. Especialistas en Mallorca y España.',
       headline: <>Marketing<br /><em>inmobiliario</em>.</>,
       deck: 'Lead gen de valoraciones, portales de listados, integración CRM. Entendemos el mercado inmobiliario de Mallorca y los compradores europeos que buscan en la isla.',
-      stats: [{ num: '+183 %', label: 'leads de llamada para Unisono Luxury Homes' }, { num: 'DE+EN', label: 'Campañas bilingüe para compradores germanohablantes' }, { num: 'CRM', label: 'Lead scoring hasta la firma del contrato' }, { num: 'Local', label: 'Google Business + optimización de portales inmobiliarios' }],
+      stats: [],
       prose: (<><p>El mercado inmobiliario en Mallorca es un mercado de compradores con ciclos de decisión largos y clientes internacionales. Una pareja alemana buscando una casa de vacaciones se comporta de manera diferente a un inversor español buscando una propiedad de rentabilidad — ambos necesitan mensajes distintos, canales diferentes y seguimientos distintos en el CRM.</p><p>Construimos sistemas que se dirigen a cada tipo de comprador: campañas de Google en alemán orientadas a términos de intención de compra como «comprar finca Mallorca». Estructuras SEO que posicionan para búsquedas locales e internacionales. Secuencias de nurture basadas en CRM que mantienen el interés de los prospectos durante semanas. Y tracking que evalúa las solicitudes por calidad de lead, no solo por volumen.</p><p>Agencias inmobiliarias en Mallorca que quieran Google Ads, SEO y paid social bajo un mismo retainer encontrarán nuestro enfoque en nuestra <a href="/es/agencia-de-marketing-mallorca/">agencia de marketing en Mallorca</a>.</p></>),
       faqs: [
         { q: '¿Tenéis experiencia en el mercado de Mallorca?', a: 'Sí. Unisono Luxury Homes es uno de nuestros clientes directos en Mallorca — con +183 % en leads de llamada y +138 % en tasa de clics orgánica tras nuestro programa. Entendemos el mercado local y los perfiles de compradores internacionales que lo caracterizan.' },
@@ -667,7 +657,7 @@ export const es = {
       metaDesc: 'Marketing de performance para marcas de salud — clínicas DTC, telemedicina, medicina estética. Tracking compatible con RGPD y journeys de pacientes multilingüe.',
       headline: <>Marketing<br /><em>sanitario</em>.</>,
       deck: 'Clínicas DTC, telemedicina y medicina estética. Textos conscientes de la regulación, tracking compatible con RGPD, journeys multilingüe de pacientes.',
-      stats: [{ num: 'RGPD', label: 'infraestructura de tracking conforme en todas las cuentas de salud' }, { num: 'PRIMUNDUS', label: '4,2x más consultas de cuidados cualificadas en 9 meses' }, { num: 'ES+EN+DE', label: 'journeys de pacientes multilingüe' }, { num: '0', label: 'infracciones regulatorias — conocemos las normas' }],
+      stats: [],
       prose: (<><p>El marketing sanitario opera dentro de un marco regulatorio estricto — especialmente en España y Alemania. Lo que puedes y no puedes decir varía según la especialidad, el medio y el público objetivo. Conocemos estos límites y nos mantenemos del lado correcto — sin renunciar al rendimiento.</p><p>Para clínicas DTC construimos journeys de pacientes que van desde la primera búsqueda hasta la reserva. Para plataformas de telemedicina escalamos el paid social con una infraestructura de tracking compatible con el RGPD. Para la medicina estética producimos contenido que es honesto, preciso y atractivo — sin promesas exageradas, pero con mensajes claros.</p></>),
       faqs: [
         { q: '¿Cuáles son las principales restricciones legales para el marketing sanitario en España?', a: 'La Ley de Garantías y Uso Racional de los Medicamentos regula qué se puede mostrar y afirmar. Las fotos de antes y después están prohibidas en muchos casos, las promesas de éxito deben ser demostrables, y ciertas especialidades están sujetas a normas más estrictas. Siempre trabajamos con plantillas aprobadas legalmente.' },
@@ -680,7 +670,7 @@ export const es = {
       metaDesc: 'Marketing digital para solar, bombas de calor y marcas de VE. Ciclos de compra largos, compradores técnicos, valores de lead de seis cifras — para el funnel completo.',
       headline: <>Energías<br /><em>renovables</em>.</>,
       deck: 'Solar, bombas de calor e infraestructura de VE. Ciclos de compra largos, compradores técnicos, valores de lead de seis cifras — construido para el camino completo.',
-      stats: [{ num: '€40 K+', label: 'valor medio del lead en instalaciones solares' }, { num: '6-18 m.', label: 'ciclo de compra típico para sistemas de energía renovable' }, { num: 'DE+ES', label: 'experiencia en los mercados DACH e Iberia' }, { num: 'B2B+B2C', label: 'tanto particulares como instaladores comerciales' }],
+      stats: [],
       prose: (<><p>El mercado de las energías renovables tiene un problema de marketing: los ciclos de compra largos, los compradores escépticos y los valores de inversión elevados dificultan la definición de métricas de performance con sentido. Un lead solar generado hoy puede comprar en seis meses — o no hacerlo. ¿Cómo se mide eso?</p><p>Construimos sistemas de atribución que rastrean el camino completo: desde el primer clic en un anuncio de Google hasta la firma con el instalador. Las conversiones offline desde CRM fluyen de vuelta a las plataformas, para que los algoritmos optimicen hacia cierres reales, no hacia formularios completados. Para compradores técnicos producimos contenido que informa de verdad — no greenspeak, sino datos sobre períodos de amortización, tarifas de inyección y especificaciones técnicas.</p></>),
       faqs: [
         { q: '¿Cómo medís el éxito con ciclos de venta tan largos?', a: 'Mediante integración CRM e importación de conversiones offline. Definimos múltiples puntos de conversión — primera solicitud, reunión de consulta, oferta, cierre — y rastreamos todos de vuelta a la fuente de marketing original. Eso permite modelos de atribución reales incluso con ciclos de 6-18 meses.' },
@@ -690,10 +680,10 @@ export const es = {
     },
     boating: {
       metaTitle: 'Marketing náutico & yachting | pmax',
-      metaDesc: 'Marketing de performance multilingüe para charter de yates, brokerage y marinas. Planificación estacional de medios en el Mediterráneo en 11 idiomas.',
+      metaDesc: 'Marketing de performance multilingüe para charter de yates, brokerage y marinas. Planificación estacional de medios en el Mediterráneo, en los idiomas de tus clientes.',
       headline: <>Náutica &<br /><em>yachting</em>.</>,
-      deck: 'Charter, brokerage y marinas en las Baleares y el Mediterráneo. Planificación de medios estacional en once idiomas.',
-      stats: [{ num: '11', label: 'idiomas en campañas náuticas activas' }, { num: 'Abr-Oct', label: 'temporada alta en el Mediterráneo — el período de reserva decisivo' }, { num: '€200 K+', label: 'valores medios de reserva en campañas de charter de lujo' }, { num: 'Mallorca', label: 'nuestro mercado local, con contactos directos en la isla' }],
+      deck: 'Charter, brokerage y marinas en las Baleares y el Mediterráneo. Planificación de medios estacional en todos los idiomas en los que reservan tus clientes.',
+      stats: [],
       prose: (<><p>El negocio del yachting tiene un problema especial de timing: las reservas se concentran en un período estrecho, pero las decisiones se toman a menudo con meses de antelación. Quien no es visible en marzo pierde la temporada de verano. Al mismo tiempo, los clientes vienen de Alemania, Reino Unido, Rusia, Oriente Medio — todos con idiomas distintos y hábitos de reserva diferentes.</p><p>Planificamos campañas náuticas basándonos en el calendario de reservas, no en promedios anuales. Creatividades de awareness para early bookers en febrero. Campañas de performance para reservas de última hora en julio. Remarketing para clientes habituales que reservaron el año pasado. Landing pages multilingüe que convencen en el idioma del cliente.</p></>),
       faqs: [
         { q: '¿En cuántos idiomas podéis gestionar campañas de yachting?', a: 'De forma activa y efectiva en inglés, alemán, español, francés y ruso. Para otros idiomas trabajamos con redactores nativos. La traducción sola no es suficiente — el comportamiento de reserva y los canales preferidos varían según el mercado.' },
@@ -706,7 +696,7 @@ export const es = {
       metaDesc: 'Demand generation en LinkedIn para HR tech, plataformas de recruiting y grandes empleadores. Lead scoring desde CRM, conversiones offline y contenido de employer brand.',
       headline: <>RRHH &<br /><em>recruiting</em>.</>,
       deck: 'SaaS B2B, marketing de recruiting, employer branding. LinkedIn suele ser el canal principal; todo lo demás lo apoya.',
-      stats: [{ num: 'LinkedIn', label: 'canal principal para HR tech y marketing de recruiting' }, { num: 'CRM', label: 'lead scoring hasta el SAL — no solo MQL' }, { num: 'B2B', label: 'ciclos de ventas complejos con múltiples tomadores de decisiones' }, { num: '+312 %', label: 'inscripciones cualificadas a eventos para un inversor VC vía LinkedIn' }],
+      stats: [],
       prose: (<><p>El HR tech y el marketing de recruiting son categorías B2B con ciclos de decisión largos y múltiples stakeholders. El responsable de RRHH quiere un mensaje diferente al del CFO que aprueba el presupuesto. Al mismo tiempo, el mercado está muy concurrido — muchos proveedores, promesas similares, poca diferenciación.</p><p>Construimos programas de LinkedIn que optimizan hacia una intención de compra real — no hacia métricas de LinkedIn como impresiones o crecimiento de seguidores. Conversation Ads para contacto directo. Anuncios de contenido para thought leadership. Integración CRM que conecta los MQL con el resultado SAL, para que LinkedIn aprenda de los acuerdos cerrados, no de los formularios completados.</p></>),
       faqs: [
         { q: '¿Por qué LinkedIn es mejor que otros canales para el marketing de RRHH?', a: 'LinkedIn tiene la opción de targeting profesional y empresarial más precisa de todas las plataformas. Puedes segmentar por cargo, tamaño de empresa, sector y nivel de seniority — llegando exactamente a los People Leaders, VP de RRHH o Talent Acquisition Managers que son tus tomadores de decisiones.' },
@@ -719,7 +709,7 @@ export const es = {
       metaDesc: 'Marketing de performance para retail físico multilocación. Local Inventory Ads, tracking de conversiones en tienda, Meta y Google con targeting geográfico.',
       headline: <>Retail<br /><em>multilocación</em>.</>,
       deck: 'Retail físico multilocación. Local Inventory Ads, tracking de conversiones en tienda, Meta y Google con targeting geográfico.',
-      stats: [{ num: '60+', label: 'franquiciados coordinados en la red Luxaflex' }, { num: '+184 %', label: 'visitas a tiendas en toda la red' }, { num: 'LIA', label: 'Local Inventory Ads para disponibilidad de productos en tiempo real' }, { num: 'Geo', label: 'targeting por radio de influencia de cada tienda' }],
+      stats: [],
       prose: (<><p>El retail multilocación tiene problemas de marketing distintos al e-commerce: los clientes buscan localmente, compran en tienda, y el tracking a menudo se detiene en la puerta. Cerramos esa brecha con tracking de conversiones en tienda que conecta las visitas con las campañas.</p><p>Para redes de tiendas con 10+ ubicaciones construimos sistemas de performance marketing centralizados con segmentación local: Google Local Campaigns, Local Inventory Ads con datos de stock reales, y campañas de Meta separadas por áreas de influencia de cada tienda. Cada tienda recibe el presupuesto correcto en función de su potencial, no de hábitos históricos.</p></>),
       faqs: [
         { q: '¿Qué son los Local Inventory Ads y cómo funcionan?', a: 'Los Local Inventory Ads muestran la disponibilidad de productos en la tienda más cercana directamente en los resultados de búsqueda de Google. Los clientes ven si el producto que buscan está disponible en su zona — lo que incrementa significativamente las visitas a tienda. El requisito previo es un Local Inventory Feed actualizado.' },
@@ -731,8 +721,8 @@ export const es = {
       metaTitle: 'Marketing automoción — nuevo, usado & VE | pmax',
       metaDesc: 'Marketing de performance para fabricantes de automóviles, grupos de concesionarios y marcas de VE. Brand lift studies, consolidación de red y lead gen de pruebas de conducción.',
       headline: <>Marketing<br /><em>automoción</em>.</>,
-      deck: 'Nuevo, usado, VE. Grupos de concesionarios en tres países — más pruebas de conducción sin más personal.',
-      stats: [{ num: '+38 %', label: 'intención de compra para un fabricante europeo de automóviles' }, { num: '+22 %', label: 'recuerdo de marca tras campaña de brand en Meta' }, { num: '3', label: 'países en una campaña coordinada de grupo de concesionarios' }, { num: 'VE', label: 'programas especializados para fabricantes y concesionarios de vehículos eléctricos' }],
+      deck: 'Nuevo, usado, VE. Grupos de concesionarios que consiguen más pruebas de conducción sin más personal.',
+      stats: [],
       prose: (<><p>El marketing de automoción abarca desde el conocimiento de marca hasta el lead de prueba de conducción — un funnel que a menudo dura meses e incluye múltiples puntos de contacto. El desafío: cada canal mide de forma diferente, cada concesionario quiere sus propios números, y el fabricante quiere consistencia en toda la red.</p><p>Para grupos de concesionarios construimos sistemas centralizados con segmentación local: campañas específicas por modelo a nivel de concesionario, protección de keywords de marca en toda la red, y un sistema de atribución compartido que rastrea el camino desde la primera impresión hasta la reserva de prueba de conducción. Para fabricantes, diseñamos y medimos campañas de marca con brand lift studies — medición real, no impacto asumido.</p></>),
       faqs: [
         { q: '¿Cómo funcionan los brand lift studies?', a: 'Los brand lift studies miden el impacto de las campañas de marca mediante encuestas: los usuarios expuestos a la campaña se comparan con un grupo de control que no la ha visto. Se mide el conocimiento de marca, la intención de compra y el ad recall. Meta, YouTube y LinkedIn ofrecen mediciones nativas de brand lift.' },
@@ -745,7 +735,7 @@ export const es = {
       metaDesc: 'Marketing digital B2B para empresas energéticas. Ciclos de compra largos, atribución desde CRM, demand generation en LinkedIn y contenido técnico.',
       headline: <>Energía &<br /><em>utilities</em>.</>,
       deck: 'Marketing de utilities, demand response, servicios energéticos B2B. Ciclos de venta largos, propuestas de valor complejas.',
-      stats: [{ num: '5,2x', label: 'más leads cualificados para venta para una utility alemana en 12 meses' }, { num: '−34 %', label: 'coste por SQL tras integración de conversiones offline desde CRM' }, { num: '12 m.', label: 'duración típica del programa' }, { num: 'B2B', label: 'enfocado en clientes empresariales e instalaciones industriales' }],
+      stats: [],
       prose: (<><p>Las utilities y los proveedores de servicios energéticos B2B tienen problemas de marketing que las soluciones estándar no resuelven. Los ciclos de compra de 12+ meses hacen que la atribución estándar sea irrelevante. Los tomadores de decisiones técnicas no quieren promesas brillantes, sino datos sólidos. Y la competencia a menudo se diferencia poco — todos ofrecen electricidad o gas.</p><p>Construimos programas SEO B2B orientados al camino de investigación real de los tomadores de decisiones en energía. Contenido que responde preguntas técnicas reales. Integración CRM que rastrea el camino desde el primer consumo de contenido hasta el cierre del contrato. Campañas de LinkedIn que se dirigen a los miembros del comité de compra técnico — no a individuos, sino a grupos de tomadores de decisiones.</p></>),
       faqs: [
         { q: '¿Cómo medís el impacto del marketing con ciclos de venta de 12+ meses?', a: 'Mediante integración CRM y atribución multietapa. Definimos micro-conversiones en el camino al cierre — p.ej. descargas de contenido, asistencia a webinars, solicitudes — y rastreamos cada paso de vuelta a la campaña. Así veis tempranamente qué canales generan oportunidades cualificadas.' },
@@ -758,12 +748,12 @@ export const es = {
       metaDesc: 'Marketing de performance para hoteles y resorts orientado a reservas directas. Reducción de dependencia de OTA, Google Hotel Ads, Meta, creatividades multilingüe.',
       headline: <>Marketing<br /><em>hotelero</em>.</>,
       deck: 'Hoteles, resorts y alquileres vacacionales. Reservas directas, reducción de dependencia de las OTA, creatividades multilingüe.',
-      stats: [{ num: '+52 %', label: 'reservas directas para un hotel de Mallorca en 11 semanas' }, { num: 'Google', label: 'Hotel Ads como canal de reservas directas junto a las OTA' }, { num: 'OTA', label: 'reducir la dependencia — ahorrar el 30 % de comisión de las OTA' }, { num: 'DE+EN+ES', label: 'captar huéspedes de tres mercados en tres idiomas' }],
+      stats: [],
       prose: (<><p>Booking.com y Expedia se llevan el 20-30 % de comisión por cada reserva. No es ningún secreto — pero la mayoría de hoteles no han construido una alternativa. Las reservas directas son más baratas, permiten la comunicación directa con el huésped y crean la fidelización de clientes habituales que las OTA nunca pueden ofrecer.</p><p>Construimos programas de reservas directas para hoteles: Google Hotel Ads que aparecen junto a los listados de las OTA y a menudo convierten más barato. Campañas de Meta con mensajes estacionales en el idioma del huésped. Remarketing para visitantes del sitio web que aún no han reservado. Programas de email para huéspedes existentes. Y tracking que compara reservas directas contra reservas de OTA — para que puedas comparar el coste real por reserva.</p></>),
       faqs: [
         { q: '¿Qué son los Google Hotel Ads y cómo funcionan?', a: 'Los Google Hotel Ads muestran tu hotel directamente en la búsqueda de Google con precios y disponibilidad — junto a las ofertas de las OTA. Pagas por clic o como porcentaje sobre las reservas completadas. Los hoteles con su propio sistema de reservas pueden competir directamente, a menudo con mejores precios que las OTA.' },
-        { q: '¿En qué medida puedo reducir de forma realista la dependencia de las OTA?', a: 'En nuestra experiencia, los hoteles pueden aumentar su porcentaje de reservas directas del típico 20-30 % al 40-55 % en 6-12 meses. No es una salida de las OTA, pero sí una mejora significativa de los márgenes y la relación con el huésped.' },
-        { q: '¿Tenéis experiencia con hoteles en Mallorca?', a: 'Sí. Uno de nuestros clientes, Mar y Roca en Mallorca, aumentó sus reservas directas un 52 % en 11 semanas. Conocemos el mercado hotelero de Mallorca, los patrones de reserva estacionales y los segmentos de huéspedes alemán, británico y español.' },
+        { q: '¿En qué medida puedo reducir de forma realista la dependencia de las OTA?', a: 'Depende del hotel, del mercado y del punto de partida. Con Google Hotel Ads, remarketing y un flujo de reserva directa bien construido, la cuota de reservas directas puede crecer de forma notable. No es una salida de las OTA, pero sí una mejora significativa de los márgenes y la relación con el huésped.' },
+        { q: '¿Tenéis experiencia con hoteles en Mallorca?', a: 'Sí. Uno de nuestros clientes es Mar y Roca, en Mallorca. Conocemos el mercado hotelero de Mallorca, los patrones de reserva estacionales y los segmentos de huéspedes alemán, británico y español.' },
       ],
     },
   } as Record<string, IndustryDetail>,
@@ -787,12 +777,12 @@ export const es = {
       { slug: 'training-school-google-ads', stamp: 'ABR 2026', kicker: 'Formación · Varias sedes · Alemania', title: 'Centro de formación con tres sedes: 2,2× más leads con el mismo presupuesto de Google Ads', deck: 'Primero, un tracking reconstruido en torno a solicitudes reales; después, una campaña de marca y otra genérica por sede — para un centro cuyo panel contaba visitas de página como conversiones.', result: { num: '−55 %', label: 'Coste por lead YoY' }, variant: 'is-violet' },
       { slug: 'ledxpress', stamp: 'MAR 2026', kicker: 'E-commerce · Iluminación LED · DACH', title: 'LEDXpress: +365 % ingresos gracias al SEO en ocho meses', deck: 'Una reconstrucción completa de SEO para una tienda de iluminación LED europea — sacando el crecimiento de la rueda de los anuncios de pago y llevándolo al tráfico orgánico que se acumula.', result: { num: '+365 %', label: 'Ingresos mensuales, 8 meses' }, variant: 'is-mint' },
       { slug: 'gabionas', stamp: 'ENE 2026', kicker: 'E-commerce · Jardín & outdoor', title: 'Gabiona: +27 % de ingresos y +33 % de ticket medio con el mismo presupuesto', deck: 'Google Shopping y remarketing dinámico en cinco mercados europeos, con el mismo presupuesto de Google Ads que el año anterior.', result: { num: '+27 %', label: 'Ingresos, mismo presupuesto' }, variant: 'is-violet' },
-      { slug: 'primundus', stamp: 'DIC 2025', kicker: 'Sanidad · Cuidados regionales', title: 'PRIMUNDUS: el SEO regional multiplicó las consultas por 4,2x en nueve meses', deck: 'Una estrategia SEO local-first para un proveedor de cuidados alemán — páginas ciudad por ciudad, señales de confianza y contenido que realmente ayuda a las familias que buscan.', result: { num: '4,2x', label: 'Consultas de cuidados cualificadas' }, variant: 'is-pink' },
-      { slug: 'preo', stamp: 'OCT 2025', kicker: 'SaaS B2B · Reventa de software', title: 'PREO Software AG: búsquedas de marca triplicadas en doce meses', deck: 'Un programa SEO B2B para un creador de categoría: no «posicionar para keywords», sino «convertirse en el nombre que los compradores escriben en el buscador».', result: { num: '3,1x', label: 'Volumen de búsqueda de marca' }, variant: 'is-yellow' },
-      { slug: 'energy-utility', stamp: 'JUL 2025', kicker: 'Energía · Utilities B2B', title: 'Utility energética B2B: 5,2x más leads cualificados para venta desde búsqueda orgánica', deck: 'Un programa SEO técnico y paciente para una empresa energética alemana — construido para compradores que investigan durante doce meses antes de firmar nada.', result: { num: '5,2x', label: 'Leads cualificados para venta' }, variant: 'is-blue' },
-      { slug: 'vc-investor', stamp: 'MAY 2025', kicker: 'Finanzas · Capital riesgo', title: 'Inversor de VC: 312 % más inscripciones cualificadas a eventos vía LinkedIn', deck: 'Marketing en LinkedIn para un fondo de capital riesgo — awareness, consideración y una única conversión de alto valor: founders inscribiéndose a eventos solo por invitación.', result: { num: '+312 %', label: 'Inscripciones cualificadas a eventos' }, variant: 'is-mint' },
-      { slug: 'automotive', stamp: 'FEB 2025', kicker: 'Automoción · Marca', title: 'Fabricante de automóviles: los anuncios de brand awareness elevaron la intención de compra un 38 %', deck: 'Una campaña de marca en Meta + Instagram para un gran fabricante europeo de automóviles — con una metodología de brand lift study que demostró que funcionó.', result: { num: '+38 %', label: 'Elevación de intención de compra' }, variant: 'is-slate' },
-      { slug: 'luxaflex', stamp: 'NOV 2024', kicker: 'Retail · Protección solar', title: 'Red de concesionarios Luxaflex: performance marketing escalado a través de 60+ franquiciados', deck: 'Un sistema de performance marketing multilocación para la red europea de concesionarios Luxaflex — control de calidad centralizado, relevancia local.', result: { num: '+184 %', label: 'Visitas a tiendas en toda la red' }, variant: 'is-orange' },
+      { slug: 'primundus', stamp: 'DIC 2025', kicker: 'Sanidad · Cuidados regionales', title: 'PRIMUNDUS: +535 % de impresiones y +182 % de clics con SEO regional', deck: 'Una estrategia SEO local-first para un proveedor de cuidados alemán — páginas ciudad por ciudad, señales de confianza y contenido que realmente ayuda a las familias que buscan.', result: { num: '+535 %', label: 'Impresiones, últimos 6 meses vs. período anterior' }, variant: 'is-pink' },
+      { slug: 'preo', stamp: 'OCT 2025', kicker: 'SaaS B2B · Reventa de software', title: 'PREO Software AG: +72 % de clics orgánicos y +143 % de keywords en página 1', deck: 'Un programa SEO B2B para un creador de categoría: no «posicionar para keywords», sino «convertirse en el nombre que los compradores escriben en el buscador».', result: { num: '+72,2 %', label: 'Clics orgánicos interanual' }, variant: 'is-yellow' },
+      { slug: 'energy-utility', stamp: 'JUL 2025', kicker: 'Energía · Utilities B2B', title: 'Utility energética B2B: +31 % de impresiones orgánicas y +52 % de conversiones de paid search', deck: 'Un programa SEO técnico y paciente para una empresa energética alemana — construido para compradores que investigan durante doce meses antes de firmar nada.', result: { num: '+31 %', label: 'Impresiones orgánicas interanual' }, variant: 'is-blue' },
+      { slug: 'vc-investor', stamp: 'MAY 2025', kicker: 'Finanzas · Capital riesgo', title: 'Inversor de VC: +50 % de tasa de reproducción y −48 % de CPM frente a los benchmarks de LinkedIn', deck: 'Marketing en LinkedIn para un fondo de capital riesgo — awareness, consideración y una única conversión de alto valor: founders inscribiéndose a eventos solo por invitación.', result: { num: '+50 %', label: 'Tasa de reproducción de vídeo sobre el benchmark global de LinkedIn' }, variant: 'is-mint' },
+      { slug: 'automotive', stamp: 'FEB 2025', kicker: 'Automoción · Marca', title: 'Fabricante de automóviles: +9,4 % de recuerdo publicitario y −68 % de coste por visita a la landing page en Meta', deck: 'Una campaña de marca en Meta + Instagram para un gran fabricante europeo de automóviles — con una metodología de brand lift study que demostró que funcionó.', result: { num: '+9,4 %', label: 'Incremento estimado del recuerdo publicitario' }, variant: 'is-slate' },
+      { slug: 'luxaflex', stamp: 'NOV 2024', kicker: 'Retail · Protección solar', title: 'Red de concesionarios Luxaflex: −93 % de coste por lead y +3.191 % de solicitudes de contacto', deck: 'Un sistema de performance marketing multilocación para la red europea de concesionarios Luxaflex — control de calidad centralizado, relevancia local.', result: { num: '+3.191 %', label: 'Crecimiento en solicitudes de contacto mensuales en tres años' }, variant: 'is-orange' },
     ],
   },
 

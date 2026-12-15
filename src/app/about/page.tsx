@@ -76,18 +76,6 @@ export default function AboutPage() {
               <span className="stat-num">2023</span>
               <span className="stat-label">Founded in Mallorca by Philipp Enders</span>
             </li>
-            <li className="stat">
-              <span className="stat-num">€18M</span>
-              <span className="stat-label">Total client media spend managed since inception</span>
-            </li>
-            <li className="stat">
-              <span className="stat-num">7</span>
-              <span className="stat-label">Countries our clients operate in</span>
-            </li>
-            <li className="stat">
-              <span className="stat-num">93%</span>
-              <span className="stat-label">Client retention over 12 months</span>
-            </li>
           </ul>
         </section>
 
@@ -125,7 +113,7 @@ export default function AboutPage() {
 
               <h2>What we believe</h2>
               <ul>
-                <li><strong>Boring fundamentals first.</strong> Tracking, feeds, structured data and conversion design make 80% of the difference. Everything else amplifies.</li>
+                <li><strong>Boring fundamentals first.</strong> Tracking, feeds, structured data and conversion design make most of the difference. Everything else amplifies.</li>
                 <li><strong>Profit, not revenue.</strong> A ROAS number that doesn&apos;t account for margin is marketing fiction.</li>
                 <li><strong>Creative is a system, not a sideline.</strong> The algorithm decides which ad to show — but you decide which ads exist.</li>
                 <li><strong>AI visibility is the new SEO.</strong> The brands that show up in ChatGPT and Perplexity in 2026 will own the next decade of organic acquisition.</li>

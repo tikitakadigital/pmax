@@ -51,9 +51,6 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
         <section className="container" style={{ padding: '48px 0' }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat"><span className="stat-num">2023</span><span className="stat-label">{lang === 'de' ? 'Gründung auf Mallorca durch Philipp Enders' : lang === 'es' ? 'Fundada en Mallorca por Philipp Enders' : 'Founded in Mallorca by Philipp Enders'}</span></li>
-            <li className="stat"><span className="stat-num">€18M</span><span className="stat-label">{lang === 'de' ? 'Gesamtes Kunden-Mediabudget seit Gründung' : lang === 'es' ? 'Total de inversión publicitaria gestionada' : 'Total client media spend managed'}</span></li>
-            <li className="stat"><span className="stat-num">7</span><span className="stat-label">{lang === 'de' ? 'Länder, in denen unsere Kunden tätig sind' : lang === 'es' ? 'Países en los que operan nuestros clientes' : 'Countries our clients operate in'}</span></li>
-            <li className="stat"><span className="stat-num">93%</span><span className="stat-label">{lang === 'de' ? 'Kundenbindungsrate über 12 Monate' : lang === 'es' ? 'Tasa de retención de clientes a 12 meses' : 'Client retention over 12 months'}</span></li>
           </ul>
         </section>
 

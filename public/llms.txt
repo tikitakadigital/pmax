@@ -1,6 +1,6 @@
 # pmax — Performance marketing agency, Mallorca
 
-> pmax (PMax Online S.L.) is a performance marketing agency based in Calvià, Mallorca, Spain. We run Google Ads, Meta Ads, TikTok, LinkedIn, SEO, and AI search visibility programmes for European brands. Flat monthly retainer fees — no percentage of media spend, no conflicting incentives. Clients typically spend €5,000–€200,000/month on media. 93% twelve-month client retention. Multilingual: campaigns in up to 19 languages, site in EN/DE/ES.
+> pmax (PMax Online S.L.) is a performance marketing agency based in Calvià, Mallorca, Spain. We run Google Ads, Meta Ads, TikTok, LinkedIn, SEO, and AI search visibility programmes for European brands. Flat monthly retainer fees — no percentage of media spend, no conflicting incentives. Multilingual campaigns; site and support in EN, DE, ES.
 
 ## Services
 
@@ -29,17 +29,17 @@ Every page on this site has a Markdown twin at the same path with `.md` appended
 
 ## Case studies
 
-- [Luxaflex dealer network](https://pmax.online/cases/luxaflex/): +184% showroom visits across 60+ franchisees — multi-location performance marketing at scale.
+- [Luxaflex dealer network](https://pmax.online/cases/luxaflex/): −93% cost per lead and +3,191% monthly contact requests over three years — multi-location performance marketing for a franchise network.
 - [LEDXpress e-commerce](https://pmax.online/cases/ledxpress/): +365% monthly revenue in 8 months through SEO — pulled off the paid-ads treadmill.
 - [IMERO SaaS](https://pmax.online/cases/imero/): −60% CPC, +307% sign-ups via Google Ads rebuild across 11 languages for a regulated SaaS.
 - [Multi-location training school](https://pmax.online/cases/training-school-google-ads/): 2.2× leads and −55% cost per lead at the same Google Ads budget, after rebuilding tracking around real enquiries and restructuring by location.
-- [PRIMUNDUS healthcare](https://pmax.online/cases/primundus/): 4.2x qualified care enquiries via regional SEO for a German 24-hour care provider.
-- [Gabiona e-commerce](https://pmax.online/cases/gabionas/): +41% AOV, 6.8x ROAS from margin-aware Google Shopping rebuild across 5 European markets.
-- [Unisono Luxury Homes](https://pmax.online/cases/unisono/): +183% phone leads, +138% CTR — multi-channel programme for an independent luxury villa brand in Mallorca.
-- [B2B energy utility](https://pmax.online/cases/energy-utility/): 5.2x more sales-qualified leads from organic search for a listed German energy company.
-- [PREO Software AG](https://pmax.online/cases/preo/): 3.1x branded search volume in 12 months via content-led B2B SEO.
-- [VC investor](https://pmax.online/cases/vc-investor/): +312% qualified event sign-ups, −41% cost per registration via LinkedIn Ads.
-- [Auto manufacturer](https://pmax.online/cases/automotive/): +38% purchase intent lift via Meta brand campaign with brand-lift study methodology.
+- [PRIMUNDUS healthcare](https://pmax.online/cases/primundus/): +535% impressions and +182% clicks via regional SEO for a German 24-hour care provider.
+- [Gabiona e-commerce](https://pmax.online/cases/gabionas/): +27% revenue and +33% average order value at the same budget — Google Shopping and dynamic remarketing across 5 European markets.
+- [Unisono Luxury Homes](https://pmax.online/cases/unisono/): +183% phone leads, +138% organic CTR — multi-channel programme for an independent luxury villa brand in Mallorca.
+- [B2B energy utility](https://pmax.online/cases/energy-utility/): +31% organic impressions and +52% paid search conversions for a listed German energy company.
+- [PREO Software AG](https://pmax.online/cases/preo/): +72% organic clicks and +143% page-1 keywords via content-led B2B SEO.
+- [VC investor](https://pmax.online/cases/vc-investor/): +50% video view-through rate and −48% CPM against LinkedIn's global benchmarks — phased LinkedIn Ads for event sign-ups.
+- [Auto manufacturer](https://pmax.online/cases/automotive/): +9.4% estimated ad recall lift and −68% cost per landing page view via a Meta brand campaign with brand-lift study methodology.
 
 ## Journal
 - [Before Black Friday: what restarts the Google Ads learning phase, and what switches on by itself](https://pmax.online/blog/google-ads-learning-phase-black-friday-2026/): Google confirmed on 15 Oct 2026 that target and budget changes on established campaigns don't restart learning; its help page lists what does (new or reactivated bid strategy, composition change, significant conversion-goal change, new campaigns). From 4 Dec 2026 image extraction is on by default for new Performance Max campaigns, even when dynamic images are off at account level. Sourced to Google; includes a pre-Black-Friday plan and API opt-out.
@@ -82,9 +82,8 @@ Every page on this site has a Markdown twin at the same path with `.md` appended
 ## How we work
 
 - Flat monthly retainer — client pays media directly to platforms; pmax never handles budgets
-- Multilingual: campaigns in up to 19 languages; site and support in EN, DE, ES
+- Multilingual campaigns; site and support in EN, DE, ES
 - Server-side tracking, Consent Mode v2, GDPR and LOPDGDD compliant by default
-- 93% twelve-month client retention
 - First conversation: 30 minutes, free, no pitch
 
 ## Contact

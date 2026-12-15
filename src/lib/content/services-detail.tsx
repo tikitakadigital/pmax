@@ -30,7 +30,6 @@ export const serviceDetails: ServiceDetail[] = [
     stats: [
       { num: '61%', label: 'of buyer journeys now pass through an AI answer (Gartner, 2026)' },
       { num: '4/4', label: 'AI engines we measure clients in — ChatGPT, Perplexity, Gemini, Google AI Overviews' },
-      { num: '12wk', label: 'typical time from kickoff to first reliable citations' },
       { num: '0', label: 'shortcuts. AI visibility is earned, not gamed.' },
     ],
     sectionKicker: 'The shift',
@@ -75,7 +74,7 @@ export const serviceDetails: ServiceDetail[] = [
     ),
     faqs: [
       { q: 'What is Generative Engine Optimisation (GEO)?', a: 'Generative Engine Optimisation is the practice of making your brand, products and content discoverable inside AI search engines — ChatGPT, Perplexity, Claude, Gemini and Google\'s AI Overviews — when buyers ask questions related to your category. It overlaps with classical SEO but uses different ranking signals: structured factual content, citations from authoritative third-party sources, schema markup, and presence in the training datasets these models rely on.' },
-      { q: 'How long does it take to get cited by ChatGPT or Perplexity?', a: 'For most categories, first citations appear within 6–10 weeks of starting a structured GEO programme — provided your domain already has a baseline of authority. Highly competitive categories (financial services, healthcare, enterprise software) typically take 12–16 weeks. We track mention rate across all four major AI engines monthly so you can see progress, not guess at it.' },
+      { q: 'How long does it take to get cited by ChatGPT or Perplexity?', a: 'It depends on your category and on how much authority your domain already has. Highly competitive categories (financial services, healthcare, enterprise software) take longer than niche ones. We track mention rate across all four major AI engines monthly so you can see progress, not guess at it.' },
       { q: 'Is AI search visibility different from SEO?', a: 'Yes, but they share a foundation. Classical SEO optimises for Google\'s ten blue links — keyword targeting, internal linking, technical performance. GEO optimises for being the answer an AI engine generates — factual accuracy, source citations, schema, brand recognition. We run both together because the work compounds.' },
       { q: 'Which AI engines do you optimise for?', a: 'ChatGPT (OpenAI), Perplexity, Claude (Anthropic), Gemini (Google), and Google\'s AI Overviews. We track mention rate, citation accuracy and click-through across all five every month. Bing Copilot and Meta AI are emerging surfaces we are building monitoring for in 2026.' },
       { q: 'How do you measure success?', a: 'Three metrics: mention rate (how often your brand is cited on tracked queries, by engine), citation accuracy (whether the facts cited match your actual positioning), and downstream traffic (AI-referred sessions from your analytics, against modelled benchmarks). Quarterly business reviews tie these to pipeline or revenue where attribution allows.' },
@@ -95,9 +94,6 @@ export const serviceDetails: ServiceDetail[] = [
     pageTitle: <>Google Ads.</>,
     deck: 'Performance Max, Search, Shopping and Demand Gen — managed for profit, not the ROAS dashboard. We do the work most agencies skip: feed engineering, brand exclusions, offline conversion imports, and the boring weekly account hygiene that compounds.',
     stats: [
-      { num: '€8.4M', label: 'annual Google Ads media managed across active accounts' },
-      { num: '+184%', label: 'median revenue uplift in the first 12 months' },
-      { num: '−31%', label: 'median wasted spend identified in initial audit' },
       { num: 'weekly', label: 'account reviews — never set-and-forget' },
     ],
     sectionKicker: 'the channel',
@@ -130,7 +126,7 @@ export const serviceDetails: ServiceDetail[] = [
     faqs: [
       { q: 'How much do you charge?', a: 'Flat monthly retainer that scales with the complexity of the account, not with your ad spend. What matters more than your budget is whether the work can actually move your business — we will tell you honestly on the first call. We never charge a percentage of media.' },
       { q: 'Do we keep ownership of our Google Ads account?', a: 'Always. You own the account from day one, we are added as a manager. If you leave, you keep everything — the structure, the data, the learnings.' },
-      { q: 'How quickly do you start showing results?', a: 'Most accounts see measurable improvement (lower wasted spend, better blended ROAS) inside 30 days, because the structural fixes are usually the biggest unlock. Compounded growth typically shows from month 3 onwards.' },
+      { q: 'How quickly do you start showing results?', a: 'The structural fixes come first and are usually the biggest unlock, so lower wasted spend and better blended ROAS tend to show early. Compounded growth takes longer. We will tell you on the first call what is realistic for your account.' },
       { q: 'Will you work with our existing creative team?', a: 'Yes. We are happy to brief in to whoever you already work with, or supply our own creative team if you do not have one. Briefs go from media to creative, not the other way around — we tell them what hook to test, what proof point to lead with, what CTA to drive.' },
       { q: 'What does the minimum engagement look like?', a: 'Three months. Anything shorter and the structural work cannot pay back. After three months, monthly rolling — leave whenever you want.' },
     ],
@@ -149,17 +145,12 @@ export const serviceDetails: ServiceDetail[] = [
     metaDesc: 'Meta, TikTok and LinkedIn ads built around weekly creative volume. We run the production cadence that keeps paid social fresh and converting.',
     pageTitle: <>Paid social.</>,
     deck: 'Meta, TikTok, LinkedIn and Pinterest run by people who treat creative volume as a media buying decision — because in 2026 it is. Templated brand systems, creator-led production, and the testing discipline that makes the next month\'s winners.',
-    stats: [
-      { num: '15+', label: 'fresh creative assets shipped per active client, per week' },
-      { num: '3.8x', label: 'median blended ROAS on consumer accounts' },
-      { num: '€42', label: 'median cost per qualified B2B lead' },
-      { num: '6', label: 'languages we run paid social creative in' },
-    ],
+    stats: [],
     sectionKicker: 'the channel',
     prose: (
       <>
         <h2>The creative volume problem</h2>
-        <p>Meta&apos;s own research says creative is 56% of paid social performance. Meta&apos;s algorithm needs 10–20 fresh assets a week to keep performance stable. Most brands ship two or three. The gap shows up as rising frequency, falling CTR, and a CPM that drifts up every quarter.</p>
+        <p>Creative is now the biggest lever on paid social performance. Meta&apos;s algorithm needs a steady supply of fresh assets to keep performance stable, and most brands ship far too few. The gap shows up as rising frequency, falling CTR, and a CPM that drifts up every quarter.</p>
         <p>We solve this with two things that sound boring and aren&apos;t: templated brand systems and a creator-led production pipeline. Same brand, different humans on camera, dramatically more output.</p>
         <h2>What we do</h2>
         <h3>1. Account + creative audit</h3>
@@ -167,12 +158,12 @@ export const serviceDetails: ServiceDetail[] = [
         <h3>2. Brand template build</h3>
         <p>Fonts, colours, motion primitives, hook frameworks, end-card formats. Built once, used hundreds of times — so creators can ship fast without breaking the brand.</p>
         <h3>3. Weekly creative production</h3>
-        <p>A small, ongoing creator programme (5–10 creators on retainer) producing UGC weekly. Cheaper than agency creative, faster than internal, and the platforms&apos; algorithms tend to prefer it.</p>
+        <p>A small, ongoing creator programme producing UGC weekly. Cheaper than agency creative, faster than internal, and the platforms&apos; algorithms tend to prefer it.</p>
         <h3>4. Testing discipline</h3>
         <p>One variable per test. Hooks tested separately from visuals tested separately from offers. Statistical significance respected. Winners templated, losers killed weekly. The library of winning patterns is the real asset.</p>
         <h2>What you get</h2>
         <ul>
-          <li><strong>15+ fresh creatives per week</strong>, briefed and shipped from our in-house creative team plus your creator pool</li>
+          <li><strong>Fresh creatives every week</strong>, briefed and shipped from our in-house creative team plus your creator pool</li>
           <li><strong>A senior media buyer</strong> on your account weekly</li>
           <li><strong>Weekly creative reviews</strong> with what worked, what didn&apos;t, what we&apos;re shipping next</li>
           <li><strong>Monthly written reporting</strong> tied to commercial outcomes, not platform vanity metrics</li>
@@ -181,7 +172,7 @@ export const serviceDetails: ServiceDetail[] = [
       </>
     ),
     faqs: [
-      { q: 'Do you produce the creative or just buy media?', a: 'Both. Creative volume is the bottleneck in paid social, so an agency that buys media without making creative is solving half the problem. We brief creators, edit and ship — typically 15+ fresh assets per active account per week.' },
+      { q: 'Do you produce the creative or just buy media?', a: 'Both. Creative volume is the bottleneck in paid social, so an agency that buys media without making creative is solving half the problem. We brief creators, edit and ship fresh assets every week.' },
       { q: 'Which platforms do you run?', a: 'Meta (Facebook + Instagram), TikTok, LinkedIn and Pinterest. For each we have a senior specialist who runs that platform every day — no juniors learning on your account.' },
       { q: 'How does B2B paid social differ from B2C?', a: 'B2B paid social is mostly LinkedIn, optimised for revenue not form fills. We wire CRM-fed offline conversions so LinkedIn\'s algorithm chases actual SQLs and closed-won opportunities, not the cheapest possible interns who filled in a form.' },
       { q: 'Will you work with our existing creator roster?', a: 'Yes, happily. We can also build one for you — we have an existing pool of European creators across categories we can deploy in days, not months.' },
@@ -202,12 +193,7 @@ export const serviceDetails: ServiceDetail[] = [
     metaDesc: 'Technical SEO, content built around buyer intent, local SEO and international scaling. Organic search as a compounding revenue channel, not a vanity metric.',
     pageTitle: <>SEO.</>,
     deck: 'Technical SEO, editorial content, and the international and local scaling most agencies treat as optional. Slow to compound, expensive to ignore — done properly, the best margin channel a brand can own.',
-    stats: [
-      { num: '+218%', label: 'median non-brand organic clicks in 12 months' },
-      { num: '6–9mo', label: 'typical time to compound returns' },
-      { num: '38', label: 'long-form pieces published for our largest client to date' },
-      { num: '6', label: 'languages we ship SEO content in' },
-    ],
+    stats: [],
     sectionKicker: 'the channel',
     prose: (
       <>
@@ -235,13 +221,13 @@ export const serviceDetails: ServiceDetail[] = [
       </>
     ),
     faqs: [
-      { q: 'How long until we see results?', a: 'Technical fixes can move things in weeks. Content programmes typically compound from month 6 onwards. Stable, defensible organic growth — 9–18 months. Anyone promising faster is either fibbing or doing something risky.' },
+      { q: 'How long until we see results?', a: 'Technical fixes can move things in weeks. Content programmes take months to compound, and stable, defensible organic growth takes longer still. Anyone promising fast results is either fibbing or doing something risky.' },
       { q: 'Do you do link building?', a: 'We earn citations through PR and content, not paid links. Paid link schemes are the fastest way to lose six months of work to a Google update. Slower, but it stays.' },
       { q: 'Can we do SEO without paid?', a: 'Yes. We have several retainers that are organic-only — when margin and patience allow, it is often the highest-ROI channel a business can run.' },
       { q: 'Will you work with our internal content team?', a: 'Yes — and we prefer it. The best content has subject-matter expertise from inside the business. We do the SEO, briefing, editing and shipping; your team brings the actual knowledge.' },
       { q: 'How do you measure SEO success?', a: 'Three layers. Rankings (a leading indicator, useful but not the goal). Traffic and traffic quality (mid-funnel signal). Pipeline and revenue attributed to organic via proper analytics (the actual goal). We report all three every month.' },
     ],
-    relatedCase: { slug: 'ledxpress', variant: 'is-mint', title: 'LEDXpress — +365% organic revenue in 14 months' },
+    relatedCase: { slug: 'ledxpress', variant: 'is-mint', title: 'LEDXpress — +365% revenue from SEO in 8 months' },
     promoEyebrow: 'Free 30-min audit',
     promoHeadline: 'Want a second opinion on your account?',
     promoDeck: 'Share read access — we will send back a one-page diagnosis with three concrete things to fix this quarter. No sales pressure, no deck.',
@@ -257,7 +243,6 @@ export const serviceDetails: ServiceDetail[] = [
     pageTitle: <>Conversion design.</>,
     deck: 'Landing pages, booking flows, forms, checkouts. The unglamorous work that fixes the leak before you spend more on the tap. Where most of the revenue is hiding.',
     stats: [
-      { num: '+184%', label: 'median uplift in primary conversion rate on rebuilt forms' },
       { num: '3-step', label: 'max for any form we ship — multi-step beats single every time' },
       { num: '<2.5s', label: 'target LCP on every page we build' },
       { num: 'AA', label: 'WCAG compliance minimum on every shipped page' },
@@ -294,7 +279,7 @@ export const serviceDetails: ServiceDetail[] = [
       { q: 'How do you handle stats significance?', a: 'Properly. We require 95% statistical confidence and a minimum number of conversions per variant (calculated up-front for the specific test) before declaring a winner. No early-stopping.' },
       { q: 'Do we need a separate paid media agency too?', a: 'Not necessarily — we run conversion alongside Google Ads and paid social for many clients. The two disciplines reinforce each other when run together.' },
     ],
-    relatedCase: { slug: 'primundus', variant: 'is-mint', title: 'PRIMUNDUS — multi-step valuation form converting at 11.2%' },
+    relatedCase: { slug: 'primundus', variant: 'is-mint', title: 'PRIMUNDUS — regional SEO built around how people search for care' },
     promoEyebrow: 'Free 30-min audit',
     promoHeadline: 'Want a second opinion on your account?',
     promoDeck: 'Share read access — we will send back a one-page diagnosis with three concrete things to fix this quarter. No sales pressure, no deck.',
@@ -308,9 +293,8 @@ export const serviceDetails: ServiceDetail[] = [
     metaTitle: 'Marketing analytics & tracking — GA4, server-side GTM | pmax',
     metaDesc: 'Tracking that survives iOS and GDPR. Server-side GTM, Consent Mode v2, conversion APIs and CRM-fed offline imports — real data for every marketing decision.',
     pageTitle: <>Analytics &amp; tracking.</>,
-    deck: 'Server-side tagging, Consent Mode v2, conversion APIs, CRM-fed offline conversions, GA4 done properly. The engineering work that makes every other marketing euro you spend perform 20–40% better.',
+    deck: 'Server-side tagging, Consent Mode v2, conversion APIs, CRM-fed offline conversions, GA4 done properly. The engineering work that makes every other marketing euro you spend perform better.',
     stats: [
-      { num: '+38%', label: 'median uplift in measured conversions after server-side migration' },
       { num: '<15%', label: 'data discrepancy we aim for vs your ledger' },
       { num: '4', label: 'platforms we wire offline conversions to: Google, Meta, LinkedIn, TikTok' },
       { num: 'GDPR', label: 'and ePrivacy compliant by default — every implementation' },
@@ -320,7 +304,7 @@ export const serviceDetails: ServiceDetail[] = [
       <>
         <h2>Why tracking is the highest-leverage thing you can fix</h2>
         <p>If you cannot trust your marketing data, you cannot make decisions with it. The default tracking setup most websites have was designed for 2018. It does not work properly in 2026 — between iOS restrictions, cookie consent, and the gap between ad clicks and actual revenue.</p>
-        <p>Fixing tracking does not just improve your reports. It improves the performance of every paid channel you run, because the ad platforms get better signal back. Properly implemented server-side tagging with Consent Mode v2 and Conversion APIs typically recovers 20–40% of conversion data that was previously invisible.</p>
+        <p>Fixing tracking does not just improve your reports. It improves the performance of every paid channel you run, because the ad platforms get better signal back. Properly implemented server-side tagging with Consent Mode v2 and Conversion APIs typically recovers a meaningful share of conversion data that was previously invisible.</p>
         <h2>What we do</h2>
         <h3>1. Tracking audit</h3>
         <p>Map your current setup. Identify what is broken, what is leaking, what is double-counted, and what is silently missing. Prioritise fixes by revenue impact.</p>
@@ -349,7 +333,7 @@ export const serviceDetails: ServiceDetail[] = [
       { q: 'How long does a full implementation take?', a: '6–10 weeks for a typical mid-size business. Faster for simple sites, longer for complex ones with multiple data sources and a CRM integration.' },
       { q: 'What CRMs do you integrate with?', a: 'HubSpot, Salesforce, Pipedrive, Zoho, Microsoft Dynamics — and custom systems via webhooks or direct database access. If it has an API, we can probably wire it.' },
     ],
-    relatedCase: { slug: 'preo', variant: 'is-mint', title: 'PREO — CRM-fed offline conversions = 71% SAL rate' },
+    relatedCase: { slug: 'preo', variant: 'is-mint', title: 'PREO Software — +72% organic clicks, niche B2B SEO' },
     promoEyebrow: 'Free 30-min audit',
     promoHeadline: 'Want a second opinion on your account?',
     promoDeck: 'Share read access — we will send back a one-page diagnosis with three concrete things to fix this quarter. No sales pressure, no deck.',
@@ -365,9 +349,7 @@ export const serviceDetails: ServiceDetail[] = [
     pageTitle: <>Creative production.</>,
     deck: 'Video, static and UGC built specifically for paid media. Templated brand systems so creators ship fast. Briefed by the media team, not the creative team — so the work is honest about what it has to do.',
     stats: [
-      { num: '15+', label: 'assets per week per active retainer' },
       { num: '3wk', label: 'typical concept-to-launch for a templated brand' },
-      { num: '30+', label: 'creators on retainer across European markets' },
       { num: 'AAA', label: 'on every asset shipped — quality control before performance' },
     ],
     sectionKicker: 'the work',
@@ -375,19 +357,19 @@ export const serviceDetails: ServiceDetail[] = [
       <>
         <h2>Why most creative production is wrong for paid media</h2>
         <p>Most agency creative is built for awards. Most internal creative is built for stakeholder approval. Almost none of it is built to perform in a 3-second TikTok or Meta feed.</p>
-        <p>Performance creative is a different discipline. The hook matters more than the body. The first three seconds determine 80% of the result. UGC outperforms studio-shot in 7 of 10 categories we work in. None of this is the kind of creative process you can run through a 4-week brand-review cycle.</p>
+        <p>Performance creative is a different discipline. The hook matters more than the body. The first three seconds decide most of the result. In most categories we work in, UGC outperforms studio-shot. None of this is the kind of creative process you can run through a 4-week brand-review cycle.</p>
         <h2>What we do</h2>
         <h3>1. Brand template build</h3>
         <p>Fonts, colours, motion primitives, hook frameworks, end-card formats. Built once, used hundreds of times. The brand is enforced by the template; the ideas are brought by creators.</p>
         <h3>2. Creator programme</h3>
-        <p>5–10 creators on retainer for each active brand, briefed weekly. We handle sourcing, contracting, usage rights, briefing and editing.</p>
+        <p>A small pool of creators for each active brand, briefed weekly. We handle sourcing, contracting, usage rights, briefing and editing.</p>
         <h3>3. Weekly production pipeline</h3>
-        <p>Briefs go from your media team to our creative team every Monday. Concept-to-shipped: 4 working days typical. 15+ assets per active retainer per week.</p>
+        <p>Briefs go from your media team to our creative team every Monday. Concept-to-shipped: 4 working days typical.</p>
         <h3>4. Editing and post</h3>
         <p>In-house editing team. Subtitles, motion, brand templating, platform-spec resizing. Ready-to-ship files delivered into your asset library.</p>
         <h2>What you get</h2>
         <ul>
-          <li><strong>15+ fresh assets per week</strong> — video, static, UGC, animated</li>
+          <li><strong>Fresh assets every week</strong> — video, static, UGC, animated</li>
           <li><strong>A weekly creative brief cycle</strong> tied directly to your media team&apos;s testing roadmap</li>
           <li><strong>Full usage rights</strong> — we negotiate them on your behalf</li>
           <li><strong>Brand-template documentation</strong> so your internal team can extend the system later</li>
@@ -399,10 +381,10 @@ export const serviceDetails: ServiceDetail[] = [
       { q: 'Can we use the creative outside of paid media?', a: 'Yes. Standard usage rights cover paid social, owned channels, email, web. Broader licensing (TV, OOH) we negotiate per project.' },
       { q: 'Do you only produce creative, or can you run the media too?', a: 'Both. Many of our clients run creative production alongside our paid social or Google Ads retainers — the two work best together. We also produce creative for clients whose media is run elsewhere.' },
       { q: 'How do you handle multilingual production?', a: 'Templated approach. One creative concept, multiple market-specific localisations. Voice-over, on-screen text, talent — all localised properly, never auto-translated.' },
-      { q: 'What about brand-safe industries (healthcare, finance)?', a: 'We work in both. Creative briefs include the regulatory constraints up-front, and every asset is reviewed against them before shipping. We have not had an asset disapproved in the past 14 months in regulated categories.' },
+      { q: 'What about brand-safe industries (healthcare, finance)?', a: 'We work in both. Creative briefs include the regulatory constraints up-front, and every asset is reviewed against them before shipping.' },
       { q: 'What is the minimum engagement?', a: 'Three months. Anything shorter and the templated brand system cannot pay back. After three months, monthly rolling.' },
     ],
-    relatedCase: { slug: 'automotive', variant: 'is-mint', title: 'Automotive brand campaign — 12 markets, three weeks to launch' },
+    relatedCase: { slug: 'automotive', variant: 'is-mint', title: 'Jaguar Land Rover — +9.4% ad recall lift via Meta' },
     promoEyebrow: 'Free 30-min audit',
     promoHeadline: 'Want a second opinion on your account?',
     promoDeck: 'Share read access — we will send back a one-page diagnosis with three concrete things to fix this quarter. No sales pressure, no deck.',

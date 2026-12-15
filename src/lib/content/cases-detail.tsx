@@ -259,7 +259,7 @@ export const caseDetails: CaseDetail[] = [
     relatedCases: [
       { slug: 'ledxpress', variant: 'is-mint', title: 'LEDXpress — +365% revenue, 8 months' },
       { slug: 'luxaflex', variant: 'is-orange', title: 'Luxaflex — +3,191% contact requests' },
-      { slug: 'preo', variant: 'is-yellow', title: 'PREO — 71% SAL rate via offline conversions' },
+      { slug: 'preo', variant: 'is-yellow', title: 'PREO — +72% clicks, niche B2B SEO' },
     ],
     promo: {
       eyebrow: 'Free 30-minute Google Ads consultation',
@@ -527,8 +527,8 @@ export const caseDetails: CaseDetail[] = [
     ),
     relatedCases: [
       { slug: 'gabionas', variant: 'is-mint', title: 'Gabiona — +27% revenue, same budget' },
-      { slug: 'primundus', variant: 'is-pink', title: 'PRIMUNDUS — 11.2% form conversion' },
-      { slug: 'preo', variant: 'is-yellow', title: 'PREO — 71% SAL rate via offline conversions' },
+      { slug: 'primundus', variant: 'is-pink', title: 'PRIMUNDUS — +535% impressions, regional SEO' },
+      { slug: 'preo', variant: 'is-yellow', title: 'PREO — +72% clicks, niche B2B SEO' },
     ],
     promo: {
       eyebrow: 'Free 30-minute SEO consultation',
@@ -837,7 +837,7 @@ export const caseDetails: CaseDetail[] = [
       </>
     ),
     relatedCases: [
-      { slug: 'primundus', variant: 'is-pink', title: 'PRIMUNDUS — regional SEO grew enquiries 4.2x' },
+      { slug: 'primundus', variant: 'is-pink', title: 'PRIMUNDUS — +535% impressions, regional SEO' },
       { slug: 'luxaflex', variant: 'is-orange', title: 'Luxaflex — +3,191% contact requests' },
       { slug: 'imero', variant: 'is-yellow', title: 'IMERO e-label — +307% sign-ups' },
     ],

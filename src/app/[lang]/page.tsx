@@ -85,8 +85,6 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
                 <p className="hero-deck-text">{h.deckText}</p>
               </div>
               <aside className="hero-deck-side" aria-label="Quick facts">
-                <StatCounter prefix="€" value={42} suffix="M+" label={h.statSpend} />
-                <StatCounter value={120} suffix="+" label={h.statBrands} />
                 <StatCounter value={3} suffix={lang === 'de' ? ' Sprachen' : ' idiomas'} label={h.statLangs} />
               </aside>
             </div>

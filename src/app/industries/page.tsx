@@ -27,7 +27,7 @@ const industries = [
     slug: 'real-estate',
     num: '02',
     title: 'Real estate',
-    deck: 'Valuation lead gen, listing portals, sales-team CRM integration. Agencies in Mallorca, Madrid, Hamburg and Vienna.',
+    deck: 'Valuation lead gen, listing portals, sales-team CRM integration. Built for agencies selling to international buyers.',
     variant: 'is-slate',
   },
   {
@@ -48,7 +48,7 @@ const industries = [
     slug: 'boating',
     num: '05',
     title: 'Boating & yachting',
-    deck: 'Charter, brokerage and marinas across the Balearics and the Med. Seasonal media planning in eleven languages.',
+    deck: 'Charter, brokerage and marinas across the Balearics and the Med. Seasonal media planning in every language your guests book in.',
     variant: 'is-yellow',
   },
   {
@@ -69,7 +69,7 @@ const industries = [
     slug: 'automotive',
     num: '08',
     title: 'Automotive',
-    deck: 'New, used, EV. Dealer groups in three countries growing test drives without growing headcount.',
+    deck: 'New, used, EV. Dealer groups growing test drives without growing headcount.',
     variant: 'is-orange',
   },
   {
@@ -125,7 +125,7 @@ export default function IndustriesPage() {
               Same method.<br />Ten <em>industries</em>.
             </h1>
             <p className="page-intro-deck">
-              We don&apos;t pretend to be generalists. Over six years we&apos;ve built deep playbooks
+              We don&apos;t pretend to be generalists. Over the years we&apos;ve built deep playbooks
               for ten industries — each with its own buying cycle, regulation, competitive dynamic,
               and definition of a good lead.
             </p>

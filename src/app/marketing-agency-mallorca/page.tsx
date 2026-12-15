@@ -12,7 +12,7 @@ import { cases } from '@/lib/content/cases'
 
 export const metadata: Metadata = {
   title: 'Marketing Agency in Mallorca — Flat Fee | pmax',
-  description: 'pmax is a performance marketing agency in Calvià, Mallorca. Google Ads, Meta, SEO and AI search for German- and English-speaking businesses. Flat monthly fee, never a % of spend. 93% twelve-month client retention.',
+  description: 'pmax is a performance marketing agency in Calvià, Mallorca. Google Ads, Meta, SEO and AI search for German- and English-speaking businesses. Flat monthly fee, never a % of spend. Minimum term three months, then monthly.',
   robots: 'index,follow,max-image-preview:large',
   alternates: {
     canonical: 'https://pmax.online/marketing-agency-mallorca/',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'Marketing agency in Mallorca — pmax',
-    description: 'Performance-led marketing agency in Calvià, Mallorca. Google Ads, Meta, SEO and AI search. Flat monthly fee, 93% client retention.',
+    description: 'Performance-led marketing agency in Calvià, Mallorca. Google Ads, Meta, SEO and AI search. Flat monthly fee, never a % of spend.',
     url: 'https://pmax.online/marketing-agency-mallorca/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: 'How long until we see results from marketing?',
-    a: 'Paid channels move in weeks — Google Ads and Meta can generate leads within days of launch if the account is set up correctly. SEO compounds from around month three, with meaningful organic growth visible by month six. AI search visibility (appearing in ChatGPT, Perplexity, Gemini) builds over quarters as entity and authority signals accumulate. We will tell you the honest timeline for your specific category on the first call.',
+    a: 'Paid channels move in weeks — Google Ads and Meta can generate leads within days of launch if the account is set up correctly. SEO compounds over months rather than weeks. AI search visibility (appearing in ChatGPT, Perplexity, Gemini) builds over quarters as entity and authority signals accumulate. We will tell you the honest timeline for your specific category on the first call.',
   },
   {
     q: 'What makes you different from an agency on the Spanish mainland?',
@@ -152,14 +152,6 @@ export default function MarketingAgencyMallorcaPage() {
         <section className="container" style={{ padding: '48px 0' }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
-              <span className="stat-num">93&nbsp;%</span>
-              <span className="stat-label">twelve-month client retention rate</span>
-            </li>
-            <li className="stat">
-              <span className="stat-num">€8.4M</span>
-              <span className="stat-label">annual paid media managed across active accounts</span>
-            </li>
-            <li className="stat">
               <span className="stat-num">Calvià</span>
               <span className="stat-label">our base — 20 minutes from Palma, on the island since 2019</span>
             </li>
@@ -213,7 +205,7 @@ export default function MarketingAgencyMallorcaPage() {
               <ul>
                 <li><strong>Hospitality and villa rentals</strong> — hotels, boutique rentals and villa agencies. Multilingual campaigns for a market that peaks hard in summer and goes quiet in January.</li>
                 <li><strong>Real estate</strong> — agencies serving German and English-speaking buyers searching for island property in their own language. See our <Link href="/industries/real-estate/">real estate marketing playbook</Link>.</li>
-                <li><strong>Marine and yachting</strong> — charter businesses with long booking windows and a genuinely global customer base. Eight-language campaigns, 90-day remarketing.</li>
+                <li><strong>Marine and yachting</strong> — charter businesses with long booking windows and a genuinely global customer base. Multilingual campaigns, 90-day remarketing.</li>
                 <li><strong>Healthcare and aesthetics</strong> — clinics in Palma and Calvià serving international patients who research across languages before enquiring.</li>
                 <li><strong>Professional services</strong> — lawyers, architects, accountants and consultants serving Mallorca&apos;s expatriate community in German and English.</li>
                 <li><strong>E-commerce</strong> — Mallorcan brands selling to Germany, the UK and the rest of Europe. Multilingual SEO, Shopping and Performance Max.</li>
@@ -241,8 +233,8 @@ export default function MarketingAgencyMallorcaPage() {
                 <p>
                   Marketing does not work overnight, and any agency that says otherwise is either
                   lying or selling you something with short legs. Paid channels move in weeks.
-                  SEO compounds from month three. AI search visibility builds over quarters.
-                  The businesses we work with for three or four years get dramatically better
+                  SEO compounds over months. AI search visibility builds over quarters.
+                  The businesses we work with for years get dramatically better
                   outcomes than the ones who measure us at ninety days. If that timeline
                   does not work for you, we are probably not the right fit — and we will tell
                   you that on the first call.

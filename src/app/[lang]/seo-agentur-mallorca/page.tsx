@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: 'Wie lange dauert SEO für ein Unternehmen auf Mallorca?',
-    a: 'Technische Korrekturen können lokale Rankings innerhalb weniger Wochen bewegen. Ein richtig optimiertes Google-Unternehmensprofil mit Bewertungen kann innerhalb von ein bis zwei Monaten ins Local Pack gelangen. Nachhaltiges organisches Wachstum durch Inhalte zeigt sich meist ab Monat sechs. Wer ein garantiertes Top-1-Ranking schneller verspricht, lügt entweder oder tut etwas, das später bestraft wird.',
+    a: 'Technische Korrekturen können lokale Rankings innerhalb weniger Wochen bewegen. Ein richtig optimiertes Google-Unternehmensprofil mit Bewertungen gelangt meist schneller ins Local Pack, als Inhalte wirken. Nachhaltiges organisches Wachstum durch Inhalte braucht Monate, nicht Wochen. Wer ein garantiertes Top-1-Ranking schneller verspricht, lügt entweder oder tut etwas, das später bestraft wird.',
   },
   {
     q: 'Bringt ihr Unternehmen auch auf Deutsch nach oben, nicht nur auf Spanisch?',
@@ -142,10 +142,6 @@ export default function SeoAgenturMallorcaPage() {
             <li className="stat">
               <span className="stat-num">4</span>
               <span className="stat-label">Sprachen, in denen wir Mallorca-Unternehmen ranken</span>
-            </li>
-            <li className="stat">
-              <span className="stat-num">+218%</span>
-              <span className="stat-label">Median organische Klicks (Nicht-Marke) in 12 Monaten</span>
             </li>
             <li className="stat">
               <span className="stat-num">Calvià</span>
@@ -235,8 +231,8 @@ export default function SeoAgenturMallorcaPage() {
                 <div className="prose-callout-kicker">Die ehrliche Version</div>
                 <p>
                   SEO ist keine Zauberei und nicht sofort wirksam. Technische Korrekturen bewegen
-                  sich in Wochen; ein Google-Unternehmensprofil kann in ein bis zwei Monaten ins
-                  Local Pack; Inhalte verzinsen sich ab etwa Monat sechs. Wer Ihnen ein garantiertes
+                  sich in Wochen; ein Google-Unternehmensprofil kommt schneller ins Local Pack;
+                  Inhalte verzinsen sich über Monate. Wer Ihnen ein garantiertes
                   Top-1-Ranking für nächste Woche verspricht, lügt entweder oder bringt Sie in
                   Gefahr. Wir sagen lieber die Wahrheit und behalten Sie fünf Jahre.
                 </p>
@@ -282,7 +278,7 @@ export default function SeoAgenturMallorcaPage() {
               <Link href={casePath(ledxpress.slug, 'de')} className={`stream-card ${ledxpress.variant}`}>
                 <div>
                   <span className="stream-kicker">Case Study</span>
-                  <h3 className="stream-head">LEDXpress — +365% organischer Umsatz in 14 Monaten</h3>
+                  <h3 className="stream-head">LEDXpress — +365 % Umsatz durch SEO in 8 Monaten</h3>
                   <p className="stream-deck">{ledxpress.deck}</p>
                   <div className="stream-meta">
                     {ledxpress.meta.map(m => <span key={m}>{m}</span>)}

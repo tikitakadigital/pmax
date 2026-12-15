@@ -108,9 +108,8 @@ const jsonLd = [
 ]
 
 const stats = [
-  { num: '51%', label: 'of consumers say their research habits have changed because of generative AI' },
-  { num: '45%', label: 'less low-quality content in Google results after its largest quality update in years' },
-  { num: '60+', label: 'years of combined experience across search, digital PR and brand reputation' },
+  { num: '51%', label: 'of consumers say their research habits have changed because of generative AI — Gartner' },
+  { num: '45%', label: 'less low-quality content in Google results after its largest quality update in years — Google' },
   { num: '4', label: 'disciplines in one strategy — GEO, SEO, digital PR, reputation management' },
 ]
 
@@ -245,7 +244,7 @@ export default function VisibilityEngineeringPage() {
 
               <h2>Why pmax?</h2>
               <p>
-                Most agencies specialise in one discipline — SEO, PR, digital marketing, or brand. We don&apos;t believe today&apos;s search landscape can be solved in silos. With more than 60 years of combined experience spanning search marketing, digital strategy, public relations and brand reputation, we help organisations build lasting authority — not just temporary rankings.
+                Most agencies specialise in one discipline — SEO, PR, digital marketing, or brand. We don&apos;t believe today&apos;s search landscape can be solved in silos. Our experience spans search marketing, digital strategy, public relations and brand reputation, and we use all of it to help organisations build lasting authority — not just temporary rankings.
               </p>
               <p>
                 Because visibility is no longer about simply ranking. It&apos;s about becoming the brand that Google trusts, AI cites and customers choose.

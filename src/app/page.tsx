@@ -116,8 +116,6 @@ export default function HomePage() {
                 </p>
               </div>
               <aside className="hero-deck-side" aria-label="Quick facts">
-                <StatCounter prefix="€" value={42} suffix="M+" label="Ad spend managed" />
-                <StatCounter value={120} suffix="+" label="Brands grown since 2023" />
                 <StatCounter value={3} suffix=" languages" label="English · Deutsch · Español" />
               </aside>
             </div>

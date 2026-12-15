@@ -101,8 +101,6 @@ export const de = {
         pmax ist eine <a href="/de/marketing-agentur-mallorca/">Marketing-Agentur auf Mallorca</a> mit Sitz in Calvià. Wir arbeiten mit deutsch- und englischsprachigen Unternehmern auf der Insel sowie mit Marken in ganz Europa.
       </>
     ),
-    statSpend: 'verwaltetes Ad-Budget',
-    statBrands: 'betreute Marken seit 2023',
     statLangs: '3 Sprachen — Englisch, Deutsch, Spanisch',
     svcKicker: '01 — Was wir tun',
     svcTitle: <>Sieben Leistungen.<br />Eine Arbeitsweise.</>,
@@ -191,7 +189,7 @@ export const de = {
     ),
     beliefsTitle: 'Was wir glauben',
     beliefs: [
-      { strong: 'Langweilige Grundlagen zuerst.', text: 'Tracking, Feeds, strukturierte Daten und Conversion-Design machen 80 % des Unterschieds aus. Alles andere verstärkt sie.' },
+      { strong: 'Langweilige Grundlagen zuerst.', text: 'Tracking, Feeds, strukturierte Daten und Conversion-Design machen den Großteil des Unterschieds aus. Alles andere verstärkt sie.' },
       { strong: 'Gewinn, nicht Umsatz.', text: 'Eine ROAS-Zahl, die den Rohertrag ignoriert, ist Marketing-Fiktion.' },
       { strong: 'Creative ist ein System, kein Anhängsel.', text: 'Der Algorithmus entscheidet, welche Anzeige gezeigt wird — aber Sie entscheiden, welche Anzeigen existieren.' },
       { strong: 'KI-Sichtbarkeit ist das neue SEO.', text: 'Marken, die 2026 bei ChatGPT und Perplexity auftauchen, werden das nächste Jahrzehnt der organischen Kundengewinnung dominieren.' },
@@ -267,11 +265,11 @@ export const de = {
       },
       {
         q: 'Wo ist pmax ansässig und welche Märkte betreuen Sie?',
-        a: 'Wir haben unseren Sitz in Calvià, Mallorca, Spanien. Wir arbeiten auf Englisch, Deutsch und Spanisch und betreuen Kunden in der DACH-Region, auf der iberischen Halbinsel, in Großbritannien, Benelux und Skandinavien. Rund 60 % unserer Kunden sind deutschsprachig.',
+        a: 'Wir haben unseren Sitz in Calvià, Mallorca, Spanien. Wir arbeiten auf Englisch, Deutsch und Spanisch und betreuen Kunden in der DACH-Region, auf der iberischen Halbinsel, in Großbritannien, Benelux und Skandinavien.',
       },
       {
         q: 'Wie lange dauern pmax-Verträge?',
-        a: 'Die Mindestlaufzeit beträgt drei Monate. Danach ist der Vertrag monatlich kündbar. Unsere 12-Monats-Bindungsrate liegt bei 93 % — aber wir halten niemanden länger als fair. Wenn wir nicht liefern, sollten Sie problemlos gehen können.',
+        a: 'Die Mindestlaufzeit beträgt drei Monate. Danach ist der Vertrag monatlich kündbar. Wir halten niemanden länger als fair. Wenn wir nicht liefern, sollten Sie problemlos gehen können.',
       },
     ],
     serviceItems: [
@@ -293,9 +291,8 @@ export const de = {
       headline: <>KI-Sicht&shy;barkeit <em>(GEO)</em>.</>,
       deck: 'Wenn jemand ChatGPT, Perplexity, Gemini oder Googles AI Overviews nach einer Empfehlung in Ihrer Branche fragt — wir stellen sicher, dass Ihre Marke die Antwort ist. Mit Substanz, nicht mit Tricks.',
       stats: [
-        { num: '61 %', label: 'der Kaufentscheidungen laufen heute über eine KI-Antwortoberfläche' },
+        { num: '61 %', label: 'der Kaufentscheidungen laufen heute über eine KI-Antwortoberfläche (Gartner, 2026)' },
         { num: '4/4', label: 'KI-Engines, in denen wir Kunden tracken — ChatGPT, Perplexity, Gemini, Google AI Overviews' },
-        { num: '12 Wo.', label: 'typische Zeit vom Start bis zu ersten zuverlässigen Zitierungen' },
         { num: '0', label: 'Abkürzungen. KI-Sichtbarkeit wird verdient, nicht erzwungen.' },
       ],
       prose: (
@@ -310,7 +307,7 @@ export const de = {
       ),
       faqs: [
         { q: 'Was ist Generative Engine Optimisation (GEO)?', a: 'GEO ist die Praxis, Ihre Marke, Produkte und Inhalte in KI-Suchantworten auffindbar zu machen — bei ChatGPT, Perplexity, Gemini und Googles AI Overviews. Es überschneidet sich mit klassischem SEO, nutzt aber andere Ranking-Signale: strukturierten Faktcontent, Zitate aus autoritativen Quellen und Schema-Markup.' },
-        { q: 'Wie lange dauert es, bis man von ChatGPT zitiert wird?', a: 'Bei den meisten Kategorien erscheinen erste Zitierungen nach 6–10 Wochen eines strukturierten GEO-Programms — vorausgesetzt, Ihre Domain hat bereits eine grundlegende Autorität. Stark umkämpfte Kategorien dauern 12–16 Wochen. Wir tracken die Mention-Rate monatlich, sodass Sie Fortschritte sehen, statt darüber zu spekulieren.' },
+        { q: 'Wie lange dauert es, bis man von ChatGPT zitiert wird?', a: 'Das hängt von Ihrer Kategorie ab und davon, wie viel Autorität Ihre Domain bereits mitbringt. Stark umkämpfte Kategorien brauchen länger als Nischen. Wir tracken die Mention-Rate monatlich, sodass Sie Fortschritte sehen, statt darüber zu spekulieren.' },
         { q: 'Unterscheidet sich GEO von klassischem SEO?', a: 'Ja, aber beide teilen dieselbe Basis. Klassisches SEO optimiert für Googles zehn blaue Links. GEO optimiert dafür, die Antwort zu sein, die ein KI-System generiert — Faktgenauigkeit, Quellenzitate, Schema, Markenbekanntheit. Wir betreiben beides zusammen, weil sich die Arbeit gegenseitig verstärkt.' },
         { q: 'Für welche Unternehmen lohnt sich KI-Sichtbarkeit besonders?', a: 'Am schnellsten zahlt sich GEO für Unternehmen aus, bei denen Käufer vor dem Kauf recherchieren — B2B-Software, professionelle Dienstleistungen, hochpreisige Konsumgüter (Immobilien, Solar, Gesundheit, Hotellerie, Automotive). Wenn jemand etwas googelt, bevor er es kauft, fragt er heute auch KI.' },
       ],
@@ -321,9 +318,6 @@ export const de = {
       headline: <>Google Ads.</>,
       deck: 'Performance Max, Search, Shopping und Demand Gen — verwaltet für Gewinn, nicht für das ROAS-Dashboard. Wir erledigen die Arbeit, die die meisten Agenturen überspringen: Feed-Engineering, Brand-Exclusions, Offline-Conversion-Imports und die wöchentliche Account-Pflege, die sich langfristig auszahlt.',
       stats: [
-        { num: '€8,4 M', label: 'jährliches Google Ads Budget über alle aktiven Accounts' },
-        { num: '+184 %', label: 'medianer Umsatzzuwachs in den ersten 12 Monaten' },
-        { num: '−31 %', label: 'mediane Streuverluste, die wir im ersten Audit identifizieren' },
         { num: 'wöchentlich', label: 'Account-Review — nie „einstellen und vergessen"' },
       ],
       prose: (
@@ -339,7 +333,7 @@ export const de = {
         { q: 'Wie optimieren Sie Google Ads auf Gewinn statt auf ROAS?', a: 'Wir setzen tROAS-Ziele auf Basis des Rohertrags, nicht des Umsatzes. Customer Match Lists werden monatlich mit CRM-Daten gespeist. Für B2B wird langfristige Attribution eingebunden. Die Plattform optimiert dann auf die Kunden, die Sie wirklich wollen — nicht auf die günstigsten.' },
         { q: 'Funktioniert Performance Max — oder ist es eine Black Box?', a: 'PMax funktioniert, wenn es richtig strukturiert ist. Die meisten Accounts haben PMax zu breit aufgesetzt — alle Produkte in einer Asset-Group, ohne Brand-Exclusions. Wir trennen Asset-Groups nach Margenstufe, schließen Brand-Traffic aus und setzen Search Themes gezielt. So wird PMax zu einem kalkulierbaren Kanal.' },
         { q: 'Wie hoch sollte mein Google Ads Budget sein?', a: 'Das hängt vom Markt, dem Wettbewerb und Ihrem Deckungsbeitrag pro Auftrag ab. Wir geben Ihnen eine ehrliche Einschätzung im ersten Gespräch — und wenn Ihr Budget für den gewünschten Kanal nicht ausreicht, sagen wir das.' },
-        { q: 'Wie lange bis zu ersten Ergebnissen?', a: 'Die ersten 4–6 Wochen sind Aufräumarbeiten. Danach beginnt die eigentliche Optimierung. Nach 8–12 Wochen sehen wir in der Regel, ob wir auf dem richtigen Weg sind. Schnelle Wins gibt es in vielen Accounts — aber nachhaltiges Wachstum braucht Geduld.' },
+        { q: 'Wie lange bis zu ersten Ergebnissen?', a: 'Zuerst kommen die Aufräumarbeiten, danach beginnt die eigentliche Optimierung. Schnelle Wins gibt es in vielen Accounts — aber nachhaltiges Wachstum braucht Geduld. Was für Ihren Account realistisch ist, sagen wir Ihnen im ersten Gespräch.' },
       ],
     },
     'paid-social': {
@@ -348,7 +342,6 @@ export const de = {
       headline: <>Paid Social.</>,
       deck: 'Meta, TikTok und LinkedIn — an Ihr CRM angebunden, mit einer soliden Creative-Pipeline versorgt, gemessen an der Kennzahl, die die Rechnungen bezahlt.',
       stats: [
-        { num: '56 %', label: 'der Performance bestimmt das Creative laut Meta-Forschung' },
         { num: 'wöchentlich', label: 'neue Creative-Varianten — nie statische Accounts' },
         { num: 'CAPI', label: 'server-seitige Conversion-API-Integration auf allen Accounts' },
         { num: 'CRM', label: 'Custom Audiences aus echten Kundendaten, keine Lookalikes ins Blaue' },
@@ -375,8 +368,7 @@ export const de = {
       headline: <>SEO.</>,
       deck: 'Technisches SEO, Content und digitale PR. Wir erarbeiten Rankings auf dem langsamen, ehrlichen Weg — und dieselbe Arbeit zahlt sich auch in der KI-Suche aus.',
       stats: [
-        { num: '+365 %', label: 'organischer Monatsumsatz für LEDXpress in 8 Monaten' },
-        { num: '5.2x', label: 'mehr qualifizierte Leads für einen deutschen Energieversorger' },
+        { num: '+365 %', label: 'Monatsumsatz in 8 Monaten — Fallstudie LEDXpress' },
         { num: 'DE+EN+ES', label: 'mehrsprachige SEO-Strukturen für internationale Kunden' },
         { num: '0', label: 'Shortcuts. Ehrliches SEO braucht Zeit.' },
       ],
@@ -390,7 +382,7 @@ export const de = {
         </>
       ),
       faqs: [
-        { q: 'Wie lange dauert es, bis SEO Ergebnisse zeigt?', a: 'Erste Bewegungen in den Rankings sind typischerweise nach 8–12 Wochen sichtbar, wenn die technischen Grundlagen in Ordnung sind. Signifikante Traffic- und Umsatzwirkung kommt meist nach 4–6 Monaten. Das ist kein Fehler — es ist die Natur eines compounding-Kanals.' },
+        { q: 'Wie lange dauert es, bis SEO Ergebnisse zeigt?', a: 'Technische Fixes können Rankings innerhalb weniger Wochen bewegen, wenn die Grundlagen stimmen. Spürbare Traffic- und Umsatzwirkung braucht Monate, nicht Wochen. Das ist kein Fehler — es ist die Natur eines compounding-Kanals.' },
         { q: 'Betreiben Sie auch lokales SEO für Mallorca?', a: 'Ja. Für lokale Unternehmen auf Mallorca — Hotels, Immobilienmakler, Dienstleister — optimieren wir Google Business Profile, bauen lokale Landingpages und arbeiten an deutschen und englischen Suchbegriffen, die die tatsächlichen Kunden eingeben.' },
         { q: 'Was ist der Unterschied zwischen technischem SEO und Content-SEO?', a: 'Technisches SEO stellt sicher, dass Google Ihre Seiten crawlen und indexieren kann — Ladezeiten, Core Web Vitals, Sitemaps, Canonicals, strukturierte Daten. Content-SEO sorgt dafür, dass Sie für die richtigen Suchanfragen gefunden werden — durch inhaltlich starke, auf Kaufabsicht ausgerichtete Seiten. Beide sind notwendig; keines allein reicht.' },
         { q: 'Bauen Sie auch Links?', a: 'Ja, aber selektiv. Wir verdienen Links durch echte inhaltliche Qualität, digital PR und Erwähnungen in relevanten Fachpublikationen — keine Massenprogramme, keine privaten Blog-Netzwerke. Qualität sticht Quantität, besonders seit den neuesten Google-Updates.' },
@@ -402,8 +394,7 @@ export const de = {
       headline: <>Conversion<br />Design <em>(CRO)</em>.</>,
       deck: 'Mehr Umsatz aus demselben Traffic. Wir entwickeln, testen und liefern die Änderungen, die die Conversion Rate bewegen — nicht die, die Design-Preise gewinnen.',
       stats: [
-        { num: '+59 %', label: 'Conversion Rate für LEDXpress nach Checkout-Optimierung' },
-        { num: '11,2 %', label: 'Formular-Conversion für PRIMUNDUS nach UX-Redesign' },
+        { num: '+59 %', label: 'Conversion Rate, 1,45 % → 2,30 % — Fallstudie LEDXpress' },
         { num: 'A/B', label: 'statistisch valide Tests — keine Bauchentscheidungen' },
         { num: 'Daten', label: 'jede Änderung basiert auf echtem Nutzerverhalten, nicht auf Meinungen' },
       ],
@@ -435,7 +426,7 @@ export const de = {
       prose: (
         <>
           <h2>Warum die meisten Dashboards lügen</h2>
-          <p>Nicht absichtlich — aber die Standard-GA4-Installation, die die meisten Websites haben, verliert durch iOS, Consent-Ablehnung und Bot-Traffic 30–50 % der echten Daten. Wenn Ihre Marketingentscheidungen auf diesen Zahlen basieren, optimieren Sie für Daten, die die Realität nicht abbilden.</p>
+          <p>Nicht absichtlich — aber die Standard-GA4-Installation, die die meisten Websites haben, verliert durch iOS, Consent-Ablehnung und Bot-Traffic einen erheblichen Teil der echten Daten. Wenn Ihre Marketingentscheidungen auf diesen Zahlen basieren, optimieren Sie für Daten, die die Realität nicht abbilden.</p>
           <p>Wir bauen die Tracking-Infrastruktur, die echte Daten liefert: server-seitiges GTM, das nicht von Ad-Blockern oder iOS-Beschränkungen betroffen ist. Consent Mode v2, das DSGVO-konform Schätzungen für Nutzer ohne Consent einbezieht. Conversion-APIs für Meta, Google und LinkedIn, die Signale direkt vom Server senden. Und CRM-Offline-Conversions, die den Kreis von Marketing-Klick bis abgeschlossenem Deal schließen.</p>
           <p>Das Ergebnis: Ihre Plattformen optimieren auf echte Kunden, nicht auf das nächstgünstige Rauschen im System.</p>
         </>
@@ -479,9 +470,8 @@ export const de = {
       headline: <>Visibility<br />Engineering.</>,
       deck: 'Wir helfen Ihnen, die Autorität aufzubauen, durch die Ihre Marke gefunden, vertraut und gewählt wird — in Google und auf allen relevanten KI-Suchplattformen.',
       stats: [
-        { num: '51 %', label: 'der Verbraucher sagen, generative KI hat ihre Recherche-Gewohnheiten verändert' },
-        { num: '45 %', label: 'weniger minderwertige Inhalte in Google nach dem größten Qualitäts-Update seit Jahren' },
-        { num: '60+', label: 'Jahre kombinierte Erfahrung in SEO, digitaler PR und Marken-Reputation' },
+        { num: '51 %', label: 'der Verbraucher sagen, generative KI hat ihre Recherche-Gewohnheiten verändert — Gartner' },
+        { num: '45 %', label: 'weniger minderwertige Inhalte in Google nach dem größten Qualitäts-Update seit Jahren — Google' },
         { num: '4', label: 'Disziplinen in einer Strategie — GEO, SEO, digitale PR, Reputationsmanagement' },
       ],
       prose: (
@@ -560,7 +550,7 @@ export const de = {
           </ul>
           <h2>Warum pmax?</h2>
           <p>
-            Die meisten Agenturen sind Spezialisten in einer Disziplin — SEO, PR, digitales Marketing oder Brand. Wir glauben nicht, dass die heutige Suchlandschaft in Silos gelöst werden kann. Mit mehr als 60 Jahren kombinierter Erfahrung in Suchmarketing, digitaler Strategie, Public Relations und Marken-Reputation helfen wir Unternehmen, nachhaltige Autorität aufzubauen — keine kurzfristigen Rankings.
+            Die meisten Agenturen sind Spezialisten in einer Disziplin — SEO, PR, digitales Marketing oder Brand. Wir glauben nicht, dass die heutige Suchlandschaft in Silos gelöst werden kann. Unsere Erfahrung reicht von Suchmarketing und digitaler Strategie bis zu Public Relations und Marken-Reputation — und all das setzen wir ein, um Unternehmen beim Aufbau nachhaltiger Autorität zu helfen, nicht kurzfristiger Rankings.
           </p>
           <p>
             Denn Sichtbarkeit bedeutet heute nicht mehr nur Ranking. Es geht darum, die Marke zu werden, der Google vertraut, die KI zitiert und die Kunden wählen.
@@ -658,16 +648,16 @@ export const de = {
     metaDesc: 'Maßgeschneidertes Digitalmarketing für 10 Branchen: E-Commerce, Immobilien, Gesundheit, Hotellerie, Erneuerbare, Yachting, HR, Einzelhandel, Automotive und Energie.',
     eyebrow: 'Branchen, mit denen wir arbeiten',
     title: <>Dieselbe Methode.<br />Zehn <em>Branchen</em>.</>,
-    deck: 'Wir spielen keine Generalisten. In sechs Jahren haben wir tiefe Playbooks für zehn Branchen aufgebaut — jede mit eigenem Kaufzyklus, eigenen Regularien, eigener Wettbewerbsdynamik und eigener Definition eines guten Leads.',
+    deck: 'Wir spielen keine Generalisten. Über die Jahre haben wir tiefe Playbooks für zehn Branchen aufgebaut — jede mit eigenem Kaufzyklus, eigenen Regularien, eigener Wettbewerbsdynamik und eigener Definition eines guten Leads.',
     items: [
       { slug: 'ecommerce', num: '01', badge: 'Am aktivsten', title: 'E-Commerce', deck: 'DTC, Marktplatz und Omni-Channel-Handel. Feed-Optimierung, Performance Max, Paid-Social-Creative — der komplette Umsatz-Stack.', variant: 'is-mint', featured: true },
-      { slug: 'real-estate', num: '02', title: 'Immobilien', deck: 'Bewertungs-Lead-Gen, Listing-Portale, CRM-Integration. Agenturen auf Mallorca, in Madrid, Hamburg und Wien.', variant: 'is-slate' },
+      { slug: 'real-estate', num: '02', title: 'Immobilien', deck: 'Bewertungs-Lead-Gen, Listing-Portale, CRM-Integration. Für Agenturen, die an internationale Käufer verkaufen.', variant: 'is-slate' },
       { slug: 'healthcare', num: '03', title: 'Gesundheit', deck: 'DTC-Kliniken, Telemedizin und ästhetische Medizin. Regulatorik-bewusste Texte, DSGVO-konformes Tracking, mehrsprachige Patientenreisen.', variant: 'is-outlined' },
       { slug: 'renewables', num: '04', title: 'Erneuerbare Energien', deck: 'Solar, Wärmepumpen und EV-Infrastruktur. Lange Kaufzyklen, technische Käufer, sechsstellige Lead-Werte.', variant: 'is-violet' },
-      { slug: 'boating', num: '05', title: 'Yachting & Bootssport', deck: 'Charter, Brokerage und Marinas auf den Balearen und im Mittelmeer. Saisonale Mediaplanung in elf Sprachen.', variant: 'is-yellow' },
+      { slug: 'boating', num: '05', title: 'Yachting & Bootssport', deck: 'Charter, Brokerage und Marinas auf den Balearen und im Mittelmeer. Saisonale Mediaplanung in allen Sprachen, in denen Ihre Gäste buchen.', variant: 'is-yellow' },
       { slug: 'hr', num: '06', title: 'HR & Recruiting', deck: 'B2B-SaaS, Recruiting-Marketing, Employer Branding. LinkedIn ist meist der Leitkanal; alles andere unterstützt ihn.', variant: 'is-pink' },
       { slug: 'retail', num: '07', title: 'Einzelhandel', deck: 'Multi-Location-Einzelhandel. Local Inventory Ads, In-Store-Conversion-Tracking, geo-getargeted Meta und Google.', variant: 'is-blue' },
-      { slug: 'automotive', num: '08', title: 'Automotive', deck: 'Neu, gebraucht, EV. Händlergruppen in drei Ländern — mehr Probefahrten ohne mehr Headcount.', variant: 'is-orange' },
+      { slug: 'automotive', num: '08', title: 'Automotive', deck: 'Neu, gebraucht, EV. Händlergruppen, die mehr Probefahrten erzielen — ohne mehr Headcount.', variant: 'is-orange' },
       { slug: 'energy', num: '09', title: 'Energie', deck: 'Versorgermarketing, Demand Response, B2B-Energiedienstleistungen. Lange Sales-Cycles, komplexe Value Propositions.', variant: 'is-slate' },
       { slug: 'hospitality', num: '10', title: 'Hotellerie', deck: 'Hotels, Resorts und Ferienvermietung. Direktbuchungen, OTA-Abhängigkeit reduzieren, mehrsprachige Creatives.', variant: 'is-outlined' },
     ],
@@ -679,7 +669,7 @@ export const de = {
       metaDesc: 'Wachstumssystem für DTC-, Marktplatz- und Omni-Channel-Händler — Feed-Optimierung, Performance Max, Paid Social, SEO und KI-Shopping-Sichtbarkeit.',
       headline: <>E-Commerce,<br />der wirklich <em>skaliert</em>.</>,
       deck: 'Ein Wachstumssystem für DTC-, Marktplatz- und Omni-Channel-Händler — aufgebaut auf sauberen Conversion-Daten, margenbewusstem Bidding und Creative-Volumen, das mit dem Algorithmus Schritt hält.',
-      stats: [{ num: '42+', label: 'E-Commerce-Marken betreut' }, { num: '€38 M', label: 'verwaltetes Ad-Budget 2025' }, { num: '+365 %', label: 'organischer Monatsumsatz für LEDXpress in 8 Monaten' }, { num: 'DACH', label: 'Hauptmarkt — aber wir skalieren in 14 Länder' }],
+      stats: [],
       prose: (<><p>Die meisten E-Commerce-Accounts verlieren Geld, ohne es zu wissen. PMax optimiert auf Conversions statt Deckungsbeitrag. Feeds haben veraltete Preise oder fehlende Attribute. Creative-Zyklen sind zu langsam für die Plattform-Algorithmen. Tracking erfasst Bestellungen, nicht Retouren. Jedes dieser Probleme ist behebbar — aber nur, wenn jemand wöchentlich hinschaut.</p><p>Wir bauen E-Commerce-Wachstumssysteme, die auf allen Ebenen ansetzen: Feed-Engineering, das jedem Produkt die richtigen Attribute gibt. Performance Max, das nach Margenstufen getrennt ist, nicht nach Produktkategorien. Paid Social mit dem Creative-Volumen, das Meta und TikTok für echtes Lernen brauchen. SEO, das organischen Traffic aufbaut, während Paid skaliert. Und Tracking, das Rückgaben berücksichtigt und echten Gewinn misst.</p></>),
       faqs: [
         { q: 'Arbeiten Sie mit Shopify oder auch anderen Plattformen?', a: 'Mit Shopify, WooCommerce, Shopware, Magento und maßgeschneiderten Systemen. Für Feed-Optimierung arbeiten wir direkt mit dem Merchant Center und DataFeedWatch oder ähnlichen Tools.' },
@@ -692,7 +682,7 @@ export const de = {
       metaDesc: 'Performance-Marketing für Immobilienmakler — Bewertungs-Lead-Gen, Listing-Portal-SEO und CRM-Integration. Spezialisten auf Mallorca und in Spanien.',
       headline: <>Immobilien&shy;marketing.</>,
       deck: 'Bewertungs-Lead-Gen, Listing-Portale, CRM-Integration. Wir verstehen den Mallorca-Immobilienmarkt und die DACH-Käufer, die auf der Insel suchen.',
-      stats: [{ num: '+183 %', label: 'Anruf-Leads für Unisono Luxury Homes' }, { num: 'DE+EN', label: 'Zweisprachige Kampagnen für deutschsprachige Käufer' }, { num: 'CRM', label: 'Lead-Scoring bis zum Notartermin' }, { num: 'Local', label: 'Google Business + Listing-Portal-Optimierung' }],
+      stats: [],
       prose: (<><p>Der Immobilienmarkt auf Mallorca ist ein Käufermarkt mit langen Entscheidungszyklen und internationalen Kunden. Ein deutsches Paar, das ein Ferienhaus sucht, verhält sich anders als ein spanischer Investor, der ein Renditeobjekt sucht — beide brauchen andere Botschaften, andere Kanäle und andere Nachfolgeketten im CRM.</p><p>Wir bauen Systeme, die jeden dieser Käufertypen ansprechen: deutschsprachige Google-Kampagnen, die auf Kaufabsichtsbegriffe wie „Finca kaufen Mallorca" ausgerichtet sind. SEO-Strukturen, die für lokale und internationale Suchen ranken. CRM-basierte Nurture-Sequenzen, die Interessenten über Wochen warm halten. Und Tracking, das Anfragen nach Lead-Qualität bewertet, nicht nur nach Volumen.</p><p>Immobilienbüros auf Mallorca, die Google Ads, SEO und Paid Social unter einem Retainer bündeln möchten, finden den Full-Service-Ansatz auf unserer <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a> Seite.</p></>),
       faqs: [
         { q: 'Haben Sie Erfahrung mit dem Mallorca-Markt?', a: 'Ja. Unisono Luxury Homes ist einer unserer direkten Kunden auf Mallorca — mit +183 % Anruf-Leads und +138 % organischer Klickrate nach unserem Programm. Wir verstehen den lokalen Markt und die internationalen Käuferprofile, die ihn prägen.' },
@@ -705,7 +695,7 @@ export const de = {
       metaDesc: 'Performance-Marketing für Gesundheitsmarken — DTC-Kliniken, Telemedizin, ästhetische Medizin. DSGVO-konformes Tracking und mehrsprachige Patientenreisen.',
       headline: <>Healthcare-<br /><em>Marketing</em>.</>,
       deck: 'DTC-Kliniken, Telemedizin und ästhetische Medizin. Regulatorik-bewusste Texte, DSGVO-konformes Tracking, mehrsprachige Patientenreisen.',
-      stats: [{ num: 'DSGVO', label: 'konforme Tracking-Infrastruktur auf allen Health-Accounts' }, { num: 'PRIMUNDUS', label: '4.2x mehr qualifizierte Pflegeanfragen in 9 Monaten' }, { num: 'DE+EN+ES', label: 'mehrsprachige Patientenreisen' }, { num: '0', label: 'regulatorische Grenzüberschreitungen — wir kennen die Regeln' }],
+      stats: [],
       prose: (<><p>Healthcare-Marketing bewegt sich in einem engen regulatorischen Rahmen — besonders in Deutschland und Spanien. Was Sie sagen dürfen und was nicht, unterscheidet sich je nach Fachrichtung, Medium und Zielgruppe. Wir kennen diese Grenzen und bleiben auf der richtigen Seite davon — ohne auf Performance zu verzichten.</p><p>Für DTC-Kliniken bauen wir Patientenreisen, die von der ersten Suchanfrage bis zur Buchung führen. Für Telemedizin-Plattformen skalieren wir Paid Social mit DSGVO-konformer Tracking-Infrastruktur. Für ästhetische Medizin produzieren wir Inhalte, die ehrlich, präzise und ansprechend sind — keine übertriebenen Versprechen, aber klare Botschaften.</p></>),
       faqs: [
         { q: 'Was sind die wichtigsten rechtlichen Einschränkungen für Healthcare-Marketing?', a: 'Das Heilmittelwerbegesetz (HWG) in Deutschland regelt, was gezeigt und behauptet werden darf. Vorher-Nachher-Fotos sind in vielen Fällen verboten, Erfolgsversprechen müssen nachweisbar sein, und bestimmte Fachrichtungen unterliegen strengeren Regeln. Wir kennen diese Grenzen und arbeiten immer mit juristisch abgestimmten Templates.' },
@@ -718,7 +708,7 @@ export const de = {
       metaDesc: 'Digitalmarketing für Solar, Wärmepumpen und EV-Marken. Lange Kaufzyklen, technische Käufer, sechsstellige Lead-Werte — für den vollen Funnel gebaut.',
       headline: <>Erneuerbare<br /><em>Energien</em>.</>,
       deck: 'Solar, Wärmepumpen und EV-Infrastruktur. Lange Kaufzyklen, technische Käufer, sechsstellige Lead-Werte — wir sind auf den vollen Weg eingestellt.',
-      stats: [{ num: '€40 K+', label: 'durchschnittlicher Lead-Wert bei Solar-Installationen' }, { num: '6–18 Mo.', label: 'typischer Kaufzyklus für erneuerbare Energiesysteme' }, { num: 'DE+ES', label: 'DACH- und Iberia-Markt-Expertise' }, { num: 'B2B+B2C', label: 'sowohl Privatkunden als auch gewerbliche Installateure' }],
+      stats: [],
       prose: (<><p>Der Markt für erneuerbare Energien hat ein Marketing-Problem: lange Kaufzyklen, skeptische Käufer und hohe Investitionswerte machen es schwer, Performance-Metriken sinnvoll zu definieren. Ein Solar-Lead, der heute generiert wird, kauft vielleicht in sechs Monaten — oder gar nicht. Wie misst man das?</p><p>Wir bauen Attribution-Systeme, die den vollen Weg tracken: vom ersten Klick auf eine Google-Anzeige bis zur Unterschrift beim Energieberater. CRM-basierte Offline-Conversions fließen zurück in die Plattformen, sodass die Algorithmen auf echte Abschlüsse optimieren, nicht auf Formulareinsendungen. Für technisch versierte Käufer produzieren wir Inhalte, die wirklich informieren — keine Greenspeak-Versprechen, sondern Fakten über Amortisationszeiten, Einspeisevergütungen und technische Spezifikationen.</p></>),
       faqs: [
         { q: 'Wie messen Sie Erfolg bei so langen Sales-Cycles?', a: 'Durch CRM-Integration und Offline-Conversion-Imports. Wir definieren mehrere Conversion-Punkte — erste Anfrage, Beratungsgespräch, Angebot, Abschluss — und tracken alle zurück zur ursprünglichen Marketingquelle. Das erlaubt echte Attributionsmodelle auch bei 6–18-monatigen Cycles.' },
@@ -728,10 +718,10 @@ export const de = {
     },
     boating: {
       metaTitle: 'Yachting & Bootssport Marketing | pmax',
-      metaDesc: 'Mehrsprachiges Performance-Marketing für Yacht-Charter, Brokerage und Marinas. Saisonale Mediaplanung im Mittelmeer in 11 Sprachen.',
+      metaDesc: 'Mehrsprachiges Performance-Marketing für Yacht-Charter, Brokerage und Marinas. Saisonale Mediaplanung im Mittelmeer in allen Sprachen Ihrer Gäste.',
       headline: <>Yachting &<br /><em>Bootssport</em>.</>,
-      deck: 'Charter, Brokerage und Marinas auf den Balearen und im Mittelmeer. Saisonale Mediaplanung in elf Sprachen.',
-      stats: [{ num: '11', label: 'Sprachen in aktiven Yachting-Kampagnen' }, { num: 'Apr–Okt', label: 'Hauptsaison im Mittelmeer — der entscheidende Buchungszeitraum' }, { num: '€200 K+', label: 'durchschnittliche Buchungswerte bei Luxus-Charter-Kampagnen' }, { num: 'Mallorca', label: 'unser Heimatmarkt, mit direkten lokalen Kontakten' }],
+      deck: 'Charter, Brokerage und Marinas auf den Balearen und im Mittelmeer. Saisonale Mediaplanung in allen Sprachen, in denen Ihre Gäste buchen.',
+      stats: [],
       prose: (<><p>Das Yachting-Geschäft hat ein besonderes Timing-Problem: Die Buchungen konzentrieren sich auf einen engen Zeitraum, aber die Entscheidungen fallen oft Monate im Voraus. Wer im März nicht sichtbar ist, verliert die Sommersaison. Gleichzeitig kommen Kunden aus Deutschland, Großbritannien, Russland, dem Nahen Osten — alle mit anderen Sprachen und anderen Buchungsgewohnheiten.</p><p>Wir planen Yachting-Kampagnen auf Basis des Buchungskalenders, nicht auf Basis von Jahresdurchschnitten. Creatives für Frühbucher-Awareness im Februar. Performance-Kampagnen für Last-Minute-Buchungen im Juli. Remarketing für die Stammkunden, die letztes Jahr gebucht haben. Mehrsprachige Landingpages, die in der Sprache des Kunden überzeugen.</p></>),
       faqs: [
         { q: 'In wie vielen Sprachen können Sie Yachting-Kampagnen betreiben?', a: 'Aktiv und effektiv in Englisch, Deutsch, Spanisch, Französisch und Russisch. Für weitere Sprachen arbeiten wir mit muttersprachlichen Textern zusammen. Die Übersetzung allein reicht nicht — Buchungsverhalten und bevorzugte Kanäle unterscheiden sich je nach Markt.' },
@@ -744,7 +734,7 @@ export const de = {
       metaDesc: 'LinkedIn Demand Generation für HR-Tech, Recruiting-Plattformen und große Arbeitgeber. CRM-Lead-Scoring, Offline-Conversions und Employer-Brand-Content.',
       headline: <>HR &<br /><em>Recruiting</em>.</>,
       deck: 'B2B-SaaS, Recruiting-Marketing, Employer Branding. LinkedIn ist meist der Leitkanal; alles andere unterstützt ihn.',
-      stats: [{ num: 'LinkedIn', label: 'primärer Kanal für HR-Tech und Recruiting-Marketing' }, { num: 'CRM', label: 'Lead-Scoring bis zum SAL — nicht nur MQL' }, { num: 'B2B', label: 'komplexe Sales-Cycles mit mehreren Entscheidern' }, { num: '+312 %', label: 'qualifizierte Event-Anmeldungen für einen VC-Investor via LinkedIn' }],
+      stats: [],
       prose: (<><p>HR-Tech und Recruiting-Marketing sind B2B-Kategorien mit langen Entscheidungszyklen und mehreren Stakeholdern. Der HR-Manager will eine andere Botschaft als der CFO, der das Budget freigibt. Gleichzeitig ist der Markt hart umkämpft — viele Anbieter, ähnliche Versprechen, wenig Differenzierung.</p><p>Wir bauen LinkedIn-Programme, die auf echte Kaufabsicht optimieren — nicht auf LinkedIn-Metriken wie Impressionen oder Follower-Wachstum. Conversation Ads für Direktansprache. Content-Anzeigen für Thought Leadership. CRM-Integration, die MQLs mit dem SAL-Outcome verknüpft, damit LinkedIn auf abgeschlossene Deals lernt, nicht auf ausgefüllte Formulare.</p></>),
       faqs: [
         { q: 'Warum ist LinkedIn für HR-Marketing besser als andere Kanäle?', a: 'LinkedIn hat die präziseste Berufs- und Unternehmens-Targeting-Option aller Plattformen. Sie können nach Jobtitel, Unternehmensgröße, Branche und Seniorität targeten — und damit genau die People-Leaders, HR-VPs oder Talent-Acquisition-Manager erreichen, die Ihre Entscheider sind.' },
@@ -754,10 +744,10 @@ export const de = {
     },
     retail: {
       metaTitle: 'Marketing für Filialisten mit Local Inventory Ads | pmax',
-      metaDesc: 'Performance-Marketing für Filialbetriebe. Local Inventory Ads, In-Store-Conversion-Tracking, geo-getargeted Meta und Google über 60+ Standorte.',
+      metaDesc: 'Performance-Marketing für Filialbetriebe. Local Inventory Ads, In-Store-Conversion-Tracking, geo-getargeted Meta und Google für jeden Standort.',
       headline: <>Einzelhandel.</>,
       deck: 'Multi-Location-Einzelhandel. Local Inventory Ads, In-Store-Conversion-Tracking, geo-getargeted Meta und Google.',
-      stats: [{ num: '60+', label: 'Franchise-Standorte im Luxaflex-Netzwerk koordiniert' }, { num: '+184 %', label: 'Filialbesuche netzwerkweit' }, { num: 'LIA', label: 'Local Inventory Ads für aktuelle Produktverfügbarkeit' }, { num: 'Geo', label: 'standortgenaue Aussteuerung auf Filialeinzugsgebiete' }],
+      stats: [],
       prose: (<><p>Multi-Location-Einzelhandel hat andere Marketing-Probleme als E-Commerce: Kunden suchen lokal, kaufen in der Filiale, und das Tracking endet oft an der Ladentür. Wir schließen diese Lücke mit In-Store-Conversion-Tracking, das Filialbesuche mit Kampagnen verknüpft.</p><p>Für Filialnetze mit 10+ Standorten bauen wir zentralisierte Performance-Marketing-Systeme mit lokaler Aussteuerung: Google Local Campaigns, Local Inventory Ads mit echten Bestandsdaten, und Meta-Kampagnen, die nach Standort-Einzugsgebieten getrennt sind. Jede Filiale bekommt das richtige Budget auf Basis ihres Potenzials, nicht auf Basis historischer Gewohnheiten.</p></>),
       faqs: [
         { q: 'Was sind Local Inventory Ads und wie funktionieren sie?', a: 'Local Inventory Ads zeigen Produktverfügbarkeit in der nächstgelegenen Filiale direkt in den Google-Suchergebnissen. Kunden sehen, ob das Produkt, das sie suchen, in ihrer Nähe auf Lager ist — was die Filialbesuche signifikant steigert. Voraussetzung ist ein aktuell gehaltener Local Inventory Feed.' },
@@ -769,8 +759,8 @@ export const de = {
       metaTitle: 'Automotive-Marketing — Neu, Gebraucht & EV | pmax',
       metaDesc: 'Performance-Marketing für Automobilhersteller, Händlergruppen und EV-Marken. Brand-Lift-Studien, Händlernetzwerk-Konsolidierung und Probefahrt-Lead-Gen.',
       headline: <>Automotive<br /><em>Marketing</em>.</>,
-      deck: 'Neu, gebraucht, EV. Händlergruppen in drei Ländern — mehr Probefahrten ohne mehr Headcount.',
-      stats: [{ num: '+38 %', label: 'Kaufabsichts-Lift für einen europäischen Automobilhersteller' }, { num: '+22 %', label: 'Markenbekanntheit nach Meta-Brand-Kampagne' }, { num: '3', label: 'Länder in einer koordinierten Händlergruppen-Kampagne' }, { num: 'EV', label: 'Spezialprogramme für Elektrofahrzeug-Hersteller und -händler' }],
+      deck: 'Neu, gebraucht, EV. Händlergruppen, die mehr Probefahrten erzielen — ohne mehr Headcount.',
+      stats: [],
       prose: (<><p>Automobilmarketing spannt sich von Markenbekanntheit bis zum Probefahrt-Lead — ein Funnel, der oft Monate dauert und mehrere Touchpoints umfasst. Die Herausforderung: jeder Kanal misst anders, jeder Händler will eigene Zahlen, und der Hersteller will Konsistenz über das gesamte Netz.</p><p>Für Händlergruppen bauen wir zentralisierte Systeme mit lokaler Aussteuerung: Modell-spezifische Kampagnen auf Händlerebene, Brand-Keyword-Schutz über das gesamte Netz, und gemeinsames Attribution-System, das den Weg vom ersten Impression bis zur Probefahrt-Buchung trackt. Für Hersteller konzipieren und messen wir Brand-Kampagnen mit Brand-Lift-Studien — echte Messung, keine angenommene Wirkung.</p></>),
       faqs: [
         { q: 'Wie funktionieren Brand-Lift-Studien?', a: 'Brand-Lift-Studien messen die Wirkung von Brand-Kampagnen durch Umfragen: Nutzer, die der Kampagne ausgesetzt waren, werden mit einer Kontrollgruppe verglichen, die sie nicht gesehen hat. Gemessen wird Markenbekanntheit, Kaufabsicht und Ad Recall. Meta, YouTube und LinkedIn bieten native Brand-Lift-Messungen an.' },
@@ -783,7 +773,7 @@ export const de = {
       metaDesc: 'B2B-Digitalmarketing für Energieversorger. Lange Kaufzyklen, CRM-Attribution, LinkedIn Demand Generation und technischer Content.',
       headline: <>Energie &<br /><em>Versorger</em>.</>,
       deck: 'Versorgermarketing, Demand Response, B2B-Energiedienstleistungen. Lange Sales-Cycles, komplexe Value Propositions.',
-      stats: [{ num: '5.2x', label: 'mehr Sales-Qualified Leads für einen deutschen Versorger in 12 Monaten' }, { num: '−34 %', label: 'Kosten pro SQL nach CRM-Offline-Conversion-Integration' }, { num: '12 Mo.', label: 'typischer Programmzeitraum' }, { num: 'B2B', label: 'fokussiert auf Geschäftskunden und Industrieanlagen' }],
+      stats: [],
       prose: (<><p>Energieversorger und B2B-Energiedienstleister haben Marketingprobleme, die Standardlösungen nicht lösen. Kaufzyklen von 12+ Monaten machen Standard-Attribution sinnlos. Technische Entscheider wollen keine Hochglanzversprechen, sondern belastbare Zahlen. Und der Wettbewerb ist oft nur bedingt differenzierbar — alle bieten Strom oder Gas an.</p><p>Wir bauen B2B-SEO-Programme, die auf den tatsächlichen Recherchepfad von Energie-Entscheidern ausgerichtet sind. Content, der echte technische Fragen beantwortet. CRM-Integration, die den Weg vom ersten Content-Konsum bis zum Vertragsabschluss trackt. LinkedIn-Kampagnen, die technische Buying-Center-Mitglieder ansprechen — nicht Einzelpersonen, sondern Entscheider-Gruppen.</p></>),
       faqs: [
         { q: 'Wie messen Sie Marketing-Wirkung bei 12+ monatigen Sales-Cycles?', a: 'Durch CRM-Integration und Mehrstufen-Attribution. Wir definieren Micro-Conversions auf dem Weg zum Abschluss — z.B. Content-Downloads, Webinar-Teilnahmen, Anfragen — und tracken jeden Schritt zurück zur Kampagne. So sehen Sie frühzeitig, welche Kanäle qualifizierte Opportunities generieren.' },
@@ -796,12 +786,12 @@ export const de = {
       metaDesc: 'Performance-Marketing für Hotels und Resorts mit Fokus auf Direktbuchungen. OTA-Abhängigkeit reduzieren, Google Hotel Ads, Meta, mehrsprachige Creatives.',
       headline: <>Hotellerie<br /><em>Marketing</em>.</>,
       deck: 'Hotels, Resorts und Ferienvermietung. Direktbuchungen, OTA-Abhängigkeit reduzieren, mehrsprachige Creatives.',
-      stats: [{ num: '+52 %', label: 'Direktbuchungen für ein Mallorca-Hotel in 11 Wochen' }, { num: 'Google', label: 'Hotel Ads als Direktbuchungskanal neben OTAs' }, { num: 'OTA', label: 'Abhängigkeit reduzieren — 30 % OTA-Provision einsparen' }, { num: 'DE+EN+ES', label: 'Gäste aus drei Märkten mit drei Sprachen erreichen' }],
+      stats: [],
       prose: (<><p>Booking.com und Expedia nehmen 20–30 % Provision auf jede Buchung. Das ist kein Geheimnis — aber die meisten Hotels haben keine Alternative aufgebaut. Direktbuchungen sind günstiger, ermöglichen direkte Gästekommunikation und schaffen Stammkunden-Loyalität, die OTAs nie liefern können.</p><p>Wir bauen Direktbuchungsprogramme für Hotels: Google Hotel Ads, die neben OTA-Listings erscheinen und oft günstiger konvertieren. Meta-Kampagnen mit saisonalen Botschaften in der Sprache des Gastes. Remarketing für Seitenbesucher, die noch nicht gebucht haben. E-Mail-Programme für bestehende Gäste. Und Tracking, das Direktbuchungen gegen OTA-Buchungen stellt — damit Sie die echte Kosten-pro-Buchung vergleichen können.</p></>),
       faqs: [
         { q: 'Was sind Google Hotel Ads und wie funktionieren sie?', a: 'Google Hotel Ads zeigen Ihr Hotel direkt in der Google-Suche mit Preisen und Verfügbarkeit — neben OTA-Angeboten. Sie zahlen entweder per Klick oder als Provision auf abgeschlossene Buchungen. Hotels mit eigenem Buchungssystem können direkt konkurrieren, oft mit besseren Preisen als die OTAs.' },
-        { q: 'Wie stark kann ich OTA-Abhängigkeit realistisch reduzieren?', a: 'In unserer Erfahrung können Hotels innerhalb von 6–12 Monaten ihren Direktbuchungsanteil von typischen 20–30 % auf 40–55 % steigern. Das ist kein OTA-Ausstieg, aber eine signifikante Verbesserung der Margen und der Gästebeziehung.' },
-        { q: 'Haben Sie Erfahrung mit Hotels auf Mallorca?', a: 'Ja. Einer unserer Kunden, Mar y Roca auf Mallorca, steigerte seine Direktbuchungen um 52 % in 11 Wochen. Wir kennen den Mallorca-Hotelmarkt, die saisonalen Buchungsmuster und die deutschen, britischen und spanischen Gästesegmente.' },
+        { q: 'Wie stark kann ich OTA-Abhängigkeit realistisch reduzieren?', a: 'In unserer Erfahrung lässt sich der Direktbuchungsanteil mit einem konsequenten Programm deutlich steigern — über Monate, nicht über Nacht. Das ist kein OTA-Ausstieg, aber eine spürbare Verbesserung der Margen und der Gästebeziehung.' },
+        { q: 'Haben Sie Erfahrung mit Hotels auf Mallorca?', a: 'Ja. Wir kennen den Mallorca-Hotelmarkt, die saisonalen Buchungsmuster und die deutschen, britischen und spanischen Gästesegmente.' },
       ],
     },
   } as Record<string, IndustryDetail>,
@@ -825,12 +815,12 @@ export const de = {
       { slug: 'training-school-google-ads', stamp: 'APR 2026', kicker: 'Bildung · Mehrere Standorte · Deutschland', title: 'Schulungsanbieter mit drei Standorten: 2,2× so viele Leads bei gleichem Google-Ads-Budget', deck: 'Erst das Tracking auf echte Anfragen umgebaut, dann je Standort eine Brand- und eine generische Kampagne — für einen Kursanbieter, dessen Dashboard Seitenaufrufe als Conversions gezählt hatte.', result: { num: '−55 %', label: 'Kosten pro Lead YoY' }, variant: 'is-violet' },
       { slug: 'ledxpress', stamp: 'MRZ 2026', kicker: 'E-Commerce · LED-Beleuchtung · DACH', title: 'LEDXpress: +365 % Umsatz durch SEO in acht Monaten', deck: 'Ein vollständiger SEO-Neuaufbau für einen europäischen LED-Onlineshop — Wachstum von der Paid-Ads-Tretmühle in compoundierenden organischen Traffic verlagert.', result: { num: '+365 %', label: 'Monatsumsatz, 8 Monate' }, variant: 'is-mint' },
       { slug: 'gabionas', stamp: 'JAN 2026', kicker: 'E-Commerce · Garten & Outdoor', title: 'Gabiona: +27 % Umsatz und +33 % durchschnittlicher Bestellwert bei gleichem Budget', deck: 'Google Shopping und dynamisches Remarketing in fünf europäischen Märkten, mit demselben Google-Ads-Budget wie im Vorjahr.', result: { num: '+27 %', label: 'Umsatz bei gleichem Budget' }, variant: 'is-violet' },
-      { slug: 'primundus', stamp: 'DEZ 2025', kicker: 'Gesundheit · Regionale Pflege', title: 'PRIMUNDUS: regionales SEO steigerte Anfragen auf 4,2x in neun Monaten', deck: 'Eine Local-First-SEO-Strategie für einen deutschen Pflegeanbieter — stadtweise Seiten, Vertrauenssignale und Inhalte, die wirklich helfen.', result: { num: '4,2x', label: 'Qualifizierte Pflegeanfragen' }, variant: 'is-pink' },
-      { slug: 'preo', stamp: 'OKT 2025', kicker: 'B2B SaaS · Software-Wiederverkauf', title: 'PREO Software AG: Brand-Suchanfragen in zwölf Monaten verdreifacht', deck: 'Ein B2B-SEO-Programm für einen Kategorie-Schöpfer: nicht „für Keywords ranken", sondern „der Name werden, den Käufer eintippen".', result: { num: '3,1x', label: 'Branded Search Volume' }, variant: 'is-yellow' },
-      { slug: 'energy-utility', stamp: 'JUL 2025', kicker: 'Energie · B2B-Versorger', title: 'B2B-Energieversorger: 5,2x mehr Sales-Qualified Leads aus der organischen Suche', deck: 'Ein geduldiges, technisches SEO-Programm für einen deutschen Energieversorger — für Käufer gebaut, die zwölf Monate recherchieren, bevor sie etwas unterschreiben.', result: { num: '5,2x', label: 'Sales-Qualified Leads' }, variant: 'is-blue' },
-      { slug: 'vc-investor', stamp: 'MAI 2025', kicker: 'Finance · Venture Capital', title: 'VC-Investor: 312 % mehr qualifizierte Event-Anmeldungen via LinkedIn', deck: 'LinkedIn-Marketing für einen Venture-Capital-Fonds — Awareness, Consideration und eine einzige hochwertige Conversion: Gründer, die sich für Invitation-Only-Events anmelden.', result: { num: '+312 %', label: 'Qualifizierte Event-Anmeldungen' }, variant: 'is-mint' },
-      { slug: 'automotive', stamp: 'FEB 2025', kicker: 'Automotive · Brand', title: 'Automobilhersteller: Brand-Awareness-Kampagne steigerte Kaufabsicht um 38 %', deck: 'Eine Meta + Instagram-Brand-Kampagne für einen großen europäischen Automobilhersteller — mit Brand-Lift-Studie, die bewies, dass sie funktioniert hat.', result: { num: '+38 %', label: 'Kaufabsichts-Lift' }, variant: 'is-slate' },
-      { slug: 'luxaflex', stamp: 'NOV 2024', kicker: 'Einzelhandel · Sonnenschutz', title: 'Luxaflex Händlernetz: Performance-Marketing über 60+ Franchisenehmer skaliert', deck: 'Ein Multi-Location-Performance-Marketing-System für das europäische Luxaflex-Händlernetz — zentrale Qualitätssicherung, lokale Relevanz.', result: { num: '+184 %', label: 'Filialbesuche netzwerkweit' }, variant: 'is-orange' },
+      { slug: 'primundus', stamp: 'DEZ 2025', kicker: 'Gesundheit · Regionale Pflege', title: 'PRIMUNDUS: +535 % Impressionen und +182 % Klicks durch regionales SEO', deck: 'Eine Local-First-SEO-Strategie für einen deutschen Pflegeanbieter — stadtweise Seiten, Vertrauenssignale und Inhalte, die wirklich helfen.', result: { num: '+535 %', label: 'Impressionen, letzte 6 Monate vs. Vorperiode' }, variant: 'is-pink' },
+      { slug: 'preo', stamp: 'OKT 2025', kicker: 'B2B SaaS · Software-Wiederverkauf', title: 'PREO Software AG: +72 % organische Klicks und +143 % Seite-1-Keywords', deck: 'Ein B2B-SEO-Programm für einen Kategorie-Schöpfer: nicht „für Keywords ranken", sondern „der Name werden, den Käufer eintippen".', result: { num: '+72,2 %', label: 'Organische Klicks YoY' }, variant: 'is-yellow' },
+      { slug: 'energy-utility', stamp: 'JUL 2025', kicker: 'Energie · B2B-Versorger', title: 'B2B-Energieversorger: +31 % organische Impressionen und +52 % Paid-Search-Conversions', deck: 'Ein geduldiges, technisches SEO-Programm für einen deutschen Energieversorger — für Käufer gebaut, die zwölf Monate recherchieren, bevor sie etwas unterschreiben.', result: { num: '+31 %', label: 'Organische Impressionen YoY' }, variant: 'is-blue' },
+      { slug: 'vc-investor', stamp: 'MAI 2025', kicker: 'Finance · Venture Capital', title: 'VC-Investor: +50 % View-through-Rate und −48 % CPM gegenüber LinkedIn-Benchmarks', deck: 'LinkedIn-Marketing für einen Venture-Capital-Fonds — Awareness, Consideration und eine einzige hochwertige Conversion: Gründer, die sich für Invitation-Only-Events anmelden.', result: { num: '+50 %', label: 'Video-View-through-Rate über LinkedIns globalem Benchmark' }, variant: 'is-mint' },
+      { slug: 'automotive', stamp: 'FEB 2025', kicker: 'Automotive · Brand', title: 'Automobilhersteller: +9,4 % Werbeerinnerung und −68 % Kosten pro Landingpage-Aufruf auf Meta', deck: 'Eine Meta + Instagram-Brand-Kampagne für einen großen europäischen Automobilhersteller — mit Brand-Lift-Studie, die bewies, dass sie funktioniert hat.', result: { num: '+9,4 %', label: 'Geschätzter Werbeerinnerungslift' }, variant: 'is-slate' },
+      { slug: 'luxaflex', stamp: 'NOV 2024', kicker: 'Einzelhandel · Sonnenschutz', title: 'Luxaflex Händlernetz: −93 % Kosten pro Lead und +3.191 % Kontaktanfragen', deck: 'Ein Multi-Location-Performance-Marketing-System für das europäische Luxaflex-Händlernetz — zentrale Qualitätssicherung, lokale Relevanz.', result: { num: '+3.191 %', label: 'Wachstum monatlicher Kontaktanfragen über drei Jahre' }, variant: 'is-orange' },
     ],
   },
 

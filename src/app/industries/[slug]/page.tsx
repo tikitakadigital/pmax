@@ -66,16 +66,18 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         </section>
 
         {/* STATS */}
-        <section className="container" style={{ padding: '48px 0' }}>
-          <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
-            {detail.stats.map(({ num, label }) => (
-              <li key={label} className="stat">
-                <span className="stat-num">{num}</span>
-                <span className="stat-label">{label}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
+        {detail.stats.length > 0 && (
+          <section className="container" style={{ padding: '48px 0' }}>
+            <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
+              {detail.stats.map(({ num, label }) => (
+                <li key={label} className="stat">
+                  <span className="stat-num">{num}</span>
+                  <span className="stat-label">{label}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* PROSE */}
         <section className="section">

@@ -161,10 +161,6 @@ export default function GoogleAdsAgenturSpanienPage() {
         <section className="container" style={{ padding: '48px 0' }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
-              <span className="stat-num">€8,4M</span>
-              <span className="stat-label">jährliches Google-Ads-Mediabudget über aktive Konten</span>
-            </li>
-            <li className="stat">
               <span className="stat-num">4</span>
               <span className="stat-label">Sprachen — Spanisch, Deutsch, Englisch, Katalanisch</span>
             </li>

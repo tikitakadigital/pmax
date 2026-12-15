@@ -18,7 +18,7 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   title: 'Marketing Agentur Mallorca — Festpreis, Calvià | pmax',
-  description: 'pmax (PMax Online S.L.) ist eine Performance-Marketing-Agentur in Calvià, Mallorca. Google Ads, Meta, SEO und KI-Suche für deutsch- und englischsprachige Unternehmen. Feste monatliche Pauschale, nie Prozent vom Mediabudget. 93 % Kundenbindungsrate.',
+  description: 'pmax (PMax Online S.L.) ist eine Performance-Marketing-Agentur in Calvià, Mallorca. Google Ads, Meta, SEO und KI-Suche für deutsch- und englischsprachige Unternehmen. Feste monatliche Pauschale, nie Prozent vom Mediabudget. Mindestlaufzeit drei Monate, danach monatlich.',
   robots: 'index,follow,max-image-preview:large',
   alternates: {
     canonical: 'https://pmax.online/de/marketing-agentur-mallorca/',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'Marketing Agentur auf Mallorca — pmax',
-    description: 'Performance-Marketing-Agentur in Calvià, Mallorca. Google Ads, Meta, SEO und KI-Suche. Festpreis, 93 % Kundenbindungsrate.',
+    description: 'Performance-Marketing-Agentur in Calvià, Mallorca. Google Ads, Meta, SEO und KI-Suche. Festpreis, nie Prozent vom Mediabudget.',
     url: 'https://pmax.online/de/marketing-agentur-mallorca/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: 'Wie lange dauert es, bis Marketing Ergebnisse zeigt?',
-    a: 'Paid-Kanäle bewegen sich in Wochen — Google Ads und Meta können innerhalb von Tagen nach dem Launch Leads generieren, wenn das Account korrekt aufgebaut ist. SEO kompoundiert ab etwa Monat drei, mit messbarem organischem Wachstum ab Monat sechs. KI-Suchsichtbarkeit (Auftreten in ChatGPT, Perplexity, Gemini) baut sich über Quartale auf, da Entity- und Authority-Signale Zeit brauchen. Den ehrlichen Zeitplan für Ihre spezifische Branche nennen wir Ihnen im ersten Gespräch.',
+    a: 'Paid-Kanäle bewegen sich in Wochen — Google Ads und Meta können innerhalb von Tagen nach dem Launch Leads generieren, wenn das Account korrekt aufgebaut ist. SEO baut sich über Monate auf, nicht über Wochen. KI-Suchsichtbarkeit (Auftreten in ChatGPT, Perplexity, Gemini) baut sich über Quartale auf, da Entity- und Authority-Signale Zeit brauchen. Den ehrlichen Zeitplan für Ihre spezifische Branche nennen wir Ihnen im ersten Gespräch.',
   },
   {
     q: 'Was unterscheidet Sie von einer Agentur auf dem spanischen Festland?',
@@ -165,14 +165,6 @@ export default function MarketingAgenturMallorcaPage() {
 
         <section className="container" style={{ padding: '48px 0' }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
-            <li className="stat">
-              <span className="stat-num">93&nbsp;%</span>
-              <span className="stat-label">Zwölf-Monats-Kundenbindungsrate</span>
-            </li>
-            <li className="stat">
-              <span className="stat-num">€8,4M</span>
-              <span className="stat-label">jährlich verwaltetes Paid-Media-Budget über aktive Accounts</span>
-            </li>
             <li className="stat">
               <span className="stat-num">Calvià</span>
               <span className="stat-label">unser Standort — 20 Minuten von Palma, auf der Insel seit 2019</span>
@@ -282,8 +274,8 @@ export default function MarketingAgenturMallorcaPage() {
                 <p>
                   Marketing funktioniert nicht über Nacht, und jede Agentur, die das behauptet,
                   lügt entweder oder verkauft Ihnen etwas mit kurzen Beinen. Paid-Kanäle bewegen
-                  sich in Wochen. SEO baut sich ab dem dritten Monat auf. KI-Suchsichtbarkeit wächst
-                  über Quartale. Die Unternehmen, mit denen wir drei oder vier Jahre
+                  sich in Wochen. SEO baut sich über Monate auf. KI-Suchsichtbarkeit wächst
+                  über Quartale. Die Unternehmen, mit denen wir über Jahre
                   zusammenarbeiten, erzielen dramatisch bessere Ergebnisse als diejenigen, die
                   uns nach 90 Tagen messen. Wenn dieser Zeitrahmen für Sie nicht funktioniert,
                   sind wir wahrscheinlich nicht der richtige Partner — und wir sagen das im

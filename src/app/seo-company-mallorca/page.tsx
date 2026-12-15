@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: 'How long does SEO take to work for a Mallorca business?',
-    a: 'Technical fixes can move local rankings in a few weeks. A Google Business Profile, optimised properly with reviews, can enter the local pack within one to two months. Compounding organic growth from content typically shows from month six. Anyone guaranteeing a number-one ranking faster is either fibbing or doing something that gets you penalised later.',
+    a: 'Technical fixes can move local rankings in a few weeks. A Google Business Profile, optimised properly with reviews, usually reaches the local pack sooner than content does. Compounding organic growth from content takes months, not weeks. Anyone guaranteeing a number-one ranking faster is either fibbing or doing something that gets you penalised later.',
   },
   {
     q: 'Do you rank businesses in German and Spanish, not just English?',
@@ -138,10 +138,6 @@ export default function SeoCompanyMallorcaPage() {
               <span className="stat-label">languages we rank Mallorca businesses in</span>
             </li>
             <li className="stat">
-              <span className="stat-num">+218%</span>
-              <span className="stat-label">median non-brand organic clicks in 12 months</span>
-            </li>
-            <li className="stat">
               <span className="stat-num">Calvià</span>
               <span className="stat-label">our base — 20 minutes from Palma</span>
             </li>
@@ -224,8 +220,8 @@ export default function SeoCompanyMallorcaPage() {
                 <div className="prose-callout-kicker">The honest version</div>
                 <p>
                   SEO is not magic and it is not instant. Technical fixes move things in weeks; a
-                  Google Business Profile can enter the local pack in a month or two; content compounds
-                  from around month six. Anyone promising you a guaranteed number-one ranking next week
+                  Google Business Profile can reach the local pack sooner; content compounds over
+                  months. Anyone promising you a guaranteed number-one ranking next week
                   is either fibbing or about to get you penalised. We would rather tell you the truth
                   and keep you for five years.
                 </p>

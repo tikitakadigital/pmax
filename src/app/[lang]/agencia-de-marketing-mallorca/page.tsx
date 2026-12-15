@@ -18,7 +18,7 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   title: 'Agencia de marketing digital en Mallorca | pmax',
-  description: 'pmax es la agencia de marketing digital en Calvià, Mallorca. Google Ads, Meta, SEO y búsqueda con IA para empresas en la isla y marcas europeas. Tarifa mensual fija, 93 % de retención de clientes a doce meses.',
+  description: 'pmax es la agencia de marketing digital en Calvià, Mallorca. Google Ads, Meta, SEO y búsqueda con IA para empresas en la isla y marcas europeas. Tarifa mensual fija, sin porcentaje de la inversión. Permanencia mínima de tres meses, después mes a mes.',
   robots: 'index,follow,max-image-preview:large',
   alternates: {
     canonical: 'https://pmax.online/es/agencia-de-marketing-mallorca/',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'Agencia de Marketing Digital en Mallorca — pmax',
-    description: 'Agencia de marketing digital en Calvià, Mallorca. Google Ads, Meta, SEO y búsqueda con IA. Tarifa fija, 93 % de retención.',
+    description: 'Agencia de marketing digital en Calvià, Mallorca. Google Ads, Meta, SEO y búsqueda con IA. Tarifa fija, sin porcentaje de la inversión.',
     url: 'https://pmax.online/es/agencia-de-marketing-mallorca/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: '¿Cuánto tarda el marketing en dar resultados?',
-    a: 'Los canales de pago se mueven en semanas — Google Ads y Meta pueden generar leads en días si la cuenta está bien configurada. El SEO se acumula desde el mes tres, con crecimiento orgánico visible hacia el mes seis. La visibilidad en búsqueda con IA (aparecer en ChatGPT, Perplexity, Gemini) se construye durante trimestres a medida que se acumulan señales de entidad y autoridad. El plazo honesto para tu categoría específica te lo decimos en la primera llamada.',
+    a: 'Los canales de pago se mueven en semanas — Google Ads y Meta pueden generar leads en días si la cuenta está bien configurada. El SEO se acumula a lo largo de meses, no de semanas. La visibilidad en búsqueda con IA (aparecer en ChatGPT, Perplexity, Gemini) se construye durante trimestres a medida que se acumulan señales de entidad y autoridad. El plazo honesto para tu categoría específica te lo decimos en la primera llamada.',
   },
   {
     q: '¿En qué os diferenciáis de una agencia de la península?',
@@ -171,14 +171,6 @@ export default function AgenciaDeMarketingMallorcaPage() {
         <section className="container" style={{ padding: '48px 0' }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
-              <span className="stat-num">93&nbsp;%</span>
-              <span className="stat-label">tasa de retención de clientes a doce meses</span>
-            </li>
-            <li className="stat">
-              <span className="stat-num">8,4M&nbsp;€</span>
-              <span className="stat-label">inversión publicitaria gestionada anualmente en cuentas activas</span>
-            </li>
-            <li className="stat">
               <span className="stat-num">Calvià</span>
               <span className="stat-label">nuestra base — 20 minutos de Palma, en la isla desde 2019</span>
             </li>
@@ -201,7 +193,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
                 Una agencia de marketing digital en Mallorca gestiona los canales de pago y orgánicos — Google Ads, Meta, SEO, búsqueda con IA — que generan leads, reservas y ventas para negocios en la isla. pmax (PMax Online S.L.) es una agencia de marketing digital con sede en Calvià, Mallorca, especializada en Google Ads, Meta, SEO, visibilidad en IA (GEO) y analítica. Trabajamos en inglés, alemán y español — el trío de idiomas que domina el mercado comprador de la isla — con una tarifa mensual fija y sin porcentaje sobre la inversión publicitaria.
               </p>
               <p>
-                Los resultados en activos: +365 % de ingresos orgánicos en ocho meses para LEDXpress, −93 % de coste por lead en el primer trimestre para Unísono, y una tasa de retención de clientes del 93 % a doce meses. No son cifras de un deck — están en nuestros casos de estudio con los números por delante.
+                Los resultados en activos: +365 % de ingresos gracias al SEO en ocho meses para LEDXpress y +183 % de clics en el número de teléfono para Unisono Luxury Homes. No son cifras de un deck — están en nuestros casos de estudio con los números por delante.
               </p>
               <p>
                 Mallorca no es un mercado de marketing sencillo. Hay cuatro poblaciones de
@@ -242,7 +234,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
               <ul>
                 <li><strong>Hostelería y alquiler de villas</strong> — hoteles, alquileres boutique y agencias de villas. Campañas multilingüe para un mercado que pica fuerte en verano y se silencia en enero.</li>
                 <li><strong>Inmobiliaria</strong> — agencias que atienden a compradores de habla alemana e inglesa que buscan propiedades en la isla en su propio idioma. Más en nuestro <Link href="/es/industries/real-estate/">playbook de marketing inmobiliario</Link>.</li>
-                <li><strong>Náutica y yachting</strong> — empresas de charter con ventanas de reserva largas y una base de clientes genuinamente global. Campañas en ocho idiomas, remarketing de 90 días.</li>
+                <li><strong>Náutica y yachting</strong> — empresas de charter con ventanas de reserva largas y una base de clientes genuinamente global. Campañas multilingües, remarketing de 90 días.</li>
                 <li><strong>Salud y estética</strong> — clínicas en Palma y Calvià que atienden a pacientes internacionales que investigan en varios idiomas antes de contactar.</li>
                 <li><strong>Servicios profesionales</strong> — abogados, arquitectos, asesores fiscales y consultores para la comunidad expatriada de Mallorca en alemán e inglés.</li>
                 <li><strong>E-commerce</strong> — marcas mallorquinas que venden a Alemania, Reino Unido y el resto de Europa. SEO multilingüe, Shopping y Performance Max.</li>
@@ -271,9 +263,9 @@ export default function AgenciaDeMarketingMallorcaPage() {
                 <p>
                   El marketing no funciona de la noche a la mañana, y cualquier agencia que
                   diga lo contrario miente o te vende algo sin recorrido. Los canales de pago
-                  se mueven en semanas. El SEO se acumula desde el mes tres. La visibilidad
+                  se mueven en semanas. El SEO se acumula a lo largo de meses. La visibilidad
                   en búsqueda con IA se construye durante trimestres. Los negocios con los que
-                  trabajamos tres o cuatro años obtienen resultados dramáticamente mejores que
+                  trabajamos durante años obtienen resultados dramáticamente mejores que
                   los que nos miden a los noventa días. Si ese plazo no te funciona, probablemente
                   no somos el partner adecuado — y lo decimos en la primera llamada.
                 </p>
