@@ -234,7 +234,7 @@ export const es = {
       },
       {
         q: '¿Cuánto duran los contratos con pmax?',
-        a: 'Los contratos iniciales son de 6 meses. Después se renuevan mensualmente con un período de preaviso de 60 días. Nuestra tasa de retención a 12 meses es del 93 %, pero nunca retenemos a nadie más de lo que es justo. Si no estamos entregando, deberías poder irte sin problema.',
+        a: 'La permanencia mínima es de tres meses. Después, el contrato se renueva mes a mes. Nuestra tasa de retención a 12 meses es del 93 %, pero nunca retenemos a nadie más de lo que es justo. Si no estamos entregando, deberías poder irte sin problema.',
       },
     ],
     serviceItems: [

@@ -271,7 +271,7 @@ export const de = {
       },
       {
         q: 'Wie lange dauern pmax-Verträge?',
-        a: 'Erstverträge laufen 6 Monate. Danach verlängern sie sich monatlich mit einer Kündigungsfrist von 60 Tagen. Unsere 12-Monats-Bindungsrate liegt bei 93 % — aber wir halten niemanden länger als fair. Wenn wir nicht liefern, sollten Sie problemlos gehen können.',
+        a: 'Die Mindestlaufzeit beträgt drei Monate. Danach ist der Vertrag monatlich kündbar. Unsere 12-Monats-Bindungsrate liegt bei 93 % — aber wir halten niemanden länger als fair. Wenn wir nicht liefern, sollten Sie problemlos gehen können.',
       },
     ],
     serviceItems: [

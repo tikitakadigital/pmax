@@ -18,7 +18,7 @@ const faqs = [
   { q: 'What size of business does pmax typically work with?', a: 'Every size. Some of our best work has been for small Mallorca businesses doing their first proper Google or Meta campaigns. We also run programmes for European brands spending six figures a month on media. What matters more than your budget is whether the work can actually move your business — we will tell you honestly on the first call.' },
   { q: 'Do you charge a percentage of media spend?', a: 'No. We charge flat monthly retainers. We believe percentage-of-spend creates the wrong incentives — agencies recommending higher budgets to grow their own revenue. A flat fee aligns us with what is genuinely right for your business, which sometimes means recommending you spend less, not more.' },
   { q: 'Where is pmax based and which markets do you serve?', a: 'We are based in Calvià, Mallorca, Spain, with the majority of our 14-person team in our Mallorca office. We work in English, German and Spanish, serving clients across the DACH region, Iberia, the UK, Benelux and the Nordics. About 60% of our clients are German-speaking, 25% English-speaking, 15% Spanish-speaking.' },
-  { q: 'How long are pmax retainers?', a: 'Initial retainers are 6 months. After that, contracts roll month-to-month with a 60-day notice period either way. Our 12-month retention rate is 93%, but we never lock clients in beyond what is fair — if we are not delivering, you should be able to leave easily.' },
+  { q: 'How long are pmax retainers?', a: 'The minimum term is three months. After that, contracts roll month to month. Our 12-month retention rate is 93%, but we never lock clients in beyond what is fair — if we are not delivering, you should be able to leave easily.' },
 ]
 
 const jsonLd = [
