@@ -49,7 +49,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
         </section>
 
         <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
-          <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
+          <ul className="stats stats-short reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             {a.stats.map(s => (
               <li key={s.num} className="stat"><span className="stat-num">{s.num}</span><span className="stat-label">{s.label}</span></li>
             ))}
@@ -117,7 +117,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
               </div>
 
               <div className="reveal" style={{ border: '1px solid var(--color-ultraviolet)', borderRadius: 'var(--radius-card)', padding: 28 }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: 'var(--color-ultraviolet)', marginBottom: 14 }}>{a.startTitle}</div>
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#a48bff', marginBottom: 14 }}>{a.startTitle}</div>
                 <p style={{ fontFamily: 'var(--font-sans)', fontSize: 14, lineHeight: 1.6, color: '#e9e9e9', margin: '0 0 18px' }}>{a.startDeck}</p>
                 <Link href={`${p}/contact/`} className="btn-primary" style={{ display: 'flex', justifyContent: 'center' }}>
                   {a.startCta} <span className="arrow" aria-hidden="true">→</span>

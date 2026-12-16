@@ -1,7 +1,7 @@
 {
   "/": {
-    "date": "2026-12-15",
-    "hash": "feea70090d0fc9ed"
+    "date": "2026-12-16",
+    "hash": "e4c1e86c07543f08"
   },
   "/about/": {
     "date": "2026-12-15",
@@ -20,8 +20,8 @@
     "hash": "972953d4bbe8c0ea"
   },
   "/de/": {
-    "date": "2026-12-15",
-    "hash": "8b0fb3080900b95a"
+    "date": "2026-12-16",
+    "hash": "4aa4b7ffaf4e594b"
   },
   "/de/about/": {
     "date": "2026-12-15",
@@ -112,8 +112,8 @@
     "hash": "80e7241fa7602ea5"
   },
   "/de/services/": {
-    "date": "2026-12-15",
-    "hash": "2234d83aca7e5515"
+    "date": "2026-12-16",
+    "hash": "7935abc96831658a"
   },
   "/de/services/ai-visibility/": {
     "date": "2026-12-16",
@@ -152,8 +152,8 @@
     "hash": "002348830b53efcc"
   },
   "/es/": {
-    "date": "2026-12-15",
-    "hash": "42ca603589da234c"
+    "date": "2026-12-16",
+    "hash": "ed1b426b82ad29d4"
   },
   "/es/about/": {
     "date": "2026-12-15",
@@ -244,8 +244,8 @@
     "hash": "16a2e7a53c6d9497"
   },
   "/es/services/": {
-    "date": "2026-12-15",
-    "hash": "253c17b15aaa1dd6"
+    "date": "2026-12-16",
+    "hash": "f846862afb217363"
   },
   "/es/services/ai-visibility/": {
     "date": "2026-12-16",
@@ -356,8 +356,8 @@
     "hash": "778438089c97f4a9"
   },
   "/services/": {
-    "date": "2026-12-15",
-    "hash": "fa8c427e74ab55ca"
+    "date": "2026-12-16",
+    "hash": "9cb3b4be31934455"
   },
   "/services/ai-visibility/": {
     "date": "2026-12-16",

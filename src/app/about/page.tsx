@@ -80,7 +80,7 @@ export default function AboutPage() {
         </section>
 
         <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
-          <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
+          <ul className="stats stats-short reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             {stats.map(s => (
               <li key={s.num} className="stat">
                 <span className="stat-num">{s.num}</span>
@@ -356,7 +356,7 @@ export default function AboutPage() {
               </div>
 
               <div className="reveal" style={{ border: '1px solid var(--color-ultraviolet)', borderRadius: 'var(--radius-card)', padding: 28 }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: 'var(--color-ultraviolet)', marginBottom: 14 }}>
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#a48bff', marginBottom: 14 }}>
                   Start a project
                 </div>
                 <p style={{ fontFamily: 'var(--font-sans)', fontSize: 14, lineHeight: 1.6, color: '#e9e9e9', margin: '0 0 18px' }}>
