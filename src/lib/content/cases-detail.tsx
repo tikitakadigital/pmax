@@ -63,7 +63,7 @@ export const caseDetails: CaseDetail[] = [
       <>
         <div className="case-brief">
           <p><em>Work led by our founder, Philipp Enders, in 2020, before pmax was founded.</em></p>
-          <p>One of the original all-wheel-drive manufacturers — 65+ years building durable, high-performance SUVs — wanted to use Meta&rsquo;s scale to stay in the mind of in-market car buyers across multiple model lines. The brief was awareness, but the CMO wanted it measured properly: not impressions and reach, but whether the ads actually changed what people remembered.</p>
+          <p>One of the original all-wheel-drive manufacturers — 65+ years building durable, high-performance SUVs — wanted to use Meta’s scale to stay in the mind of in-market car buyers across multiple model lines. The brief was awareness, but the CMO wanted it measured properly: not impressions and reach, but whether the ads actually changed what people remembered.</p>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
@@ -75,7 +75,7 @@ export const caseDetails: CaseDetail[] = [
           <h2>Ask the right questions, then test</h2>
           <p>The work started as a process, not a media plan. We wrote down the questions that actually mattered and then designed tests to answer them:</p>
           <ul>
-            <li>What kind of content does this audience already engage with on Jaguar Land Rover&rsquo;s organic Facebook and Instagram pages — comments, likes, shares?</li>
+            <li>What kind of content does this audience already engage with on Jaguar Land Rover’s organic Facebook and Instagram pages — comments, likes, shares?</li>
             <li>Which ad formats outperform — video, single image, carousel, dynamic ads?</li>
             <li>Which bidding option delivers the cheapest reliable ad recall lift?</li>
             <li>How do interest-based audiences compare to broader behavioural ones at scale?</li>
@@ -85,13 +85,13 @@ export const caseDetails: CaseDetail[] = [
         <section className="case-chapter">
           <span className="case-chapter-num">03</span>
           <h2>The creative system</h2>
-          <p>Jaguar Land Rover&rsquo;s creative agency produced the video and photography. We translated it into a working ad library across Facebook feed, Instagram feed and Instagram Stories — built to perform in the placements where buyers actually scroll, not just look good in deck previews.</p>
+          <p>Jaguar Land Rover’s creative agency produced the video and photography. We translated it into a working ad library across Facebook feed, Instagram feed and Instagram Stories — built to perform in the placements where buyers actually scroll, not just look good in deck previews.</p>
           <p>The campaigns targeted potential adult car buyers aged 25 and over, then we narrowed inside that as audiences proved themselves. Interest targeting was used to layer on people with adjacent passions — outdoor sports, premium automotive content, off-road communities — so the spend leaned toward people whose lives match the product, not just demographic proxies.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
           <h2>Automatic placements, deliberate split</h2>
-          <p>We let Meta&rsquo;s automatic placements do their job for efficiency, but the spend ended up roughly 60/40 in favour of Facebook — which matched where ad recall was cheapest to buy, not where the platform&rsquo;s defaults wanted to push us. The Facebook and Instagram campaigns also slotted into Jaguar Land Rover&rsquo;s wider integrated launch alongside TV, print, out-of-home and other digital — so the brand-lift study captured cross-channel halo rather than penalising us for it.</p>
+          <p>We let Meta’s automatic placements do their job for efficiency, but the spend ended up roughly 60/40 in favour of Facebook — which matched where ad recall was cheapest to buy, not where the platform’s defaults wanted to push us. The Facebook and Instagram campaigns also slotted into Jaguar Land Rover’s wider integrated launch alongside TV, print, out-of-home and other digital — so the brand-lift study captured cross-channel halo rather than penalising us for it.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">05</span>
@@ -138,9 +138,9 @@ export const caseDetails: CaseDetail[] = [
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
-          <h2>The discovery: &ldquo;Rome wasn&rsquo;t built in a day&rdquo;</h2>
+          <h2>The discovery: “Rome wasn’t built in a day”</h2>
           <p>A familiar idea inside any large enterprise — less familiar to the agile, smaller agencies that partner with them. Lifting organic for this utility required more than metadata clean-up, mobile-friendliness fixes and Core Web Vitals remediation. It required patience and relationship-building as much as technical SEO skill.</p>
-          <p>We weren&rsquo;t initially briefed to advise on content changes or on-page optimisation. But any good B2B SEO partner knows technical correctness alone doesn&rsquo;t move the chart — good content and a strong user experience do. So we expanded the scope of the conversation, slowly, through trust earned issue by issue.</p>
+          <p>We weren’t initially briefed to advise on content changes or on-page optimisation. But any good B2B SEO partner knows technical correctness alone doesn’t move the chart — good content and a strong user experience do. So we expanded the scope of the conversation, slowly, through trust earned issue by issue.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">03</span>
@@ -173,12 +173,12 @@ export const caseDetails: CaseDetail[] = [
         </section>
         <div className="case-callout">
           <span className="case-callout-kicker">Client testimonial</span>
-          <p>&ldquo;We can only speak positively about working with pmax. They took over Google Ads, Bing and LinkedIn ads, and ran combined cross-channel campaigns alongside that. We&rsquo;re a pure-B2B energy supplier, so not a simple environment. Philipp ran a very deliberate audience analysis and we were able to generate some very interesting leads. The collaboration was a pleasure. Even when things got hot, he was always reachable and delivered — including spontaneous ideas — in a way that more than satisfied us.&rdquo;</p>
+          <p>“We can only speak positively about working with pmax. They took over Google Ads, Bing and LinkedIn ads, and ran combined cross-channel campaigns alongside that. We’re a pure-B2B energy supplier, so not a simple environment. Philipp ran a very deliberate audience analysis and we were able to generate some very interesting leads. The collaboration was a pleasure. Even when things got hot, he was always reachable and delivered — including spontaneous ideas — in a way that more than satisfied us.”</p>
           <span className="case-callout-attr">— Marketing lead, B2B energy supplier (Germany)</span>
         </div>
         <div className="case-takeaway">
           <span className="case-takeaway-kicker">What made it work</span>
-          <p>Being a good partner means wearing many hats — many that don&rsquo;t fit, many you&rsquo;re not used to, many that frankly are somebody else&rsquo;s hat. It means taking the call at 5:30pm on a Friday, holding a one-hour discussion on something you weren&rsquo;t briefed for, and understanding that people inside large organisations often need to clear many hurdles to move anything forward. Patience, understanding, and the steady building of good relationships. That&rsquo;s what makes the chart move when the brief is &ldquo;rank this regulated, listed, complex business&rdquo;.</p>
+          <p>Being a good partner means wearing many hats — many that don’t fit, many you’re not used to, many that frankly are somebody else’s hat. It means taking the call at 5:30pm on a Friday, holding a one-hour discussion on something you weren’t briefed for, and understanding that people inside large organisations often need to clear many hurdles to move anything forward. Patience, understanding, and the steady building of good relationships. That’s what makes the chart move when the brief is “rank this regulated, listed, complex business”.</p>
         </div>
       </>
     ),
@@ -190,7 +190,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Free 30-minute B2B consultation',
       headline: 'Got a complex, regulated, slow-moving B2B brief?',
-      deck: 'Tell us about your business, your stakeholder map, your current search performance. We&rsquo;ll send back a one-page diagnosis — including the parts the SEO audit usually doesn&rsquo;t cover.',
+      deck: 'Tell us about your business, your stakeholder map, your current search performance. We’ll send back a one-page diagnosis — including the parts the SEO audit usually doesn’t cover.',
       topic: 'b2b-audit',
       ctaLabel: 'Request a consultation',
     },
@@ -213,7 +213,7 @@ export const caseDetails: CaseDetail[] = [
     prose: (
       <>
         <div className="case-brief">
-          <p>Gabiona is a German manufacturer and online retailer of gabion products — baskets, fences, walls and accessories used in landscaping, garden design, erosion control and architecture. They sell across Europe, but Germany is the home market and absorbs most of the brand&rsquo;s internal resources. Our brief covered everything outside the home market: the markets with lower internal priority, the harder economics, and the same budget we&rsquo;d had the year before.</p>
+          <p>Gabiona is a German manufacturer and online retailer of gabion products — baskets, fences, walls and accessories used in landscaping, garden design, erosion control and architecture. They sell across Europe, but Germany is the home market and absorbs most of the brand’s internal resources. Our brief covered everything outside the home market: the markets with lower internal priority, the harder economics, and the same budget we’d had the year before.</p>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
@@ -226,19 +226,19 @@ export const caseDetails: CaseDetail[] = [
           <h2>The two levers: Google Shopping and dynamic remarketing</h2>
           <p>We made an early call to concentrate on two channels rather than spread the budget thin across the whole Google estate. Shopping for new demand. Dynamic remarketing for the buyers Shopping had already introduced to the brand. Search picked up the gap in between.</p>
           <h3>Google Shopping — the primary revenue driver</h3>
-          <p>Smart Shopping was the workhorse. We worked closely with the brand to identify the product lines and category-level opportunities that justified the heaviest budget allocation — not by gut feel, but by structured market research into where the cross-border demand actually was. Targeted bidding was layered onto profitable product segments so the algorithm wasn&rsquo;t spending equally across the catalogue.</p>
+          <p>Smart Shopping was the workhorse. We worked closely with the brand to identify the product lines and category-level opportunities that justified the heaviest budget allocation — not by gut feel, but by structured market research into where the cross-border demand actually was. Targeted bidding was layered onto profitable product segments so the algorithm wasn’t spending equally across the catalogue.</p>
           <h3>Dynamic remarketing — closing the gap</h3>
-          <p>Gabions are not an impulse purchase. The deliberation cycle is long, the basket is large, and most buyers come back to the site multiple times before they decide. Dynamic remarketing gave us the touch-points to bring those returning buyers back to the exact products they&rsquo;d already viewed — not generic brand creative, the actual SKU. That is where the AOV lift came from.</p>
+          <p>Gabions are not an impulse purchase. The deliberation cycle is long, the basket is large, and most buyers come back to the site multiple times before they decide. Dynamic remarketing gave us the touch-points to bring those returning buyers back to the exact products they’d already viewed — not generic brand creative, the actual SKU. That is where the AOV lift came from.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">03</span>
           <h2>Audience strategy: built on real user behaviour</h2>
-          <p>To get display remarketing to actually pay back, we built customer lists inside Google Analytics that mapped to where each user was in the decision cycle, not just &ldquo;visited the site in the last 30 days&rdquo;. Then we used the market research to position remarketing creative at the moments along the user journey where intent was rising.</p>
+          <p>To get display remarketing to actually pay back, we built customer lists inside Google Analytics that mapped to where each user was in the decision cycle, not just “visited the site in the last 30 days”. Then we used the market research to position remarketing creative at the moments along the user journey where intent was rising.</p>
           <p>The goal was straightforward: maximise touch-points without burning frequency. Keep prospects in the journey as long as possible. Hand them off to Shopping when they were ready to close.</p>
         </section>
         <div className="case-quote">
-          <blockquote>&ldquo;We&rsquo;ve been working with the team for some time and are very happy with the results. Philipp is a thoughtful, knowledgeable partner across everything performance marketing — which is exactly why we&rsquo;re continuing the partnership.&rdquo;</blockquote>
-          <cite>Nelson Vollertsen &middot; Ibendahl &amp; Thomsen GmbH</cite>
+          <blockquote>“We’ve been working with the team for some time and are very happy with the results. Philipp is a thoughtful, knowledgeable partner across everything performance marketing — which is exactly why we’re continuing the partnership.”</blockquote>
+          <cite>Nelson Vollertsen · Ibendahl &amp; Thomsen GmbH</cite>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
@@ -246,10 +246,10 @@ export const caseDetails: CaseDetail[] = [
           <p>Across the year, with no increase in budget, the work delivered three things that compound:</p>
           <ul>
             <li><strong>+79% clicks YoY</strong> — the structural Shopping and bidding work made each euro reach noticeably more buyers.</li>
-            <li><strong>+27% revenue YoY</strong> — the additional clicks weren&rsquo;t cheap traffic; they converted.</li>
+            <li><strong>+27% revenue YoY</strong> — the additional clicks weren’t cheap traffic; they converted.</li>
             <li><strong>+33% average order value YoY</strong> — remarketing did its job. People came back, bought more per order, and the deliberation cycle stopped being a leak.</li>
           </ul>
-          <p>For a category where the home market gets the website, the offers and the trust signals, that is what good Google Ads execution can do for the markets that don&rsquo;t.</p>
+          <p>For a category where the home market gets the website, the offers and the trust signals, that is what good Google Ads execution can do for the markets that don’t.</p>
         </section>
         <div className="case-takeaway">
           <span className="case-takeaway-kicker">What made it work</span>
@@ -265,7 +265,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Free 30-minute Google Ads consultation',
       headline: 'Want a second opinion on your Google Ads account?',
-      deck: 'Share read access — we&rsquo;ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
+      deck: 'Share read access — we’ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
       topic: 'google-ads-audit',
       ctaLabel: 'Request a consultation',
     },
@@ -288,7 +288,7 @@ export const caseDetails: CaseDetail[] = [
     prose: (
       <>
         <div className="case-brief">
-          <p>IMERO Technologies builds e-label, a digital labelling tool generating QR-code labels for nutritional and ingredient data on wine and other alcoholic beverages — the regulatory layer the EU now requires producers to surface to consumers. A real product solving a real compliance problem, in a market that doesn&rsquo;t yet know it needs the answer. Our brief: turn Google Ads into a sign-up engine.</p>
+          <p>IMERO Technologies builds e-label, a digital labelling tool generating QR-code labels for nutritional and ingredient data on wine and other alcoholic beverages — the regulatory layer the EU now requires producers to surface to consumers. A real product solving a real compliance problem, in a market that doesn’t yet know it needs the answer. Our brief: turn Google Ads into a sign-up engine.</p>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
@@ -301,21 +301,21 @@ export const caseDetails: CaseDetail[] = [
           <p>Five strands of work, run in parallel, audited weekly.</p>
           <ul>
             <li><strong>Google Search prioritised.</strong> We led with Search to capture businesses actively looking for digital labelling solutions. Campaigns segmented by core offer and audience, so budget flowed toward the segments where conversion economics actually worked.</li>
-            <li><strong>Ad relevance and audience targeting rebuilt.</strong> Ad copy rewritten to speak to IMERO&rsquo;s actual buyer — producers facing the new EU requirement — with messaging matched to search intent. Keyword strategy refined, ads aligned with landing pages, Quality Scores up, costs down.</li>
-            <li><strong>Smart Bidding (Target CPA).</strong> Moved off CPC bidding and onto Target CPA so the platform optimised for high-quality leads at the right cost. Search-term reviews weekly to make sure budget went to genuinely relevant queries, not the platform&rsquo;s usual creative interpretation of them.</li>
-            <li><strong>Display and YouTube expansion.</strong> Added Display and YouTube to the mix — not for vanity reach, but to meet potential buyers at the awareness and consideration stages of a buying decision they&rsquo;d only just begun. The result was measurable lift in engagement and conversions further down funnel.</li>
+            <li><strong>Ad relevance and audience targeting rebuilt.</strong> Ad copy rewritten to speak to IMERO’s actual buyer — producers facing the new EU requirement — with messaging matched to search intent. Keyword strategy refined, ads aligned with landing pages, Quality Scores up, costs down.</li>
+            <li><strong>Smart Bidding (Target CPA).</strong> Moved off CPC bidding and onto Target CPA so the platform optimised for high-quality leads at the right cost. Search-term reviews weekly to make sure budget went to genuinely relevant queries, not the platform’s usual creative interpretation of them.</li>
+            <li><strong>Display and YouTube expansion.</strong> Added Display and YouTube to the mix — not for vanity reach, but to meet potential buyers at the awareness and consideration stages of a buying decision they’d only just begun. The result was measurable lift in engagement and conversions further down funnel.</li>
             <li><strong>Continuous optimisation.</strong> Bids tuned weekly. Winning keyword sets expanded, losing ones killed. Landing pages iterated. The boring, compounding work that turns a quarterly campaign into an annual programme.</li>
           </ul>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">03</span>
           <h2>Retargeting and ad extensions for visibility</h2>
-          <p>Most visitors don&rsquo;t convert on the first session — particularly when the product is solving a regulation they&rsquo;ve only just started reading about. We launched retargeting campaigns for visitors who&rsquo;d touched the site but not converted, and added sitelinks and callout extensions to give more context in the SERP and lift click-through rate.</p>
+          <p>Most visitors don’t convert on the first session — particularly when the product is solving a regulation they’ve only just started reading about. We launched retargeting campaigns for visitors who’d touched the site but not converted, and added sitelinks and callout extensions to give more context in the SERP and lift click-through rate.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
           <h2>Landing pages built to convert</h2>
-          <p>Landing pages were rebuilt for a seamless user experience: mobile-first layout, clear CTAs, compelling offers tied to the visitor&rsquo;s reason for being there. The lift in conversion rate from this layer alone meant every other optimisation downstream worked harder.</p>
+          <p>Landing pages were rebuilt for a seamless user experience: mobile-first layout, clear CTAs, compelling offers tied to the visitor’s reason for being there. The lift in conversion rate from this layer alone meant every other optimisation downstream worked harder.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">05</span>
@@ -325,13 +325,13 @@ export const caseDetails: CaseDetail[] = [
             <li><strong>+306.75% sign-ups</strong> to the e-label tool YoY.</li>
             <li><strong>−62.19% cost per conversion</strong> — the lever every CFO actually cares about.</li>
             <li><strong>~22% click-through rate</strong> on Search campaigns — well above category benchmarks.</li>
-            <li><strong>11 languages</strong> running in parallel, mirroring IMERO&rsquo;s European market footprint.</li>
+            <li><strong>11 languages</strong> running in parallel, mirroring IMERO’s European market footprint.</li>
             <li><strong>79% Search impression share</strong> — near-dominant visibility in the queries that mattered.</li>
           </ul>
         </section>
         <div className="case-takeaway">
           <span className="case-takeaway-kicker">What made it work</span>
-          <p>Treating Google Ads as an engineering problem, not a media-buying one. Rebuild the structure. Match bid strategy to the actual business objective. Layer Display and YouTube to meet a buyer who didn&rsquo;t yet know they had the problem. Retarget hard, optimise weekly, fix landing pages every time a CRO opportunity surfaces. For a regulated, niche, multi-language SaaS, that&rsquo;s how a Google Ads account becomes a sign-up engine.</p>
+          <p>Treating Google Ads as an engineering problem, not a media-buying one. Rebuild the structure. Match bid strategy to the actual business objective. Layer Display and YouTube to meet a buyer who didn’t yet know they had the problem. Retarget hard, optimise weekly, fix landing pages every time a CRO opportunity surfaces. For a regulated, niche, multi-language SaaS, that’s how a Google Ads account becomes a sign-up engine.</p>
         </div>
       </>
     ),
@@ -343,7 +343,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Free 30-minute Google Ads consultation',
       headline: 'Want a second opinion on your Google Ads account?',
-      deck: 'Share read access. We&rsquo;ll send back a one-page diagnosis with the three biggest leaks and the rough size of each. No deck, no pitch.',
+      deck: 'Share read access. We’ll send back a one-page diagnosis with the three biggest leaks and the rough size of each. No deck, no pitch.',
       topic: 'google-ads-audit',
       ctaLabel: 'Request a consultation',
     },
@@ -367,18 +367,18 @@ export const caseDetails: CaseDetail[] = [
     prose: (
       <>
         <div className="case-brief">
-          <p>A German training school with three locations, selling practical courses that people book after comparing a handful of local providers. Google Search is the main acquisition channel: prospects search, land on a course page and send an enquiry or book directly. The brief was simple to say and harder to do — more real enquiries, without raising the budget. We&rsquo;ve kept the client anonymous and left out the brand, the cities and anything else that would identify them. The numbers are unchanged.</p>
+          <p>A German training school with three locations, selling practical courses that people book after comparing a handful of local providers. Google Search is the main acquisition channel: prospects search, land on a course page and send an enquiry or book directly. The brief was simple to say and harder to do — more real enquiries, without raising the budget. We’ve kept the client anonymous and left out the brand, the cities and anything else that would identify them. The numbers are unchanged.</p>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
           <h2>The starting point: a dashboard nobody could trust</h2>
-          <p>The first problem wasn&rsquo;t in the campaigns. It was in the conversion setup. The account was partly counting page views as conversions, while some real enquiries weren&rsquo;t being tracked at all. So the reported numbers were inflated and incomplete at the same time, and none of them carried a value. Smart Bidding was being trained on a signal that mixed people who had glanced at a page with people who wanted to book a course.</p>
+          <p>The first problem wasn’t in the campaigns. It was in the conversion setup. The account was partly counting page views as conversions, while some real enquiries weren’t being tracked at all. So the reported numbers were inflated and incomplete at the same time, and none of them carried a value. Smart Bidding was being trained on a signal that mixed people who had glanced at a page with people who wanted to book a course.</p>
           <p>The structure had the same problem. Campaigns had piled up over the years, brand and non-brand traffic ran through the same campaigns, and many ads in the older campaigns had been disapproved. Two campaigns stood out once we took them apart:</p>
           <ul>
-            <li>A national, location-agnostic campaign spent roughly a quarter of the year&rsquo;s budget at about <strong>€570 per conversion</strong>.</li>
+            <li>A national, location-agnostic campaign spent roughly a quarter of the year’s budget at about <strong>€570 per conversion</strong>.</li>
             <li>A single city campaign spent another quarter at about <strong>€300 per conversion</strong>.</li>
           </ul>
-          <p>Together they took about half the budget and delivered about 14% of the conversions. That&rsquo;s using the old, flattering definition of a conversion. Against real enquiries they did even worse.</p>
+          <p>Together they took about half the budget and delivered about 14% of the conversions. That’s using the old, flattering definition of a conversion. Against real enquiries they did even worse.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
@@ -386,7 +386,7 @@ export const caseDetails: CaseDetail[] = [
           <p>Optimising an account against a broken signal only gets you better at the wrong thing. So the first job was to rebuild tracking around the actions that actually mean business:</p>
           <ul>
             <li><strong>Server-side tagging</strong>, so conversions survive ad blockers, browser restrictions and consent gaps far better than a browser-only setup.</li>
-            <li><strong>Real conversions only.</strong> Form submissions and other genuine enquiry actions count. Page views don&rsquo;t.</li>
+            <li><strong>Real conversions only.</strong> Form submissions and other genuine enquiry actions count. Page views don’t.</li>
             <li><strong>Conversion values on every lead</strong>, so the bidding algorithm can tell a valuable enquiry from a cheap one, not just count them.</li>
           </ul>
           <p>For the first time, the account knew what a lead was worth. Between March and July it recorded around €13,000 in conversion value. The year before, the account had tracked practically none.</p>
@@ -405,22 +405,22 @@ export const caseDetails: CaseDetail[] = [
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
           <h2>The results: March to July 2026 vs. the same months in 2025</h2>
-          <p>We compare March to July because that&rsquo;s the period the new structure was fully live, and it covers the same season in both years. Spend was almost identical: €10,272 against €10,552.</p>
+          <p>We compare March to July because that’s the period the new structure was fully live, and it covers the same season in both years. Spend was almost identical: €10,272 against €10,552.</p>
           <ul>
             <li><strong>250 leads, up from 115</strong> — 2.2× as many at the same budget.</li>
             <li><strong>Cost per lead down 55%</strong>, from €92 to €41.</li>
             <li><strong>Conversion rate up from 1.1% to 2.9%</strong>.</li>
-            <li><strong>Non-brand leads up 114%</strong>, at around €53 each instead of €118. The growth didn&rsquo;t come from people who were already searching for the brand.</li>
+            <li><strong>Non-brand leads up 114%</strong>, at around €53 each instead of €118. The growth didn’t come from people who were already searching for the brand.</li>
             <li><strong>Best month: May 2026</strong>, at €31 per lead and a 3.2% conversion rate, against €67 a year earlier.</li>
           </ul>
           <div className="prose-callout">
             <div className="prose-callout-kicker">A note on the comparison</div>
-            <p>The two years weren&rsquo;t measured the same way. The 2025 figures include page views counted as conversions and miss some real enquiries; the 2026 figures count verified enquiries only. So treat the year-on-year percentages as directional rather than exact. What isn&rsquo;t directional: 250 real enquiries in five months, each one tracked with a value, at €41 apiece, on the same budget as the year before.</p>
+            <p>The two years weren’t measured the same way. The 2025 figures include page views counted as conversions and miss some real enquiries; the 2026 figures count verified enquiries only. So treat the year-on-year percentages as directional rather than exact. What isn’t directional: 250 real enquiries in five months, each one tracked with a value, at €41 apiece, on the same budget as the year before.</p>
           </div>
         </section>
         <div className="case-takeaway">
           <span className="case-takeaway-kicker">What made it work</span>
-          <p>Most underperforming lead-gen accounts don&rsquo;t have a bidding problem. They have a measurement problem that looks like a bidding problem. When page views count as conversions, the algorithm cheerfully buys more page views. The order matters: decide what a real lead is, track it properly with a value, rebuild the structure around how customers actually search, and only then ask Smart Bidding to find more of them.</p>
+          <p>Most underperforming lead-gen accounts don’t have a bidding problem. They have a measurement problem that looks like a bidding problem. When page views count as conversions, the algorithm cheerfully buys more page views. The order matters: decide what a real lead is, track it properly with a value, rebuild the structure around how customers actually search, and only then ask Smart Bidding to find more of them.</p>
         </div>
       </>
     ),
@@ -445,7 +445,7 @@ export const caseDetails: CaseDetail[] = [
     breadcrumbLabel: 'LEDXpress',
     heroVariant: 'is-mint',
     heroKicker: 'E-COMMERCE · LED & LIGHTING · SEO CASE STUDY',
-    heroTitle: <>+365% revenue in 8 months — how structured SEO rebuilt LEDXpress&rsquo;s channel mix.</>,
+    heroTitle: <>+365% revenue in 8 months — how structured SEO rebuilt LEDXpress’s channel mix.</>,
     stats: [
       { num: '+365%', label: 'Monthly revenue growth in 8 months' },
       { num: '+230%', label: 'Organic clicks (1,030 → 3,430 / mo)' },
@@ -464,8 +464,8 @@ export const caseDetails: CaseDetail[] = [
           <p>Our goal was to flip that. Not just more organic traffic, but the right traffic — visitors with buying intent who would convert and compound over time.</p>
         </section>
         <div className="case-quote">
-          <blockquote>&ldquo;We&rsquo;re really happy with the partnership. What stands out is that the team doesn&rsquo;t just execute — they think along with us and challenge our assumptions. Together we&rsquo;ve made real progress on both our website and our advertising, always with a focus on sustainable, measurable growth. It feels more like a partnership of equals than working with a classic agency.&rdquo;</blockquote>
-          <cite>Harrie Staps &middot; LEDXpress</cite>
+          <blockquote>“We’re really happy with the partnership. What stands out is that the team doesn’t just execute — they think along with us and challenge our assumptions. Together we’ve made real progress on both our website and our advertising, always with a focus on sustainable, measurable growth. It feels more like a partnership of equals than working with a classic agency.”</blockquote>
+          <cite>Harrie Staps · LEDXpress</cite>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
@@ -491,7 +491,7 @@ export const caseDetails: CaseDetail[] = [
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
           <h2>Content &amp; on-page — built to convert</h2>
-          <p>Every category and key landing page was rewritten with the buyer in mind, not the algorithm. New category pages where the old structure was missing entire commercial clusters. Refreshed meta data, headings and on-page copy across the existing inventory. Every template re-thought around a single question: would a person looking to buy this product feel like they&rsquo;d landed in the right place?</p>
+          <p>Every category and key landing page was rewritten with the buyer in mind, not the algorithm. New category pages where the old structure was missing entire commercial clusters. Refreshed meta data, headings and on-page copy across the existing inventory. Every template re-thought around a single question: would a person looking to buy this product feel like they’d landed in the right place?</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">05</span>
@@ -534,7 +534,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Free 30-minute SEO consultation',
       headline: 'Want to see what SEO can do for your store?',
-      deck: 'Share read access to your Google Search Console and Analytics. We&rsquo;ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
+      deck: 'Share read access to your Google Search Console and Analytics. We’ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
       topic: 'seo-audit',
       ctaLabel: 'Request a consultation',
     },
@@ -560,22 +560,22 @@ export const caseDetails: CaseDetail[] = [
     prose: (
       <>
         <div className="case-brief">
-          <p>Luxaflex&reg; franchisees had run paid media before. It hadn&rsquo;t worked — the cost per acquisition was too high and the resulting sales too thin to justify the investment. We were asked to do the job properly: build a paid search programme that could fund itself and scale across a national franchise network where every dealer had different stock, different lead times and different local competition.</p>
+          <p>Luxaflex® franchisees had run paid media before. It hadn’t worked — the cost per acquisition was too high and the resulting sales too thin to justify the investment. We were asked to do the job properly: build a paid search programme that could fund itself and scale across a national franchise network where every dealer had different stock, different lead times and different local competition.</p>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
           <h2>Get into the data before touching the ads</h2>
           <p>The first thing we did was nothing visible. We sat with each franchisee and learnt their commercial, operational and promotional ecosystems from the inside — manufacturing process, lead times, gross margin per product family, and what the typical Luxaflex customer actually wants when they pick up the phone.</p>
-          <p>Only once we understood the unit economics of each dealer did we decide which channels to lean on. The answer wasn&rsquo;t more channels; it was paid search done properly, focused on high-volume, low-cost leads that the dealers could actually fulfil.</p>
+          <p>Only once we understood the unit economics of each dealer did we decide which channels to lean on. The answer wasn’t more channels; it was paid search done properly, focused on high-volume, low-cost leads that the dealers could actually fulfil.</p>
         </section>
         <blockquote className="case-pullquote">
-          <p>&ldquo;Understanding the importance of local search for this franchise operation was the single biggest unlock — and the thing previous agencies kept missing.&rdquo;</p>
+          <p>“Understanding the importance of local search for this franchise operation was the single biggest unlock — and the thing previous agencies kept missing.”</p>
           <cite>— LUXAFLEX FRANCHISE MARKETING TEAM</cite>
         </blockquote>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
-          <h2>46% of Google searches are local. Most of our keyword budget wasn&rsquo;t.</h2>
-          <p>Brand terms were valuable but capped. The search volume — and the genuinely incremental demand — sat in long-tail, non-brand queries that were still geographically anchored. &ldquo;Rollos Hamburg&rdquo;, &ldquo;Markisen M&uuml;nchen&rdquo;, &ldquo;Jalousien in meiner N&auml;he&rdquo;.</p>
+          <h2>46% of Google searches are local. Most of our keyword budget wasn’t.</h2>
+          <p>Brand terms were valuable but capped. The search volume — and the genuinely incremental demand — sat in long-tail, non-brand queries that were still geographically anchored. “Rollos Hamburg”, “Markisen München”, “Jalousien in meiner Nähe”.</p>
           <p>We rebuilt the account structure around four overlapping keyword layers:</p>
           <ul>
             <li><strong>Brand</strong> — defensive, capped budget, high intent</li>
@@ -588,7 +588,7 @@ export const caseDetails: CaseDetail[] = [
           <span className="case-chapter-num">03</span>
           <h2>Seasonality and dealer coordination did the rest</h2>
           <p>Window coverings is a seasonal business — awnings sell in spring, shutters in autumn, blinds year-round but with regional spikes. We modelled seasonality per product family and per franchisee territory, then pre-built creative and budget pacing schedules around it.</p>
-          <p>The other half of the work was unglamorous coordination: weekly check-ins with franchisees to keep promotions consistent across ads, landing pages and showroom stock. When an ad promised &ldquo;20% off external shutters this weekend&rdquo;, the landing page said the same thing, the dealer had the product available, and the team answering the phone knew about the offer. That single piece of operational hygiene closed more sales than any bidding tweak we made.</p>
+          <p>The other half of the work was unglamorous coordination: weekly check-ins with franchisees to keep promotions consistent across ads, landing pages and showroom stock. When an ad promised “20% off external shutters this weekend”, the landing page said the same thing, the dealer had the product available, and the team answering the phone knew about the offer. That single piece of operational hygiene closed more sales than any bidding tweak we made.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
@@ -607,7 +607,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Multi-location or franchise business?',
       headline: 'Want to know what local search could do for your network?',
-      deck: 'Share read access to your accounts — we&rsquo;ll send back a one-page diagnosis with three concrete unlocks for this quarter. Free, no sales pressure.',
+      deck: 'Share read access to your accounts — we’ll send back a one-page diagnosis with three concrete unlocks for this quarter. Free, no sales pressure.',
       topic: 'franchise-audit',
       ctaLabel: 'Request audit',
     },
@@ -630,33 +630,33 @@ export const caseDetails: CaseDetail[] = [
     prose: (
       <>
         <div className="case-brief">
-          <p>PREO Software AG is a specialist trader in used software licences — a category most procurement teams don&rsquo;t know exists until somebody tells them. The founders built the business on the insight that companies of every size carry licences they no longer need, and other companies need licences they don&rsquo;t want to pay full price for. The market works. The problem was that almost nobody was searching for it — because almost nobody knew to.</p>
+          <p>PREO Software AG is a specialist trader in used software licences — a category most procurement teams don’t know exists until somebody tells them. The founders built the business on the insight that companies of every size carry licences they no longer need, and other companies need licences they don’t want to pay full price for. The market works. The problem was that almost nobody was searching for it — because almost nobody knew to.</p>
         </div>
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
           <h2>The starting point: a working business with a brand awareness ceiling</h2>
-          <p>PREO had won real enterprise accounts through outbound and direct sales. The product worked, the economics worked, the references were strong. What didn&rsquo;t work was inbound: the niche-product problem capped organic demand because procurement teams weren&rsquo;t Googling &ldquo;used software licences&rdquo; — they were Googling the problems used licences solve. Our brief: turn organic search into a second growth engine, sustainably, without short-cuts.</p>
+          <p>PREO had won real enterprise accounts through outbound and direct sales. The product worked, the economics worked, the references were strong. What didn’t work was inbound: the niche-product problem capped organic demand because procurement teams weren’t Googling “used software licences” — they were Googling the problems used licences solve. Our brief: turn organic search into a second growth engine, sustainably, without short-cuts.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
           <h2>The discovery: content has to do the educating</h2>
-          <p>The intensive on-boarding made one thing obvious. In a category where the buyer doesn&rsquo;t yet know the category exists, SEO cannot be a keyword-volume game. It has to be an education game. The content has to teach procurement and IT decision-makers what a used licence is, when it&rsquo;s legal, how it works in practice, what the savings actually look like — and only then does the &ldquo;buy from PREO&rdquo; query become possible.</p>
-          <p>So the strategy became: regular, genuinely high-quality content that respects the buyer&rsquo;s starting point, paired with a keyword strategy that ladders from broad educational queries to commercial intent.</p>
+          <p>The intensive on-boarding made one thing obvious. In a category where the buyer doesn’t yet know the category exists, SEO cannot be a keyword-volume game. It has to be an education game. The content has to teach procurement and IT decision-makers what a used licence is, when it’s legal, how it works in practice, what the savings actually look like — and only then does the “buy from PREO” query become possible.</p>
+          <p>So the strategy became: regular, genuinely high-quality content that respects the buyer’s starting point, paired with a keyword strategy that ladders from broad educational queries to commercial intent.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">03</span>
           <h2>The mechanic: content + keyword structure, working as one</h2>
           <ul>
-            <li>Deep keyword research mapped the buyer&rsquo;s real journey — from &ldquo;how do used software licences work&rdquo; to &ldquo;is buying used Microsoft 365 legal&rdquo; through to bottom-of-funnel commercial queries.</li>
-            <li>A content programme built around that map — long-form pieces, comparison pages, legal explainers, savings calculators — each tied to a specific search intent rather than a generic &ldquo;blog cadence&rdquo;.</li>
+            <li>Deep keyword research mapped the buyer’s real journey — from “how do used software licences work” to “is buying used Microsoft 365 legal” through to bottom-of-funnel commercial queries.</li>
+            <li>A content programme built around that map — long-form pieces, comparison pages, legal explainers, savings calculators — each tied to a specific search intent rather than a generic “blog cadence”.</li>
             <li>Site copy rewritten to deploy target keywords deliberately, in service of clarity for the reader — never stuffed.</li>
-            <li>Continuous testing through our tooling so we could see which content patterns were compounding and which weren&rsquo;t, and reallocate effort monthly.</li>
+            <li>Continuous testing through our tooling so we could see which content patterns were compounding and which weren’t, and reallocate effort monthly.</li>
           </ul>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
           <h2>The technical layer: the foundations that let content compound</h2>
-          <p>None of the content work pays back without clean foundations. Ongoing technical SEO: fixing errors and warnings, internal-linking architecture so authority flowed to the commercially valuable pages, schema, crawlability, page speed. Layered with a quality backlink programme from sources that matter in the German B2B software landscape. Boring, deliberate, monthly. The kind of work that doesn&rsquo;t make a slide but moves the chart.</p>
+          <p>None of the content work pays back without clean foundations. Ongoing technical SEO: fixing errors and warnings, internal-linking architecture so authority flowed to the commercially valuable pages, schema, crawlability, page speed. Layered with a quality backlink programme from sources that matter in the German B2B software landscape. Boring, deliberate, monthly. The kind of work that doesn’t make a slide but moves the chart.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">05</span>
@@ -670,7 +670,7 @@ export const caseDetails: CaseDetail[] = [
         </section>
         <div className="case-takeaway">
           <span className="case-takeaway-kicker">What made it work</span>
-          <p>Accepting that a niche B2B category needs content that educates before it sells — and pairing that with a keyword strategy that ladders the buyer from awareness to intent. Then the unglamorous discipline of monthly technical SEO and deliberate off-page work, every month, without breaks. For categories where the buyer doesn&rsquo;t know your category exists yet, this is the only honest way SEO scales.</p>
+          <p>Accepting that a niche B2B category needs content that educates before it sells — and pairing that with a keyword strategy that ladders the buyer from awareness to intent. Then the unglamorous discipline of monthly technical SEO and deliberate off-page work, every month, without breaks. For categories where the buyer doesn’t know your category exists yet, this is the only honest way SEO scales.</p>
         </div>
       </>
     ),
@@ -682,7 +682,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Free 30-minute SEO consultation',
       headline: 'Want to see what content-led SEO can do for your category?',
-      deck: 'Share read access to Search Console and Analytics. We&rsquo;ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
+      deck: 'Share read access to Search Console and Analytics. We’ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
       topic: 'seo-audit',
       ctaLabel: 'Request a consultation',
     },
@@ -710,21 +710,21 @@ export const caseDetails: CaseDetail[] = [
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
           <h2>The starting point: a strong business with a thin online footprint</h2>
-          <p>PRIMUNDUS is one of the leading providers in their segment by volume, but the website&rsquo;s organic presence didn&rsquo;t reflect that. Anyone searching outside of branded queries would not have found them. The goal was sustainable: lift organic traffic and, more importantly, lift the share of qualified enquiries coming through organic. To do that properly, we needed a regional SEO strategy — one that aligned the site with how families in specific towns and regions actually search when a parent or partner suddenly needs round-the-clock care.</p>
+          <p>PRIMUNDUS is one of the leading providers in their segment by volume, but the website’s organic presence didn’t reflect that. Anyone searching outside of branded queries would not have found them. The goal was sustainable: lift organic traffic and, more importantly, lift the share of qualified enquiries coming through organic. To do that properly, we needed a regional SEO strategy — one that aligned the site with how families in specific towns and regions actually search when a parent or partner suddenly needs round-the-clock care.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
           <h2>The discovery: buyer is not the patient</h2>
-          <p>An early piece of work that re-shaped the whole strategy. In this category, the person searching is almost never the person being cared for. It&rsquo;s the adult child, the spouse, the niece who handles family logistics. They search with different language, in different moments, with different objections than the patient would. The old website was written for the patient. The new one had to be written for the buyer.</p>
+          <p>An early piece of work that re-shaped the whole strategy. In this category, the person searching is almost never the person being cared for. It’s the adult child, the spouse, the niece who handles family logistics. They search with different language, in different moments, with different objections than the patient would. The old website was written for the patient. The new one had to be written for the buyer.</p>
           <p>That insight drove a complete restructure of the site architecture and the audience-facing copy — not a redesign, a re-positioning.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">03</span>
           <h2>The mechanic: regional pages built around real demand</h2>
-          <p>Once we&rsquo;d mapped the keyword landscape, a clear pattern emerged: best-practice in this category is not a single national page for &ldquo;24-Stunden-Pflege&rdquo;. It&rsquo;s a network of regional pages, each one targeting a specific town or catchment area, each one written for the buyer in that region.</p>
+          <p>Once we’d mapped the keyword landscape, a clear pattern emerged: best-practice in this category is not a single national page for “24-Stunden-Pflege”. It’s a network of regional pages, each one targeting a specific town or catchment area, each one written for the buyer in that region.</p>
           <ul>
             <li>Deep keyword research at the town level — identifying which regions had genuine search demand worth a dedicated page, and which would simply cannibalise.</li>
-            <li>A new information architecture — rebuilt around regions, care needs, and the buyer&rsquo;s decision moments rather than the company&rsquo;s internal service categories.</li>
+            <li>A new information architecture — rebuilt around regions, care needs, and the buyer’s decision moments rather than the company’s internal service categories.</li>
             <li>On-page content rewritten with target keywords used deliberately, never stuffed — written to read naturally to the family member doing the searching.</li>
             <li>Continuous testing through our tooling so we could course-correct the regional rollout based on actual performance, not a one-shot plan.</li>
           </ul>
@@ -740,8 +740,8 @@ export const caseDetails: CaseDetail[] = [
           <ul>
             <li><strong>+535% impressions</strong> in the last six months versus the prior six.</li>
             <li><strong>+182% clicks</strong> in the same window — visibility translating into qualified traffic, not vanity reach.</li>
-            <li><strong>Average ranking position improved by 9.95</strong> — the kind of structural shift that&rsquo;s hard to lose.</li>
-            <li><strong>193 keywords on page&nbsp;1</strong>, <strong>79 in the top three</strong>, <strong>22 in position one</strong> — across the regions and care-need queries that actually generate enquiries.</li>
+            <li><strong>Average ranking position improved by 9.95</strong> — the kind of structural shift that’s hard to lose.</li>
+            <li><strong>193 keywords on page 1</strong>, <strong>79 in the top three</strong>, <strong>22 in position one</strong> — across the regions and care-need queries that actually generate enquiries.</li>
           </ul>
         </section>
         <div className="case-takeaway">
@@ -758,7 +758,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Free 30-minute SEO consultation',
       headline: 'Want to see what regional SEO can do for your business?',
-      deck: 'Share read access to Search Console and Analytics. We&rsquo;ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
+      deck: 'Share read access to Search Console and Analytics. We’ll send back a one-page diagnosis with three concrete things to fix this quarter. No deck, no pitch.',
       topic: 'seo-audit',
       ctaLabel: 'Request a consultation',
     },
@@ -787,17 +787,17 @@ export const caseDetails: CaseDetail[] = [
           <span className="case-chapter-num">01</span>
           <h2>The starting point: a category dominated by portals</h2>
           <p>Luxury rental searches in Mallorca are owned by a handful of international platforms with eight-figure ad budgets. For an independent brand — a small team, a curated portfolio, a phone number people genuinely use — ranking organically against them looks impossible on paper.</p>
-          <p>It isn&rsquo;t. It just needs different rules of engagement: tighter intent, faster pages, better content, real schema, and the patience to play a 12-month game when the portals are running a 12-week one.</p>
+          <p>It isn’t. It just needs different rules of engagement: tighter intent, faster pages, better content, real schema, and the patience to play a 12-month game when the portals are running a 12-week one.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
           <h2>The mechanic: four channels, one calendar</h2>
           <p>Four disciplines, run as one programme, audited weekly.</p>
           <ul>
-            <li><strong>SEO.</strong> Topic clusters built around buyer intent (&ldquo;rent a villa in Pollensa with a chef&rdquo;, not &ldquo;Mallorca villa&rdquo;). Property pages re-templated with proper schema, real photography, and copy that answers the question a HNW renter actually has. Hreflang done properly across English, German and Spanish.</li>
+            <li><strong>SEO.</strong> Topic clusters built around buyer intent (“rent a villa in Pollensa with a chef”, not “Mallorca villa”). Property pages re-templated with proper schema, real photography, and copy that answers the question a HNW renter actually has. Hreflang done properly across English, German and Spanish.</li>
             <li><strong>Google Ads.</strong> Branded protection, plus tightly-segmented non-brand search around long-stay rental and sale intent. Negative-keyword discipline. Offline conversion imports from the CRM so the platform optimised for booked stays, not form fills.</li>
-            <li><strong>Microsoft Ads.</strong> Often skipped in luxury, never should be. Bing&rsquo;s audience over-indexes on the exact demographic this brand sells to. Lower CPCs, higher AOV, conversion economics 30&ndash;40% better than Google for several of the rental segments.</li>
-            <li><strong>Web development.</strong> A full site rebuild — same visual design, new tech stack — after we diagnosed that the legacy platform was the single biggest brake on conversion: slow Core Web Vitals, broken form handling under load, hreflang fighting language detection, and an image pipeline that murdered LCP on every property page. We migrated to a faster stack, kept the brand pixel-identical, and rebuilt the bits the user touches: phone number visible above the fold on every page, multi-step enquiry forms that actually post, language switching that doesn&rsquo;t fight the user.</li>
+            <li><strong>Microsoft Ads.</strong> Often skipped in luxury, never should be. Bing’s audience over-indexes on the exact demographic this brand sells to. Lower CPCs, higher AOV, conversion economics 30–40% better than Google for several of the rental segments.</li>
+            <li><strong>Web development.</strong> A full site rebuild — same visual design, new tech stack — after we diagnosed that the legacy platform was the single biggest brake on conversion: slow Core Web Vitals, broken form handling under load, hreflang fighting language detection, and an image pipeline that murdered LCP on every property page. We migrated to a faster stack, kept the brand pixel-identical, and rebuilt the bits the user touches: phone number visible above the fold on every page, multi-step enquiry forms that actually post, language switching that doesn’t fight the user.</li>
           </ul>
         </section>
         <section className="case-chapter">
@@ -805,12 +805,12 @@ export const caseDetails: CaseDetail[] = [
           <h2>The organic results: same site, dramatically more efficient</h2>
           <p>The clearest signal of the SEO work is in the click-through rate and average position numbers from Google Search Console — comparing the last 28 days against the same period last year.</p>
           <ul>
-            <li><strong>Organic CTR: 0.8% &rarr; 1.9%.</strong> A 138% relative lift. The same surface area in Google now converts a much higher share of impressions into clicks — a function of better titles, better descriptions, and pages ranking high enough to actually be seen.</li>
-            <li><strong>Average position: 34.9 &rarr; 20.2.</strong> Page four to page two on average — the part of the ladder where queries start producing real traffic rather than statistical noise.</li>
-            <li><strong>Total clicks: 354 &rarr; 381.</strong> A modest absolute lift — but in a luxury category where every click is worth four figures, the more telling number is what each click is now doing on the site.</li>
+            <li><strong>Organic CTR: 0.8% → 1.9%.</strong> A 138% relative lift. The same surface area in Google now converts a much higher share of impressions into clicks — a function of better titles, better descriptions, and pages ranking high enough to actually be seen.</li>
+            <li><strong>Average position: 34.9 → 20.2.</strong> Page four to page two on average — the part of the ladder where queries start producing real traffic rather than statistical noise.</li>
+            <li><strong>Total clicks: 354 → 381.</strong> A modest absolute lift — but in a luxury category where every click is worth four figures, the more telling number is what each click is now doing on the site.</li>
             <li><strong>Impressions normalised down to 19.8k</strong> — deliberately, as we pruned thin and off-intent pages. Fewer impressions on queries that never convert; more on queries that do.</li>
           </ul>
-          <p>The headline isn&rsquo;t the click count. It&rsquo;s that the same brand, on the same domain, now wins a meaningfully larger share of attention every time it appears — with rankings that compound month on month.</p>
+          <p>The headline isn’t the click count. It’s that the same brand, on the same domain, now wins a meaningfully larger share of attention every time it appears — with rankings that compound month on month.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">04</span>
@@ -821,7 +821,7 @@ export const caseDetails: CaseDetail[] = [
             <li><strong>Rental enquiry submissions: +8.77% YoY (62 actions).</strong> The primary form fill, growing on a base that was already strong.</li>
             <li><strong>German contact-page submissions: +25% YoY (10 actions).</strong> A deliberate growth area — one of the highest-margin source markets for the brand.</li>
           </ul>
-          <p>Three of the four primary conversion events are up YoY. The fourth (the English contact-page form) was deprecated mid-period as we consolidated enquiry flows into a single, better-converting unified form — the &ldquo;&minus;100%&rdquo; is a tracking artefact of that consolidation, not a loss of leads. Total enquiry volume across the new flow is up.</p>
+          <p>Three of the four primary conversion events are up YoY. The fourth (the English contact-page form) was deprecated mid-period as we consolidated enquiry flows into a single, better-converting unified form — the “−100%” is a tracking artefact of that consolidation, not a loss of leads. Total enquiry volume across the new flow is up.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">05</span>
@@ -830,7 +830,7 @@ export const caseDetails: CaseDetail[] = [
             <li><strong>One calendar.</strong> SEO, Google, Microsoft and web ran off a shared weekly cadence — not four agencies, four roadmaps, four sets of priorities.</li>
             <li><strong>Rebuild before you optimise.</strong> No amount of SEO or paid spend was going to fix a site that crawled under load and lost form submissions silently. Keeping the design and replacing the stack — rather than redesigning — let us ship the technical fix without resetting the brand or the rankings.</li>
             <li><strong>Phone is a channel.</strong> In luxury rental, the call is the conversion. Optimising the path to it — visible, clickable, language-aware — produced the single biggest lift in the programme.</li>
-            <li><strong>Microsoft is real.</strong> Bing isn&rsquo;t a footnote when your buyer is over 45, on a Surface, in a corporate environment. The economics on Microsoft Ads have been quietly excellent.</li>
+            <li><strong>Microsoft is real.</strong> Bing isn’t a footnote when your buyer is over 45, on a Surface, in a corporate environment. The economics on Microsoft Ads have been quietly excellent.</li>
           </ul>
         </section>
         <div className="case-takeaway">
@@ -847,7 +847,7 @@ export const caseDetails: CaseDetail[] = [
     promo: {
       eyebrow: 'Free 30-minute consultation',
       headline: 'Run a brand in a category dominated by portals?',
-      deck: 'Tell us what you&rsquo;re trying to grow. We&rsquo;ll come back with a one-page diagnosis of the three biggest leaks in your current set-up — SEO, paid or web.',
+      deck: 'Tell us what you’re trying to grow. We’ll come back with a one-page diagnosis of the three biggest leaks in your current set-up — SEO, paid or web.',
       topic: 'unisono-style',
       ctaLabel: 'Request a consultation',
     },
@@ -876,12 +876,12 @@ export const caseDetails: CaseDetail[] = [
         <section className="case-chapter">
           <span className="case-chapter-num">01</span>
           <h2>Phased strategy — awareness, consideration, conversion</h2>
-          <p>LinkedIn&rsquo;s Campaign Manager is more sophisticated than most people give it credit for — not Facebook-level, but a long way past XING. We used its advanced targeting to run a six-week phased campaign: build visibility in phase one, narrow to engaged audiences in phase two, push to high-intent sign-ups in phase three.</p>
+          <p>LinkedIn’s Campaign Manager is more sophisticated than most people give it credit for — not Facebook-level, but a long way past XING. We used its advanced targeting to run a six-week phased campaign: build visibility in phase one, narrow to engaged audiences in phase two, push to high-intent sign-ups in phase three.</p>
         </section>
         <section className="case-chapter">
           <span className="case-chapter-num">02</span>
           <h2>Awareness — find the relevant rooms</h2>
-          <p>Phase one targeted CTOs, CEOs, founders, and senior people in business development, IT, operations and project management — plus custom audiences built from the client&rsquo;s own first-party lists. We showed them a polished 30-second video introducing the event with a direct &ldquo;sign up&rdquo; CTA. Two sponsored post variants ran in parallel: a short one focused on the networking opportunity, a longer one focused on the thought-leadership angle of the agenda.</p>
+          <p>Phase one targeted CTOs, CEOs, founders, and senior people in business development, IT, operations and project management — plus custom audiences built from the client’s own first-party lists. We showed them a polished 30-second video introducing the event with a direct “sign up” CTA. Two sponsored post variants ran in parallel: a short one focused on the networking opportunity, a longer one focused on the thought-leadership angle of the agenda.</p>
           <div className="prose-callout">
             <div className="prose-callout-kicker">A note on building audiences</div>
             <p>Not sure who to target? Ask your own team. Instead of speculating in a meeting room, talk to the people in your call centre or your sales floor — the ones who actually know your customers. They give you targeting insight nobody else in the building can.</p>
@@ -890,8 +890,8 @@ export const caseDetails: CaseDetail[] = [
         <section className="case-chapter">
           <span className="case-chapter-num">03</span>
           <h2>Consideration — where it got interesting</h2>
-          <p>For phase two we cycled in a fresh cut of the video to avoid creative fatigue and stack on more &ldquo;reasons to believe&rdquo; — different angles of the event, different speakers, different proof points. New copy variants added a time-based push to lift sign-up intent. Creative versioning is not novel, but it works. The trick is keeping the core message consistent (the marketing &ldquo;rule of seven&rdquo;) while never letting the surface get boring.</p>
-          <p>The audience cut was tighter. We re-targeted everyone who had engaged with the awareness-phase video or the client&rsquo;s company page, then split video viewers into two cohorts — those who watched 50% and those who watched 75% (our hottest leads). We also tested male- and female-specific creative cuts: the female-skewed cohort showed +10% CTR and +5% view-rate. Not enough to draw a finished conclusion from, but enough to keep testing.</p>
+          <p>For phase two we cycled in a fresh cut of the video to avoid creative fatigue and stack on more “reasons to believe” — different angles of the event, different speakers, different proof points. New copy variants added a time-based push to lift sign-up intent. Creative versioning is not novel, but it works. The trick is keeping the core message consistent (the marketing “rule of seven”) while never letting the surface get boring.</p>
+          <p>The audience cut was tighter. We re-targeted everyone who had engaged with the awareness-phase video or the client’s company page, then split video viewers into two cohorts — those who watched 50% and those who watched 75% (our hottest leads). We also tested male- and female-specific creative cuts: the female-skewed cohort showed +10% CTR and +5% view-rate. Not enough to draw a finished conclusion from, but enough to keep testing.</p>
           <div className="prose-callout">
             <div className="prose-callout-kicker">CTR uplift</div>
             <p>Phase-two CTR ran 200% higher than phase-one. The whole point of phased targeting is that it stops you wasting the second half of your budget on people who already told you they were not interested. Fish where the fish are.</p>
@@ -906,12 +906,12 @@ export const caseDetails: CaseDetail[] = [
         <section className="case-chapter">
           <span className="case-chapter-num">05</span>
           <h2>What we learned about video length</h2>
-          <p>Video completion rates climbed sharply across the funnel: 7.92% in awareness, 16% in consideration, 25.2% in conversion. The first video ran 30 seconds; the second and third ran 16 seconds. Because the consideration and conversion videos were the same length, we cannot fully isolate the effect of length on completion. But the direction matched LinkedIn&rsquo;s own 2018 study showing videos under 30 seconds lift completion ~200% — the shorter cuts noticeably outperformed the longer one.</p>
+          <p>Video completion rates climbed sharply across the funnel: 7.92% in awareness, 16% in consideration, 25.2% in conversion. The first video ran 30 seconds; the second and third ran 16 seconds. Because the consideration and conversion videos were the same length, we cannot fully isolate the effect of length on completion. But the direction matched LinkedIn’s own 2018 study showing videos under 30 seconds lift completion ~200% — the shorter cuts noticeably outperformed the longer one.</p>
           <p>Useful rule when you next argue about cut-down length with the creative team: assume nobody watches to the end. Front-load the message, front-load the CTA.</p>
         </section>
         <div className="prose-callout">
           <div className="prose-callout-kicker">The outcome</div>
-          <p>Ticket-sales targets set by the client were exceeded. Cost per sign-up landed substantially below the client&rsquo;s internal benchmark, and the campaign became the template for every subsequent event the firm ran online over the following 18 months. The piece that mattered most was the phased structure: the same media budget, deployed with progressively tighter audiences, produced 250% higher final-stage CTR than a single-blast equivalent would have.</p>
+          <p>Ticket-sales targets set by the client were exceeded. Cost per sign-up landed substantially below the client’s internal benchmark, and the campaign became the template for every subsequent event the firm ran online over the following 18 months. The piece that mattered most was the phased structure: the same media budget, deployed with progressively tighter audiences, produced 250% higher final-stage CTR than a single-blast equivalent would have.</p>
         </div>
       </>
     ),

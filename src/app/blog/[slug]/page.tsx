@@ -13,6 +13,7 @@ import { getT, blogAlternates, isPostTranslated } from '@/lib/i18n'
 import { blogPath } from '@/lib/content/blog-slugs'
 import { isoDate, postImage, postSocial, relatedPosts } from '@/lib/blog-seo'
 import { imageSize } from '@/lib/image-size'
+import { buildToc } from '@/lib/toc'
 
 const categoryKeywords: Record<string, string[]> = {
   'AI search':   ['AI search visibility', 'GEO', 'generative engine optimisation', 'ChatGPT citations', 'Perplexity'],
@@ -81,6 +82,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const detail = getBlogDetail(slug)
   const related = relatedPosts(post, 'en')
+  const { prose, toc } = buildToc(detail?.prose ?? <p>{post.deck}</p>, detail?.toc ?? [], detail?.tocIds, !!detail?.faqs?.length)
 
   const jsonLd = [
     breadcrumb([
@@ -136,6 +138,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           {/* ARTICLE BODY */}
           <section className="section">
             <div className="container blog-layout">
+              {toc.length > 0 && (
+                <details className="blog-toc-mobile">
+                  <summary>On this page</summary>
+                  <nav aria-label="On this page">
+                    {toc.map(t => <a key={t.href} href={t.href}>{t.label}</a>)}
+                  </nav>
+                </details>
+              )}
               <div className="prose">
                 {detail?.image && (
                   <Image
@@ -148,9 +158,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 4, marginBottom: 32 }}
                   />
                 )}
-                {detail?.prose ?? (
-                  <p>{post.deck}</p>
-                )}
+                {prose}
 
                 {/* The FAQPage schema above is built from these same items, so what
                     search engines read is always what the page shows. */}
@@ -191,10 +199,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 )}
               </div>
               <aside className="blog-aside">
-                <div className="blog-aside-label">On this page</div>
-                {(detail?.toc ?? []).map((item, i) => (
-                  <a key={item} href={detail?.tocIds?.[i] ? `#${detail.tocIds[i]}` : '#'}>{item}</a>
-                ))}
+                {toc.length > 0 && (
+                  <nav className="blog-aside-toc" aria-label="On this page">
+                    <div className="blog-aside-label">On this page</div>
+                    {toc.map(t => <a key={t.href} href={t.href}>{t.label}</a>)}
+                  </nav>
+                )}
                 <div style={{ marginTop: 24, borderTop: '1px solid #2d2d2d', paddingTop: 20, display: 'flex', flexDirection: 'column', gap: 10 }}>
                   <div className="blog-aside-label">More from pmax</div>
                   <Link href="/services">All services →</Link>
@@ -206,8 +216,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </section>
 
           {/* AUTHOR BIO */}
-          <section style={{ borderTop: '1px solid #2d2d2d', marginTop: 0 }}>
-            <div className="container" style={{ padding: '40px 0 56px' }}>
+          <section>
+            <div className="container" style={{ paddingTop: 40, paddingBottom: 56 }}>
               {post.author === 'Claire Enders' ? (
                 <div style={{ display: 'flex', gap: 20, alignItems: 'flex-start', maxWidth: 760 }}>
                   <div style={{ flexShrink: 0, width: 48, height: 48, borderRadius: '50%', background: '#131313', border: '1px solid #2d2d2d', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: 15, color: '#3cffd0', letterSpacing: 0 }}>CE</div>
@@ -227,7 +237,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     <div style={{ fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b', marginBottom: 6 }}>About the author</div>
                     <div style={{ fontWeight: 600, fontSize: 15, marginBottom: 8 }}>Philipp Enders</div>
                     <p style={{ fontSize: 13, lineHeight: 1.65, color: '#b4b4b4', margin: '0 0 10px' }}>
-                      Philipp is the Founder and Director of pmax, a performance marketing and AI visibility agency in Calvi&agrave;, Mallorca. He is also the co-founder of <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer" style={{ color: '#f6f4ef' }}>crunchjunkie</a>, an AI visibility tracking platform for monitoring brand citation across ChatGPT, Perplexity, Claude and Gemini.
+                      Philipp is the Founder and Director of pmax, a performance marketing and AI visibility agency in Calvi&agrave;, Mallorca. He is also the co-founder of <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer" style={{ color: '#f6f4ef' }}>CrunchJunkie</a>, an AI visibility tracking platform for monitoring brand citation across ChatGPT, Perplexity, Claude and Gemini.
                     </p>
                     <a href="https://www.linkedin.com/in/philippenders/" target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#949494' }}>LinkedIn →</a>
                   </div>

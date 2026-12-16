@@ -76,8 +76,10 @@
    SITE CSS — exact values from site.css
    ============================================================ */
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; background: var(--color-canvas); color: var(--color-text-primary); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-body { min-height: 100vh; overflow-x: hidden; }
+html { scroll-behavior: smooth; background: var(--color-canvas); color: var(--color-text-primary); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; scroll-padding-top: 96px; }
+/* clip, not hidden: hidden makes <body> a scroll container, which stops the sticky nav
+   and sidebars from sticking. Browsers without clip fall back to hidden. */
+body { min-height: 100vh; overflow-x: hidden; overflow-x: clip; }
 .cursor-dot { position: fixed; top: -7px; left: -7px; width: 14px; height: 14px; border-radius: 50%; background: var(--color-jelly-mint); box-shadow: 0 0 18px var(--color-jelly-mint); pointer-events: none; z-index: 9999; transform: translate(-100px, -100px); will-change: transform; }
 @media (pointer: coarse) { .cursor-dot { display: none; } }
 img, svg, video { max-width: 100%; display: block; }
@@ -115,7 +117,7 @@ a:hover { color: var(--color-link-hover); }
 .nav-burger { display: none; background: transparent; border: 1px solid #2d2d2d; width: 40px; height: 40px; border-radius: 50%; align-items: center; justify-content: center; color: #fff; cursor: pointer; }
 @media (max-width: 980px) { .nav-links { display: none; } .nav-burger { display: inline-flex; } .nav-cta { display: none; } }
 @media (max-width: 480px) { .lang-switch { display: none; } }
-.nav-drawer-lang { display: flex; gap: 10px; padding: 16px 32px 8px; }
+.nav-drawer-lang { display: flex; gap: 10px; padding: 16px 0 8px; }
 @media (max-width: 1080px) and (min-width: 721px) { .nav-links { gap: 20px; } .nav-link { font-size: 11px; } }
 @media (max-width: 720px) { .nav-inner { padding-left: var(--pad-page-mobile); padding-right: var(--pad-page-mobile); } }
 
@@ -590,13 +592,29 @@ select option { background: var(--color-canvas); }
 .blog-aside-label { color: var(--color-jelly-mint); font-weight: 700; }
 .blog-aside a { color: #fff; text-decoration: none; }
 .blog-aside a:hover { color: var(--color-jelly-mint); }
-@media (max-width: 900px) { .blog-layout { grid-template-columns: 1fr; } .blog-aside { position: static; } }
+.blog-aside-toc { display: flex; flex-direction: column; gap: 14px; }
+.blog-toc-mobile { display: none; }
+@media (max-width: 900px) {
+  .blog-layout { grid-template-columns: 1fr; }
+  .blog-aside { position: static; }
+  .blog-aside-toc { display: none; }
+  .blog-toc-mobile { display: block; border: 1px solid #2d2d2d; border-radius: 8px; background: #131313; margin-bottom: -16px; }
+  .blog-toc-mobile summary { cursor: pointer; list-style: none; padding: 14px 18px; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-jelly-mint); display: flex; justify-content: space-between; align-items: center; }
+  .blog-toc-mobile summary::-webkit-details-marker { display: none; }
+  .blog-toc-mobile summary::after { content: "+"; font-size: 18px; font-weight: 400; }
+  .blog-toc-mobile[open] summary::after { content: "−"; }
+  .blog-toc-mobile nav { display: flex; flex-direction: column; gap: 12px; padding: 4px 18px 18px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; line-height: 1.45; }
+  .blog-toc-mobile a { color: #fff; }
+}
 
 /* COMPARISON TABLES (google-ads-vs-meta post) */
 .cmp-table-wrap { position: relative; overflow-x: auto; border: 1px solid #2d2d2d; border-radius: 12px; margin: 28px 0; background: #0a0a0a; }
 .cmp-table-wrap::after { content: ''; position: absolute; top: 0; right: 0; bottom: 0; width: 48px; background: linear-gradient(to right, transparent, #0a0a0a); pointer-events: none; border-radius: 0 12px 12px 0; }
 @media (min-width: 860px) { .cmp-table-wrap::after { display: none; } }
 .cmp-table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: 14px; min-width: 720px; }
+.prose .cmp-table { margin: 0; }
+/* The article column is 680px wide: a 720px minimum cut off the last column with no hint. */
+@media (min-width: 860px) { .cmp-table { min-width: 0; } }
 .cmp-table th, .cmp-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid #2d2d2d; vertical-align: top; line-height: 1.55; }
 .cmp-table thead th { background: #131313; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-jelly-mint); }
 .cmp-table thead th:first-child { position: sticky; left: 0; z-index: 3; }

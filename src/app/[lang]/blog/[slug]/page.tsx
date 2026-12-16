@@ -13,6 +13,7 @@ import { getT, isPostTranslated, blogAlternates } from '@/lib/i18n'
 import { blogSlug, canonicalBlogSlug, blogPath } from '@/lib/content/blog-slugs'
 import { isoDate, postImage, postSocial, relatedPosts } from '@/lib/blog-seo'
 import { imageSize } from '@/lib/image-size'
+import { buildToc } from '@/lib/toc'
 
 export function generateStaticParams() {
   return ['de','es'].flatMap(lang =>
@@ -79,11 +80,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ lang:
 
   const title = loc?.title ?? locPost?.title ?? post.title
   const deck = loc?.deck ?? locPost?.deck ?? post.deck
-  const prose = loc?.prose ?? detail?.prose ?? <p>{post.deck}</p>
-  const toc = loc?.toc ?? detail?.toc ?? []
-  const tocIds = detail?.tocIds
-
   const localFaqs = loc?.faqs ?? detail?.faqs
+  const tocLabel = lang === 'de' ? 'Auf dieser Seite' : 'En esta página'
+  const { prose, toc } = buildToc(loc?.prose ?? detail?.prose ?? <p>{post.deck}</p>, loc?.toc ?? detail?.toc ?? [], detail?.tocIds, !!localFaqs?.length)
   const related = relatedPosts(post, lang)
   const jsonLd = [
     breadcrumb([
@@ -141,6 +140,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ lang:
 
           <section className="section">
             <div className="container blog-layout">
+              {toc.length > 0 && (
+                <details className="blog-toc-mobile">
+                  <summary>{tocLabel}</summary>
+                  <nav aria-label={tocLabel}>
+                    {toc.map(t => <a key={t.href} href={t.href}>{t.label}</a>)}
+                  </nav>
+                </details>
+              )}
               <div className="prose">
                 {detail?.image && (
                   <Image
@@ -177,8 +184,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ lang:
                 )}
               </div>
               <aside className="blog-aside">
-                <div className="blog-aside-label">{lang === 'de' ? 'Auf dieser Seite' : 'En esta página'}</div>
-                {toc.map((item, i) => <a key={item} href={tocIds?.[i] ? `#${tocIds[i]}` : '#'}>{item}</a>)}
+                {toc.length > 0 && (
+                  <nav className="blog-aside-toc" aria-label={tocLabel}>
+                    <div className="blog-aside-label">{tocLabel}</div>
+                    {toc.map(t => <a key={t.href} href={t.href}>{t.label}</a>)}
+                  </nav>
+                )}
                 <div style={{ marginTop: 24, borderTop: '1px solid #2d2d2d', paddingTop: 20, display: 'flex', flexDirection: 'column', gap: 10 }}>
                   <div className="blog-aside-label">{lang === 'de' ? 'Mehr von pmax' : 'Más de pmax'}</div>
                   <Link href={`${p}/services`}>{lang === 'de' ? 'Alle Leistungen →' : 'Todos los servicios →'}</Link>

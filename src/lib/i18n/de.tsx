@@ -118,7 +118,7 @@ export const de = {
     svcCta: 'Mehr erfahren',
     spotlight: {
       kicker: 'Im Fokus · KI-Suche',
-      headline: <>Nennt ChatGPT Sie nicht,<br />tun es Ihre Kunden vielleicht auch&nbsp;nicht.</>,
+      headline: <>Nennt ChatGPT Sie nicht,<br />tun es Ihre Kunden vielleicht auch nicht.</>,
       deck: <><a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Laut einer Gartner-Umfrage sagen 51 % der Verbraucher, dass generative KI ihr Rechercheverhalten verändert hat</a>. Wir arbeiten daran, dass diese Antworten Ihre Marke empfehlen — mit sauberem Schema, echten Bewertungen und den technischen Signalen, die KI-Tools tatsächlich auslesen.</>,
       cta: 'So gehen wir vor',
       engineDate: 'Perplexity · 14. Dez. 2026',
@@ -339,7 +339,7 @@ export const de = {
     ctaDeck: 'Das erste Gespräch dauert 30 Minuten und ist kostenlos. Wir schauen gemeinsam, wo Sie gerade stehen, und sagen Ihnen ehrlich, welche ein oder zwei Leistungen den größten Hebel haben, oder ob wir überhaupt die richtige Agentur für Sie sind.',
     ctaBtn: 'Gespräch vereinbaren',
     startKicker: 'Wo anfangen',
-    startTitle: <>Welche Leistung zu Ihrer Situation&nbsp;passt.</>,
+    startTitle: <>Welche Leistung zu Ihrer Situation passt.</>,
     startProse: (
       <>
         <p>Sie brauchen nicht alle neun. Fangen Sie dort an, wo das größte Leck ist. Das sind die Situationen, die wir im Erstgespräch am häufigsten hören, und wo wir dann meist beginnen.</p>
@@ -418,7 +418,7 @@ export const de = {
     'ai-visibility': {
       metaTitle: 'KI-Sichtbarkeit (GEO) — ChatGPT & Perplexity | pmax',
       metaDesc: 'Von ChatGPT, Perplexity, Gemini und Google AI Overviews zitiert werden: Crawler-Zugang, Entitätsfakten, Belege. Je Engine gemessen. Feste Pauschale.',
-      headline: <>KI-Sicht&shy;barkeit <em>(GEO)</em>.</>,
+      headline: <>KI-Sicht­barkeit <em>(GEO)</em>.</>,
       deck: 'Wenn jemand ChatGPT, Perplexity, Gemini, Claude oder Googles AI Overviews nach einer Empfehlung in Ihrer Branche fragt, arbeiten wir daran, dass Ihre Marke Teil der Antwort ist. Mit Belegen statt Tricks, und je Engine gemessen, damit Sie sehen, was sich wirklich verändert hat.',
       stats: [
         { num: 'Je Engine', label: 'Ausgangswerte und Auswertungen, weil jede KI-Engine andere Quellen zitiert' },
@@ -1376,7 +1376,7 @@ export const de = {
     'geo-audit': {
       metaTitle: 'GEO-Audit — kostenloser KI-Sichtbarkeits-Check | pmax',
       metaDesc: 'Kostenloses GEO-Audit: was ChatGPT, Perplexity, Gemini und Google AI Overviews über Ihre Marke sagen. Fünf Ebenen, schriftlicher Bericht, Ergebnisgespräch.',
-      headline: <>GEO&#8209;Audit.</>,
+      headline: <>GEO‑Audit.</>,
       deck: 'Finden Sie heraus, was ChatGPT, Perplexity, Gemini und Googles AI Overviews über Ihre Marke sagen, ob davon irgendetwas stimmt und was Sie zuerst beheben sollten.',
       stats: [
         { num: '51 %', label: 'der Verbraucher sagen, generative KI hat ihr Rechercheverhalten verändert — Gartner' },
@@ -1660,7 +1660,7 @@ export const de = {
     'real-estate': {
       metaTitle: 'Immobilienmarketing für Makler und Villenmarken | pmax',
       metaDesc: 'Wie wir Google Ads, SEO und Meta für Makler und Villenmarken steuern: Anrufe und Anfragen bis ins CRM gemessen, Suche in der Sprache der Käufer.',
-      headline: <>Immobilien&shy;marketing,<br />gemessen an <em>echten</em> Anfragen.</>,
+      headline: <>Immobilien­marketing,<br />gemessen an <em>echten</em> Anfragen.</>,
       deck: 'Für Makler, Bauträger und Villenmarken, deren Käufer oft im Ausland leben und in einer anderen Sprache suchen. Wir messen Anrufe und Anfragen bis in Ihr CRM, schalten Suchkampagnen in der Sprache jedes Käufers und bauen auf Ihrer eigenen Website die Seiten, die Portale nicht haben. Feste Monatspauschale, nie ein Prozentsatz Ihres Werbebudgets.',
       stats: [
         { num: '+183 %', label: 'Klicks auf die Telefonnummer im Jahresvergleich, Unisono Luxury Homes' },
@@ -2678,61 +2678,61 @@ export const de = {
       ],
       prose: (
         <>
-          <p>Mallorca ist kein normaler lokaler Markt. Die st&auml;ndige Bev&ouml;lkerung betr&auml;gt rund 900.000 &mdash; klein nach europ&auml;ischen Ma&szlig;st&auml;ben. Doch der Tourismus macht rund 70&nbsp;% des BIP der Balearen aus. Fast 10 Millionen Besucher kommen j&auml;hrlich auf die Insel.</p>
-          <p>Deutsche Touristen: 3,7 Millionen pro Jahr, 37&nbsp;% der Gesamtbesucher, durchschnittlich 1.200&nbsp;&euro; Ausgaben pro Aufenthalt laut Balearischen Tourismusstatistiken. UK-Touristen: 1,6 Millionen pro Jahr (16&nbsp;%). Diese Gruppen unterscheiden sich in Kaufverhalten, Sprache und Plattformnutzung so stark, dass eine gemeinsame Werbestrategie fast nie funktioniert.</p>
-          <p>Dieser Leitfaden richtet sich an Unternehmer auf Mallorca &mdash; insbesondere deutschsprachige Gesch&auml;ftsinhaber, Expats und Unternehmen, die deutsche Touristen als Zielgruppe haben. Wir sind eine <a href="/de/marketing-agentur-mallorca/">Marketingagentur mit Sitz in Calvi&agrave;</a>. Das ist der Markt, in dem wir t&auml;glich arbeiten.</p>
+          <p>Mallorca ist kein normaler lokaler Markt. Die ständige Bevölkerung beträgt rund 900.000 — klein nach europäischen Maßstäben. Doch der Tourismus macht rund 70 % des BIP der Balearen aus. Fast 10 Millionen Besucher kommen jährlich auf die Insel.</p>
+          <p>Deutsche Touristen: 3,7 Millionen pro Jahr, 37 % der Gesamtbesucher, durchschnittlich 1.200 € Ausgaben pro Aufenthalt laut Balearischen Tourismusstatistiken. UK-Touristen: 1,6 Millionen pro Jahr (16 %). Diese Gruppen unterscheiden sich in Kaufverhalten, Sprache und Plattformnutzung so stark, dass eine gemeinsame Werbestrategie fast nie funktioniert.</p>
+          <p>Dieser Leitfaden richtet sich an Unternehmer auf Mallorca — insbesondere deutschsprachige Geschäftsinhaber, Expats und Unternehmen, die deutsche Touristen als Zielgruppe haben. Wir sind eine <a href="/de/marketing-agentur-mallorca/">Marketingagentur mit Sitz in Calvià</a>. Das ist der Markt, in dem wir täglich arbeiten.</p>
 
           <h2 id="mallorca-market">Der Mallorca-Markt: Was ihn besonders macht</h2>
           <p>Drei Fakten bestimmen die Mallorca-Werbelandschaft.</p>
-          <p><strong>Zwei M&auml;rkte, eine Insel.</strong> Die einheimische Bev&ouml;lkerung z&auml;hlt rund 900.000 &mdash; ein kleiner Markt. Der Tourismus &mdash; rund 70&nbsp;% des BIP der Balearen &mdash; bringt fast 10 Millionen Besucher pro Jahr. Deutsche Touristen sind die gr&ouml;&szlig;te Gruppe: 3,7 Millionen j&auml;hrlich, 1.200&nbsp;&euro; durchschnittlicher Ausgaben pro Aufenthalt. Dauereinwohner und kaufkr&auml;ftige Touristen haben nahezu nichts gemein in Kaufverhalten, Sprache und Plattformnutzung. Ihre Werbestrategie muss beide separat adressieren.</p>
-          <p><strong>Die Saison komprimiert das Fenster.</strong> Die Tourismussaison l&auml;uft von April bis Oktober. Juli und August sind Hochsaison. Ein Unternehmen, das seine Tourismus-Werbung im Juni startet, hat das Pre-Trip-Consideration-Window bereits verpasst &mdash; deutsche und britische Touristen recherchieren und buchen 4 bis 12 Wochen im Voraus. Die leistungsst&auml;rksten Mallorca-Kampagnen, die wir betreuen, starten im Februar.</p>
-          <p><strong>Deutsch ist ein unterversorgter Wettbewerbsvorteil.</strong> 37&nbsp;% der j&auml;hrlichen Mallorca-Besucher kommen aus dem deutschsprachigen Raum. Die meisten suchen, surfen und buchen auf Deutsch. Dennoch l&auml;uft der Gro&szlig;teil der digitalen Werbung auf Mallorca auf Spanisch oder Englisch. Gut strukturierte deutschsprachige Kampagnen &mdash; die deutsche Touristen an der Quelle, vor ihrer Buchung, in ihrer eigenen Sprache ansprechen &mdash; sind die am meisten unterschätzte Chance im Mallorca-Markt. Die meisten englischsprachigen und spanischen Agenturen betreiben kein Deutsch-Marketing auf diesem Niveau.</p>
+          <p><strong>Zwei Märkte, eine Insel.</strong> Die einheimische Bevölkerung zählt rund 900.000 — ein kleiner Markt. Der Tourismus — rund 70 % des BIP der Balearen — bringt fast 10 Millionen Besucher pro Jahr. Deutsche Touristen sind die größte Gruppe: 3,7 Millionen jährlich, 1.200 € durchschnittlicher Ausgaben pro Aufenthalt. Dauereinwohner und kaufkräftige Touristen haben nahezu nichts gemein in Kaufverhalten, Sprache und Plattformnutzung. Ihre Werbestrategie muss beide separat adressieren.</p>
+          <p><strong>Die Saison komprimiert das Fenster.</strong> Die Tourismussaison läuft von April bis Oktober. Juli und August sind Hochsaison. Ein Unternehmen, das seine Tourismus-Werbung im Juni startet, hat das Pre-Trip-Consideration-Window bereits verpasst — deutsche und britische Touristen recherchieren und buchen 4 bis 12 Wochen im Voraus. Die leistungsstärksten Mallorca-Kampagnen, die wir betreuen, starten im Februar.</p>
+          <p><strong>Deutsch ist ein unterversorgter Wettbewerbsvorteil.</strong> 37 % der jährlichen Mallorca-Besucher kommen aus dem deutschsprachigen Raum. Die meisten suchen, surfen und buchen auf Deutsch. Dennoch läuft der Großteil der digitalen Werbung auf Mallorca auf Spanisch oder Englisch. Gut strukturierte deutschsprachige Kampagnen — die deutsche Touristen an der Quelle, vor ihrer Buchung, in ihrer eigenen Sprache ansprechen — sind die am meisten unterschätzte Chance im Mallorca-Markt. Die meisten englischsprachigen und spanischen Agenturen betreiben kein Deutsch-Marketing auf diesem Niveau.</p>
 
           <h2 id="google-ads-mallorca">Google Ads auf Mallorca</h2>
-          <p>Google Ads ist der richtige Kanal f&uuml;r Suchanfragen mit hoher Kaufabsicht: Immobilien, Rechtsdienstleistungen, Steuerberater, Privatmedizin, professionelle Dienstleistungen aller Art. Wer mit konkreter Absicht und Handlungsbereitschaft sucht, erscheint zuerst in der Google-Suche.</p>
-          <p><strong>Geo-Targeting erfordert Pr&auml;zision.</strong> Das Targeting auf &bdquo;Spanien&ldquo; zieht Traffic aus Madrid und Barcelona an, der keine Absicht hat, Ihr Mallorca-Unternehmen zu besuchen. Wir bauen Kampagnen mit inselspezifischem Geo-Targeting plus erweiterter Abdeckung f&uuml;r Touristen, die vor ihrer Abreise aus Deutschland und dem Vereinigten K&ouml;nigreich suchen &mdash; zwei sehr verschiedene Konfigurationen, die die meisten Standard-Setups verpassen.</p>
-          <p><strong>Deutschsprachiges Suchvolumen ist unterversorgt.</strong> &bdquo;Finca mieten Mallorca&ldquo;, &bdquo;Immobilien Mallorca kaufen&ldquo;, &bdquo;Zahnarzt Mallorca&ldquo; &mdash; deutschsprachige Suchanfragen f&uuml;r Mallorca-spezifische Dienstleistungen erzeugen relevantes Volumen und stehen vor deutlich weniger Wettbewerb als englische Pendants. Deutschsprachige Anzeigen auf deutschsprachige Landingpages, ausgeliefert an Nutzer in Deutschland vor ihrem Urlaub, konvertieren auf Raten, die die meisten Mallorca-Werbetreibenden nicht aussch&ouml;pfen.</p>
-          <p>Mindestbudget: 800&nbsp;&euro;/Monat. Darunter sind die Daten zu d&uuml;nn f&uuml;r sinnvolle Optimierungsentscheidungen. Unser ausf&uuml;hrlicher Leitfaden: <a href="/de/blog/google-ads-mallorca/">Google Ads auf Mallorca</a>.</p>
+          <p>Google Ads ist der richtige Kanal für Suchanfragen mit hoher Kaufabsicht: Immobilien, Rechtsdienstleistungen, Steuerberater, Privatmedizin, professionelle Dienstleistungen aller Art. Wer mit konkreter Absicht und Handlungsbereitschaft sucht, erscheint zuerst in der Google-Suche.</p>
+          <p><strong>Geo-Targeting erfordert Präzision.</strong> Das Targeting auf „Spanien“ zieht Traffic aus Madrid und Barcelona an, der keine Absicht hat, Ihr Mallorca-Unternehmen zu besuchen. Wir bauen Kampagnen mit inselspezifischem Geo-Targeting plus erweiterter Abdeckung für Touristen, die vor ihrer Abreise aus Deutschland und dem Vereinigten Königreich suchen — zwei sehr verschiedene Konfigurationen, die die meisten Standard-Setups verpassen.</p>
+          <p><strong>Deutschsprachiges Suchvolumen ist unterversorgt.</strong> „Finca mieten Mallorca“, „Immobilien Mallorca kaufen“, „Zahnarzt Mallorca“ — deutschsprachige Suchanfragen für Mallorca-spezifische Dienstleistungen erzeugen relevantes Volumen und stehen vor deutlich weniger Wettbewerb als englische Pendants. Deutschsprachige Anzeigen auf deutschsprachige Landingpages, ausgeliefert an Nutzer in Deutschland vor ihrem Urlaub, konvertieren auf Raten, die die meisten Mallorca-Werbetreibenden nicht ausschöpfen.</p>
+          <p>Mindestbudget: 800 €/Monat. Darunter sind die Daten zu dünn für sinnvolle Optimierungsentscheidungen. Unser ausführlicher Leitfaden: <a href="/de/blog/google-ads-mallorca/">Google Ads auf Mallorca</a>.</p>
 
-          <h2 id="meta-ads-mallorca">Meta Ads f&uuml;r Mallorca-Unternehmen</h2>
-          <p>Meta ist der dominante Discovery-Kanal f&uuml;r Hotellerie, Tourismus und B2C-Unternehmen auf Mallorca. Hier finden Menschen Restaurants, Erlebnisse und Ferienunterk&uuml;nfte, bevor sich eine konkrete Kaufabsicht gebildet hat.</p>
-          <p><strong>Das Pre-Trip-Fenster f&uuml;r deutsche Touristen.</strong> Deutsche Instagram-Nutzer, die nach Mallorca reisen, sind 4 bis 8 Wochen vor der Abreise aktiv auf der Plattform. Instagram Stories und Reels, die deutschsprachige Zielgruppen nach Reiseinteressen und geografischen Signalen ansprechen, &uuml;bertreffen konsistent das En-Route-Targeting f&uuml;r Hospitality-Kunden. Ein Nutzer in M&uuml;nchen, der Mallorca-Strandclubs recherchiert, ist erheblich mehr wert als ein Nutzer, der bereits gebucht hat und gelandet ist.</p>
-          <p><strong>Saisonales Timing ist entscheidend.</strong> Auf Touristen ausgerichtete Meta-Kampagnen sollten von Februar bis M&auml;rz hochlaufen, im Mai bis Juni f&uuml;r Pre-Trip-Buchungen ihren H&ouml;hepunkt erreichen und bis Oktober weiterlaufen. Gleichm&auml;&szlig;ige Ganzjahresbudgets bei saisonalen Unternehmen verschwenden Geld im Winter und verpassen das Consideration-Window.</p>
-          <p><strong>Ganzj&auml;hrige Lokalkampagnen.</strong> Unternehmen, die Dauereinwohner bedienen &mdash; Zahnärzte, Fitnessstudios, Rechtsdienstleister &mdash; fahren grundlegend andere Strategien: lokaler Radius, ganzj&auml;hriges Budget, keine saisonale Eskalation.</p>
-          <p>Mindestbudget: 500&nbsp;&euro;/Monat in der Saison. Mehr dazu auf unserer <a href="/de/industries/hospitality/">Hospitality-Branchenseite</a>.</p>
+          <h2 id="meta-ads-mallorca">Meta Ads für Mallorca-Unternehmen</h2>
+          <p>Meta ist der dominante Discovery-Kanal für Hotellerie, Tourismus und B2C-Unternehmen auf Mallorca. Hier finden Menschen Restaurants, Erlebnisse und Ferienunterkünfte, bevor sich eine konkrete Kaufabsicht gebildet hat.</p>
+          <p><strong>Das Pre-Trip-Fenster für deutsche Touristen.</strong> Deutsche Instagram-Nutzer, die nach Mallorca reisen, sind 4 bis 8 Wochen vor der Abreise aktiv auf der Plattform. Instagram Stories und Reels, die deutschsprachige Zielgruppen nach Reiseinteressen und geografischen Signalen ansprechen, übertreffen konsistent das En-Route-Targeting für Hospitality-Kunden. Ein Nutzer in München, der Mallorca-Strandclubs recherchiert, ist erheblich mehr wert als ein Nutzer, der bereits gebucht hat und gelandet ist.</p>
+          <p><strong>Saisonales Timing ist entscheidend.</strong> Auf Touristen ausgerichtete Meta-Kampagnen sollten von Februar bis März hochlaufen, im Mai bis Juni für Pre-Trip-Buchungen ihren Höhepunkt erreichen und bis Oktober weiterlaufen. Gleichmäßige Ganzjahresbudgets bei saisonalen Unternehmen verschwenden Geld im Winter und verpassen das Consideration-Window.</p>
+          <p><strong>Ganzjährige Lokalkampagnen.</strong> Unternehmen, die Dauereinwohner bedienen — Zahnärzte, Fitnessstudios, Rechtsdienstleister — fahren grundlegend andere Strategien: lokaler Radius, ganzjähriges Budget, keine saisonale Eskalation.</p>
+          <p>Mindestbudget: 500 €/Monat in der Saison. Mehr dazu auf unserer <a href="/de/industries/hospitality/">Hospitality-Branchenseite</a>.</p>
 
-          <h2 id="tiktok-ads-mallorca">TikTok Ads f&uuml;r Tourismus und Hotellerie</h2>
-          <p>TikTok hat sich f&uuml;r Tourismus- und Erlebnisunternehmen auf Mallorca zu einem ernstzunehmenden Paid-Kanal entwickelt. Die organischen Inhalte mit den meisten Views &mdash; Katamaran-Tagestouren, Beach Clubs, Bergrestaurants &mdash; passen direkt zu den TikTok-Anzeigenformaten, die performen.</p>
-          <p>TikTok funktioniert f&uuml;r Mallorca-Unternehmen, wenn Sie ein visuell starkes Produkt haben, Kunden zwischen 18 und 34 Jahren ansprechen und Kurzvideos in konsistenter Menge produzieren k&ouml;nnen. F&uuml;r B2B-Dienstleistungen, professionelle Dienstleistungen mit langen Verkaufszyklen oder hochpreisige Immobilien ist es der falsche Kanal.</p>
-          <p><strong>Saisonale Dringlichkeit</strong> ist die leistungsst&auml;rkste TikTok-Mechanik f&uuml;r den Mallorca-Tourismus: &bdquo;Jetzt buchen &mdash; noch 3 Pl&auml;tze im Juli frei.&ldquo; Verf&uuml;gbarkeitsbasierte Creatives erzeugen Dringlichkeit, die statische Bildanzeigen nicht replizieren k&ouml;nnen.</p>
-          <p>Mindestbudget: 400&nbsp;&euro;/Monat, M&auml;rz bis Oktober.</p>
+          <h2 id="tiktok-ads-mallorca">TikTok Ads für Tourismus und Hotellerie</h2>
+          <p>TikTok hat sich für Tourismus- und Erlebnisunternehmen auf Mallorca zu einem ernstzunehmenden Paid-Kanal entwickelt. Die organischen Inhalte mit den meisten Views — Katamaran-Tagestouren, Beach Clubs, Bergrestaurants — passen direkt zu den TikTok-Anzeigenformaten, die performen.</p>
+          <p>TikTok funktioniert für Mallorca-Unternehmen, wenn Sie ein visuell starkes Produkt haben, Kunden zwischen 18 und 34 Jahren ansprechen und Kurzvideos in konsistenter Menge produzieren können. Für B2B-Dienstleistungen, professionelle Dienstleistungen mit langen Verkaufszyklen oder hochpreisige Immobilien ist es der falsche Kanal.</p>
+          <p><strong>Saisonale Dringlichkeit</strong> ist die leistungsstärkste TikTok-Mechanik für den Mallorca-Tourismus: „Jetzt buchen — noch 3 Plätze im Juli frei.“ Verfügbarkeitsbasierte Creatives erzeugen Dringlichkeit, die statische Bildanzeigen nicht replizieren können.</p>
+          <p>Mindestbudget: 400 €/Monat, März bis Oktober.</p>
 
-          <h2 id="linkedin-ads-mallorca">LinkedIn Ads f&uuml;r B2B und professionelle Dienstleistungen</h2>
-          <p>LinkedIn-Anzeigen sind teuer &mdash; auch auf Mallorca. Typische CPCs liegen bei 4 bis 8&nbsp;&euro;. Aber f&uuml;r bestimmte Anwendungsf&auml;lle sind sie das einzige Instrument mit der n&ouml;tigen Targeting-Pr&auml;zision.</p>
-          <p>Mallorca-spezifische LinkedIn-Einsatzf&auml;lle:</p>
+          <h2 id="linkedin-ads-mallorca">LinkedIn Ads für B2B und professionelle Dienstleistungen</h2>
+          <p>LinkedIn-Anzeigen sind teuer — auch auf Mallorca. Typische CPCs liegen bei 4 bis 8 €. Aber für bestimmte Anwendungsfälle sind sie das einzige Instrument mit der nötigen Targeting-Präzision.</p>
+          <p>Mallorca-spezifische LinkedIn-Einsatzfälle:</p>
           <ul>
-            <li><strong>B2B-Dienstleistungen f&uuml;r die deutschsprachige Expat-Community</strong> &mdash; Steuerberater, Rechtsanw&auml;lte, Unternehmensberater, die deutsche und britische Gesch&auml;ftsinhaber auf der Insel betreuen</li>
-            <li><strong>Immobilien f&uuml;r kaufkr&auml;ftige DACH-K&auml;ufer</strong> &mdash; Targeting leitender Fachleute in Deutschland, &Ouml;sterreich und der Schweiz, die im Mallorca-Luxusimmobilienmarkt aktiv sind</li>
-            <li><strong>Professionelle Dienstleistungen f&uuml;r Unternehmen mit Mallorca-Pr&auml;senz</strong> &mdash; Maritime Dienstleistungen, Logistik, Unternehmensreisen</li>
+            <li><strong>B2B-Dienstleistungen für die deutschsprachige Expat-Community</strong> — Steuerberater, Rechtsanwälte, Unternehmensberater, die deutsche und britische Geschäftsinhaber auf der Insel betreuen</li>
+            <li><strong>Immobilien für kaufkräftige DACH-Käufer</strong> — Targeting leitender Fachleute in Deutschland, Österreich und der Schweiz, die im Mallorca-Luxusimmobilienmarkt aktiv sind</li>
+            <li><strong>Professionelle Dienstleistungen für Unternehmen mit Mallorca-Präsenz</strong> — Maritime Dienstleistungen, Logistik, Unternehmensreisen</li>
           </ul>
-          <p>Der Mallorca-B2B-Markt ist auf LinkedIn klein. Planen Sie Frequenz statt Reichweite &mdash; wiederholte Kontakte mit einer definierten Zielgruppe von 5.000 bis 15.000 Personen funktionieren besser als breite Streuung bei niedriger Frequenz.</p>
-          <p>Mindestbudget: 1.000&nbsp;&euro;/Monat. Mehr in unserem <a href="/de/blog/linkedin-ads-b2b-spain/">B2B-LinkedIn-Leitfaden f&uuml;r Spanien</a>.</p>
+          <p>Der Mallorca-B2B-Markt ist auf LinkedIn klein. Planen Sie Frequenz statt Reichweite — wiederholte Kontakte mit einer definierten Zielgruppe von 5.000 bis 15.000 Personen funktionieren besser als breite Streuung bei niedriger Frequenz.</p>
+          <p>Mindestbudget: 1.000 €/Monat. Mehr in unserem <a href="/de/blog/linkedin-ads-b2b-spain/">B2B-LinkedIn-Leitfaden für Spanien</a>.</p>
 
           <h2 id="multi-channel">Eine Multi-Channel-Strategie aufbauen</h2>
-          <p>Kein einzelner Kanal deckt die gesamte Mallorca-Customer-Journey ab. Die Unternehmen, die am schnellsten wachsen, kombinieren Kan&auml;le gezielt &mdash; jeden auf die richtige Phase abgestimmt.</p>
-          <p>Ein vereinfachtes Framework f&uuml;r die meisten Mallorca-Tourismus- oder Hospitality-Unternehmen:</p>
+          <p>Kein einzelner Kanal deckt die gesamte Mallorca-Customer-Journey ab. Die Unternehmen, die am schnellsten wachsen, kombinieren Kanäle gezielt — jeden auf die richtige Phase abgestimmt.</p>
+          <p>Ein vereinfachtes Framework für die meisten Mallorca-Tourismus- oder Hospitality-Unternehmen:</p>
           <ul>
-            <li><strong>Awareness (Februar&ndash;April):</strong> Meta und TikTok, deutschsprachige und britische Zielgruppen vor der Reise</li>
-            <li><strong>Consideration (M&auml;rz&ndash;Juni):</strong> Google Search f&uuml;r intentionsgesteuerte Anfragen; Meta-Retargeting von Website-Besuchern</li>
-            <li><strong>Conversion (Mai&ndash;August):</strong> Google Performance Max mit echten Buchungsdaten als Offline-Conversions</li>
-            <li><strong>Retention (Oktober&ndash;November):</strong> E-Mail an fr&uuml;here G&auml;ste; Meta Custom Audiences f&uuml;r Direktbuchungen</li>
+            <li><strong>Awareness (Februar–April):</strong> Meta und TikTok, deutschsprachige und britische Zielgruppen vor der Reise</li>
+            <li><strong>Consideration (März–Juni):</strong> Google Search für intentionsgesteuerte Anfragen; Meta-Retargeting von Website-Besuchern</li>
+            <li><strong>Conversion (Mai–August):</strong> Google Performance Max mit echten Buchungsdaten als Offline-Conversions</li>
+            <li><strong>Retention (Oktober–November):</strong> E-Mail an frühere Gäste; Meta Custom Audiences für Direktbuchungen</li>
           </ul>
           <div style={{ overflowX: 'auto', margin: '24px 0' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
               <thead>
                 <tr style={{ borderBottom: '1px solid #2d2d2d' }}>
                   <th style={{ textAlign: 'left', padding: '8px 16px 8px 0', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Plattform</th>
-                  <th style={{ textAlign: 'left', padding: '8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Geeignet f&uuml;r</th>
+                  <th style={{ textAlign: 'left', padding: '8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Geeignet für</th>
                   <th style={{ textAlign: 'left', padding: '8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Saison</th>
                   <th style={{ textAlign: 'right', padding: '8px 0 8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Mindestbudget</th>
                 </tr>
@@ -2755,10 +2755,10 @@ export const de = {
               </tbody>
             </table>
           </div>
-          <p>Das ist ein Ausgangspunkt, keine Vorschrift. Ein Boutique-Hotel mit zw&ouml;lf Zimmern f&auml;hrt eine grundlegend andere Strategie als eine Restaurantgruppe mit drei Standorten. Was f&uuml;r eine Immobilienagentur funktioniert, hat kaum &Auml;hnlichkeit mit dem, was f&uuml;r ein Boot-Charter-Unternehmen funktioniert.</p>
-          <p>Wir arbeiten mit Unternehmen auf allen diesen Kan&auml;len &mdash; von unserem B&uuml;ro in Calvi&agrave; aus. Falls Sie wissen m&ouml;chten, welche Kombination f&uuml;r Ihr Unternehmen sinnvoll ist, ist ein erstes Gespr&auml;ch der richtige Ausgangspunkt. Die Fallstudie zu <a href="/de/blog/hotel-direct-bookings/">Hotel-Direktbuchungen</a> zeigt, wie ein Mallorca-Hotel die OTA-Abh&auml;ngigkeit in 11 Wochen deutlich reduziert hat.</p>
+          <p>Das ist ein Ausgangspunkt, keine Vorschrift. Ein Boutique-Hotel mit zwölf Zimmern fährt eine grundlegend andere Strategie als eine Restaurantgruppe mit drei Standorten. Was für eine Immobilienagentur funktioniert, hat kaum Ähnlichkeit mit dem, was für ein Boot-Charter-Unternehmen funktioniert.</p>
+          <p>Wir arbeiten mit Unternehmen auf allen diesen Kanälen — von unserem Büro in Calvià aus. Falls Sie wissen möchten, welche Kombination für Ihr Unternehmen sinnvoll ist, ist ein erstes Gespräch der richtige Ausgangspunkt. Die Fallstudie zu <a href="/de/blog/hotel-direct-bookings/">Hotel-Direktbuchungen</a> zeigt, wie ein Mallorca-Hotel die OTA-Abhängigkeit in 11 Wochen deutlich reduziert hat.</p>
           <h2>Haben Sie Fragen dazu?</h2>
-          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=how-to-advertise-business-mallorca">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=how-to-advertise-business-mallorca">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
         </>
       ),
     },
@@ -2766,47 +2766,47 @@ export const de = {
       title: 'Google Ads Kosten 2026: Was Sie wirklich zahlen',
       deck: 'Ein ehrlicher, konkreter Leitfaden zu Google-Ads-Kosten 2026. Durchschnittliche Klickpreise nach Branche in Deutschland, die Gesamtkosten-Gleichung, drei Budgetszenarien — und ein Palma-Fall mit 58,5 % niedrigerem Cost-per-Lead.',
       toc: [
-        'Wie Google-Ads-Preise tats&auml;chlich funktionieren',
+        'Wie Google-Ads-Preise tatsächlich funktionieren',
         'Durchschnittliche Klickpreise nach Branche in Deutschland',
         'Die Gesamtkosten-Gleichung',
-        'Budgetszenarien: Was 500&thinsp;&euro;, 2.000&thinsp;&euro; und 5.000&thinsp;&euro; bringen',
+        'Budgetszenarien: Was 500 €, 2.000 € und 5.000 € bringen',
         'Der Palma-Fall: Immobilienagentur',
         'Billige Klicks sind keine profitablen Klicks',
       ],
       faqs: [
         {
           q: 'Was kostet Google Ads pro Monat in Deutschland?',
-          a: 'Es gibt keinen festen Monatspreis &mdash; Google Ads l&auml;uft auf einer Auktion. Ihre monatlichen Ausgaben ergeben sich aus CPC &times; Klicks, begrenzt durch Ihr Tagesbudget. Ein kleines lokales Unternehmen kann mit 500&thinsp;&euro; Werbebudget monatlich starten und relevante Leads generieren. Ein wettbewerbsintensives E-Commerce-Konto ben&ouml;tigt m&ouml;glicherweise 5.000&thinsp;&euro;+ monatlich f&uuml;r statistisch aussagekr&auml;ftiges Volumen. Die meisten KMU, mit denen wir arbeiten, bewegen sich zwischen 1.500&thinsp;&euro; und 8.000&thinsp;&euro; monatlichem Werbebudget.',
+          a: 'Es gibt keinen festen Monatspreis — Google Ads läuft auf einer Auktion. Ihre monatlichen Ausgaben ergeben sich aus CPC × Klicks, begrenzt durch Ihr Tagesbudget. Ein kleines lokales Unternehmen kann mit 500 € Werbebudget monatlich starten und relevante Leads generieren. Ein wettbewerbsintensives E-Commerce-Konto benötigt möglicherweise 5.000 €+ monatlich für statistisch aussagekräftiges Volumen. Die meisten KMU, mit denen wir arbeiten, bewegen sich zwischen 1.500 € und 8.000 € monatlichem Werbebudget.',
         },
         {
           q: 'Was ist der durchschnittliche Klickpreis auf Google Ads in Spanien?',
-          a: 'Spanische CPCs liegen aufgrund niedrigerer Wettbewerbsdichte in der Regel 15&ndash;25&thinsp;% unter deutschen CPCs in vergleichbaren Branchen. Eine Immobilienagentur in Palma zahlt f&uuml;r Immobilien-Keywords oft 1,80&thinsp;&euro;&ndash;2,20&thinsp;&euro; pro Klick, verglichen mit 2,40&thinsp;&euro;&ndash;3,00&thinsp;&euro; f&uuml;r eine vergleichbare Kampagne in M&uuml;nchen. Ihr tats&auml;chlicher CPC h&auml;ngt vom Qualit&auml;tsfaktor, der Keyword-Spezifizit&auml;t und der Auktionsdynamik ab.',
+          a: 'Spanische CPCs liegen aufgrund niedrigerer Wettbewerbsdichte in der Regel 15–25 % unter deutschen CPCs in vergleichbaren Branchen. Eine Immobilienagentur in Palma zahlt für Immobilien-Keywords oft 1,80 €–2,20 € pro Klick, verglichen mit 2,40 €–3,00 € für eine vergleichbare Kampagne in München. Ihr tatsächlicher CPC hängt vom Qualitätsfaktor, der Keyword-Spezifizität und der Auktionsdynamik ab.',
         },
         {
           q: 'Was ist das Mindestbudget, mit dem sich Google Ads lohnt?',
-          a: '500&thinsp;&euro;/Monat Werbebudget k&ouml;nnen f&uuml;r ein eng ausgerichtetes lokales Dienstleistungsunternehmen mit hochmargiger Conversion und optimierter Landingpage funktionieren. Unter 500&thinsp;&euro;/Monat generieren Sie selten gen&uuml;gend Daten f&uuml;r eine sinnvolle algorithmische Optimierung. Wir empfehlen 1.000&thinsp;&euro;/Monat als realistisches Minimum f&uuml;r eine Kampagne, die lernen und sich verbessern kann.',
+          a: '500 €/Monat Werbebudget können für ein eng ausgerichtetes lokales Dienstleistungsunternehmen mit hochmargiger Conversion und optimierter Landingpage funktionieren. Unter 500 €/Monat generieren Sie selten genügend Daten für eine sinnvolle algorithmische Optimierung. Wir empfehlen 1.000 €/Monat als realistisches Minimum für eine Kampagne, die lernen und sich verbessern kann.',
         },
         {
           q: 'Was kostet Google Ads Management?',
-          a: 'Agenturhonorare variieren stark. Der Branchenstandard ist entweder eine prozentuale Mediaef&uuml;hr (10&ndash;15&thinsp;% des Budgets) oder eine monatliche Pauschale. Prozentmodelle schaffen Anreize, das Budget zu vergr&ouml;&szlig;ern statt die Effizienz zu steigern &mdash; pmax berechnet Monatspauschalen, um diesen Interessenkonflikt zu vermeiden. Pauschalen f&uuml;r KMU-Konten liegen typischerweise bei 500&thinsp;&euro;&ndash;2.000&thinsp;&euro;/Monat, abh&auml;ngig von Kontokomplexit&auml;t und Kanalanzahl.',
+          a: 'Agenturhonorare variieren stark. Der Branchenstandard ist entweder eine prozentuale Mediaeführ (10–15 % des Budgets) oder eine monatliche Pauschale. Prozentmodelle schaffen Anreize, das Budget zu vergrößern statt die Effizienz zu steigern — pmax berechnet Monatspauschalen, um diesen Interessenkonflikt zu vermeiden. Pauschalen für KMU-Konten liegen typischerweise bei 500 €–2.000 €/Monat, abhängig von Kontokomplexität und Kanalanzahl.',
         },
         {
-          q: 'Ist Google Ads g&uuml;nstiger als Meta Ads?',
-          a: 'Meta Ads haben in der Regel niedrigere CPCs &mdash; oft 0,30&thinsp;&euro;&ndash;0,80&thinsp;&euro; auf breite Zielgruppen &mdash; aber niedrigere Conversion-Absicht. Google Search Ads erreichen Menschen, die aktiv nach Ihrem Angebot suchen; Meta Ads unterbrechen Menschen beim Scrollen. F&uuml;r Direct-Response-Kampagnen mit kaufbereitem Traffic generiert Google Search trotz h&ouml;herem CPC oft niedrigere Cost-per-Lead, weil die Traffic-Qualit&auml;t h&ouml;her ist.',
+          q: 'Ist Google Ads günstiger als Meta Ads?',
+          a: 'Meta Ads haben in der Regel niedrigere CPCs — oft 0,30 €–0,80 € auf breite Zielgruppen — aber niedrigere Conversion-Absicht. Google Search Ads erreichen Menschen, die aktiv nach Ihrem Angebot suchen; Meta Ads unterbrechen Menschen beim Scrollen. Für Direct-Response-Kampagnen mit kaufbereitem Traffic generiert Google Search trotz höherem CPC oft niedrigere Cost-per-Lead, weil die Traffic-Qualität höher ist.',
         },
       ],
       prose: (
         <>
-          <p>Die h&auml;ufigste Frage von Unternehmen, die Google Ads erw&auml;gen: &bdquo;Was kostet das?&ldquo; Die ehrliche Antwort: es kommt darauf an &mdash; und es ist komplizierter, als die meisten Ratgeber zugeben.</p>
-          <p>Es gibt keine Flatrate. Google Ads l&auml;uft auf einer Auktion. Sie zahlen, wenn jemand auf Ihre Anzeige klickt &mdash; zu einem Preis, der in Echtzeit durch Wettbewerb, Relevanz und Ihre eigene Kontoqualit&auml;t bestimmt wird. Dieser Leitfaden erkl&auml;rt, wie das tats&auml;chlich funktioniert, was durchschnittliche Klickpreise nach Branche in Deutschland kosten und was drei verschiedene Monatsbudgets realistisch liefern.</p>
+          <p>Die häufigste Frage von Unternehmen, die Google Ads erwägen: „Was kostet das?“ Die ehrliche Antwort: es kommt darauf an — und es ist komplizierter, als die meisten Ratgeber zugeben.</p>
+          <p>Es gibt keine Flatrate. Google Ads läuft auf einer Auktion. Sie zahlen, wenn jemand auf Ihre Anzeige klickt — zu einem Preis, der in Echtzeit durch Wettbewerb, Relevanz und Ihre eigene Kontoqualität bestimmt wird. Dieser Leitfaden erklärt, wie das tatsächlich funktioniert, was durchschnittliche Klickpreise nach Branche in Deutschland kosten und was drei verschiedene Monatsbudgets realistisch liefern.</p>
 
-          <h2 id="how-pricing-works">Wie Google-Ads-Preise tats&auml;chlich funktionieren</h2>
-          <p>Google Ads ist kein Werbeplatz-Kauf. Jedes Mal, wenn jemand eine Suche ausf&uuml;hrt, l&auml;uft eine automatisierte Auktion. Jeder Werbetreibende, der auf relevante Keywords bietet, nimmt teil. Google bewertet alle und entscheidet: Wer wird gezeigt &mdash; in welcher Position, zu welchem Preis?</p>
-          <p>Gewinner ist nicht automatisch der H&ouml;chstbietende. Google nutzt den sogenannten Ad Rank &mdash; eine Kombination aus Gebot, Qualit&auml;tsfaktor (1&ndash;10, eine Ma&szlig;zahl f&uuml;r Anzeigen-Relevanz und Landingpage-Qualit&auml;t) und weiteren Faktoren wie Anzeigenerweiterungen und erwarteter Klickrate. Ein Qualit&auml;tsfaktor von 8 bedeutet: Sie zahlen weniger pro Klick als ein Wettbewerber mit Faktor 4, selbst bei gleichem Gebot. Das ist kein Detail &mdash; es bestimmt ma&szlig;geblich, was Sie pro Klick zahlen.</p>
-          <p>Die meisten Search-Kampagnen f&uuml;r KMU laufen auf Cost-per-Click-Basis (CPC). Sie setzen ein maximales CPC-Gebot &mdash; das H&ouml;chstgebot pro Klick &mdash; und der tats&auml;chlich gezahlte Betrag wird durch die Auktion bestimmt, oft darunter. Smart-Bidding-Strategien &mdash; Target CPA, Target ROAS, Conversions maximieren &mdash; automatisieren das Bieten, ben&ouml;tigen aber gen&uuml;gend Conversion-Daten (ca. 30&ndash;50 in 30 Tagen), um effektiv zu optimieren.</p>
+          <h2 id="how-pricing-works">Wie Google-Ads-Preise tatsächlich funktionieren</h2>
+          <p>Google Ads ist kein Werbeplatz-Kauf. Jedes Mal, wenn jemand eine Suche ausführt, läuft eine automatisierte Auktion. Jeder Werbetreibende, der auf relevante Keywords bietet, nimmt teil. Google bewertet alle und entscheidet: Wer wird gezeigt — in welcher Position, zu welchem Preis?</p>
+          <p>Gewinner ist nicht automatisch der Höchstbietende. Google nutzt den sogenannten Ad Rank — eine Kombination aus Gebot, Qualitätsfaktor (1–10, eine Maßzahl für Anzeigen-Relevanz und Landingpage-Qualität) und weiteren Faktoren wie Anzeigenerweiterungen und erwarteter Klickrate. Ein Qualitätsfaktor von 8 bedeutet: Sie zahlen weniger pro Klick als ein Wettbewerber mit Faktor 4, selbst bei gleichem Gebot. Das ist kein Detail — es bestimmt maßgeblich, was Sie pro Klick zahlen.</p>
+          <p>Die meisten Search-Kampagnen für KMU laufen auf Cost-per-Click-Basis (CPC). Sie setzen ein maximales CPC-Gebot — das Höchstgebot pro Klick — und der tatsächlich gezahlte Betrag wird durch die Auktion bestimmt, oft darunter. Smart-Bidding-Strategien — Target CPA, Target ROAS, Conversions maximieren — automatisieren das Bieten, benötigen aber genügend Conversion-Daten (ca. 30–50 in 30 Tagen), um effektiv zu optimieren.</p>
 
           <h2 id="cpc-by-industry">Durchschnittliche Klickpreise nach Branche in Deutschland</h2>
-          <p>CPC-Durchschnittswerte variieren erheblich nach Branche &mdash; weil der Wettbewerb variiert. In Branchen, in denen ein einziger Klick mit hoher Wahrscheinlichkeit zu einem Auftrag im f&uuml;nfstelligen Bereich f&uuml;hrt, bieten Werbetreibende aggressiv. In Branchen mit hohem Volumen und niedrigen Margen deutlich konservativer.</p>
+          <p>CPC-Durchschnittswerte variieren erheblich nach Branche — weil der Wettbewerb variiert. In Branchen, in denen ein einziger Klick mit hoher Wahrscheinlichkeit zu einem Auftrag im fünfstelligen Bereich führt, bieten Werbetreibende aggressiv. In Branchen mit hohem Volumen und niedrigen Margen deutlich konservativer.</p>
           <p>Durchschnittliche Klickpreise in Deutschland nach Branche (WordStream 2024 Google Ads Benchmarks):</p>
 
           <div style={{ margin: '32px 0', overflowX: 'auto' }}>
@@ -2832,7 +2832,7 @@ export const de = {
                 return (
                   <g key={industry}>
                     <rect x={bx} y={by} width={38} height={h} fill="#3cffd0" rx={2} />
-                    <text x={bx + 19} y={by - 6} fontSize={10} fill="#3cffd0" textAnchor="middle" fontFamily="var(--font-mono)">&euro;{cpc.toFixed(2)}</text>
+                    <text x={bx + 19} y={by - 6} fontSize={10} fill="#3cffd0" textAnchor="middle" fontFamily="var(--font-mono)">€{cpc.toFixed(2)}</text>
                     <text
                       x={bx + 19}
                       y={248}
@@ -2847,40 +2847,40 @@ export const de = {
               })}
               <line x1={65} y1={230} x2={498} y2={230} stroke="#2d2d2d" strokeWidth={1} />
             </svg>
-            <p style={{ fontSize: 11, color: '#6b6b6b', fontFamily: 'var(--font-mono)', marginTop: 8 }}>Quelle: WordStream 2024 Google Ads Benchmarks &middot; Deutschland &middot; Richtwerte</p>
+            <p style={{ fontSize: 11, color: '#6b6b6b', fontFamily: 'var(--font-mono)', marginTop: 8 }}>Quelle: WordStream 2024 Google Ads Benchmarks · Deutschland · Richtwerte</p>
           </div>
 
-          <p>Rechtsberatung und Finanzdienstleistungen haben die h&ouml;chsten CPCs, weil ein einzelner konvertierter Kunde Tausende von Euro wert ist. E-Commerce liegt am anderen Ende &mdash; niedrigere CPCs, aber auch niedrigere Durchschnittsbestellwerte. Hospitality liegt im unteren Bereich, aber Saisonspitzen k&ouml;nnen CPCs in Buchungshochzeiten deutlich &uuml;ber den Jahresdurchschnitt treiben.</p>
-          <p>Dies sind Richtwerte, keine Garantien. Ihr tats&auml;chlicher CPC h&auml;ngt von Qualit&auml;tsfaktor, Keyword-Spezifizit&auml;t, geografischer Ausrichtung und Wettbewerbsintensit&auml;t ab. Reale CPCs k&ouml;nnen 30&ndash;40&thinsp;% &uuml;ber oder unter diesen Werten liegen.</p>
+          <p>Rechtsberatung und Finanzdienstleistungen haben die höchsten CPCs, weil ein einzelner konvertierter Kunde Tausende von Euro wert ist. E-Commerce liegt am anderen Ende — niedrigere CPCs, aber auch niedrigere Durchschnittsbestellwerte. Hospitality liegt im unteren Bereich, aber Saisonspitzen können CPCs in Buchungshochzeiten deutlich über den Jahresdurchschnitt treiben.</p>
+          <p>Dies sind Richtwerte, keine Garantien. Ihr tatsächlicher CPC hängt von Qualitätsfaktor, Keyword-Spezifizität, geografischer Ausrichtung und Wettbewerbsintensität ab. Reale CPCs können 30–40 % über oder unter diesen Werten liegen.</p>
 
           <h2 id="total-cost-equation">Die Gesamtkosten-Gleichung</h2>
-          <p>Der CPC allein sagt nicht, was Google Ads kostet. Die vollst&auml;ndige Gleichung hat mehr Variablen.</p>
-          <p><strong>Werbeausgaben</strong> = CPC &times; Klicks. Bei 2,10&thinsp;&euro; CPC und 500 Klicks im Monat: 1.050&thinsp;&euro; Werbeausgaben.</p>
-          <p><strong>Klicks sind keine Conversions.</strong> Bei 4&thinsp;% Landingpage-CVR erzeugen 500 Klicks 20 Leads. Cost-per-Lead: 52,50&thinsp;&euro;.</p>
-          <p><strong>Der Qualit&auml;tsfaktor beeinflusst alles.</strong> Ein niedriger Qualit&auml;tsfaktor erh&ouml;ht Ihren CPC, was den Cost-per-Lead steigert &mdash; selbst bei gleichbleibender Conversion-Rate. Qualit&auml;tsfaktor von 4/10 auf 7/10 zu verbessern, kann den CPC um 30&ndash;40&thinsp;% senken &mdash; das bedeutet 30&ndash;40&thinsp;% mehr Klicks f&uuml;r dasselbe Budget.</p>
-          <p><strong>Agenturhonorar.</strong> pmax berechnet Monatspauschalen &mdash; keine prozentualen Mediageb&uuml;hren. Mehr zur Begr&uuml;ndung auf unserer <a href="/de/google-ads-agentur-spanien/">Google-Ads-Agentur-Seite</a>. Das Gesamtbudget ist Werbeausgaben plus Honorar &mdash; das ist die Zahl, die beim Return z&auml;hlt.</p>
+          <p>Der CPC allein sagt nicht, was Google Ads kostet. Die vollständige Gleichung hat mehr Variablen.</p>
+          <p><strong>Werbeausgaben</strong> = CPC × Klicks. Bei 2,10 € CPC und 500 Klicks im Monat: 1.050 € Werbeausgaben.</p>
+          <p><strong>Klicks sind keine Conversions.</strong> Bei 4 % Landingpage-CVR erzeugen 500 Klicks 20 Leads. Cost-per-Lead: 52,50 €.</p>
+          <p><strong>Der Qualitätsfaktor beeinflusst alles.</strong> Ein niedriger Qualitätsfaktor erhöht Ihren CPC, was den Cost-per-Lead steigert — selbst bei gleichbleibender Conversion-Rate. Qualitätsfaktor von 4/10 auf 7/10 zu verbessern, kann den CPC um 30–40 % senken — das bedeutet 30–40 % mehr Klicks für dasselbe Budget.</p>
+          <p><strong>Agenturhonorar.</strong> pmax berechnet Monatspauschalen — keine prozentualen Mediagebühren. Mehr zur Begründung auf unserer <a href="/de/google-ads-agentur-spanien/">Google-Ads-Agentur-Seite</a>. Das Gesamtbudget ist Werbeausgaben plus Honorar — das ist die Zahl, die beim Return zählt.</p>
 
-          <h2 id="budget-scenarios">Budgetszenarien: Was 500&thinsp;&euro;, 2.000&thinsp;&euro; und 5.000&thinsp;&euro; tats&auml;chlich bringen</h2>
-          <p><strong>500&thinsp;&euro;/Monat Werbebudget.</strong> Bei 2,00&thinsp;&euro; CPC rund 250 Klicks pro Monat. Bei 4&thinsp;% CVR: 10 Leads. Cost-per-Lead: 50&thinsp;&euro;. Funktioniert f&uuml;r lokale Dienstleister mit hochmargiger Conversion, engem geografischem Targeting und optimierter Landingpage. Funktioniert nicht f&uuml;r wettbewerbsintensiven E-Commerce oder f&uuml;r Unternehmen, die gleichzeitig mehrere Regionen abdecken m&ouml;chten. Bei 500&thinsp;&euro;/Monat m&uuml;ssen Targeting und Landingpage sehr pr&auml;zise sein. Smart Bidding ist bei diesem Volumen selten verl&auml;sslich &mdash; manueller CPC oder Enhanced CPC ist die stabilere Wahl.</p>
-          <p><strong>2.000&thinsp;&euro;/Monat Werbebudget.</strong> Bei 2,00&thinsp;&euro; CPC rund 1.000 Klicks. Bei 4&thinsp;% CVR: 40 Leads. Cost-per-Lead: 50&thinsp;&euro;. Der Unterschied zu 500&thinsp;&euro;/Monat liegt nicht nur im Volumen. Bei 2.000&thinsp;&euro;/Monat haben Sie gen&uuml;gend Daten f&uuml;r sinnvolle Anzeigentext-A/B-Tests, f&uuml;r die Identifikation konvertierender Keyword-Themen und f&uuml;r den Aufbau von Remarketing-Zielgruppen. Der Algorithmus hat mehr Signal f&uuml;r die Gebotsoptimierung. Smart Bidding beginnt, effektiv zu arbeiten.</p>
-          <p><strong>5.000&thinsp;&euro;/Monat Werbebudget.</strong> Auf diesem Niveau werden die meisten Kampagnen nicht mehr durch das Budget eingeschr&auml;nkt. Sie haben gen&uuml;gend Volumen f&uuml;r Performance Max neben Search, f&uuml;r simultane Tests mehrerer Landingpage-Varianten und f&uuml;r segmentiertes Remarketing &uuml;ber Googles gesamtes Inventar. Bei 5.000&thinsp;&euro;/Monat sind Kampagnenstruktur und Bidding-Strategie wichtiger als das Budget &mdash; denn das Budget ist selten der Engpass. Sie k&ouml;nnen Zielgruppensignale schichten, Mitbewerber-Kampagnen fahren und Asset-Group-Tests in Performance Max mit aussagekr&auml;ftigen Ergebnissen durchf&uuml;hren.</p>
+          <h2 id="budget-scenarios">Budgetszenarien: Was 500 €, 2.000 € und 5.000 € tatsächlich bringen</h2>
+          <p><strong>500 €/Monat Werbebudget.</strong> Bei 2,00 € CPC rund 250 Klicks pro Monat. Bei 4 % CVR: 10 Leads. Cost-per-Lead: 50 €. Funktioniert für lokale Dienstleister mit hochmargiger Conversion, engem geografischem Targeting und optimierter Landingpage. Funktioniert nicht für wettbewerbsintensiven E-Commerce oder für Unternehmen, die gleichzeitig mehrere Regionen abdecken möchten. Bei 500 €/Monat müssen Targeting und Landingpage sehr präzise sein. Smart Bidding ist bei diesem Volumen selten verlässlich — manueller CPC oder Enhanced CPC ist die stabilere Wahl.</p>
+          <p><strong>2.000 €/Monat Werbebudget.</strong> Bei 2,00 € CPC rund 1.000 Klicks. Bei 4 % CVR: 40 Leads. Cost-per-Lead: 50 €. Der Unterschied zu 500 €/Monat liegt nicht nur im Volumen. Bei 2.000 €/Monat haben Sie genügend Daten für sinnvolle Anzeigentext-A/B-Tests, für die Identifikation konvertierender Keyword-Themen und für den Aufbau von Remarketing-Zielgruppen. Der Algorithmus hat mehr Signal für die Gebotsoptimierung. Smart Bidding beginnt, effektiv zu arbeiten.</p>
+          <p><strong>5.000 €/Monat Werbebudget.</strong> Auf diesem Niveau werden die meisten Kampagnen nicht mehr durch das Budget eingeschränkt. Sie haben genügend Volumen für Performance Max neben Search, für simultane Tests mehrerer Landingpage-Varianten und für segmentiertes Remarketing über Googles gesamtes Inventar. Bei 5.000 €/Monat sind Kampagnenstruktur und Bidding-Strategie wichtiger als das Budget — denn das Budget ist selten der Engpass. Sie können Zielgruppensignale schichten, Mitbewerber-Kampagnen fahren und Asset-Group-Tests in Performance Max mit aussagekräftigen Ergebnissen durchführen.</p>
 
           <h2 id="palma-real-estate">Der Palma-Fall: Immobilienagentur</h2>
-          <p>Einer unserer Kunden ist eine Immobilienagentur in Palma. Als sie zu uns kamen, gaben sie 800&thinsp;&euro;/Monat f&uuml;r Google Ads aus und generierten etwa vier Leads pro Monat. Cost-per-Lead: 200&thinsp;&euro;.</p>
-          <p>Das Problem war nicht das Budget. Es war die Struktur. Das Konto lief auf Broad-Match-Keywords ohne Ausschlussliste. Der Traffic landete auf einer Homepage mit elf Formularfeldern und ohne klaren Call-to-Action. Die Qualit&auml;tsfaktoren lagen im Durchschnitt bei 3&ndash;4/10 &mdash; was die CPCs deutlich &uuml;ber das marktgerechte Niveau trieb.</p>
-          <p>Wir restrukturierten: Exact- und Phrase-Match auf hochintentionale Keywords, eine vereinfachte Landingpage mit Zwei-Felder-Formular und einem einzigen CTA, eine Ausschlussliste mit 240 Begriffen sowie Gebotsanpassungen nach Tageszeit und Ger&auml;t. Das Budget wurde auf 1.500&thinsp;&euro;/Monat erh&ouml;ht &mdash; nicht weil mehr Budget das Problem l&ouml;st, sondern weil ein gut strukturiertes Konto gen&uuml;gend Volumen f&uuml;r Smart Bidding ben&ouml;tigt.</p>
-          <p>Nach 60 Tagen: 18 Leads pro Monat bei 83&thinsp;&euro; Cost-per-Lead. Gleicher Markt, gleiche Agentur, gleiches Produkt. Werbeausgaben stiegen um 87,5&thinsp;%. Leads stiegen um 350&thinsp;%. Cost-per-Lead sank um 58,5&thinsp;%. Das ist der Unterschied zwischen mehr Geld in eine kaputte Struktur pumpen und zuerst die Struktur fixen. Weitere Ergebnisse finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
+          <p>Einer unserer Kunden ist eine Immobilienagentur in Palma. Als sie zu uns kamen, gaben sie 800 €/Monat für Google Ads aus und generierten etwa vier Leads pro Monat. Cost-per-Lead: 200 €.</p>
+          <p>Das Problem war nicht das Budget. Es war die Struktur. Das Konto lief auf Broad-Match-Keywords ohne Ausschlussliste. Der Traffic landete auf einer Homepage mit elf Formularfeldern und ohne klaren Call-to-Action. Die Qualitätsfaktoren lagen im Durchschnitt bei 3–4/10 — was die CPCs deutlich über das marktgerechte Niveau trieb.</p>
+          <p>Wir restrukturierten: Exact- und Phrase-Match auf hochintentionale Keywords, eine vereinfachte Landingpage mit Zwei-Felder-Formular und einem einzigen CTA, eine Ausschlussliste mit 240 Begriffen sowie Gebotsanpassungen nach Tageszeit und Gerät. Das Budget wurde auf 1.500 €/Monat erhöht — nicht weil mehr Budget das Problem löst, sondern weil ein gut strukturiertes Konto genügend Volumen für Smart Bidding benötigt.</p>
+          <p>Nach 60 Tagen: 18 Leads pro Monat bei 83 € Cost-per-Lead. Gleicher Markt, gleiche Agentur, gleiches Produkt. Werbeausgaben stiegen um 87,5 %. Leads stiegen um 350 %. Cost-per-Lead sank um 58,5 %. Das ist der Unterschied zwischen mehr Geld in eine kaputte Struktur pumpen und zuerst die Struktur fixen. Weitere Ergebnisse finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
 
           <h2 id="cheap-clicks">Billige Klicks sind keine profitablen Klicks</h2>
-          <p>Lohnt sich Google Ads f&uuml;r mein Unternehmen? Es kommt darauf an &mdash; aber nicht auf den CPC allein.</p>
-          <p>Wir haben Konten auditiert mit 0,50&thinsp;&euro; CPC und 400&thinsp;&euro; Cost-per-Lead &mdash; weil Keywords zu breit waren, Landingpages zur Suchintention nicht passten und kein Conversion-Ziel gesetzt war, das die Kampagne h&auml;tte optimieren k&ouml;nnen. G&uuml;nstige Klicks ohne Relevanz liefern keinen Return.</p>
-          <p>Profitabilit&auml;t in Google Ads ist eine Funktion: CPC &times; (1&thinsp;&divide;&thinsp;CVR) = Cost-per-Lead. Dann: Cost-per-Lead &times; (1&thinsp;&divide;&thinsp;Abschlussrate) = Kundenakquisitionskosten. Im Vergleich mit dem Kundenwert.</p>
-          <p>Wenn ein durchschnittlicher Kunde 5.000&thinsp;&euro; wert ist und Sie jeden f&uuml;nften Lead abschlie&szlig;en, ergeben 200&thinsp;&euro; Cost-per-Lead Kundenakquisitionskosten von 1.000&thinsp;&euro; &mdash; ein 5:1-Return. Wenn ein durchschnittlicher Kunde 500&thinsp;&euro; wert ist und Sie jeden zehnten Lead abschlie&szlig;en, ergeben 30&thinsp;&euro; Cost-per-Lead Kosten von 300&thinsp;&euro; &mdash; ein 1,7:1-Return. Das zweite Szenario hat billigere Klicks. Es ist deutlich weniger profitabel.</p>
-          <p>Die richtige Frage ist nicht: &bdquo;Was kostet Google Ads?&ldquo; Die richtige Frage ist: &bdquo;Was ist ein Kunde wert &mdash; und was kostet seine Gewinnung?&ldquo; Beantworten Sie die zweite Frage zuerst. Dann beantwortet sich die erste von selbst.</p>
-          <p>Weiterlesen: <a href="/de/blog/google-shopping-kampagne-leitfaden/">Google Shopping Kampagnen Leitfaden</a> &middot; <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a></p>
+          <p>Lohnt sich Google Ads für mein Unternehmen? Es kommt darauf an — aber nicht auf den CPC allein.</p>
+          <p>Wir haben Konten auditiert mit 0,50 € CPC und 400 € Cost-per-Lead — weil Keywords zu breit waren, Landingpages zur Suchintention nicht passten und kein Conversion-Ziel gesetzt war, das die Kampagne hätte optimieren können. Günstige Klicks ohne Relevanz liefern keinen Return.</p>
+          <p>Profitabilität in Google Ads ist eine Funktion: CPC × (1 ÷ CVR) = Cost-per-Lead. Dann: Cost-per-Lead × (1 ÷ Abschlussrate) = Kundenakquisitionskosten. Im Vergleich mit dem Kundenwert.</p>
+          <p>Wenn ein durchschnittlicher Kunde 5.000 € wert ist und Sie jeden fünften Lead abschließen, ergeben 200 € Cost-per-Lead Kundenakquisitionskosten von 1.000 € — ein 5:1-Return. Wenn ein durchschnittlicher Kunde 500 € wert ist und Sie jeden zehnten Lead abschließen, ergeben 30 € Cost-per-Lead Kosten von 300 € — ein 1,7:1-Return. Das zweite Szenario hat billigere Klicks. Es ist deutlich weniger profitabel.</p>
+          <p>Die richtige Frage ist nicht: „Was kostet Google Ads?“ Die richtige Frage ist: „Was ist ein Kunde wert — und was kostet seine Gewinnung?“ Beantworten Sie die zweite Frage zuerst. Dann beantwortet sich die erste von selbst.</p>
+          <p>Weiterlesen: <a href="/de/blog/google-shopping-kampagne-leitfaden/">Google Shopping Kampagnen Leitfaden</a> · <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a></p>
 
           <h2>Haben Sie Fragen dazu?</h2>
-          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=was-kostet-google-ads">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=was-kostet-google-ads">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
         </>
       ),
     },
@@ -2919,17 +2919,17 @@ export const de = {
   ],
   prose: (
     <>
-      <p>Conversion-Rate-Optimierung ist die Praxis, den Anteil der Besucher zu erh&ouml;hen, die eine gew&uuml;nschte Handlung ausf&uuml;hren &mdash; ein Formular ausf&uuml;llen, einen Kauf abschlie&szlig;en, ein Gespr&auml;ch buchen. Sie brauchen daf&uuml;r keinen zus&auml;tzlichen Traffic und kein gr&ouml;&szlig;eres Werbebudget.</p>
-      <p>Sie m&uuml;ssen Reibung beseitigen.</p>
-      <p>Eine Website mit 2&nbsp;% Conversion Rate schickt 98 von 100 Besuchern weg, ohne dass etwas passiert. Verbessert man das auf 4&nbsp;%, verdoppelt sich der Output des Werbebudgets &mdash; ohne zus&auml;tzliche Ausgaben. Das ist kein theoretisches Szenario. Das ist das Ergebnis strukturierter, methodischer CRO-Arbeit auf echten Unternehmenswebsites. Unsere <a href="/de/services/conversion-design/">Conversion-Design-Leistung</a> baut auf denselben 15 Punkten dieser Checkliste auf.</p>
+      <p>Conversion-Rate-Optimierung ist die Praxis, den Anteil der Besucher zu erhöhen, die eine gewünschte Handlung ausführen — ein Formular ausfüllen, einen Kauf abschließen, ein Gespräch buchen. Sie brauchen dafür keinen zusätzlichen Traffic und kein größeres Werbebudget.</p>
+      <p>Sie müssen Reibung beseitigen.</p>
+      <p>Eine Website mit 2 % Conversion Rate schickt 98 von 100 Besuchern weg, ohne dass etwas passiert. Verbessert man das auf 4 %, verdoppelt sich der Output des Werbebudgets — ohne zusätzliche Ausgaben. Das ist kein theoretisches Szenario. Das ist das Ergebnis strukturierter, methodischer CRO-Arbeit auf echten Unternehmenswebsites. Unsere <a href="/de/services/conversion-design/">Conversion-Design-Leistung</a> baut auf denselben 15 Punkten dieser Checkliste auf.</p>
 
       <h2 id="what-is-cro">Was Conversion-Rate-Optimierung wirklich bedeutet</h2>
-      <p>Ihre Conversion Rate ist die Anzahl der Conversions geteilt durch die Anzahl der Besucher, ausgedr&uuml;ckt als Prozentsatz. Wenn 1.000 Menschen im Monat Ihre Website besuchen und 30 ein Formular ausf&uuml;llen, betr&auml;gt Ihre Conversion Rate 3&nbsp;%.</p>
-      <p>CRO ist die Arbeit, die diese Zahl verschiebt. Es ist kein Raten. Es ist ein strukturierter Prozess: messen, was passiert; identifizieren, wo Besucher abspringen; eine Hypothese aufstellen, warum; eine &Auml;nderung testen; neu messen. Richtig gemacht, summiert sich das. Eine Verbesserung um 0,5&nbsp;% in einem Monat, gefolgt von weiteren 0,5&nbsp;% im n&auml;chsten, f&uuml;hlt sich nicht dramatisch an &mdash; &uuml;ber zw&ouml;lf Monate ist es transformativ.</p>
-      <p>Das Wichtigste bei CRO: Sie brauchen keinen zus&auml;tzlichen Traffic. Wenn Ihre Website bei 1,5&nbsp;% konvertiert und der Branchenmedian bei 4,8&nbsp;% liegt, haben Sie kein Traffic-Problem. Sie haben ein Reibungsproblem. Und Reibungsprobleme sind l&ouml;sbar.</p>
+      <p>Ihre Conversion Rate ist die Anzahl der Conversions geteilt durch die Anzahl der Besucher, ausgedrückt als Prozentsatz. Wenn 1.000 Menschen im Monat Ihre Website besuchen und 30 ein Formular ausfüllen, beträgt Ihre Conversion Rate 3 %.</p>
+      <p>CRO ist die Arbeit, die diese Zahl verschiebt. Es ist kein Raten. Es ist ein strukturierter Prozess: messen, was passiert; identifizieren, wo Besucher abspringen; eine Hypothese aufstellen, warum; eine Änderung testen; neu messen. Richtig gemacht, summiert sich das. Eine Verbesserung um 0,5 % in einem Monat, gefolgt von weiteren 0,5 % im nächsten, fühlt sich nicht dramatisch an — über zwölf Monate ist es transformativ.</p>
+      <p>Das Wichtigste bei CRO: Sie brauchen keinen zusätzlichen Traffic. Wenn Ihre Website bei 1,5 % konvertiert und der Branchenmedian bei 4,8 % liegt, haben Sie kein Traffic-Problem. Sie haben ein Reibungsproblem. Und Reibungsprobleme sind lösbar.</p>
 
       <h2 id="cro-benchmarks">Branchenbenchmarks: Wo stehen Sie?</h2>
-      <p>Bevor Sie beurteilen, ob Ihre Conversion Rate Arbeit braucht, ben&ouml;tigen Sie einen Referenzpunkt. Diese Werte stammen aus dem Unbounce Conversion Benchmark Report 2024 und zeigen mediane Conversion Rates &uuml;ber Landing Pages in sechs Branchen.</p>
+      <p>Bevor Sie beurteilen, ob Ihre Conversion Rate Arbeit braucht, benötigen Sie einen Referenzpunkt. Diese Werte stammen aus dem Unbounce Conversion Benchmark Report 2024 und zeigen mediane Conversion Rates über Landing Pages in sechs Branchen.</p>
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
@@ -2955,53 +2955,53 @@ export const de = {
           </tbody>
         </table>
       </div>
-      <p>Wenn Sie deutlich unter dem Branchenmedian liegen, haben Sie ein strukturelles Problem &mdash; Seitengeschwindigkeit, Vertrauen, Formularl&auml;nge oder CTA-Platzierung. Wenn Sie in der N&auml;he des Medians liegen, werden gezielte Verbesserungen die Zahl verschieben. Wenn Sie dar&uuml;ber liegen, sind Sie im Bereich des iterativen A/B-Testens.</p>
+      <p>Wenn Sie deutlich unter dem Branchenmedian liegen, haben Sie ein strukturelles Problem — Seitengeschwindigkeit, Vertrauen, Formularlänge oder CTA-Platzierung. Wenn Sie in der Nähe des Medians liegen, werden gezielte Verbesserungen die Zahl verschieben. Wenn Sie darüber liegen, sind Sie im Bereich des iterativen A/B-Testens.</p>
 
       <h2 id="cro-checklist">Die 15-Punkte-CRO-Checkliste</h2>
-      <p>Arbeiten Sie diese Liste der Reihe nach durch. Die ersten Punkte haben die h&ouml;chste Wirkung bei den geringsten Implementierungskosten.</p>
+      <p>Arbeiten Sie diese Liste der Reihe nach durch. Die ersten Punkte haben die höchste Wirkung bei den geringsten Implementierungskosten.</p>
       <ol>
-        <li><strong>Seitengeschwindigkeit.</strong> Pr&uuml;fen Sie Ihre Core Web Vitals in der Google Search Console: Largest Contentful Paint (LCP) unter 2,5 Sekunden, Interaction to Next Paint (INP) unter 200 ms, Cumulative Layout Shift (CLS) unter 0,1. Jede zus&auml;tzliche Sekunde Ladezeit reduziert Conversions um ca. 7&nbsp;%. Mobilger&auml;te haben Vorrang &mdash; der gr&ouml;&szlig;te Teil Ihres Traffics kommt von Smartphones.</li>
-        <li><strong>CTA oberhalb des Faltbereichs.</strong> Ihr prim&auml;rer Call-to-Action muss auf einem Mobilger&auml;t ohne Scrollen sichtbar sein. Wenn ein Besucher erst suchen muss, was er tun soll, werden viele es nicht tun. Das ist einer der h&auml;ufigsten Conversion-Fehler, den wir in Website-Audits finden.</li>
-        <li><strong>Formularl&auml;nge.</strong> HubSpot-Daten zeigen: Formulare mit mehr als f&uuml;nf Feldern verlieren 50&nbsp;% der Ausf&uuml;llungen. Jedes zus&auml;tzliche Feld reduziert die Conversion um ca. 11&nbsp;%. F&uuml;r die meisten Lead-Generation-Szenarien reichen Name, E-Mail und eine qualifizierende Frage.</li>
-        <li><strong>Headline-Klarheit.</strong> Ihre Headline sollte in einem Satz kommunizieren, was Sie tun. &bdquo;Preisgekr&ouml;nte digitale L&ouml;sungen&ldquo; sagt einem Besucher nichts. &bdquo;Google-Ads-Management f&uuml;r Unternehmen auf Mallorca&ldquo; sagt genau das Richtige.</li>
-        <li><strong>Social-Proof-Platzierung.</strong> Kundenstimmen und Bewertungen geh&ouml;ren neben Ihren CTA &mdash; nicht auf eine separate Testimonials-Seite. Ein echter Name, ein konkretes Ergebnis und ein Unternehmensname, positioniert neben Ihrem Kontaktformular, reduzieren Unsicherheit im Entscheidungsmoment.</li>
-        <li><strong>Mobile UX.</strong> Testen Sie auf echten Ger&auml;ten, nicht nur in Chrome DevTools. Tipp-Ziele sollten mindestens 44&times;44 px gro&szlig; sein. Text muss ohne Pinch-to-Zoom lesbar sein. Mobile Nutzer k&auml;mpfen sich nicht durch schlechte UX &mdash; sie verlassen die Seite.</li>
+        <li><strong>Seitengeschwindigkeit.</strong> Prüfen Sie Ihre Core Web Vitals in der Google Search Console: Largest Contentful Paint (LCP) unter 2,5 Sekunden, Interaction to Next Paint (INP) unter 200 ms, Cumulative Layout Shift (CLS) unter 0,1. Jede zusätzliche Sekunde Ladezeit reduziert Conversions um ca. 7 %. Mobilgeräte haben Vorrang — der größte Teil Ihres Traffics kommt von Smartphones.</li>
+        <li><strong>CTA oberhalb des Faltbereichs.</strong> Ihr primärer Call-to-Action muss auf einem Mobilgerät ohne Scrollen sichtbar sein. Wenn ein Besucher erst suchen muss, was er tun soll, werden viele es nicht tun. Das ist einer der häufigsten Conversion-Fehler, den wir in Website-Audits finden.</li>
+        <li><strong>Formularlänge.</strong> HubSpot-Daten zeigen: Formulare mit mehr als fünf Feldern verlieren 50 % der Ausfüllungen. Jedes zusätzliche Feld reduziert die Conversion um ca. 11 %. Für die meisten Lead-Generation-Szenarien reichen Name, E-Mail und eine qualifizierende Frage.</li>
+        <li><strong>Headline-Klarheit.</strong> Ihre Headline sollte in einem Satz kommunizieren, was Sie tun. „Preisgekrönte digitale Lösungen“ sagt einem Besucher nichts. „Google-Ads-Management für Unternehmen auf Mallorca“ sagt genau das Richtige.</li>
+        <li><strong>Social-Proof-Platzierung.</strong> Kundenstimmen und Bewertungen gehören neben Ihren CTA — nicht auf eine separate Testimonials-Seite. Ein echter Name, ein konkretes Ergebnis und ein Unternehmensname, positioniert neben Ihrem Kontaktformular, reduzieren Unsicherheit im Entscheidungsmoment.</li>
+        <li><strong>Mobile UX.</strong> Testen Sie auf echten Geräten, nicht nur in Chrome DevTools. Tipp-Ziele sollten mindestens 44×44 px groß sein. Text muss ohne Pinch-to-Zoom lesbar sein. Mobile Nutzer kämpfen sich nicht durch schlechte UX — sie verlassen die Seite.</li>
         <li><strong>Vertrauenssignale.</strong> SSL-Zertifikat (sichtbares Schloss), eine echte Telefonnummer in der Kopfzeile, eine Adresse und aktuelle, datierte Bewertungen. Jedes Vertrauenssignal beseitigt einen Grund, nicht zu konvertieren.</li>
-        <li><strong>Bild-Optimierung.</strong> Nicht optimierte gro&szlig;e Bilder sind eine der h&auml;ufigsten Ursachen schlechter LCP-Werte. Komprimieren Sie Bilder &uuml;ber 200&nbsp;KB, konvertieren Sie zu WebP und f&uuml;gen Sie beschreibende Alt-Texte hinzu &mdash; sowohl f&uuml;r Barrierefreiheit als auch f&uuml;r SEO.</li>
-        <li><strong>Seitenstruktur.</strong> Verwenden Sie eine klare H1&rarr;H2&rarr;H3-Hierarchie. Ein Besucher, der die Seite &uuml;berfliegt, sollte Ihr Kernversprechen innerhalb von zehn Sekunden verstehen, ohne jeden Satz zu lesen.</li>
-        <li><strong>CTA-Text.</strong> &bdquo;Kostenloses Angebot anfordern&ldquo; &uuml;bertrifft &bdquo;Absenden&ldquo; messbar. &bdquo;30-min&uuml;tiges Gespr&auml;ch buchen&ldquo; &uuml;bertrifft &bdquo;Kontakt&ldquo;. Spezifizit&auml;t reduziert die Angst vor dem, was nach dem Klick kommt.</li>
-        <li><strong>Analytics und Tracking.</strong> Sie k&ouml;nnen nicht optimieren, was Sie nicht messen. Richten Sie GA4-Event-Tracking f&uuml;r jede Formular-Einsendung, jeden Button-Klick und relevante Scroll-Tiefen ein, bevor Sie mit Tests beginnen. Unser <a href="/de/blog/tracking-setup-guide/">Tracking-Leitfaden</a> erkl&auml;rt den Aufbau Schritt f&uuml;r Schritt.</li>
-        <li><strong>Heat Maps und Session-Recordings.</strong> Tools wie Microsoft Clarity (kostenlos) zeigen, wo Nutzer klicken, wo sie aufh&ouml;ren zu scrollen und wo sie abspringen. Hier entstehen echte CRO-Erkenntnisse &mdash; nicht aus Annahmen, sondern aus aufgezeichnetem Verhalten echter Besucher auf Ihren spezifischen Seiten.</li>
-        <li><strong>Interne Verlinkung.</strong> Verlinken Sie von stark besuchten Seiten auf Ihre Seiten mit der h&ouml;chsten Conversion Rate. Ein Besucher, der f&uuml;r eine Leistung gekommen ist, sollte verwandte Leistungen entdecken k&ouml;nnen, ohne die Website zu verlassen.</li>
-        <li><strong>A/B-Test-Disziplin.</strong> Testen Sie immer nur eine Variable gleichzeitig. &Auml;ndern Sie Headline, CTA und Layout gleichzeitig, k&ouml;nnen Sie kein Ergebnis einer spezifischen &Auml;nderung zuordnen. F&uuml;hren Sie Tests bis zur statistischen Signifikanz durch &mdash; in der Regel mindestens 100 Conversions pro Variante.</li>
-        <li><strong>Exit-Intent und Scroll-Trigger.</strong> Ein gut getimter sekund&auml;rer CTA, der ausgel&ouml;st wird, wenn ein Besucher die Seite verlassen m&ouml;chte, rettet durchschnittlich 3&ndash;8&nbsp;% der sonst verlorenen Sessions. Sparsam einsetzen &mdash; maximal einen sekund&auml;ren CTA pro Seite.</li>
+        <li><strong>Bild-Optimierung.</strong> Nicht optimierte große Bilder sind eine der häufigsten Ursachen schlechter LCP-Werte. Komprimieren Sie Bilder über 200 KB, konvertieren Sie zu WebP und fügen Sie beschreibende Alt-Texte hinzu — sowohl für Barrierefreiheit als auch für SEO.</li>
+        <li><strong>Seitenstruktur.</strong> Verwenden Sie eine klare H1→H2→H3-Hierarchie. Ein Besucher, der die Seite überfliegt, sollte Ihr Kernversprechen innerhalb von zehn Sekunden verstehen, ohne jeden Satz zu lesen.</li>
+        <li><strong>CTA-Text.</strong> „Kostenloses Angebot anfordern“ übertrifft „Absenden“ messbar. „30-minütiges Gespräch buchen“ übertrifft „Kontakt“. Spezifizität reduziert die Angst vor dem, was nach dem Klick kommt.</li>
+        <li><strong>Analytics und Tracking.</strong> Sie können nicht optimieren, was Sie nicht messen. Richten Sie GA4-Event-Tracking für jede Formular-Einsendung, jeden Button-Klick und relevante Scroll-Tiefen ein, bevor Sie mit Tests beginnen. Unser <a href="/de/blog/tracking-setup-guide/">Tracking-Leitfaden</a> erklärt den Aufbau Schritt für Schritt.</li>
+        <li><strong>Heat Maps und Session-Recordings.</strong> Tools wie Microsoft Clarity (kostenlos) zeigen, wo Nutzer klicken, wo sie aufhören zu scrollen und wo sie abspringen. Hier entstehen echte CRO-Erkenntnisse — nicht aus Annahmen, sondern aus aufgezeichnetem Verhalten echter Besucher auf Ihren spezifischen Seiten.</li>
+        <li><strong>Interne Verlinkung.</strong> Verlinken Sie von stark besuchten Seiten auf Ihre Seiten mit der höchsten Conversion Rate. Ein Besucher, der für eine Leistung gekommen ist, sollte verwandte Leistungen entdecken können, ohne die Website zu verlassen.</li>
+        <li><strong>A/B-Test-Disziplin.</strong> Testen Sie immer nur eine Variable gleichzeitig. Ändern Sie Headline, CTA und Layout gleichzeitig, können Sie kein Ergebnis einer spezifischen Änderung zuordnen. Führen Sie Tests bis zur statistischen Signifikanz durch — in der Regel mindestens 100 Conversions pro Variante.</li>
+        <li><strong>Exit-Intent und Scroll-Trigger.</strong> Ein gut getimter sekundärer CTA, der ausgelöst wird, wenn ein Besucher die Seite verlassen möchte, rettet durchschnittlich 3–8 % der sonst verlorenen Sessions. Sparsam einsetzen — maximal einen sekundären CTA pro Seite.</li>
       </ol>
 
       <h2 id="quick-wins">Quick Wins vs. strukturelle Fixes</h2>
-      <p>Nicht jede CRO-Ma&szlig;nahme erfordert einen Entwickler. Manche &Auml;nderungen dauern 15 Minuten und verschieben die Zahl sofort.</p>
-      <p><strong>Quick Wins (kein Entwickler n&ouml;tig):</strong> CTA-Button-Text umschreiben. Eine Kundenstimme neben das Kontaktformular verschieben. Bilder &uuml;ber 200&nbsp;KB komprimieren. Telefonnummer in die Kopfzeile einf&uuml;gen. Nicht notwendige Felder aus dem Formular entfernen.</p>
-      <p><strong>Strukturelle Fixes (Entwickler erforderlich):</strong> Seite auf einem schnelleren Framework neu aufbauen. Mobile Anfrage- oder Checkout-Strecke neu gestalten. Server-seitiges Rendering implementieren. Informationsarchitektur so umstrukturieren, dass der prim&auml;re CTA auf Mobilger&auml;ten oberhalb des Faltbereichs erscheint. Diese Ma&szlig;nahmen dauern l&auml;nger und kosten mehr, liefern aber dauerhaft gr&ouml;&szlig;ere Verbesserungen.</p>
-      <p>Die praktische Reihenfolge: erst Quick Wins umsetzen. Sie kosten fast nichts und produzieren oft innerhalb von Wochen messbare Verbesserungen. Nutzen Sie diese Daten, um den Business Case f&uuml;r die strukturelle Arbeit zu begr&uuml;nden.</p>
+      <p>Nicht jede CRO-Maßnahme erfordert einen Entwickler. Manche Änderungen dauern 15 Minuten und verschieben die Zahl sofort.</p>
+      <p><strong>Quick Wins (kein Entwickler nötig):</strong> CTA-Button-Text umschreiben. Eine Kundenstimme neben das Kontaktformular verschieben. Bilder über 200 KB komprimieren. Telefonnummer in die Kopfzeile einfügen. Nicht notwendige Felder aus dem Formular entfernen.</p>
+      <p><strong>Strukturelle Fixes (Entwickler erforderlich):</strong> Seite auf einem schnelleren Framework neu aufbauen. Mobile Anfrage- oder Checkout-Strecke neu gestalten. Server-seitiges Rendering implementieren. Informationsarchitektur so umstrukturieren, dass der primäre CTA auf Mobilgeräten oberhalb des Faltbereichs erscheint. Diese Maßnahmen dauern länger und kosten mehr, liefern aber dauerhaft größere Verbesserungen.</p>
+      <p>Die praktische Reihenfolge: erst Quick Wins umsetzen. Sie kosten fast nichts und produzieren oft innerhalb von Wochen messbare Verbesserungen. Nutzen Sie diese Daten, um den Business Case für die strukturelle Arbeit zu begründen.</p>
 
       <h2 id="portals-properties">Ein CRO-Fallbeispiel: Portals Properties</h2>
-      <p>Portals Properties ist eine Boutique-Immobilienagentur in Puerto Portals, Mallorca, spezialisiert auf Immobilienverkauf f&uuml;r britische K&auml;ufer. Als das Unternehmen in Q4 2025 zu uns kam, gab es 6.200 &pound;/Monat f&uuml;r Google Ads aus und generierte rund 28 qualifizierte Anfragen pro Monat &mdash; bei einem Cost per qualifiziertem Lead von 221 &pound;.</p>
-      <p>Die Kampagnen waren ordentlich strukturiert. Das Problem war die Website: gebaut 2019, Core-Web-Vitals-Score 42 auf Mobilger&auml;ten, vier Klicks bis zum Kontaktformular, elf Formularfelder.</p>
-      <p>Wir haben die Website in acht Wochen neu aufgebaut. Die neue Seite l&auml;dt in unter 1,5 Sekunden auf Mobilger&auml;ten (Core Web Vitals: 91), zeigt auf jeder Seite ein zweifeldiges Formular und ersetzt Stockfotos durch eigene Team-Aufnahmen. Echte Verkaufspreise und Kundenstimmen erscheinen auf jeder Objektseite.</p>
-      <p>Nach 14 Wochen: qualifizierte Leads von 28 auf 71 pro Monat, Cost per Lead von 221 &pound; auf 94 &pound;. Das Werbebudget blieb unver&auml;ndert. Den vollst&auml;ndigen Bericht lesen Sie in unserem <a href="/de/blog/free-website-design/">kostenlosen Website-Design-Artikel</a>.</p>
+      <p>Portals Properties ist eine Boutique-Immobilienagentur in Puerto Portals, Mallorca, spezialisiert auf Immobilienverkauf für britische Käufer. Als das Unternehmen in Q4 2025 zu uns kam, gab es 6.200 £/Monat für Google Ads aus und generierte rund 28 qualifizierte Anfragen pro Monat — bei einem Cost per qualifiziertem Lead von 221 £.</p>
+      <p>Die Kampagnen waren ordentlich strukturiert. Das Problem war die Website: gebaut 2019, Core-Web-Vitals-Score 42 auf Mobilgeräten, vier Klicks bis zum Kontaktformular, elf Formularfelder.</p>
+      <p>Wir haben die Website in acht Wochen neu aufgebaut. Die neue Seite lädt in unter 1,5 Sekunden auf Mobilgeräten (Core Web Vitals: 91), zeigt auf jeder Seite ein zweifeldiges Formular und ersetzt Stockfotos durch eigene Team-Aufnahmen. Echte Verkaufspreise und Kundenstimmen erscheinen auf jeder Objektseite.</p>
+      <p>Nach 14 Wochen: qualifizierte Leads von 28 auf 71 pro Monat, Cost per Lead von 221 £ auf 94 £. Das Werbebudget blieb unverändert. Den vollständigen Bericht lesen Sie in unserem <a href="/de/blog/free-website-design/">kostenlosen Website-Design-Artikel</a>.</p>
 
       <div className="prose-callout" style={{ marginTop: 32 }}>
         <span className="prose-callout-kicker">Das Fazit</span>
-        <p>Das Werbebudget blieb unver&auml;ndert. Was sich &auml;nderte, war das, was passierte, wenn der Traffic ankam. Das ist die gesamte Pr&auml;misse von CRO.</p>
+        <p>Das Werbebudget blieb unverändert. Was sich änderte, war das, was passierte, wenn der Traffic ankam. Das ist die gesamte Prämisse von CRO.</p>
       </div>
 
       <h2 id="how-to-prioritise">Wie man priorisiert</h2>
-      <p>Nicht alle CRO-Arbeit ist gleich wertvoll. Das Standardframework f&uuml;r die Priorisierung multipliziert drei Faktoren: potenzieller Impact (wie viele Besucher betrifft diese Seite oder dieser Schritt?), Konfidenz (wie stark ist die Evidenz, dass diese &Auml;nderung hilft?) und Aufwand (wie schnell l&auml;sst sie sich umsetzen und testen?).</p>
-      <p>In der Praxis lautet die Reihenfolge meist so: Beheben Sie zuerst die Seite mit dem h&ouml;chsten Traffic und den meisten Conversions. Beginnen Sie mit &Auml;nderungen ohne Entwickler. Messen Sie das Ergebnis. Dann gehen Sie zu strukturellen Ma&szlig;nahmen &uuml;ber, sobald Daten die Investition rechtfertigen.</p>
-      <p>Die meisten Unternehmen haben eine oder zwei Seiten, die 70&ndash;80&nbsp;% aller Conversions ausmachen. Diese Seiten um 1&nbsp;% zu verbessern hat mehr Wirkung als zwanzig sekund&auml;re Seiten um je 5&nbsp;% zu verbessern. Finden Sie zuerst die Seite mit dem gr&ouml;&szlig;ten Hebel &mdash; und arbeiten Sie von dort aus.</p>
-      <p>Schauen Sie sich unsere <a href="/de/cases/">Referenzen</a> an oder sprechen Sie mit uns &uuml;ber CRO auf Ihrer Website. Wir sagen Ihnen direkt, wo der gr&ouml;&szlig;te Hebel liegt.</p>
+      <p>Nicht alle CRO-Arbeit ist gleich wertvoll. Das Standardframework für die Priorisierung multipliziert drei Faktoren: potenzieller Impact (wie viele Besucher betrifft diese Seite oder dieser Schritt?), Konfidenz (wie stark ist die Evidenz, dass diese Änderung hilft?) und Aufwand (wie schnell lässt sie sich umsetzen und testen?).</p>
+      <p>In der Praxis lautet die Reihenfolge meist so: Beheben Sie zuerst die Seite mit dem höchsten Traffic und den meisten Conversions. Beginnen Sie mit Änderungen ohne Entwickler. Messen Sie das Ergebnis. Dann gehen Sie zu strukturellen Maßnahmen über, sobald Daten die Investition rechtfertigen.</p>
+      <p>Die meisten Unternehmen haben eine oder zwei Seiten, die 70–80 % aller Conversions ausmachen. Diese Seiten um 1 % zu verbessern hat mehr Wirkung als zwanzig sekundäre Seiten um je 5 % zu verbessern. Finden Sie zuerst die Seite mit dem größten Hebel — und arbeiten Sie von dort aus.</p>
+      <p>Schauen Sie sich unsere <a href="/de/cases/">Referenzen</a> an oder sprechen Sie mit uns über CRO auf Ihrer Website. Wir sagen Ihnen direkt, wo der größte Hebel liegt.</p>
 
       <h2>Haben Sie Fragen dazu?</h2>
-      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=conversion-rate-optimisation-checklist">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=conversion-rate-optimisation-checklist">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
     </>
   ),
 },
@@ -3042,73 +3042,73 @@ export const de = {
       ],
       prose: (
         <>
-          <p>Wer eine Frage in ChatGPT oder Perplexity eingibt, bekommt keine zehn blauen Links. Er bekommt eine direkte Antwort. Diese Antwort zieht Quellen heran &mdash; manche namentlich genannt, manche nicht. Die zitierten Websites sind nicht zwangsläufig die, die auf Seite eins von Google ranken. Es sind die, die KI-Systeme am einfachsten lesen, extrahieren und einordnen können.</p>
-          <p>Das ist der Kern von Generative Engine Optimisation. GEO ist die Praxis, Inhalte so zu gestalten, dass sie in KI-generierten Antworten h&auml;ufiger zitiert werden. Es ist keine Umbenennung von SEO. Es ist eine andere Disziplin f&uuml;r ein anderes Such-Paradigma.</p>
+          <p>Wer eine Frage in ChatGPT oder Perplexity eingibt, bekommt keine zehn blauen Links. Er bekommt eine direkte Antwort. Diese Antwort zieht Quellen heran — manche namentlich genannt, manche nicht. Die zitierten Websites sind nicht zwangsläufig die, die auf Seite eins von Google ranken. Es sind die, die KI-Systeme am einfachsten lesen, extrahieren und einordnen können.</p>
+          <p>Das ist der Kern von Generative Engine Optimisation. GEO ist die Praxis, Inhalte so zu gestalten, dass sie in KI-generierten Antworten häufiger zitiert werden. Es ist keine Umbenennung von SEO. Es ist eine andere Disziplin für ein anderes Such-Paradigma.</p>
 
           <h2 id="geo-is-not-seo">GEO ist nicht SEO mit neuem Namen</h2>
-          <p>Klassisches SEO funktioniert nach einem Mechanismus: Ranking in einer Ergebnisliste. Google bewertet Ihre Seite und zeigt sie Nutzern an. Erfolg wird durch Position gemessen &mdash; Platz eins, zwei, zehn.</p>
-          <p>GEO funktioniert anders. Es gibt keine Liste. Eine KI-Engine synthetisiert eine einzelne Antwort aus mehreren Quellen. Ob Ihr Inhalt zu dieser Antwort beitr&auml;gt, h&auml;ngt nicht von der Ranking-Position ab, sondern davon, ob die KI extrahieren, vertrauen und zuschreiben kann, was Sie geschrieben haben.</p>
-          <p>SEO belohnt Backlinks, Domain-Authority und Ladegeschwindigkeit. GEO belohnt zitierte Statistiken, direkte Expertenaussagen und strukturierten, extrahierbaren Inhalt. SEO optimiert f&uuml;r Position. GEO optimiert f&uuml;r Inklusion.</p>
-          <p>Eine Seite auf Platz&nbsp;1 bei Google erscheint m&ouml;glicherweise nie in einer Perplexity-Antwort. Eine Seite, die Google nicht unter den Top&nbsp;100 zeigt, kann von ChatGPT bei jeder relevanten Anfrage zitiert werden. Beides haben wir beobachtet. Die L&uuml;cke zwischen diesen Ergebnissen ist fast immer technischer und struktureller Natur &mdash; keine Frage besserer Produkte.</p>
-          <p>pmax sch&auml;tzt auf Basis aktueller Traffic-Daten und der beobachteten Entwicklung, dass KI-Suchmaschinen bis 2027 rund 30&nbsp;% aller Suchanfragen abwickeln werden. Sichtbarkeit jetzt aufzubauen kostet erheblich weniger als sp&auml;ter aufzuholen.</p>
+          <p>Klassisches SEO funktioniert nach einem Mechanismus: Ranking in einer Ergebnisliste. Google bewertet Ihre Seite und zeigt sie Nutzern an. Erfolg wird durch Position gemessen — Platz eins, zwei, zehn.</p>
+          <p>GEO funktioniert anders. Es gibt keine Liste. Eine KI-Engine synthetisiert eine einzelne Antwort aus mehreren Quellen. Ob Ihr Inhalt zu dieser Antwort beiträgt, hängt nicht von der Ranking-Position ab, sondern davon, ob die KI extrahieren, vertrauen und zuschreiben kann, was Sie geschrieben haben.</p>
+          <p>SEO belohnt Backlinks, Domain-Authority und Ladegeschwindigkeit. GEO belohnt zitierte Statistiken, direkte Expertenaussagen und strukturierten, extrahierbaren Inhalt. SEO optimiert für Position. GEO optimiert für Inklusion.</p>
+          <p>Eine Seite auf Platz 1 bei Google erscheint möglicherweise nie in einer Perplexity-Antwort. Eine Seite, die Google nicht unter den Top 100 zeigt, kann von ChatGPT bei jeder relevanten Anfrage zitiert werden. Beides haben wir beobachtet. Die Lücke zwischen diesen Ergebnissen ist fast immer technischer und struktureller Natur — keine Frage besserer Produkte.</p>
+          <p>pmax schätzt auf Basis aktueller Traffic-Daten und der beobachteten Entwicklung, dass KI-Suchmaschinen bis 2027 rund 30 % aller Suchanfragen abwickeln werden. Sichtbarkeit jetzt aufzubauen kostet erheblich weniger als später aufzuholen.</p>
 
           <h2 id="what-research-shows">Was die Forschung zeigt</h2>
-          <p>Die grundlegende wissenschaftliche Studie zu GEO wurde 2024 auf der KDD von Aggarwal et&nbsp;al. ver&ouml;ffentlicht: &bdquo;GEO: Generative Engine Optimization.&ldquo; Sie ist die bislang rigoros&shy;este Untersuchung, welche Ma&szlig;nahmen Zitationsraten in KI-generierten Antworten tats&auml;chlich bewegen.</p>
-          <p>Das Hauptergebnis: &bdquo;GEO kann die Quell-Sichtbarkeit in KI-generierten Antworten um bis zu 40&nbsp;% steigern, durch Optimierungsmethoden wie Zitationen, Statistiken und direkte Zitate.&ldquo;</p>
-          <p>Drei konkrete Techniken erzielten die gr&ouml;&szlig;ten messbaren Verbesserungen:</p>
+          <p>Die grundlegende wissenschaftliche Studie zu GEO wurde 2024 auf der KDD von Aggarwal et al. veröffentlicht: „GEO: Generative Engine Optimization.“ Sie ist die bislang rigoros­este Untersuchung, welche Maßnahmen Zitationsraten in KI-generierten Antworten tatsächlich bewegen.</p>
+          <p>Das Hauptergebnis: „GEO kann die Quell-Sichtbarkeit in KI-generierten Antworten um bis zu 40 % steigern, durch Optimierungsmethoden wie Zitationen, Statistiken und direkte Zitate.“</p>
+          <p>Drei konkrete Techniken erzielten die größten messbaren Verbesserungen:</p>
           <ul>
-            <li>Zitierte Statistiken in Inhalten: <strong>+25,9&nbsp;%</strong> Zitationsrate</li>
-            <li>Direkte Expertenaussagen: <strong>+27,8&nbsp;%</strong> Zitationsrate</li>
-            <li>Verbesserung der Textfl&uuml;ssigkeit: <strong>+15,9&nbsp;%</strong> Zitationsrate</li>
+            <li>Zitierte Statistiken in Inhalten: <strong>+25,9 %</strong> Zitationsrate</li>
+            <li>Direkte Expertenaussagen: <strong>+27,8 %</strong> Zitationsrate</li>
+            <li>Verbesserung der Textflüssigkeit: <strong>+15,9 %</strong> Zitationsrate</li>
           </ul>
-          <p>Eine Steigerung um 27,8&nbsp;% durch das Hinzuf&uuml;gen direkter Zitate ist kein marginaler Effekt. Es ist auch eine der einfachsten &Auml;nderungen, die man vornehmen kann. Die Studie testete auch Autorit&auml;tssignale &mdash; die Bezugnahme auf namentlich genannte Quellen, Institutionen und ver&ouml;ffentlichte Forschung. Diese schnitten konsistent gut ab.</p>
-          <p>Was die Nadel <em>nicht</em> bewegt: Keyword-Dichte, Meta-Description-L&auml;nge, interne Linkanzahl. Die Signale, f&uuml;r die SEO Marketer trainiert hat, sind f&uuml;r GEO bestenfalls neutral.</p>
+          <p>Eine Steigerung um 27,8 % durch das Hinzufügen direkter Zitate ist kein marginaler Effekt. Es ist auch eine der einfachsten Änderungen, die man vornehmen kann. Die Studie testete auch Autoritätssignale — die Bezugnahme auf namentlich genannte Quellen, Institutionen und veröffentlichte Forschung. Diese schnitten konsistent gut ab.</p>
+          <p>Was die Nadel <em>nicht</em> bewegt: Keyword-Dichte, Meta-Description-Länge, interne Linkanzahl. Die Signale, für die SEO Marketer trainiert hat, sind für GEO bestenfalls neutral.</p>
           <div className="prose-callout" style={{ marginTop: 32 }}>
             <span className="prose-callout-kicker">Kernaussage</span>
-            <p>Die Techniken, die AI-Zitierbarkeit am st&auml;rksten verbessern, erfordern echtes Fachwissen. Zitierte Statistiken und direkte Expertenaussagen k&ouml;nnen nicht erfunden werden. GEO belohnt Substanz &mdash; nicht SEO-optimierte Struktur.</p>
+            <p>Die Techniken, die AI-Zitierbarkeit am stärksten verbessern, erfordern echtes Fachwissen. Zitierte Statistiken und direkte Expertenaussagen können nicht erfunden werden. GEO belohnt Substanz — nicht SEO-optimierte Struktur.</p>
           </div>
 
           <h2 id="how-ai-decides">Wie KI-Engines entscheiden, was sie zitieren</h2>
-          <p>KI-Engines ziehen Informationen aus zwei Quellen: Trainingsdaten (Inhalte, auf denen das Modell trainiert wurde) und Live-Web-Retrieval (Seiten, die in Echtzeit f&uuml;r eine Anfrage abgerufen werden).</p>
-          <p>Das Live-Retrieval ist der Bereich, in dem GEO die unmittelbarste Wirkung hat. Wenn ChatGPT, Perplexity oder Gemini live Ergebnisse abruft, l&auml;sst es Crawler &uuml;ber Retrieval-Pipelines laufen, extrahiert zitierbare Passagen und synthetisiert diese zu einer Antwort.</p>
-          <p>Damit eine Seite zitiert wird, m&uuml;ssen drei Bedingungen erf&uuml;llt sein:</p>
+          <p>KI-Engines ziehen Informationen aus zwei Quellen: Trainingsdaten (Inhalte, auf denen das Modell trainiert wurde) und Live-Web-Retrieval (Seiten, die in Echtzeit für eine Anfrage abgerufen werden).</p>
+          <p>Das Live-Retrieval ist der Bereich, in dem GEO die unmittelbarste Wirkung hat. Wenn ChatGPT, Perplexity oder Gemini live Ergebnisse abruft, lässt es Crawler über Retrieval-Pipelines laufen, extrahiert zitierbare Passagen und synthetisiert diese zu einer Antwort.</p>
+          <p>Damit eine Seite zitiert wird, müssen drei Bedingungen erfüllt sein:</p>
           <ol>
-            <li>Der KI-Crawler muss Ihre Seite erreichen k&ouml;nnen &mdash; keine robots.txt-Bl&ouml;cke, keine WAF-Regeln, die GPTBot, ClaudeBot oder PerplexityBot blockieren</li>
-            <li>Der Inhalt muss server-gerendert sein &mdash; KI-Crawler f&uuml;hren JavaScript in der Regel nicht aus</li>
-            <li>Der Inhalt muss zuschreibbare, zitierbare Aussagen enthalten &mdash; Statistiken mit genannten Quellen, direkte Zitate, strukturierte Daten</li>
+            <li>Der KI-Crawler muss Ihre Seite erreichen können — keine robots.txt-Blöcke, keine WAF-Regeln, die GPTBot, ClaudeBot oder PerplexityBot blockieren</li>
+            <li>Der Inhalt muss server-gerendert sein — KI-Crawler führen JavaScript in der Regel nicht aus</li>
+            <li>Der Inhalt muss zuschreibbare, zitierbare Aussagen enthalten — Statistiken mit genannten Quellen, direkte Zitate, strukturierte Daten</li>
           </ol>
-          <p>Wenn eine dieser Bedingungen nicht erf&uuml;llt ist, wird die Seite ausgeschlossen &mdash; unabh&auml;ngig von allen anderen Optimierungen. Die dritte Bedingung wird am h&auml;ufigsten &uuml;bersehen. Die meisten Seiten sind voll von nicht zuschreibbaren Aussagen: &bdquo;Marktf&uuml;hrer in unserem Bereich.&ldquo; &bdquo;Erstklassiger Service.&ldquo; Solche Aussagen k&ouml;nnen nicht extrahiert, verifiziert oder zugewiesen werden.</p>
-          <p>Ersetzen Sie diese durch: &bdquo;Laut Balearischen Tourismusstatistiken geben deutsche Touristen im Schnitt 1.200&nbsp;&euro; pro Aufenthalt auf Mallorca aus.&ldquo; Das ist zuschreibbar. Das ist zitierbar. Das ist GEO.</p>
+          <p>Wenn eine dieser Bedingungen nicht erfüllt ist, wird die Seite ausgeschlossen — unabhängig von allen anderen Optimierungen. Die dritte Bedingung wird am häufigsten übersehen. Die meisten Seiten sind voll von nicht zuschreibbaren Aussagen: „Marktführer in unserem Bereich.“ „Erstklassiger Service.“ Solche Aussagen können nicht extrahiert, verifiziert oder zugewiesen werden.</p>
+          <p>Ersetzen Sie diese durch: „Laut Balearischen Tourismusstatistiken geben deutsche Touristen im Schnitt 1.200 € pro Aufenthalt auf Mallorca aus.“ Das ist zuschreibbar. Das ist zitierbar. Das ist GEO.</p>
 
           <h2 id="geo-framework">Das Acht-Schritte-GEO-Framework</h2>
-          <p>Das ist die Implementierungs-Checkliste, die wir bei jedem Kunden-Audit durcharbeiten &mdash; nach Priorität:</p>
+          <p>Das ist die Implementierungs-Checkliste, die wir bei jedem Kunden-Audit durcharbeiten — nach Priorität:</p>
           <ol>
-            <li><strong>KI-Crawler-Zugang sicherstellen.</strong> &Uuml;berpr&uuml;fen Sie Ihre robots.txt auf pauschale Bl&ouml;cke. Pr&uuml;fen Sie Ihre WAF auf Regeln, die GPTBot, ClaudeBot oder PerplexityBot per User-Agent blockieren. KI-Crawler k&uuml;ndigen sich an &mdash; wer sie blockiert, ist f&uuml;r KI-Suche unsichtbar.</li>
-            <li><strong>Inhalte server-seitig rendern.</strong> KI-Crawler f&uuml;hren JavaScript nicht aus. Wenn wichtige Seiten client-seitig gerendert werden, k&ouml;nnen KI-Systeme sie nicht lesen. Die L&ouml;sung: Server-Side-Rendering oder statische Generierung f&uuml;r alle inhaltlichen Seiten.</li>
-            <li><strong>Zitierte Statistiken auf jede Schl&uuml;sselseite.</strong> Jede wesentliche Aussage braucht eine namentlich genannte Quelle. &bdquo;Die Forschung von Aggarwal et&nbsp;al. zeigt eine Steigerung der KI-Zitationsrate um 25,9&nbsp;% durch zitierte Statistiken.&ldquo; Benannte, zugeschriebene Statistiken sind die wirksamste GEO-Ma&szlig;nahme.</li>
-            <li><strong>Direkte Expertenaussagen einf&uuml;gen.</strong> Pull-Zitate von namentlich genannten Personen &mdash; Teammitglieder, Branchenexperten, Kunden mit Einwilligung. &bdquo;Claire Enders, Performance-Strategin bei pmax: &sbquo;Die meisten Websites sind f&uuml;r KI-Engines nicht wegen schlechter Inhalte unsichtbar, sondern wegen der Art, wie diese Inhalte strukturiert sind.&lsquo;&ldquo; Das ist zitierbar. Eine Seite voller &bdquo;wir glauben&ldquo; ist es nicht.</li>
-            <li><strong>Inhalte mit extrahierbaren Listen und Tabellen strukturieren.</strong> KI-Modelle bevorzugen strukturierten Inhalt &mdash; nummerierte Listen, Vergleichstabellen, Schritt-f&uuml;r-Schritt-Prozesse. Reine Fliestext-Seiten sind schwerer zu synthetisieren.</li>
-            <li><strong>FAQPage-JSON-LD-Schema implementieren.</strong> FAQPage-Strukturdaten werden bereits von Google f&uuml;r Featured Snippets verwendet. KI-Engines nutzen dieselben Signale. Jede Seite mit einem FAQ-Abschnitt sollte dieses Schema tragen.</li>
-            <li><strong>Eine llms.txt-Datei erstellen.</strong> Ein aufkommender Standard &mdash; &auml;hnlich wie robots.txt &mdash; der KI-Crawlern Hinweise zu Ihren Inhalten, Schl&uuml;sselseiten und bevorzugten Zusammenfassungen gibt. Liegt im Root-Verzeichnis Ihrer Domain. Die Adoption w&auml;chst schnell; sie jetzt zu erstellen kostet fast nichts. Details in unserem <a href="/de/blog/what-is-a-geo-audit/">GEO-Audit-Leitfaden</a>.</li>
-            <li><strong>KI-Sichtbarkeit messen.</strong> Tracken Sie, welche Engines Sie zitieren, mit welcher Rate, auf welche Prompts hin und wie sich das Sentiment entwickelt. Ohne Messung operieren Sie blind. Wir nutzen <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a>, um pmax.online &uuml;ber 10 KI-Engines und 35 konfigurierte Prompts zu tracken. Mehr dazu unter <a href="/de/services/ai-visibility/">KI-Sichtbarkeit &amp; AI Visibility</a>.</li>
+            <li><strong>KI-Crawler-Zugang sicherstellen.</strong> Überprüfen Sie Ihre robots.txt auf pauschale Blöcke. Prüfen Sie Ihre WAF auf Regeln, die GPTBot, ClaudeBot oder PerplexityBot per User-Agent blockieren. KI-Crawler kündigen sich an — wer sie blockiert, ist für KI-Suche unsichtbar.</li>
+            <li><strong>Inhalte server-seitig rendern.</strong> KI-Crawler führen JavaScript nicht aus. Wenn wichtige Seiten client-seitig gerendert werden, können KI-Systeme sie nicht lesen. Die Lösung: Server-Side-Rendering oder statische Generierung für alle inhaltlichen Seiten.</li>
+            <li><strong>Zitierte Statistiken auf jede Schlüsselseite.</strong> Jede wesentliche Aussage braucht eine namentlich genannte Quelle. „Die Forschung von Aggarwal et al. zeigt eine Steigerung der KI-Zitationsrate um 25,9 % durch zitierte Statistiken.“ Benannte, zugeschriebene Statistiken sind die wirksamste GEO-Maßnahme.</li>
+            <li><strong>Direkte Expertenaussagen einfügen.</strong> Pull-Zitate von namentlich genannten Personen — Teammitglieder, Branchenexperten, Kunden mit Einwilligung. „Claire Enders, Performance-Strategin bei pmax: ‚Die meisten Websites sind für KI-Engines nicht wegen schlechter Inhalte unsichtbar, sondern wegen der Art, wie diese Inhalte strukturiert sind.‘“ Das ist zitierbar. Eine Seite voller „wir glauben“ ist es nicht.</li>
+            <li><strong>Inhalte mit extrahierbaren Listen und Tabellen strukturieren.</strong> KI-Modelle bevorzugen strukturierten Inhalt — nummerierte Listen, Vergleichstabellen, Schritt-für-Schritt-Prozesse. Reine Fliestext-Seiten sind schwerer zu synthetisieren.</li>
+            <li><strong>FAQPage-JSON-LD-Schema implementieren.</strong> FAQPage-Strukturdaten werden bereits von Google für Featured Snippets verwendet. KI-Engines nutzen dieselben Signale. Jede Seite mit einem FAQ-Abschnitt sollte dieses Schema tragen.</li>
+            <li><strong>Eine llms.txt-Datei erstellen.</strong> Ein aufkommender Standard — ähnlich wie robots.txt — der KI-Crawlern Hinweise zu Ihren Inhalten, Schlüsselseiten und bevorzugten Zusammenfassungen gibt. Liegt im Root-Verzeichnis Ihrer Domain. Die Adoption wächst schnell; sie jetzt zu erstellen kostet fast nichts. Details in unserem <a href="/de/blog/what-is-a-geo-audit/">GEO-Audit-Leitfaden</a>.</li>
+            <li><strong>KI-Sichtbarkeit messen.</strong> Tracken Sie, welche Engines Sie zitieren, mit welcher Rate, auf welche Prompts hin und wie sich das Sentiment entwickelt. Ohne Messung operieren Sie blind. Wir nutzen <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a>, um pmax.online über 10 KI-Engines und 35 konfigurierte Prompts zu tracken. Mehr dazu unter <a href="/de/services/ai-visibility/">KI-Sichtbarkeit &amp; AI Visibility</a>.</li>
           </ol>
 
           <h2 id="how-to-measure">GEO-Fortschritte messen</h2>
-          <p>Die wichtigsten Kennzahlen f&uuml;r GEO:</p>
+          <p>Die wichtigsten Kennzahlen für GEO:</p>
           <ul>
             <li><strong>Zitationsrate:</strong> Prozentsatz der KI-Antworten, in denen Ihre Marke oder Ihr Inhalt zitiert wird</li>
             <li><strong>Share of Voice:</strong> wie oft Sie im Vergleich zu namentlich genannten Wettbewerbern zitiert werden</li>
             <li><strong>Durchschnittliche Position:</strong> wo Sie in Antworten erscheinen, die Sie zitieren</li>
-            <li><strong>Sentiment:</strong> wie KI-Engines Sie beschreiben &mdash; positiv, neutral oder eingeschr&auml;nkt</li>
+            <li><strong>Sentiment:</strong> wie KI-Engines Sie beschreiben — positiv, neutral oder eingeschränkt</li>
           </ul>
-          <p>Messung erfordert das wiederholte Ausf&uuml;hren gleicher Prompts &uuml;ber mehrere KI-Engines hinweg. Ein einzelner Lauf ist statistisch nicht aussagekr&auml;ftig. Wir benchmarken auf 35&nbsp;Prompts &uuml;ber 10&nbsp;Engines, mit automatisierten w&ouml;chentlichen Scans via <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a>.</p>
-          <p>Ein Hinweis: Die meisten KI-Sichtbarkeits-Tools rechnen nach Prompt-Kontingent ab, was einen Anreiz schafft, weniger Anfragen zu tracken als sinnvoll w&auml;re. Das haben wir in unserem <a href="/de/blog/ai-visibility-tracking-tools-2026/">KI-Sichtbarkeits-Tools-Leitfaden</a> ausf&uuml;hrlich behandelt.</p>
+          <p>Messung erfordert das wiederholte Ausführen gleicher Prompts über mehrere KI-Engines hinweg. Ein einzelner Lauf ist statistisch nicht aussagekräftig. Wir benchmarken auf 35 Prompts über 10 Engines, mit automatisierten wöchentlichen Scans via <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a>.</p>
+          <p>Ein Hinweis: Die meisten KI-Sichtbarkeits-Tools rechnen nach Prompt-Kontingent ab, was einen Anreiz schafft, weniger Anfragen zu tracken als sinnvoll wäre. Das haben wir in unserem <a href="/de/blog/ai-visibility-tracking-tools-2026/">KI-Sichtbarkeits-Tools-Leitfaden</a> ausführlich behandelt.</p>
 
           <h2 id="what-pmax-does">Was wir bei pmax tun</h2>
-          <p>Wir tracken pmax.online &uuml;ber 10 KI-Engines &mdash; ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews, Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek &mdash; mit 35 konfigurierten Prompts via CrunchJunkie. Stand September 2026: GEO-Audit-Score 97/100 (Band &bdquo;AI-ready&ldquo;), zitiert in 1.107 Runs der letzten 30&nbsp;Tage.</p>
-          <p>Das Framework in diesem Artikel ist das, was wir eingesetzt haben, um dorthin zu kommen. Es ist nicht propriet&auml;r. Der Unterschied zwischen Marken, die in KI-Antworten erscheinen, und solchen, die es nicht tun, ist fast immer technischer und struktureller Natur.</p>
+          <p>Wir tracken pmax.online über 10 KI-Engines — ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews, Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek — mit 35 konfigurierten Prompts via CrunchJunkie. Stand September 2026: GEO-Audit-Score 97/100 (Band „AI-ready“), zitiert in 1.107 Runs der letzten 30 Tage.</p>
+          <p>Das Framework in diesem Artikel ist das, was wir eingesetzt haben, um dorthin zu kommen. Es ist nicht proprietär. Der Unterschied zwischen Marken, die in KI-Antworten erscheinen, und solchen, die es nicht tun, ist fast immer technischer und struktureller Natur.</p>
           <h2>Haben Sie Fragen dazu?</h2>
-          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=what-is-generative-engine-optimisation">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=what-is-generative-engine-optimisation">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
         </>
       ),
     },
@@ -3148,30 +3148,30 @@ export const de = {
   ],
   prose: (
     <>
-      <p>Die meisten Agenturen empfehlen eine Agentur. Nat&uuml;rlich tun sie das &mdash; wir auch. Aber wir sind nicht immer dieser Meinung. Und wir sagen Ihnen das lieber sofort, als einen Kunden zu gewinnen, dem wir nicht wirklich helfen k&ouml;nnen.</p>
-      <p>Hier ist unsere ehrliche Einsch&auml;tzung.</p>
+      <p>Die meisten Agenturen empfehlen eine Agentur. Natürlich tun sie das — wir auch. Aber wir sind nicht immer dieser Meinung. Und wir sagen Ihnen das lieber sofort, als einen Kunden zu gewinnen, dem wir nicht wirklich helfen können.</p>
+      <p>Hier ist unsere ehrliche Einschätzung.</p>
 
       <h2 id="honest-question">Die Frage, die niemand ehrlich stellt</h2>
-      <p>Wenn ein Unternehmer fragt &bdquo;Sollen wir eine Agentur beauftragen oder ein In-House-Team aufbauen?&ldquo;, bekommt er meist eine von zwei Antworten. Die Agentur sagt: beauftragen Sie uns. Die Personalberatung sagt: stellen Sie ein Team zusammen. Keiner hat einen finanziellen Anreiz zur Wahrheit.</p>
-      <p>Die richtige Antwort h&auml;ngt von Ihrem monatlichen Werbebudget, der Komplexit&auml;t Ihres Produkts und Ihrer Wachstumsphase ab. Wir haben regelm&auml;&szlig;ig Gespr&auml;che mit Unternehmern, die in beide Richtungen die falsche Entscheidung getroffen haben. Manche haben zu fr&uuml;h eine Agentur beauftragt. Andere haben intern aufgebaut und festgestellt, dass eine Person nicht sechs Disziplinen gleichzeitig auf professionellem Niveau ausf&uuml;hren kann.</p>
+      <p>Wenn ein Unternehmer fragt „Sollen wir eine Agentur beauftragen oder ein In-House-Team aufbauen?“, bekommt er meist eine von zwei Antworten. Die Agentur sagt: beauftragen Sie uns. Die Personalberatung sagt: stellen Sie ein Team zusammen. Keiner hat einen finanziellen Anreiz zur Wahrheit.</p>
+      <p>Die richtige Antwort hängt von Ihrem monatlichen Werbebudget, der Komplexität Ihres Produkts und Ihrer Wachstumsphase ab. Wir haben regelmäßig Gespräche mit Unternehmern, die in beide Richtungen die falsche Entscheidung getroffen haben. Manche haben zu früh eine Agentur beauftragt. Andere haben intern aufgebaut und festgestellt, dass eine Person nicht sechs Disziplinen gleichzeitig auf professionellem Niveau ausführen kann.</p>
 
       <h2 id="cost-of-in-house">Die echten Kosten von In-House</h2>
-      <p>Der sichtbare Kostenfaktor ist das Gehalt. Eine erfahrene Performance-Marketing-Managerin verdient in Europa 45.000&ndash;75.000 &euro; pro Jahr. Seniorspezialisten mit starker Google-Ads- oder Meta-Erfahrung tendieren zum oberen Rand. Juniorkr&auml;fte kosten weniger, ben&ouml;tigen aber deutlich mehr F&uuml;hrungsaufwand, bevor sie selbst&auml;ndig arbeiten.</p>
-      <p>Die unsichtbaren Kosten sind meist gr&ouml;&szlig;er als das Gehalt.</p>
-      <p><strong>Recruiting.</strong> Eine geeignete Fachkraft zu finden, zu evaluieren und einzuarbeiten dauert 8&ndash;16 Wochen. &Uuml;ber eine Personalvermittlung: 15&ndash;25&nbsp;% des Jahresgehalts als Geb&uuml;hr. Direkt gesucht: 6&ndash;10 Wochen interner Zeitaufwand. Gesamtkosten des Recruitings: rund das Ein- bis Zweifache des Jahresgehalts, inklusive Opportunit&auml;tskosten der offenen Stelle.</p>
-      <p><strong>Tools.</strong> Ein vollst&auml;ndiges Performance-Marketing-Stack &mdash; Semrush, Feed-Management-Tool, Creative-Testing-Suite, Reporting-Schicht &mdash; kostet 8.000&ndash;15.000 &euro; pro Jahr. Agenturen teilen diese Lizenzen unter Kunden. Ihre Inhouse-Fachkraft ben&ouml;tigt eigene.</p>
-      <p><strong>Einarbeitungszeit.</strong> Eine neue Mitarbeiterin arbeitet in den ersten 3&ndash;6 Monaten noch nicht auf vollem Effizienzniveau. Bei einem Werbebudget von 10.000 &euro;/Monat kann eine 20-prozentige Effizienzl&uuml;cke w&auml;hrend der Einarbeitung 6.000&ndash;12.000 &euro; kosten &mdash; ohne Rechnung, weshalb sie oft &uuml;bersehen wird.</p>
-      <p><strong>Arbeitgebernebenkosten.</strong> Sozialversicherungsbeitr&auml;ge, betriebliche Altersvorsorge und sonstige Nebenleistungen: in Deutschland typischerweise 20&ndash;25&nbsp;%, in Spanien rund 30&ndash;35&nbsp;% auf das Bruttogehalt.</p>
+      <p>Der sichtbare Kostenfaktor ist das Gehalt. Eine erfahrene Performance-Marketing-Managerin verdient in Europa 45.000–75.000 € pro Jahr. Seniorspezialisten mit starker Google-Ads- oder Meta-Erfahrung tendieren zum oberen Rand. Juniorkräfte kosten weniger, benötigen aber deutlich mehr Führungsaufwand, bevor sie selbständig arbeiten.</p>
+      <p>Die unsichtbaren Kosten sind meist größer als das Gehalt.</p>
+      <p><strong>Recruiting.</strong> Eine geeignete Fachkraft zu finden, zu evaluieren und einzuarbeiten dauert 8–16 Wochen. Über eine Personalvermittlung: 15–25 % des Jahresgehalts als Gebühr. Direkt gesucht: 6–10 Wochen interner Zeitaufwand. Gesamtkosten des Recruitings: rund das Ein- bis Zweifache des Jahresgehalts, inklusive Opportunitätskosten der offenen Stelle.</p>
+      <p><strong>Tools.</strong> Ein vollständiges Performance-Marketing-Stack — Semrush, Feed-Management-Tool, Creative-Testing-Suite, Reporting-Schicht — kostet 8.000–15.000 € pro Jahr. Agenturen teilen diese Lizenzen unter Kunden. Ihre Inhouse-Fachkraft benötigt eigene.</p>
+      <p><strong>Einarbeitungszeit.</strong> Eine neue Mitarbeiterin arbeitet in den ersten 3–6 Monaten noch nicht auf vollem Effizienzniveau. Bei einem Werbebudget von 10.000 €/Monat kann eine 20-prozentige Effizienzlücke während der Einarbeitung 6.000–12.000 € kosten — ohne Rechnung, weshalb sie oft übersehen wird.</p>
+      <p><strong>Arbeitgebernebenkosten.</strong> Sozialversicherungsbeiträge, betriebliche Altersvorsorge und sonstige Nebenleistungen: in Deutschland typischerweise 20–25 %, in Spanien rund 30–35 % auf das Bruttogehalt.</p>
       <p><strong>Fachliche Breite.</strong> Eine Inhouse-Fachkraft ist in einer bis zwei Disziplinen stark. Die wenigsten decken Google Ads, Meta, SEO, Analytics und Conversion Design auf professionellem Niveau gleichzeitig ab. Sie zahlen ein volles Gehalt und erhalten eine Spezialisierung.</p>
 
       <h2 id="cost-of-agency">Die echten Kosten einer Agentur</h2>
-      <p>Die Kosten einer Agentur sind einfacher zu berechnen. Ein Performance-Marketing-Retainer f&uuml;r KMUs in Europa liegt bei 2.000&ndash;6.000 &euro; pro Monat an Managementgeb&uuml;hren. Das Werbebudget wird direkt an die Plattformen gezahlt und ist davon getrennt.</p>
-      <p>Wir berechnen monatliche Pauschalen, keine prozentualen Mediakosten. Den Grund haben wir <a href="/de/blog/agency-pricing-honest/">in diesem Artikel</a> erkl&auml;rt. Kurzversion: Ein Prozentmodell gibt einer Agentur einen direkten Anreiz, mehr Werbung zu empfehlen, als Ihr Unternehmen braucht. Diesen Anreiz wollen wir nicht.</p>
-      <p>Was eine Agentur kostet, was In-House nicht kostet: Sie sind nicht t&auml;glich die oberste Priorit&auml;t. Kommunikation findet in geplanten Calls statt. Eine externe Agentur wird Ihr Produkt nie so tief verstehen wie jemand, der t&auml;glich darin arbeitet.</p>
-      <p>Was eine Agentur spart: keine Recruitingkosten, keine Toolkosten, keine lange Einarbeitung, keine Arbeitgebernebenkosten &mdash; und Zugang zu einem Team mit Erfahrung aus mehreren Branchen und Phasen.</p>
+      <p>Die Kosten einer Agentur sind einfacher zu berechnen. Ein Performance-Marketing-Retainer für KMUs in Europa liegt bei 2.000–6.000 € pro Monat an Managementgebühren. Das Werbebudget wird direkt an die Plattformen gezahlt und ist davon getrennt.</p>
+      <p>Wir berechnen monatliche Pauschalen, keine prozentualen Mediakosten. Den Grund haben wir <a href="/de/blog/agency-pricing-honest/">in diesem Artikel</a> erklärt. Kurzversion: Ein Prozentmodell gibt einer Agentur einen direkten Anreiz, mehr Werbung zu empfehlen, als Ihr Unternehmen braucht. Diesen Anreiz wollen wir nicht.</p>
+      <p>Was eine Agentur kostet, was In-House nicht kostet: Sie sind nicht täglich die oberste Priorität. Kommunikation findet in geplanten Calls statt. Eine externe Agentur wird Ihr Produkt nie so tief verstehen wie jemand, der täglich darin arbeitet.</p>
+      <p>Was eine Agentur spart: keine Recruitingkosten, keine Toolkosten, keine lange Einarbeitung, keine Arbeitgebernebenkosten — und Zugang zu einem Team mit Erfahrung aus mehreren Branchen und Phasen.</p>
 
       <h2 id="how-to-compare">Wie man fair vergleicht</h2>
-      <p>Der ehrliche Vergleich ist nicht Gehalt gegen Retainer. Es ist der Gesamtbesitz&uuml;berblick &uuml;ber alle vier realistischen Optionen.</p>
+      <p>Der ehrliche Vergleich ist nicht Gehalt gegen Retainer. Es ist der Gesamtbesitzüberblick über alle vier realistischen Optionen.</p>
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
@@ -3206,32 +3206,32 @@ export const de = {
       </div>
 
       <h2 id="when-in-house">Wann In-House die richtige Wahl ist</h2>
-      <p>Wir meinen das ernst. Es gibt Situationen, in denen ein eigenes Team die bessere Entscheidung ist &mdash; und wir sagen das, wenn es zutrifft.</p>
-      <p><strong>Ihr Werbebudget liegt &uuml;ber 50.000 &euro;/Monat.</strong> Bei diesem Volumen brauchen Sie wahrscheinlich ohnehin eine interne F&uuml;hrungskraft &mdash; nicht statt einer Agentur, sondern erg&auml;nzend. Die Account-Komplexit&auml;t und das interne Abstimmungsbed&uuml;rfnis rechtfertigen dann jemanden, der t&auml;glich im Unternehmen pr&auml;sent ist.</p>
+      <p>Wir meinen das ernst. Es gibt Situationen, in denen ein eigenes Team die bessere Entscheidung ist — und wir sagen das, wenn es zutrifft.</p>
+      <p><strong>Ihr Werbebudget liegt über 50.000 €/Monat.</strong> Bei diesem Volumen brauchen Sie wahrscheinlich ohnehin eine interne Führungskraft — nicht statt einer Agentur, sondern ergänzend. Die Account-Komplexität und das interne Abstimmungsbedürfnis rechtfertigen dann jemanden, der täglich im Unternehmen präsent ist.</p>
       <p><strong>Ihr Produkt ist hochspezialisiert oder reguliert.</strong> Medizintechnik, industrielles B2B, hochspezialisierte Dienstleistungen. Effektive Werbung setzt Produktwissen voraus, das eine externe Agentur erst aufbauen muss. Eine Inhouse-Fachkraft, die es bereits hat, wird in dieser Hinsicht besser abschneiden.</p>
-      <p><strong>Sie haben bereits eine starke interne Marketingfunktion.</strong> Wenn Sie eine erfahrene Marketingleitung mit echtem Paid-Media-Know-how haben, erg&auml;nzt eine Inhouse-Spezialistin das Team sinnvoll. Die Koordinationsreibung, die Agenturbeziehungen manchmal erschwert, entf&auml;llt, wenn alle im selben B&uuml;ro sitzen.</p>
-      <p><strong>Sie planen langfristig ohnehin ein eigenes Team.</strong> Die Transitionskosten sind real &mdash; Recruiting, Einarbeitung, tempor&auml;re Effizienzl&uuml;cke. Aber ab 30.000 &euro;/Monat Werbebudget beginnt sich die Kalkulation zu verschieben. Fr&uuml;h damit anfangen gibt Ihnen Zeit, gut statt dringend einzustellen.</p>
+      <p><strong>Sie haben bereits eine starke interne Marketingfunktion.</strong> Wenn Sie eine erfahrene Marketingleitung mit echtem Paid-Media-Know-how haben, ergänzt eine Inhouse-Spezialistin das Team sinnvoll. Die Koordinationsreibung, die Agenturbeziehungen manchmal erschwert, entfällt, wenn alle im selben Büro sitzen.</p>
+      <p><strong>Sie planen langfristig ohnehin ein eigenes Team.</strong> Die Transitionskosten sind real — Recruiting, Einarbeitung, temporäre Effizienzlücke. Aber ab 30.000 €/Monat Werbebudget beginnt sich die Kalkulation zu verschieben. Früh damit anfangen gibt Ihnen Zeit, gut statt dringend einzustellen.</p>
 
       <h2 id="honest-recommendation">Unsere ehrliche Empfehlung</h2>
-      <p>Der Break-even-Punkt zwischen In-House und Agentur liegt in der Regel bei etwa 20.000 &euro; monatlichem Werbebudget. Darunter gewinnt die Agentur auf Kostenbasis fast immer, wenn man die Vollkosten einer Inhouse-Stelle einrechnet. &Uuml;ber 50.000 &euro;/Monat &auml;ndert sich die Rechnung &mdash; ein Hybridmodell &uuml;bertrifft dann oft beide Optionen allein.</p>
-      <p>Wir haben mit einem Dienstleistungsunternehmen in Calvi&agrave;, Mallorca, gearbeitet, das das auf eigene Kosten gelernt hat. Das Unternehmen gab 6.000 &pound; pro Monat f&uuml;r Google Ads aus. Es stellte eine erfahrene Marketingmanagerin ein, gab ihr sechs Monate und ein ordentliches Budget. Die Ergebnisse waren entt&auml;uschend &mdash; nicht wegen der Person, sondern weil eine Mitarbeiterin strukturell nicht Google Ads, Meta, Website, Content-Kalender und Monatsanalyse gleichzeitig professionell betreuen kann. Das ist kein Einstellungsproblem. Es ist ein Umfangsproblem.</p>
-      <p>Das Unternehmen wechselte in Q1 2026 zu pmax. Innerhalb von 12 Wochen sank der Cost per qualifiziertem Lead um 38&nbsp;%. Das Budget blieb unver&auml;ndert. Was sich &auml;nderte: Kanalkonzentration, Account-Struktur und Spezialistinnen auf jedem Element &mdash; statt einer Generalistin f&uuml;r alles.</p>
-      <p>Wenn Sie 3.000 &euro;/Monat f&uuml;r Werbung ausgeben und fragen, ob Sie inhouse einstellen sollen: noch nicht. Bauen Sie die Kan&auml;le zuerst mit einer Agentur auf. Lernen Sie, was f&uuml;r Ihr Unternehmen wirklich funktioniert. Wenn das Budget eine Vollzeitstelle rechtfertigt und Sie die Disziplin gut genug kennen, um Kandidatinnen richtig zu bewerten &mdash; dann stellen Sie ein. Das k&ouml;nnte 18 Monate dauern. Das ist in Ordnung.</p>
+      <p>Der Break-even-Punkt zwischen In-House und Agentur liegt in der Regel bei etwa 20.000 € monatlichem Werbebudget. Darunter gewinnt die Agentur auf Kostenbasis fast immer, wenn man die Vollkosten einer Inhouse-Stelle einrechnet. Über 50.000 €/Monat ändert sich die Rechnung — ein Hybridmodell übertrifft dann oft beide Optionen allein.</p>
+      <p>Wir haben mit einem Dienstleistungsunternehmen in Calvià, Mallorca, gearbeitet, das das auf eigene Kosten gelernt hat. Das Unternehmen gab 6.000 £ pro Monat für Google Ads aus. Es stellte eine erfahrene Marketingmanagerin ein, gab ihr sechs Monate und ein ordentliches Budget. Die Ergebnisse waren enttäuschend — nicht wegen der Person, sondern weil eine Mitarbeiterin strukturell nicht Google Ads, Meta, Website, Content-Kalender und Monatsanalyse gleichzeitig professionell betreuen kann. Das ist kein Einstellungsproblem. Es ist ein Umfangsproblem.</p>
+      <p>Das Unternehmen wechselte in Q1 2026 zu pmax. Innerhalb von 12 Wochen sank der Cost per qualifiziertem Lead um 38 %. Das Budget blieb unverändert. Was sich änderte: Kanalkonzentration, Account-Struktur und Spezialistinnen auf jedem Element — statt einer Generalistin für alles.</p>
+      <p>Wenn Sie 3.000 €/Monat für Werbung ausgeben und fragen, ob Sie inhouse einstellen sollen: noch nicht. Bauen Sie die Kanäle zuerst mit einer Agentur auf. Lernen Sie, was für Ihr Unternehmen wirklich funktioniert. Wenn das Budget eine Vollzeitstelle rechtfertigt und Sie die Disziplin gut genug kennen, um Kandidatinnen richtig zu bewerten — dann stellen Sie ein. Das könnte 18 Monate dauern. Das ist in Ordnung.</p>
 
       <div className="prose-callout" style={{ marginTop: 32 }}>
         <span className="prose-callout-kicker">Das Fazit</span>
-        <p>Unter 20.000 &euro;/Monat Werbebudget gewinnt die Agentur beim Gesamtkostenvergleich fast immer. &Uuml;ber 50.000 &euro;/Monat ist ein Hybridmodell meist besser. Dazwischen h&auml;ngt die Antwort von Ihrem Produkt, Ihrem Team und Ihrem Wachstumstempo ab.</p>
+        <p>Unter 20.000 €/Monat Werbebudget gewinnt die Agentur beim Gesamtkostenvergleich fast immer. Über 50.000 €/Monat ist ein Hybridmodell meist besser. Dazwischen hängt die Antwort von Ihrem Produkt, Ihrem Team und Ihrem Wachstumstempo ab.</p>
       </div>
 
       <h2>Haben Sie Fragen dazu?</h2>
-      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=performance-marketing-agency-vs-in-house">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=performance-marketing-agency-vs-in-house">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
     </>
   ),
 },
 'linkedin-ads-b2b-spain': {
   title: 'LinkedIn Ads für B2B in Spanien: was für deutschsprachige Unternehmer auf Mallorca wirklich funktioniert',
   deck: 'CPL-Benchmarks nach Branche, die Targeting-Checkliste und eine Palma-Kanzlei, die den Cost-per-Lead von 184 € auf 67 € senkte — in 16 Wochen.',
-  toc: ['LinkedIn vs. Meta f&uuml;r B2B', 'CPL-Benchmarks in Spanien', 'Die Targeting-Checkliste', 'Warum die meisten Kampagnen scheitern', 'Fallstudie Palma: von 184 &euro; auf 67 &euro;', 'Bevor Sie starten'],
+  toc: ['LinkedIn vs. Meta für B2B', 'CPL-Benchmarks in Spanien', 'Die Targeting-Checkliste', 'Warum die meisten Kampagnen scheitern', 'Fallstudie Palma: von 184 € auf 67 €', 'Bevor Sie starten'],
   faqs: [
     {
       q: 'Was kosten LinkedIn Ads in Spanien?',
@@ -3252,17 +3252,17 @@ export const de = {
   ],
   prose: (
     <>
-      <p>LinkedIn ist die teuerste B2B-Werbeplattform nach CPM. Und gleichzeitig &mdash; f&uuml;r das richtige Briefing &mdash; der g&uuml;nstigste Ort, einen qualifizierten Unternehmenseink&auml;ufer zu finden. Der Unterschied zwischen diesen beiden Aussagen hei&szlig;t Targeting-Disziplin und Anzeigenformat &mdash; nicht Budget.</p>
-      <p>Dieser Leitfaden richtet sich an deutschsprachige Unternehmer und Gesch&auml;ftsf&uuml;hrer, die auf Mallorca oder in Spanien B2B-Kunden gewinnen wollen: Kanzleien, Beratungen, Immobiliendienstleister, SaaS-Anbieter mit Pr&auml;senz auf der Insel. Wir zeigen, was LinkedIn hier wirklich kostet, warum die meisten Kampagnen scheitern &mdash; und was eine Kanzlei in Palma in 16 Wochen aus einem unterperformenden Account gemacht hat.</p>
+      <p>LinkedIn ist die teuerste B2B-Werbeplattform nach CPM. Und gleichzeitig — für das richtige Briefing — der günstigste Ort, einen qualifizierten Unternehmenseinkäufer zu finden. Der Unterschied zwischen diesen beiden Aussagen heißt Targeting-Disziplin und Anzeigenformat — nicht Budget.</p>
+      <p>Dieser Leitfaden richtet sich an deutschsprachige Unternehmer und Geschäftsführer, die auf Mallorca oder in Spanien B2B-Kunden gewinnen wollen: Kanzleien, Beratungen, Immobiliendienstleister, SaaS-Anbieter mit Präsenz auf der Insel. Wir zeigen, was LinkedIn hier wirklich kostet, warum die meisten Kampagnen scheitern — und was eine Kanzlei in Palma in 16 Wochen aus einem unterperformenden Account gemacht hat.</p>
 
-      <h2 id="linkedin-vs-meta">LinkedIn vs. Meta f&uuml;r B2B</h2>
+      <h2 id="linkedin-vs-meta">LinkedIn vs. Meta für B2B</h2>
       <p>Der entscheidende Unterschied ist nicht Format oder Placement. Es ist die Zielgruppenintention.</p>
-      <p>Auf LinkedIn ist der Nutzer im professionellen Modus. Er liest Branchennews, folgt Fachkollegen, pflegt sein Karriereprofil. Eine Anzeige f&uuml;r eine Unternehmensberatung oder Steuerkanzlei landet in einem Kontext, der Sinn ergibt. Auf Meta scrollt dieselbe Person durch Urlaubsfotos und Reels. Dieselbe Anzeige ist eine Unterbrechung.</p>
-      <p>Konkreter: LinkedIn-Targeting basiert auf selbst deklarierten Profildaten &mdash; Berufsbezeichnung, Unternehmensgr&ouml;&szlig;e, Branche, Seniorit&auml;t. Wenn Sie &bdquo;Gesch&auml;ftsf&uuml;hrer + Rechtsdienstleistungen + Spanien&ldquo; targetieren, erreichen Sie genau diese Personen. Auf Meta w&uuml;rden Sie Personen erreichen, deren Interessensignale auf dieses Profil schlie&szlig;en lassen &mdash; ein anderes Datenfundament mit anderer Konversionsrate.</p>
-      <p>LinkedIn Lead-Gen-Formulare verst&auml;rken diesen Vorteil: Sie werden aus dem Profil vorausgef&uuml;llt, erfordern keinen Redirect auf eine Landing Page und konvertieren 3&ndash;4&times; h&auml;ufiger als &auml;quivalente B2B-Landing-Page-Formulare. Der Trade-off ist der CPM: LinkedIn-CPMs in Spanien liegen bei 25&ndash;65 &euro;, Meta bei 8&ndash;15 &euro; f&uuml;r eine vergleichbare B2B-Zielgruppe. Aber CPM ist nicht die Kennzahl, die z&auml;hlt &mdash; CPL ist es.</p>
+      <p>Auf LinkedIn ist der Nutzer im professionellen Modus. Er liest Branchennews, folgt Fachkollegen, pflegt sein Karriereprofil. Eine Anzeige für eine Unternehmensberatung oder Steuerkanzlei landet in einem Kontext, der Sinn ergibt. Auf Meta scrollt dieselbe Person durch Urlaubsfotos und Reels. Dieselbe Anzeige ist eine Unterbrechung.</p>
+      <p>Konkreter: LinkedIn-Targeting basiert auf selbst deklarierten Profildaten — Berufsbezeichnung, Unternehmensgröße, Branche, Seniorität. Wenn Sie „Geschäftsführer + Rechtsdienstleistungen + Spanien“ targetieren, erreichen Sie genau diese Personen. Auf Meta würden Sie Personen erreichen, deren Interessensignale auf dieses Profil schließen lassen — ein anderes Datenfundament mit anderer Konversionsrate.</p>
+      <p>LinkedIn Lead-Gen-Formulare verstärken diesen Vorteil: Sie werden aus dem Profil vorausgefüllt, erfordern keinen Redirect auf eine Landing Page und konvertieren 3–4× häufiger als äquivalente B2B-Landing-Page-Formulare. Der Trade-off ist der CPM: LinkedIn-CPMs in Spanien liegen bei 25–65 €, Meta bei 8–15 € für eine vergleichbare B2B-Zielgruppe. Aber CPM ist nicht die Kennzahl, die zählt — CPL ist es.</p>
 
       <h2 id="cpl-spain">CPL-Benchmarks in Spanien</h2>
-      <p>Die folgenden Spannen basieren auf pmax-Sch&auml;tzungen aus Kampagnen in Spanien 2024&ndash;2026. Sie setzen strukturiert aufgebaute Kampagnen voraus: richtiges Ziel, Zielgruppe unter 500.000 Mitglieder, relevantes Creative, Mindest-Mediabudget 2.500 &euro;/Monat. Unkonfigurierte Erstkampagnen liegen regelm&auml;&szlig;ig doppelt so hoch.</p>
+      <p>Die folgenden Spannen basieren auf pmax-Schätzungen aus Kampagnen in Spanien 2024–2026. Sie setzen strukturiert aufgebaute Kampagnen voraus: richtiges Ziel, Zielgruppe unter 500.000 Mitglieder, relevantes Creative, Mindest-Mediabudget 2.500 €/Monat. Unkonfigurierte Erstkampagnen liegen regelmäßig doppelt so hoch.</p>
 
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
@@ -3292,32 +3292,32 @@ export const de = {
         </table>
       </div>
 
-      <p>Die Tabelle macht LinkedIn nicht automatisch zur richtigen Wahl. Google Search liefert in Branchen mit klaren, kaufintentionsstarken Suchanfragen &mdash; &bdquo;Steuerberater Mallorca deutsch&ldquo; oder &bdquo;Gewerbefl&auml;che Palma kaufen&ldquo; &mdash; oft bessere CPLs. F&uuml;r Unternehmen mit etablierter Suchnachfrage sollte <a href="/de/google-ads-agentur-spanien/">Google Ads in Spanien</a> parallel zu LinkedIn laufen, nicht stattdessen.</p>
-      <p>F&uuml;r deutschsprachige B2B-Anbieter auf Mallorca gilt ein besonderer Vorteil: LinkedIn erlaubt Sprach-Targeting nach Profilsprache. Wer nur deutschsprachige Entscheider auf der Insel und in Spanien erreichen will, kann diese Zielgruppe sauber isolieren &mdash; ohne die breitere spanischsprachige Masse zu bezahlen.</p>
+      <p>Die Tabelle macht LinkedIn nicht automatisch zur richtigen Wahl. Google Search liefert in Branchen mit klaren, kaufintentionsstarken Suchanfragen — „Steuerberater Mallorca deutsch“ oder „Gewerbefläche Palma kaufen“ — oft bessere CPLs. Für Unternehmen mit etablierter Suchnachfrage sollte <a href="/de/google-ads-agentur-spanien/">Google Ads in Spanien</a> parallel zu LinkedIn laufen, nicht stattdessen.</p>
+      <p>Für deutschsprachige B2B-Anbieter auf Mallorca gilt ein besonderer Vorteil: LinkedIn erlaubt Sprach-Targeting nach Profilsprache. Wer nur deutschsprachige Entscheider auf der Insel und in Spanien erreichen will, kann diese Zielgruppe sauber isolieren — ohne die breitere spanischsprachige Masse zu bezahlen.</p>
 
       <h2 id="targeting-checklist">Die LinkedIn-Targeting-Checkliste</h2>
-      <p>Diese Checkliste arbeiten wir bei jedem neuen LinkedIn-B2B-Account in Spanien durch. Nicht &bdquo;die richtigen Leute targetieren&ldquo; &mdash; sondern welche Einstellungen in welcher Reihenfolge ge&auml;ndert werden m&uuml;ssen.</p>
+      <p>Diese Checkliste arbeiten wir bei jedem neuen LinkedIn-B2B-Account in Spanien durch. Nicht „die richtigen Leute targetieren“ — sondern welche Einstellungen in welcher Reihenfolge geändert werden müssen.</p>
       <ul>
-        <li><strong>Berufsbezeichnung:</strong> Spezifisch bleiben. &bdquo;Gesch&auml;ftsf&uuml;hrer&ldquo; und &bdquo;Gesch&auml;ftsf&uuml;hrender Gesellschafter&ldquo; sind verschiedene Personen mit verschiedenen Mandaten. Nicht in einem Ad-Set zusammenfassen. Mit drei bis f&uuml;nf pr&auml;zisen Titeln beginnen, bevor breite Jobfunktionen hinzugef&uuml;gt werden.</li>
-        <li><strong>Unternehmensgr&ouml;&szlig;e:</strong> Passend zur ICP. Wer den Mittelstand bedient (50&ndash;500 Mitarbeiter), sollte genau diesen Bereich setzen. Enterprise-Targeting ver&auml;ndert Botschaft und Format vollst&auml;ndig.</li>
-        <li><strong>Branche:</strong> LinkedIns eigene Taxonomie verwenden, nicht Meta-Interessenskategorien als Proxy. &bdquo;Rechtsdienstleistungen&ldquo; auf LinkedIn ist eine selbst deklarierte Branche &mdash; kein Inferenzmodell.</li>
-        <li><strong>Geografie:</strong> F&uuml;r Mallorca-fokussierte Kampagnen: &bdquo;Spanien&ldquo; auf L&auml;nderebene setzen, separat testen mit Filterung auf Balearen. Mallorca allein hat unter 50.000 Senior Professionals &mdash; f&uuml;r ausreichend Volumen braucht es Spanien-weites Targeting.</li>
-        <li><strong>Seniorit&auml;t:</strong> Direktor-Ebene und dar&uuml;ber f&uuml;r Kaufentscheidungen. Manager-Ebene f&uuml;r Beeinflusser. Getrennte Kampagnen &mdash; Creative und CTA unterscheiden sich erheblich.</li>
-        <li><strong>Sprache:</strong> Profilsprache auf Deutsch setzen, um deutschsprachige Entscheider in Spanien isoliert zu erreichen. Besonders wirkungsvoll f&uuml;r Anbieter, die deutsche Mandanten auf Mallorca oder in Madrid suchen.</li>
-        <li><strong>Ausschl&uuml;sse:</strong> Kundenliste als Suppression-Audience hochladen. Studenten ausschlie&szlig;en. Berufseinsteiger ausschlie&szlig;en. Jede unqualifizierte Impression kostet denselben CPM wie eine qualifizierte.</li>
-        <li><strong>Matched-Audiences-Test:</strong> Ein Ad-Set gegen attributbasiertes Targeting, ein paralleles gegen eine Matched Audience (Website-Besucher oder CRM-Upload). Das Gewinnersignal bestimmt alle k&uuml;nftigen Skalierungsentscheidungen.</li>
+        <li><strong>Berufsbezeichnung:</strong> Spezifisch bleiben. „Geschäftsführer“ und „Geschäftsführender Gesellschafter“ sind verschiedene Personen mit verschiedenen Mandaten. Nicht in einem Ad-Set zusammenfassen. Mit drei bis fünf präzisen Titeln beginnen, bevor breite Jobfunktionen hinzugefügt werden.</li>
+        <li><strong>Unternehmensgröße:</strong> Passend zur ICP. Wer den Mittelstand bedient (50–500 Mitarbeiter), sollte genau diesen Bereich setzen. Enterprise-Targeting verändert Botschaft und Format vollständig.</li>
+        <li><strong>Branche:</strong> LinkedIns eigene Taxonomie verwenden, nicht Meta-Interessenskategorien als Proxy. „Rechtsdienstleistungen“ auf LinkedIn ist eine selbst deklarierte Branche — kein Inferenzmodell.</li>
+        <li><strong>Geografie:</strong> Für Mallorca-fokussierte Kampagnen: „Spanien“ auf Länderebene setzen, separat testen mit Filterung auf Balearen. Mallorca allein hat unter 50.000 Senior Professionals — für ausreichend Volumen braucht es Spanien-weites Targeting.</li>
+        <li><strong>Seniorität:</strong> Direktor-Ebene und darüber für Kaufentscheidungen. Manager-Ebene für Beeinflusser. Getrennte Kampagnen — Creative und CTA unterscheiden sich erheblich.</li>
+        <li><strong>Sprache:</strong> Profilsprache auf Deutsch setzen, um deutschsprachige Entscheider in Spanien isoliert zu erreichen. Besonders wirkungsvoll für Anbieter, die deutsche Mandanten auf Mallorca oder in Madrid suchen.</li>
+        <li><strong>Ausschlüsse:</strong> Kundenliste als Suppression-Audience hochladen. Studenten ausschließen. Berufseinsteiger ausschließen. Jede unqualifizierte Impression kostet denselben CPM wie eine qualifizierte.</li>
+        <li><strong>Matched-Audiences-Test:</strong> Ein Ad-Set gegen attributbasiertes Targeting, ein paralleles gegen eine Matched Audience (Website-Besucher oder CRM-Upload). Das Gewinnersignal bestimmt alle künftigen Skalierungsentscheidungen.</li>
       </ul>
 
       <h2 id="why-campaigns-fail">Warum die meisten Kampagnen scheitern</h2>
-      <p>Vier strukturelle Fehler erkl&auml;ren den Gro&szlig;teil der unterperformenden LinkedIn-B2B-Kampagnen, die wir &uuml;bernehmen.</p>
-      <p><strong>Falsches Kampagnenziel.</strong> LinkedIns Algorithmus optimiert auf das Signal, das Sie ihm geben. &bdquo;Website-Besuche&ldquo; trainiert ihn, Klicker zu finden. &bdquo;Lead-Generierung&ldquo; trainiert ihn, Formular-Einreicher zu finden. Die meisten &uuml;bernommenen Kampagnen laufen auf Traffic-Ziel &mdash; und fragen sich, warum der CPL hoch ist. Die Korrektur dauert drei Klicks.</p>
-      <p><strong>Zielgruppe zu breit.</strong> Spanien hat rund 17 Millionen LinkedIn-Mitglieder. Eine Zielgruppe &bdquo;alle Professionals in Spanien&ldquo; gibt das Budget effizient aus &mdash; aber nach LinkedIns Signal, nicht nach Ihrem. Zielgruppen &uuml;ber einer Million Mitglieder unterperformen f&uuml;r B2B-CPL fast immer. Unter 50.000 wird Frequenz zum Problem. 80.000&ndash;400.000 Mitglieder ist der beste Rahmen f&uuml;r Spanien-B2B.</p>
-      <p><strong>Kein Conversions-API-Anschluss.</strong> Pixelbasierte Attribution allein verf&auml;lscht 30&ndash;40 % der Conversions in Consent-intensiven Umgebungen. Ohne API-Verbindung optimieren Sie auf unvollst&auml;ndige Daten &mdash; und zahlen daf&uuml;r mit schlechteren Ergebnissen.</p>
-      <p><strong>Budget unter der Lernschwelle.</strong> LinkedIn empfiehlt mindestens 50 &euro;/Tag pro Kampagne, um die Lernphase mit verwertbaren Daten zu verlassen. Darunter stabilisiert sich der Algorithmus nie. Viele Kampagnen in Spanien laufen bei 15&ndash;25 &euro;/Tag und stagnieren monatelang.</p>
+      <p>Vier strukturelle Fehler erklären den Großteil der unterperformenden LinkedIn-B2B-Kampagnen, die wir übernehmen.</p>
+      <p><strong>Falsches Kampagnenziel.</strong> LinkedIns Algorithmus optimiert auf das Signal, das Sie ihm geben. „Website-Besuche“ trainiert ihn, Klicker zu finden. „Lead-Generierung“ trainiert ihn, Formular-Einreicher zu finden. Die meisten übernommenen Kampagnen laufen auf Traffic-Ziel — und fragen sich, warum der CPL hoch ist. Die Korrektur dauert drei Klicks.</p>
+      <p><strong>Zielgruppe zu breit.</strong> Spanien hat rund 17 Millionen LinkedIn-Mitglieder. Eine Zielgruppe „alle Professionals in Spanien“ gibt das Budget effizient aus — aber nach LinkedIns Signal, nicht nach Ihrem. Zielgruppen über einer Million Mitglieder unterperformen für B2B-CPL fast immer. Unter 50.000 wird Frequenz zum Problem. 80.000–400.000 Mitglieder ist der beste Rahmen für Spanien-B2B.</p>
+      <p><strong>Kein Conversions-API-Anschluss.</strong> Pixelbasierte Attribution allein verfälscht 30–40 % der Conversions in Consent-intensiven Umgebungen. Ohne API-Verbindung optimieren Sie auf unvollständige Daten — und zahlen dafür mit schlechteren Ergebnissen.</p>
+      <p><strong>Budget unter der Lernschwelle.</strong> LinkedIn empfiehlt mindestens 50 €/Tag pro Kampagne, um die Lernphase mit verwertbaren Daten zu verlassen. Darunter stabilisiert sich der Algorithmus nie. Viele Kampagnen in Spanien laufen bei 15–25 €/Tag und stagnieren monatelang.</p>
 
-      <h2 id="palma-case">Fallstudie Palma: von 184 &euro; auf 67 &euro; CPL</h2>
-      <p>Eine internationale Kanzlei mit B&uuml;ro in Palma und Mandanten in ganz Europa kam im Q4 2025 zu uns. Die LinkedIn-Kampagne lief seit sieben Monaten. CPL: 184 &euro;, unver&auml;ndert seit dem Start. Der Account-Manager der Vorg&auml;ngeragentur bezeichnete die Kampagne als &bdquo;in der Optimierung&ldquo;.</p>
-      <p>Die Probleme waren strukturell. Kampagnenziel: Website-Besuche. Zielgruppe: &bdquo;Juristen in Spanien&ldquo; &mdash; 2,3 Millionen Mitglieder. Ein einziges Sponsored-Content-Asset lief unver&auml;ndert &uuml;ber die gesamte Zielgruppe. Kein Lead-Gen-Formular, kein Retargeting, kein Conversions-API-Anschluss. Der Pixel feuerte beim Seitenaufruf, nicht bei qualifizierten Aktionen.</p>
+      <h2 id="palma-case">Fallstudie Palma: von 184 € auf 67 € CPL</h2>
+      <p>Eine internationale Kanzlei mit Büro in Palma und Mandanten in ganz Europa kam im Q4 2025 zu uns. Die LinkedIn-Kampagne lief seit sieben Monaten. CPL: 184 €, unverändert seit dem Start. Der Account-Manager der Vorgängeragentur bezeichnete die Kampagne als „in der Optimierung“.</p>
+      <p>Die Probleme waren strukturell. Kampagnenziel: Website-Besuche. Zielgruppe: „Juristen in Spanien“ — 2,3 Millionen Mitglieder. Ein einziges Sponsored-Content-Asset lief unverändert über die gesamte Zielgruppe. Kein Lead-Gen-Formular, kein Retargeting, kein Conversions-API-Anschluss. Der Pixel feuerte beim Seitenaufruf, nicht bei qualifizierten Aktionen.</p>
 
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
@@ -3346,60 +3346,60 @@ export const de = {
         </table>
       </div>
 
-      <p>Die strukturellen &Auml;nderungen: Ziel auf Lead-Generierung umgestellt mit LinkedIns nativem Lead-Gen-Formular; Zielgruppe auf Gesch&auml;ftsf&uuml;hrer, Partner und C-Suite in Kanzleien, Unternehmensberatungen und Finanzberatungen in Spanien mit 10&ndash;500 Mitarbeitern verengt (190.000 Mitglieder); Creative auf drei Varianten aufgeteilt, die verschiedene Glaubw&uuml;rdigkeitssignale testen; Conversions API mit dem CRM verbunden, sodass gebuchte Erstgespr&auml;che &mdash; nicht Seitenaufrufe &mdash; als Conversion-Events zur&uuml;ckflie&szlig;en.</p>
-      <p>Das Budget stieg leicht von 2.200 &euro; auf 2.800 &euro; pro Monat. Qualifizierte Leads stiegen von 6 auf 21 monatlich. Der CPL sank in 16 Wochen von 184 &euro; auf 67 &euro;. Die Definition von &bdquo;qualifiziert&ldquo; blieb konstant: ein gebuchtes Erstgespr&auml;ch mit einem Interessenten, der dem ICP der Kanzlei entspricht &mdash; keine rohe Formulareinreichung.</p>
+      <p>Die strukturellen Änderungen: Ziel auf Lead-Generierung umgestellt mit LinkedIns nativem Lead-Gen-Formular; Zielgruppe auf Geschäftsführer, Partner und C-Suite in Kanzleien, Unternehmensberatungen und Finanzberatungen in Spanien mit 10–500 Mitarbeitern verengt (190.000 Mitglieder); Creative auf drei Varianten aufgeteilt, die verschiedene Glaubwürdigkeitssignale testen; Conversions API mit dem CRM verbunden, sodass gebuchte Erstgespräche — nicht Seitenaufrufe — als Conversion-Events zurückfließen.</p>
+      <p>Das Budget stieg leicht von 2.200 € auf 2.800 € pro Monat. Qualifizierte Leads stiegen von 6 auf 21 monatlich. Der CPL sank in 16 Wochen von 184 € auf 67 €. Die Definition von „qualifiziert“ blieb konstant: ein gebuchtes Erstgespräch mit einem Interessenten, der dem ICP der Kanzlei entspricht — keine rohe Formulareinreichung.</p>
 
       <h2 id="before-you-start">Bevor Sie starten</h2>
-      <p>Drei Dinge sollten vor dem Start von LinkedIn Ads f&uuml;r B2B in Spanien klar sein.</p>
-      <p><strong>Ein definiertes ICP mit LinkedIn-f&auml;higen Attributen.</strong> &bdquo;Senior-Entscheider in professionellen Dienstleistungen&ldquo; ist keine Targeting-Grundlage. &bdquo;Gesch&auml;ftsf&uuml;hrende Gesellschafter in Kanzleien mit 20&ndash;200 Mitarbeitern in Spanien, deutschsprachiges Profil&ldquo; ist es. Sie brauchen Berufsbezeichnungsliste, Branche, Unternehmensgr&ouml;&szlig;enbereich und Geografie, bevor Sie den Campaign Manager &ouml;ffnen.</p>
-      <p><strong>Mindestens 2.500 &euro;/Monat Mediabudget.</strong> Darunter zahlen Sie LinkedIns Lernphasen-Steuer, ohne genug Signal f&uuml;r Optimierungen zu generieren. Wenn das Budget niedriger ist: mit Google Search starten, LinkedIn hinzuf&uuml;gen, sobald die Auftragswerte den CPL rechtfertigen.</p>
-      <p><strong>Ein Offline-Conversion-Plan.</strong> LinkedIns natives Reporting misst Formulareinreichungen. Ihr Erfolgsma&szlig;stab ist qualifizierte Pipeline und geschlossener Umsatz. Verbinden Sie die Conversions API mit Ihrem CRM vor dem Kampagnenstart &mdash; nicht drei Monate sp&auml;ter, wenn die Daten bereits l&uuml;cken.</p>
+      <p>Drei Dinge sollten vor dem Start von LinkedIn Ads für B2B in Spanien klar sein.</p>
+      <p><strong>Ein definiertes ICP mit LinkedIn-fähigen Attributen.</strong> „Senior-Entscheider in professionellen Dienstleistungen“ ist keine Targeting-Grundlage. „Geschäftsführende Gesellschafter in Kanzleien mit 20–200 Mitarbeitern in Spanien, deutschsprachiges Profil“ ist es. Sie brauchen Berufsbezeichnungsliste, Branche, Unternehmensgrößenbereich und Geografie, bevor Sie den Campaign Manager öffnen.</p>
+      <p><strong>Mindestens 2.500 €/Monat Mediabudget.</strong> Darunter zahlen Sie LinkedIns Lernphasen-Steuer, ohne genug Signal für Optimierungen zu generieren. Wenn das Budget niedriger ist: mit Google Search starten, LinkedIn hinzufügen, sobald die Auftragswerte den CPL rechtfertigen.</p>
+      <p><strong>Ein Offline-Conversion-Plan.</strong> LinkedIns natives Reporting misst Formulareinreichungen. Ihr Erfolgsmaßstab ist qualifizierte Pipeline und geschlossener Umsatz. Verbinden Sie die Conversions API mit Ihrem CRM vor dem Kampagnenstart — nicht drei Monate später, wenn die Daten bereits lücken.</p>
 
-      <p>Unsere <a href="/de/services/paid-social/">Paid-Social-Leistung</a> umfasst LinkedIn Ads f&uuml;r B2B &mdash; Strategie, Kampagnenaufbau, Creative und laufende Optimierung. Wir arbeiten in den Branchen <a href="/de/industries/">professionelle Dienstleistungen und Immobilien</a> in Spanien. Ausgew&auml;hlte Ergebnisse mit echten Zahlen finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
+      <p>Unsere <a href="/de/services/paid-social/">Paid-Social-Leistung</a> umfasst LinkedIn Ads für B2B — Strategie, Kampagnenaufbau, Creative und laufende Optimierung. Wir arbeiten in den Branchen <a href="/de/industries/">professionelle Dienstleistungen und Immobilien</a> in Spanien. Ausgewählte Ergebnisse mit echten Zahlen finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
 
       <h2>Haben Sie Fragen dazu?</h2>
-      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=linkedin-ads-b2b-spain">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=linkedin-ads-b2b-spain">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
     </>
   ),
 },
 'google-shopping-kampagne-leitfaden': {
   title: 'Google Shopping Kampagne 2026: Der Setup-Leitfaden',
-  toc: ['Standard Shopping vs. Performance Max', 'Merchant-Center-Feed-Anforderungen', 'Die 6-Schritte-Kampagnenkonfiguration', 'ROAS-Benchmarks nach Kategorie', 'Ein Mallorca-Fall: Mallorca Artesan&iacute;a', 'H&auml;ufige Fehler'],
+  toc: ['Standard Shopping vs. Performance Max', 'Merchant-Center-Feed-Anforderungen', 'Die 6-Schritte-Kampagnenkonfiguration', 'ROAS-Benchmarks nach Kategorie', 'Ein Mallorca-Fall: Mallorca Artesanía', 'Häufige Fehler'],
   faqs: [
     {
       q: 'Was ist der Unterschied zwischen Google Shopping und Performance Max?',
-      a: 'Standard-Shopping-Kampagnen bieten explizite Kontrolle: Sie legen Gebote pro Produkt oder Produktgruppe fest, sehen einzelne Suchbegriffsdaten und k&ouml;nnen unn&ouml;tige Anfragen ausschlie&szlig;en. Performance Max ist ein kanalübergreifender Kampagnentyp (Shopping, Display, YouTube, Gmail, Maps), der von Googles maschinellem Lernen optimiert wird. Sie geben granulare Kontrolle ab, gewinnen aber kanalübergreifende Reichweite und Googles F&auml;higkeit, neue Nachfrage zu entdecken. Standard Shopping eignet sich besser f&uuml;r neue Konten oder Produkte mit engen Margen; Performance Max &uuml;bertrifft in der Regel bei etablierten Konten mit 50+ monatlichen Conversions.',
+      a: 'Standard-Shopping-Kampagnen bieten explizite Kontrolle: Sie legen Gebote pro Produkt oder Produktgruppe fest, sehen einzelne Suchbegriffsdaten und können unnötige Anfragen ausschließen. Performance Max ist ein kanalübergreifender Kampagnentyp (Shopping, Display, YouTube, Gmail, Maps), der von Googles maschinellem Lernen optimiert wird. Sie geben granulare Kontrolle ab, gewinnen aber kanalübergreifende Reichweite und Googles Fähigkeit, neue Nachfrage zu entdecken. Standard Shopping eignet sich besser für neue Konten oder Produkte mit engen Margen; Performance Max übertrifft in der Regel bei etablierten Konten mit 50+ monatlichen Conversions.',
     },
     {
       q: 'Welche ROAS kann ich mit Google Shopping in Deutschland erwarten?',
-      a: 'Basierend auf pmax-internen Benchmarks aus verwalteten Konten in Deutschland, 2024&ndash;2026: Bekleidung 2,8&ndash;4,2&times;, Haus &amp; Garten 3,1&ndash;5,0&times;, Elektronik 1,8&ndash;3,2&times;, Sport 2,5&ndash;3,8&times;. Elektronik sieht niedrig aus, weil die Margen d&uuml;nn und der Wettbewerb intensiv ist. Berechnen Sie Ihre Break-even-ROAS, bevor Sie ein Ziel festlegen: bei 35&nbsp;% Bruttomarge liegt der Break-even bei 2,86&times;.',
+      a: 'Basierend auf pmax-internen Benchmarks aus verwalteten Konten in Deutschland, 2024–2026: Bekleidung 2,8–4,2×, Haus & Garten 3,1–5,0×, Elektronik 1,8–3,2×, Sport 2,5–3,8×. Elektronik sieht niedrig aus, weil die Margen dünn und der Wettbewerb intensiv ist. Berechnen Sie Ihre Break-even-ROAS, bevor Sie ein Ziel festlegen: bei 35 % Bruttomarge liegt der Break-even bei 2,86×.',
     },
     {
       q: 'Was kostet eine Google-Shopping-Kampagne in Spanien?',
-      a: 'Google Shopping funktioniert nach einem Cost-per-Click-Modell. CPCs im spanischen E-Commerce liegen typischerweise zwischen &euro;0,15&ndash;0,80 f&uuml;r allgemeinen Handel und &euro;0,40&ndash;2,50 f&uuml;r hochwertigere Kategorien. Sinnvolles Mindesttest-Budget: &euro;500&ndash;1.000 pro Monat f&uuml;r vier Wochen, um gen&uuml;gend Conversion-Daten f&uuml;r eine algorithmische Optimierung zu sammeln.',
+      a: 'Google Shopping funktioniert nach einem Cost-per-Click-Modell. CPCs im spanischen E-Commerce liegen typischerweise zwischen €0,15–0,80 für allgemeinen Handel und €0,40–2,50 für hochwertigere Kategorien. Sinnvolles Mindesttest-Budget: €500–1.000 pro Monat für vier Wochen, um genügend Conversion-Daten für eine algorithmische Optimierung zu sammeln.',
     },
     {
       q: 'Wie lange dauert es, bis Google Shopping Ergebnisse zeigt?',
-      a: 'Technisch k&ouml;nnen Shopping-Anzeigen innerhalb von Stunden nach Kampagnengenehmigung erscheinen. Sinnvolle Optimierung dauert 4&ndash;6 Wochen &mdash; Googles Smart Bidding ben&ouml;tigt etwa 50 Conversions pro 30-Tage-Zeitraum, um die Lernphase zu verlassen und effizient zu optimieren. Performance Max ben&ouml;tigt in der Regel l&auml;nger als Standard Shopping zur Stabilisierung.',
+      a: 'Technisch können Shopping-Anzeigen innerhalb von Stunden nach Kampagnengenehmigung erscheinen. Sinnvolle Optimierung dauert 4–6 Wochen — Googles Smart Bidding benötigt etwa 50 Conversions pro 30-Tage-Zeitraum, um die Lernphase zu verlassen und effizient zu optimieren. Performance Max benötigt in der Regel länger als Standard Shopping zur Stabilisierung.',
     },
     {
-      q: 'Brauche ich ein Google-Merchant-Center-Konto f&uuml;r Shopping-Anzeigen?',
-      a: 'Ja, unbedingt. Google Merchant Center ist der Ort, an dem Ihr Produkt-Feed liegt &mdash; die strukturierte Datendatei, die Google mitteilt, was Sie zu welchem Preis und mit welcher Verf&uuml;gbarkeit verkaufen. Ohne einen genehmigten Merchant-Center-Feed k&ouml;nnen Shopping-Anzeigen nicht ausgespielt werden. Merchant Center ist kostenlos; der Aufwand liegt in der Zeit, die ben&ouml;tigt wird, um einen qualitativ hochwertigen Feed zu genehmigen und aktuell zu halten.',
+      q: 'Brauche ich ein Google-Merchant-Center-Konto für Shopping-Anzeigen?',
+      a: 'Ja, unbedingt. Google Merchant Center ist der Ort, an dem Ihr Produkt-Feed liegt — die strukturierte Datendatei, die Google mitteilt, was Sie zu welchem Preis und mit welcher Verfügbarkeit verkaufen. Ohne einen genehmigten Merchant-Center-Feed können Shopping-Anzeigen nicht ausgespielt werden. Merchant Center ist kostenlos; der Aufwand liegt in der Zeit, die benötigt wird, um einen qualitativ hochwertigen Feed zu genehmigen und aktuell zu halten.',
     },
   ],
   prose: (
     <>
-      <p>Google Shopping ist 2026 nicht mehr das, was es 2022 war. Die Einf&uuml;hrung von Performance Max, die Abschaffung von Smart Shopping und drei Jahre maschinelles Lernen haben die Entscheidungsstruktur grundlegend ver&auml;ndert. Die zentrale Frage ist nicht mehr &ldquo;Wie richte ich Shopping-Anzeigen ein?&rdquo;, sondern &ldquo;Welcher Kampagnentyp &mdash; und warum?&rdquo;</p>
-      <p>Dieser Leitfaden gilt prim&auml;r f&uuml;r E-Commerce-Unternehmen in Deutschland und Spanien, die Google Shopping professionell aufsetzen oder bestehende Kampagnen auf ein belastbares Fundament stellen wollen. Zum Thema Kosten lesen Sie auch unseren Leitfaden <a href="/de/blog/was-kostet-google-ads/">Was kostet Google Ads?</a></p>
+      <p>Google Shopping ist 2026 nicht mehr das, was es 2022 war. Die Einführung von Performance Max, die Abschaffung von Smart Shopping und drei Jahre maschinelles Lernen haben die Entscheidungsstruktur grundlegend verändert. Die zentrale Frage ist nicht mehr “Wie richte ich Shopping-Anzeigen ein?”, sondern “Welcher Kampagnentyp — und warum?”</p>
+      <p>Dieser Leitfaden gilt primär für E-Commerce-Unternehmen in Deutschland und Spanien, die Google Shopping professionell aufsetzen oder bestehende Kampagnen auf ein belastbares Fundament stellen wollen. Zum Thema Kosten lesen Sie auch unseren Leitfaden <a href="/de/blog/was-kostet-google-ads/">Was kostet Google Ads?</a></p>
 
       <h2>Standard Shopping vs. Performance Max</h2>
-      <p>Standard-Shopping-Kampagnen geben Ihnen Kontrolle. Sie legen Gebote auf Produkt- oder Produktgruppenebene fest. Sie sehen die Suchbegriffe, die Ihre Anzeigen ausgel&ouml;st haben. Sie k&ouml;nnen Anfragen ausschlie&szlig;en, die Budget verschwenden, und Anzeigengruppen-Strukturen aufbauen, die Ihrer Kataloglogik entsprechen.</p>
-      <p>Performance Max gibt Google die Kontrolle. Es schaltet Shopping-Anzeigen, aber auch Display, YouTube, Gmail und Maps &mdash; alles aus einer Kampagne, optimiert durch maschinelles Lernen auf Ihre angegebene Conversion. Sie k&ouml;nnen keine einzelnen Suchbegriffsdaten einsehen. Sie k&ouml;nnen keine produktspezifischen Gebote setzen.</p>
-      <p><strong>Standard Shopping zuerst, wenn:</strong> Ihr Konto weniger als 50 Conversions pro Monat generiert; Ihre Margen stark nach Produkt variieren und Sie granulare Gebotssteuerung zur Rentabilit&auml;t brauchen; oder Ihr Feed noch Qualit&auml;tsprobleme hat &mdash; PMax verst&auml;rkt Feed-Signale, gute wie schlechte.</p>
-      <p><strong>Performance Max testen, wenn:</strong> Ihr Konto konstant 50+ monatliche Conversions mit echten Umsatzwerten generiert; Sie einen breiten Katalog haben, bei dem produktgruppenbasiertes Bieten in Standard Shopping operativ nicht mehr skalierbar ist; oder Sie in neue M&auml;rkte expandieren, wo Sie noch nicht wissen, welche Suchanfragen konvertieren.</p>
+      <p>Standard-Shopping-Kampagnen geben Ihnen Kontrolle. Sie legen Gebote auf Produkt- oder Produktgruppenebene fest. Sie sehen die Suchbegriffe, die Ihre Anzeigen ausgelöst haben. Sie können Anfragen ausschließen, die Budget verschwenden, und Anzeigengruppen-Strukturen aufbauen, die Ihrer Kataloglogik entsprechen.</p>
+      <p>Performance Max gibt Google die Kontrolle. Es schaltet Shopping-Anzeigen, aber auch Display, YouTube, Gmail und Maps — alles aus einer Kampagne, optimiert durch maschinelles Lernen auf Ihre angegebene Conversion. Sie können keine einzelnen Suchbegriffsdaten einsehen. Sie können keine produktspezifischen Gebote setzen.</p>
+      <p><strong>Standard Shopping zuerst, wenn:</strong> Ihr Konto weniger als 50 Conversions pro Monat generiert; Ihre Margen stark nach Produkt variieren und Sie granulare Gebotssteuerung zur Rentabilität brauchen; oder Ihr Feed noch Qualitätsprobleme hat — PMax verstärkt Feed-Signale, gute wie schlechte.</p>
+      <p><strong>Performance Max testen, wenn:</strong> Ihr Konto konstant 50+ monatliche Conversions mit echten Umsatzwerten generiert; Sie einen breiten Katalog haben, bei dem produktgruppenbasiertes Bieten in Standard Shopping operativ nicht mehr skalierbar ist; oder Sie in neue Märkte expandieren, wo Sie noch nicht wissen, welche Suchanfragen konvertieren.</p>
 
       <h2>Merchant-Center-Feed-Anforderungen</h2>
-      <p>Der Feed ist das Creative im Shopping. Ein gut strukturierter Feed in einer mittelm&auml;&szlig;igen Kampagne &uuml;bertrifft eine brillante Kampagnenstruktur mit schlechtem Feed. Alle Pflichtfelder m&uuml;ssen vor dem Kampagnenstart vorhanden und korrekt sein:</p>
+      <p>Der Feed ist das Creative im Shopping. Ein gut strukturierter Feed in einer mittelmäßigen Kampagne übertrifft eine brillante Kampagnenstruktur mit schlechtem Feed. Alle Pflichtfelder müssen vor dem Kampagnenstart vorhanden und korrekt sein:</p>
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
@@ -3427,21 +3427,21 @@ export const de = {
           </tbody>
         </table>
       </div>
-      <p>Der h&auml;ufigste Feed-Fehler, der zu Merchant-Center-Sperrungen f&uuml;hrt: abweichende Preise zwischen Feed und Landingpage. Der Preis im Feed muss exakt dem entsprechen, was der Nutzer beim Aufruf sieht &mdash; einschlie&szlig;lich MwSt. Das ist der h&auml;ufigste Grund f&uuml;r Kontosperrungen und der am leichtesten vermeidbare.</p>
+      <p>Der häufigste Feed-Fehler, der zu Merchant-Center-Sperrungen führt: abweichende Preise zwischen Feed und Landingpage. Der Preis im Feed muss exakt dem entsprechen, was der Nutzer beim Aufruf sieht — einschließlich MwSt. Das ist der häufigste Grund für Kontosperrungen und der am leichtesten vermeidbare.</p>
 
       <h2>Die 6-Schritte-Kampagnenkonfiguration</h2>
-      <p>Die folgende Reihenfolge vermeidet die h&auml;ufigsten Launch-Fehler. Schritte 1 und 2 sind Voraussetzungen &mdash; wer sie &uuml;berspringt, startet eine Kampagne, die Budget ausgibt, bevor sie lernen kann:</p>
+      <p>Die folgende Reihenfolge vermeidet die häufigsten Launch-Fehler. Schritte 1 und 2 sind Voraussetzungen — wer sie überspringt, startet eine Kampagne, die Budget ausgibt, bevor sie lernen kann:</p>
       <ol>
-        <li><strong>Feed pr&uuml;fen und bereinigen.</strong> Alle Pflichtfelder vorhanden, Preise mit Landingpages abgeglichen, GTIN wo m&ouml;glich bef&uuml;llt. Merchant Center Diagnostics ausf&uuml;hren und alle Fehler und Warnungen vor der Kampagnenerstellung beheben.</li>
-        <li><strong>Conversion-Tracking mit Transaktionswerten einrichten.</strong> Kauf-Events mit echten Umsatzwerten sind f&uuml;r die ROAS-Optimierung zwingend erforderlich. GA4 mit Google Ads verkn&uuml;pfen und das Kauf-Event mit dem <code>value</code>-Parameter importieren. Sicherstellen, dass echte Ums&auml;tze, keine festen Platzhalter, &uuml;bergeben werden.</li>
-        <li><strong>Standard Shopping oder Performance Max w&auml;hlen.</strong> Die oben genannten Kriterien anwenden. F&uuml;r Konten unter 50 Conversions pro Monat: Standard Shopping zuerst. F&uuml;r etablierte Konten: beide parallel mit klarer Budget-Aufteilung und einem 6-Wochen-Bewertungszeitraum testen.</li>
-        <li><strong>Standard-Shopping-Kampagnen nach Produktkategorie strukturieren.</strong> Eine Kampagne pro Hauptkategorie (Bekleidung, Elektronik, Haus &amp; Garten), mit Anzeigengruppen f&uuml;r Unterkategorien. So erhalten Sie Budget- und Gebotssteuerung auf der Ebene, die z&auml;hlt &mdash; entscheidend, wenn Margen in Ihrem Katalog stark variieren.</li>
-        <li><strong>Anf&auml;ngliches ROAS-Ziel konservativ setzen.</strong> Ein zu aggressives ROAS-Ziel verhungert die Kampagne in der Lernphase. 20&ndash;30&nbsp;% unter dem eigentlichen Ziel-ROAS starten und nach vier Wochen stabiler Conversion-Daten anpassen.</li>
-        <li><strong>Negative Keywords und Marken-Ausschl&uuml;sse hinzuf&uuml;gen.</strong> Bei Standard Shopping eine Liste negativer Keywords hochladen. Bei Performance Max Marken-Ausschl&uuml;sse hinzuf&uuml;gen &mdash; sonst konkurriert PMax mit Ihren eigenen Brand-Search-Kampagnen um markenspezifische Suchanfragen.</li>
+        <li><strong>Feed prüfen und bereinigen.</strong> Alle Pflichtfelder vorhanden, Preise mit Landingpages abgeglichen, GTIN wo möglich befüllt. Merchant Center Diagnostics ausführen und alle Fehler und Warnungen vor der Kampagnenerstellung beheben.</li>
+        <li><strong>Conversion-Tracking mit Transaktionswerten einrichten.</strong> Kauf-Events mit echten Umsatzwerten sind für die ROAS-Optimierung zwingend erforderlich. GA4 mit Google Ads verknüpfen und das Kauf-Event mit dem <code>value</code>-Parameter importieren. Sicherstellen, dass echte Umsätze, keine festen Platzhalter, übergeben werden.</li>
+        <li><strong>Standard Shopping oder Performance Max wählen.</strong> Die oben genannten Kriterien anwenden. Für Konten unter 50 Conversions pro Monat: Standard Shopping zuerst. Für etablierte Konten: beide parallel mit klarer Budget-Aufteilung und einem 6-Wochen-Bewertungszeitraum testen.</li>
+        <li><strong>Standard-Shopping-Kampagnen nach Produktkategorie strukturieren.</strong> Eine Kampagne pro Hauptkategorie (Bekleidung, Elektronik, Haus &amp; Garten), mit Anzeigengruppen für Unterkategorien. So erhalten Sie Budget- und Gebotssteuerung auf der Ebene, die zählt — entscheidend, wenn Margen in Ihrem Katalog stark variieren.</li>
+        <li><strong>Anfängliches ROAS-Ziel konservativ setzen.</strong> Ein zu aggressives ROAS-Ziel verhungert die Kampagne in der Lernphase. 20–30 % unter dem eigentlichen Ziel-ROAS starten und nach vier Wochen stabiler Conversion-Daten anpassen.</li>
+        <li><strong>Negative Keywords und Marken-Ausschlüsse hinzufügen.</strong> Bei Standard Shopping eine Liste negativer Keywords hochladen. Bei Performance Max Marken-Ausschlüsse hinzufügen — sonst konkurriert PMax mit Ihren eigenen Brand-Search-Kampagnen um markenspezifische Suchanfragen.</li>
       </ol>
 
       <h2>ROAS-Benchmarks nach Kategorie</h2>
-      <p>Pmax-interne Benchmarks aus verwalteten Konten in Deutschland und Spanien, 2024&ndash;2026. Als Orientierung nutzen, nicht als Ziel &mdash; Ihre Bruttomarge, Ihren durchschnittlichen Bestellwert und Ihre Retourenquote m&uuml;ssen Sie selbst einrechnen:</p>
+      <p>Pmax-interne Benchmarks aus verwalteten Konten in Deutschland und Spanien, 2024–2026. Als Orientierung nutzen, nicht als Ziel — Ihre Bruttomarge, Ihren durchschnittlichen Bestellwert und Ihre Retourenquote müssen Sie selbst einrechnen:</p>
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
@@ -3467,12 +3467,12 @@ export const de = {
           </tbody>
         </table>
       </div>
-      <p>Die Elektronik-Spanne sieht niedrig aus. Das stimmt so. Elektronik hat die d&uuml;nnsten Margen und die preissensitivsten K&auml;ufer im deutschen E-Commerce. Ein ROAS von 2,5&times; bei einem Produkt mit 12&nbsp;% Bruttomarge ist unrentabel. Break-even-ROAS zuerst berechnen: 1 geteilt durch die Bruttomarge in Dezimalform. Bei 35&nbsp;% Marge liegt der Break-even bei 2,86&times;. Erst dann ein Ziel setzen.</p>
+      <p>Die Elektronik-Spanne sieht niedrig aus. Das stimmt so. Elektronik hat die dünnsten Margen und die preissensitivsten Käufer im deutschen E-Commerce. Ein ROAS von 2,5× bei einem Produkt mit 12 % Bruttomarge ist unrentabel. Break-even-ROAS zuerst berechnen: 1 geteilt durch die Bruttomarge in Dezimalform. Bei 35 % Marge liegt der Break-even bei 2,86×. Erst dann ein Ziel setzen.</p>
 
-      <h2>Ein Mallorca-Fall: Mallorca Artesan&iacute;a</h2>
-      <p>Mallorca Artesan&iacute;a ist ein E-Commerce-Unternehmen mit Sitz in Palma, das handgefertigte Keramik, Textilien und Lederwaren an europ&auml;ische Kunden verkauft. Das Unternehmen kam zu uns mit Standard Shopping und einem Konto-ROAS von 2,2&times; &mdash; technisch profitabel, aber weit unter dem, was der Katalog und die Margen erm&ouml;glichen.</p>
-      <p>Die Diagnose war strukturell: 38 Anzeigengruppen, die meisten davon chronisch unterfinanziert. Google sammelte aus keiner einzelnen Gruppe gen&uuml;gend Conversion-Daten, um effektiv zu optimieren. Die Kampagnen waren so fragmentiert, dass kein Lernfortschritt m&ouml;glich war.</p>
-      <p>Zuerst kam ein Feed-Qualit&auml;ts-Durchlauf: 23 fehlende GTINs erg&auml;nzt, 140 Produkttitel umgeschrieben, um Schlu&szlig;sselattribute (Material, Farbe, Herkunft) einzuschlie&szlig;en, und Lifestyle-Bilder neben den Produktfotos hinzugef&uuml;gt. Erst dann die Konsolidierung auf Performance Max.</p>
+      <h2>Ein Mallorca-Fall: Mallorca Artesanía</h2>
+      <p>Mallorca Artesanía ist ein E-Commerce-Unternehmen mit Sitz in Palma, das handgefertigte Keramik, Textilien und Lederwaren an europäische Kunden verkauft. Das Unternehmen kam zu uns mit Standard Shopping und einem Konto-ROAS von 2,2× — technisch profitabel, aber weit unter dem, was der Katalog und die Margen ermöglichen.</p>
+      <p>Die Diagnose war strukturell: 38 Anzeigengruppen, die meisten davon chronisch unterfinanziert. Google sammelte aus keiner einzelnen Gruppe genügend Conversion-Daten, um effektiv zu optimieren. Die Kampagnen waren so fragmentiert, dass kein Lernfortschritt möglich war.</p>
+      <p>Zuerst kam ein Feed-Qualitäts-Durchlauf: 23 fehlende GTINs ergänzt, 140 Produkttitel umgeschrieben, um Schlußsselattribute (Material, Farbe, Herkunft) einzuschließen, und Lifestyle-Bilder neben den Produktfotos hinzugefügt. Erst dann die Konsolidierung auf Performance Max.</p>
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
@@ -3498,16 +3498,16 @@ export const de = {
           </tbody>
         </table>
       </div>
-      <p>Der PMax-Wechsel war nicht die eigentliche Ma&szlig;nahme. Feed-Qualit&auml;ts-Durchlauf und Conversion-Signal-Bereinigung waren die Ma&szlig;nahme. Ohne beides h&auml;tte die Konsolidierung von 38 unterfinanzierten Anzeigengruppen in Performance Max eine ebenso schwache PMax-Kampagne produziert &mdash; mit weniger Hebeln zur Diagnose. Weitere F&auml;lle finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
+      <p>Der PMax-Wechsel war nicht die eigentliche Maßnahme. Feed-Qualitäts-Durchlauf und Conversion-Signal-Bereinigung waren die Maßnahme. Ohne beides hätte die Konsolidierung von 38 unterfinanzierten Anzeigengruppen in Performance Max eine ebenso schwache PMax-Kampagne produziert — mit weniger Hebeln zur Diagnose. Weitere Fälle finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
 
-      <h2>H&auml;ufige Fehler</h2>
-      <p><strong>Performance Max auf einem neuen Konto schalten.</strong> PMax ohne Conversion-Historie optimiert auf nichts Sinnvolles. Budget wird in der Lernphase ausgegeben, bevor Google ein Signal hat. Standard Shopping zuerst &mdash; 50 Conversions sammeln, dann PMax evaluieren.</p>
-      <p><strong>Feed-Qualit&auml;t ignorieren.</strong> Der Feed-Titel ist das wichtigste Relevanzsignal im Shopping. &ldquo;Blaues Kleid 123&rdquo; verliert gegen &ldquo;Damen Blumenkleid Maxi &mdash; Marineblau &mdash; Gr&ouml;&szlig;en 36&ndash;48&rdquo; bei jeder relevanten Suchanfrage. Titel- und Beschreibungs-Umschreibungen erzielen konsistent den h&ouml;chsten ROI aller Feed-Optimierungsma&szlig;nahmen.</p>
-      <p><strong>ROAS-Ziele ohne Kenntnis des Break-even setzen.</strong> Ziel-ROAS ohne Kenntnis Ihrer Bruttomarge ist Sch&auml;tzen. Break-even zuerst berechnen (1 geteilt durch Bruttomarge), dann Ziel dar&uuml;ber setzen &mdash; mit Puffer f&uuml;r Retourenquote und Saisonali&auml;t.</p>
-      <p><strong>Fehlende Marken-Ausschl&uuml;sse in Performance Max.</strong> Ohne Marken-Ausschl&uuml;sse konkurriert PMax mit Ihren eigenen Brand-Search-Kampagnen um markenbezogene Suchanfragen. Sie zahlen zweimal f&uuml;r Nachfrage, die Sie bereits besitzen. Marken-Ausschl&uuml;sse ab dem ersten Tag hinzuf&uuml;gen.</p>
-      <p>Unsere <a href="/de/services/google-ads/">Google Ads &amp; Performance Max Leistung</a> umfasst Shopping-Kampagnen, Feed-Engineering und Conversion-Setup. F&uuml;r Unternehmen mit Sitz in Deutschland oder mit Kampagnen f&uuml;r den deutschen Markt: <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a> &mdash; mit Erfahrung in beiden M&auml;rkten.</p>
+      <h2>Häufige Fehler</h2>
+      <p><strong>Performance Max auf einem neuen Konto schalten.</strong> PMax ohne Conversion-Historie optimiert auf nichts Sinnvolles. Budget wird in der Lernphase ausgegeben, bevor Google ein Signal hat. Standard Shopping zuerst — 50 Conversions sammeln, dann PMax evaluieren.</p>
+      <p><strong>Feed-Qualität ignorieren.</strong> Der Feed-Titel ist das wichtigste Relevanzsignal im Shopping. “Blaues Kleid 123” verliert gegen “Damen Blumenkleid Maxi — Marineblau — Größen 36–48” bei jeder relevanten Suchanfrage. Titel- und Beschreibungs-Umschreibungen erzielen konsistent den höchsten ROI aller Feed-Optimierungsmaßnahmen.</p>
+      <p><strong>ROAS-Ziele ohne Kenntnis des Break-even setzen.</strong> Ziel-ROAS ohne Kenntnis Ihrer Bruttomarge ist Schätzen. Break-even zuerst berechnen (1 geteilt durch Bruttomarge), dann Ziel darüber setzen — mit Puffer für Retourenquote und Saisonaliät.</p>
+      <p><strong>Fehlende Marken-Ausschlüsse in Performance Max.</strong> Ohne Marken-Ausschlüsse konkurriert PMax mit Ihren eigenen Brand-Search-Kampagnen um markenbezogene Suchanfragen. Sie zahlen zweimal für Nachfrage, die Sie bereits besitzen. Marken-Ausschlüsse ab dem ersten Tag hinzufügen.</p>
+      <p>Unsere <a href="/de/services/google-ads/">Google Ads &amp; Performance Max Leistung</a> umfasst Shopping-Kampagnen, Feed-Engineering und Conversion-Setup. Für Unternehmen mit Sitz in Deutschland oder mit Kampagnen für den deutschen Markt: <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a> — mit Erfahrung in beiden Märkten.</p>
       <h2>Haben Sie Fragen dazu?</h2>
-      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=google-shopping-kampagne-leitfaden">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=google-shopping-kampagne-leitfaden">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
     </>
   ),
 },
@@ -3516,51 +3516,51 @@ export const de = {
   toc: ['Warum TikTok Tourismus-Marketing anders macht', 'Die Formate, die Buchungen generieren', 'Was TikTok-Anzeigen auf Mallorca kosten', 'Wer TikTok-Anzeigen nicht schalten sollte', 'Ein Boot-Charter-Fall: Boat Escape Mallorca', 'So starten Sie'],
   faqs: [
     {
-      q: 'Was kosten TikTok-Anzeigen f&uuml;r ein Tourismusunternehmen in Spanien?',
-      a: 'In-Feed-Anzeigen f&uuml;r Gastgewerbe und Tourismus auf den Balearen kosten typischerweise &euro;4&ndash;12 CPM und &euro;0,02&ndash;0,08 CPV. Ein sinnvoller Vier-Wochen-Test erfordert rund &euro;50 pro Tag &mdash; etwa &euro;1.400 Gesamtbudget. In der Hochsaison (Juni&ndash;August) steigen die CPMs auf allen Paid-Kan&auml;len, TikTok eingeschlossen.',
+      q: 'Was kosten TikTok-Anzeigen für ein Tourismusunternehmen in Spanien?',
+      a: 'In-Feed-Anzeigen für Gastgewerbe und Tourismus auf den Balearen kosten typischerweise €4–12 CPM und €0,02–0,08 CPV. Ein sinnvoller Vier-Wochen-Test erfordert rund €50 pro Tag — etwa €1.400 Gesamtbudget. In der Hochsaison (Juni–August) steigen die CPMs auf allen Paid-Kanälen, TikTok eingeschlossen.',
     },
     {
-      q: 'Welches TikTok-Anzeigenformat funktioniert am besten f&uuml;r das Gastgewerbe?',
-      a: 'Spark Ads haben f&uuml;r die meisten Gastgewerbe-Betriebe den h&ouml;chsten ROI. Sie bewerben vorhandenen organischen Content, der bereits Engagement erzielt hat &mdash; die Social Signals (Likes, Kommentare, Shares) bleiben erhalten. Branded Content Ads von lokalen Creatorn erzielen typischerweise das 3&ndash;5-fache der Engagement-Rate von Marken-Account-Creative f&uuml;r Tourismus-Content.',
+      q: 'Welches TikTok-Anzeigenformat funktioniert am besten für das Gastgewerbe?',
+      a: 'Spark Ads haben für die meisten Gastgewerbe-Betriebe den höchsten ROI. Sie bewerben vorhandenen organischen Content, der bereits Engagement erzielt hat — die Social Signals (Likes, Kommentare, Shares) bleiben erhalten. Branded Content Ads von lokalen Creatorn erzielen typischerweise das 3–5-fache der Engagement-Rate von Marken-Account-Creative für Tourismus-Content.',
     },
     {
       q: 'Kann ein kleines Tourismusunternehmen auf Mallorca TikTok-Anzeigen finanzieren?',
-      a: 'Ja. Das Mindest-Kampagnenbudget auf TikTok ist niedriger als bei Meta oder Google. Eine Spark-Ads-Kampagne mit &euro;50 pro Tag auf drei organischen Videos ist ein realistischer Einstieg. Voraussetzung ist Video-Content, der es wert ist, beworben zu werden &mdash; TikTok belohnt kreative Qualit&auml;t mehr als Budgetgr&ouml;&szlig;e.',
+      a: 'Ja. Das Mindest-Kampagnenbudget auf TikTok ist niedriger als bei Meta oder Google. Eine Spark-Ads-Kampagne mit €50 pro Tag auf drei organischen Videos ist ein realistischer Einstieg. Voraussetzung ist Video-Content, der es wert ist, beworben zu werden — TikTok belohnt kreative Qualität mehr als Budgetgröße.',
     },
     {
-      q: 'Was ist das Mindestbudget f&uuml;r einen sinnvollen TikTok-Ads-Test?',
-      a: '&euro;1.400&ndash;1.800 f&uuml;r einen Vier-Wochen-Test liefern einen statistisch verwertbaren Signal &uuml;ber Creative- und Zielgruppen-Performance. Unter &euro;800 ist die Stichprobe zu klein f&uuml;r belastbare Schl&uuml;sse. Ab &euro;3.000 pro Monat sollten gen&uuml;gend Conversion-Daten vorliegen, um direkt auf Buchungs-Events zu optimieren.',
+      q: 'Was ist das Mindestbudget für einen sinnvollen TikTok-Ads-Test?',
+      a: '€1.400–1.800 für einen Vier-Wochen-Test liefern einen statistisch verwertbaren Signal über Creative- und Zielgruppen-Performance. Unter €800 ist die Stichprobe zu klein für belastbare Schlüsse. Ab €3.000 pro Monat sollten genügend Conversion-Daten vorliegen, um direkt auf Buchungs-Events zu optimieren.',
     },
     {
-      q: 'Funktionieren TikTok-Anzeigen f&uuml;r Saisonbetriebe?',
-      a: 'Saisonbetriebe k&ouml;nnen TikTok-Anzeigen effektiv nutzen, aber Kontinuit&auml;t ist entscheidend. Wer nur in der Hochsaison (Juni&ndash;September auf Mallorca) schaltet, startet jedes Jahr bei null &mdash; TikToks Algorithmus hat kein Ged&auml;chtnis f&uuml;r vergangene Kampagnen. Die effizienteste Struktur ist eine Budget-reduzierte Awareness-Kampagne ab Februar, die Audiences aufbaut, die man in der Hochsaison retargetest.',
+      q: 'Funktionieren TikTok-Anzeigen für Saisonbetriebe?',
+      a: 'Saisonbetriebe können TikTok-Anzeigen effektiv nutzen, aber Kontinuität ist entscheidend. Wer nur in der Hochsaison (Juni–September auf Mallorca) schaltet, startet jedes Jahr bei null — TikToks Algorithmus hat kein Gedächtnis für vergangene Kampagnen. Die effizienteste Struktur ist eine Budget-reduzierte Awareness-Kampagne ab Februar, die Audiences aufbaut, die man in der Hochsaison retargetest.',
     },
   ],
   prose: (
     <>
-      <p>3,7 Millionen deutsche Touristen kommen jedes Jahr nach Mallorca. Das sind 37&nbsp;% aller Besucher der Insel &mdash; die gr&ouml;&szlig;te Besuchergruppe, mit Abstand. Wenn Sie ein Unternehmen auf Mallorca betreiben, das Touristen bedient, ist das keine abstrakte Statistik. Es ist Ihre wichtigste Zielgruppe.</p>
-      <p>TikTok ist der Kanal, &uuml;ber den Sie diese Zielgruppe am fr&uuml;hesten im Entscheidungsprozess erreichen &mdash; lange bevor jemand &ldquo;Mallorca Bootsverleih&rdquo; googelt oder ein Hotel auf Booking.com sucht. Der Grund liegt in der Art, wie TikToks Algorithmus funktioniert.</p>
+      <p>3,7 Millionen deutsche Touristen kommen jedes Jahr nach Mallorca. Das sind 37 % aller Besucher der Insel — die größte Besuchergruppe, mit Abstand. Wenn Sie ein Unternehmen auf Mallorca betreiben, das Touristen bedient, ist das keine abstrakte Statistik. Es ist Ihre wichtigste Zielgruppe.</p>
+      <p>TikTok ist der Kanal, über den Sie diese Zielgruppe am frühesten im Entscheidungsprozess erreichen — lange bevor jemand “Mallorca Bootsverleih” googelt oder ein Hotel auf Booking.com sucht. Der Grund liegt in der Art, wie TikToks Algorithmus funktioniert.</p>
 
-      <h2>Warum TikTok f&uuml;r Tourismus-Marketing anders funktioniert</h2>
-      <p>Google Search f&auml;ngt Nachfrage auf, die bereits vorhanden ist. TikTok erzeugt Nachfrage. Ein 20-Sekunden-Video einer Catamaran-Ausfahrt bei Cala Figuera pflanzt eine Reiseidee in den Kopf von jemandem, der gar nicht aktiv nach etwas gesucht hat.</p>
-      <p>Das ist der Unterschied zwischen Intent und Discovery. F&uuml;r ein Tourismusunternehmen &mdash; ein Hotel, eine Strandbar, ein Restaurant, ein Charter-Unternehmen &mdash; liegt der eigentliche Hebel in der Discovery-Phase. Sie verkaufen eine Erfahrung, keine Commodity.</p>
-      <p>TikToks Algorithmus lernt aus Watch Time, Replays, Shares und Saves. Wenn ein deutsches Familienmitglied in M&uuml;nchen ein 25-Sekunden-Video &uuml;ber einen Mallorca-Charter sieht und bis zum Ende schaut, ist das ein Signal. Der Algorithmus zeigt das Video als n&auml;chstes jemandem mit &auml;hnlichen Mustern. F&uuml;r visuell ansprechende, aspirationale Inhalte &mdash; also genau das, was Tourismus ist &mdash; funktioniert dieses Compounding-Signal besser als auf jeder anderen Plattform.</p>
-      <p>Ein wichtiger Zielgruppen-Split: Die 18&ndash;35-J&auml;hrigen sind die gr&ouml;&szlig;te TikTok-Demografiegruppe f&uuml;r Mallorca-Content. Aber die 25&ndash;44-J&auml;hrigen generieren die meisten Buchungs-Conversions. Diese Gruppe hat verf&uuml;gbares Einkommen, k&uuml;rzere Entscheidungszyklen und bucht im Durchschnitt h&ouml;herwertige Produkte. Wenn Sie auf Ums&auml;tze optimieren, ist das Ihr prim&auml;res Segment.</p>
-      <p><strong>Der Deutsche-Touristen-Vorteil.</strong> TikTok erlaubt Sprach-Targeting. Wenn Ihr Content auf Deutsch produziert ist, zeigt TikTok ihn vorrangig deutschsprachigen Nutzern. Das bedeutet: Ein Mallorca-Hotel, das deutsche Videos postet, erreicht org anisch deutsche Urlauber &mdash; ohne explizites Geo-Targeting. Die Kombination aus Sprach-Signal und Interesse-Signal ist f&uuml;r die Ansprache deutscher Touristen effektiver als auf Meta oder Google.</p>
+      <h2>Warum TikTok für Tourismus-Marketing anders funktioniert</h2>
+      <p>Google Search fängt Nachfrage auf, die bereits vorhanden ist. TikTok erzeugt Nachfrage. Ein 20-Sekunden-Video einer Catamaran-Ausfahrt bei Cala Figuera pflanzt eine Reiseidee in den Kopf von jemandem, der gar nicht aktiv nach etwas gesucht hat.</p>
+      <p>Das ist der Unterschied zwischen Intent und Discovery. Für ein Tourismusunternehmen — ein Hotel, eine Strandbar, ein Restaurant, ein Charter-Unternehmen — liegt der eigentliche Hebel in der Discovery-Phase. Sie verkaufen eine Erfahrung, keine Commodity.</p>
+      <p>TikToks Algorithmus lernt aus Watch Time, Replays, Shares und Saves. Wenn ein deutsches Familienmitglied in München ein 25-Sekunden-Video über einen Mallorca-Charter sieht und bis zum Ende schaut, ist das ein Signal. Der Algorithmus zeigt das Video als nächstes jemandem mit ähnlichen Mustern. Für visuell ansprechende, aspirationale Inhalte — also genau das, was Tourismus ist — funktioniert dieses Compounding-Signal besser als auf jeder anderen Plattform.</p>
+      <p>Ein wichtiger Zielgruppen-Split: Die 18–35-Jährigen sind die größte TikTok-Demografiegruppe für Mallorca-Content. Aber die 25–44-Jährigen generieren die meisten Buchungs-Conversions. Diese Gruppe hat verfügbares Einkommen, kürzere Entscheidungszyklen und bucht im Durchschnitt höherwertige Produkte. Wenn Sie auf Umsätze optimieren, ist das Ihr primäres Segment.</p>
+      <p><strong>Der Deutsche-Touristen-Vorteil.</strong> TikTok erlaubt Sprach-Targeting. Wenn Ihr Content auf Deutsch produziert ist, zeigt TikTok ihn vorrangig deutschsprachigen Nutzern. Das bedeutet: Ein Mallorca-Hotel, das deutsche Videos postet, erreicht org anisch deutsche Urlauber — ohne explizites Geo-Targeting. Die Kombination aus Sprach-Signal und Interesse-Signal ist für die Ansprache deutscher Touristen effektiver als auf Meta oder Google.</p>
 
       <h2>Die Formate, die Buchungen generieren</h2>
-      <p>F&uuml;nf Formate, die f&uuml;r Mallorca-Hospitality-Unternehmen relevant sind:</p>
+      <p>Fünf Formate, die für Mallorca-Hospitality-Unternehmen relevant sind:</p>
       <ol>
-        <li><strong>Spark Ads</strong> &mdash; bewirbt vorhandenen organischen Content, der bereits Engagement erzielt hat; die Likes, Kommentare und Shares bleiben sichtbar, was die Anzeige wie echten Content aussehen l&auml;sst.</li>
-        <li><strong>In-Feed Ads</strong> &mdash; native Videos im For-You-Feed; 9&ndash;60 Sekunden, nach 2 Sekunden &uuml;berspringbar; das Arbeitsformat f&uuml;r Reichweite und Awareness zum niedrigsten CPM.</li>
-        <li><strong>TopView</strong> &mdash; Vollbild-&Uuml;bernahme beim App-&Ouml;ffnen; h&ouml;chste Sichtbarkeit und deutlich h&ouml;herer CPM; am sinnvollsten f&uuml;r saisonale Kampagnen-Launches.</li>
-        <li><strong>Branded Content Ads</strong> &mdash; Creator-produzierter Content, der als Anzeige &uuml;ber Ihren Account ausgespielt wird; typischerweise 3&ndash;5&times; h&ouml;here Engagement-Rate als Marken-Account-Creative f&uuml;r Tourismus-Content.</li>
-        <li><strong>Collection Ads</strong> &mdash; ein Video kombiniert mit swipebaren Produkt-Kacheln darunter; n&uuml;tzlich f&uuml;r Betriebe mit mehreren buchbaren Produkten (Zimmertypen, Charter-Pakete, Dinner-Erlebnisse).</li>
+        <li><strong>Spark Ads</strong> — bewirbt vorhandenen organischen Content, der bereits Engagement erzielt hat; die Likes, Kommentare und Shares bleiben sichtbar, was die Anzeige wie echten Content aussehen lässt.</li>
+        <li><strong>In-Feed Ads</strong> — native Videos im For-You-Feed; 9–60 Sekunden, nach 2 Sekunden überspringbar; das Arbeitsformat für Reichweite und Awareness zum niedrigsten CPM.</li>
+        <li><strong>TopView</strong> — Vollbild-Übernahme beim App-Öffnen; höchste Sichtbarkeit und deutlich höherer CPM; am sinnvollsten für saisonale Kampagnen-Launches.</li>
+        <li><strong>Branded Content Ads</strong> — Creator-produzierter Content, der als Anzeige über Ihren Account ausgespielt wird; typischerweise 3–5× höhere Engagement-Rate als Marken-Account-Creative für Tourismus-Content.</li>
+        <li><strong>Collection Ads</strong> — ein Video kombiniert mit swipebaren Produkt-Kacheln darunter; nützlich für Betriebe mit mehreren buchbaren Produkten (Zimmertypen, Charter-Pakete, Dinner-Erlebnisse).</li>
       </ol>
-      <p>F&uuml;r die meisten Mallorca-Betriebe, die auf TikTok starten, empfehlen wir Spark Ads zuerst. Vier Wochen organischen Content aufbauen, identifizieren, was echte Watch Time verdient, dann Budget hinter die Gewinner legen.</p>
+      <p>Für die meisten Mallorca-Betriebe, die auf TikTok starten, empfehlen wir Spark Ads zuerst. Vier Wochen organischen Content aufbauen, identifizieren, was echte Watch Time verdient, dann Budget hinter die Gewinner legen.</p>
 
       <h2>Was TikTok-Anzeigen auf Mallorca kosten</h2>
-      <p>Benchmarks f&uuml;r Hospitality- und Tourismus-Kampagnen auf den Balearen, 2025&ndash;2026:</p>
+      <p>Benchmarks für Hospitality- und Tourismus-Kampagnen auf den Balearen, 2025–2026:</p>
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
@@ -3586,18 +3586,18 @@ export const de = {
           </tbody>
         </table>
       </div>
-      <p>Minimales sinnvolles Testbudget: &euro;50 pro Tag &uuml;ber vier Wochen &mdash; etwa &euro;1.400 Gesamtbudget, um einen statistisch verwertbaren Signal zu erhalten. Darunter ist die Stichprobe zu klein f&uuml;r belastbare Schl&uuml;sse.</p>
-      <p>Zur Saisonalit&auml;t: Mallorcas Tourismus-Hochphase (Mai&ndash;September) treibt die CPMs auf allen Paid-Kan&auml;len nach oben. Wer im Februar&ndash;April startet, baut Audiences zu niedrigeren Kosten auf und kann diese in der Hochsaison retargeten. Das ist die Media-Planung, die effiziente von teuren Saisonkampagnen unterscheidet.</p>
+      <p>Minimales sinnvolles Testbudget: €50 pro Tag über vier Wochen — etwa €1.400 Gesamtbudget, um einen statistisch verwertbaren Signal zu erhalten. Darunter ist die Stichprobe zu klein für belastbare Schlüsse.</p>
+      <p>Zur Saisonalität: Mallorcas Tourismus-Hochphase (Mai–September) treibt die CPMs auf allen Paid-Kanälen nach oben. Wer im Februar–April startet, baut Audiences zu niedrigeren Kosten auf und kann diese in der Hochsaison retargeten. Das ist die Media-Planung, die effiziente von teuren Saisonkampagnen unterscheidet.</p>
 
       <h2>Wer TikTok-Anzeigen nicht schalten sollte</h2>
-      <p><strong>B2B-Unternehmen.</strong> TikToks Audience-Index f&uuml;r B2B-Kaufabsicht ist gering. LinkedIn ist f&uuml;r dieses Ziel die sinnvollere Investition.</p>
-      <p><strong>Stark saisonale Betriebe ohne Ganzjahresbudget.</strong> TikToks Algorithmus braucht Kontinuit&auml;t. Wer acht Wochen im Sommer schaltet und neun Monate pausiert, verliert jedes Jahr das gesamte algorithmische Lernkapital. Die Ekonomik funktioniert ohne Kontinuit&auml;t selten.</p>
-      <p><strong>Betriebe ohne Video-Produktionskapazit&auml;t.</strong> TikTok ist Video-First. Statische Bildanzeigen liefern deutlich schwachere Ergebnisse. Wer keine 2&ndash;4 neuen Video-Pieces pro Monat produzieren kann, wird &mdash; unabh&auml;ngig vom Budget &mdash; keine guten Ergebnisse sehen.</p>
+      <p><strong>B2B-Unternehmen.</strong> TikToks Audience-Index für B2B-Kaufabsicht ist gering. LinkedIn ist für dieses Ziel die sinnvollere Investition.</p>
+      <p><strong>Stark saisonale Betriebe ohne Ganzjahresbudget.</strong> TikToks Algorithmus braucht Kontinuität. Wer acht Wochen im Sommer schaltet und neun Monate pausiert, verliert jedes Jahr das gesamte algorithmische Lernkapital. Die Ekonomik funktioniert ohne Kontinuität selten.</p>
+      <p><strong>Betriebe ohne Video-Produktionskapazität.</strong> TikTok ist Video-First. Statische Bildanzeigen liefern deutlich schwachere Ergebnisse. Wer keine 2–4 neuen Video-Pieces pro Monat produzieren kann, wird — unabhängig vom Budget — keine guten Ergebnisse sehen.</p>
 
       <h2>Ein Boot-Charter-Fall: Boat Escape Mallorca</h2>
-      <p>Boat Escape Mallorca ist ein Charter-Unternehmen mit Sitz in Palma, das eine Flotte von 12 Booten betreibt. Im Februar 2026 hatte das Unternehmen keinerlei TikTok-Pr&auml;senz &mdash; weder organisch noch bezahlt.</p>
-      <p>Wir bauten eine Organic-First-Strategie auf: drei Videos pro Woche, die echte Abfahrten, echte G&auml;ste und echte K&uuml;stenlinien zeigen. Kein Stockmaterial, keine Drohnenaufnahmen leerer Boote. Ein Teil des Contents wurde bewusst auf Deutsch produziert, um den gr&ouml;&szlig;ten Incoming-Markt direkt anzusprechen.</p>
-      <p>Nach f&uuml;nf Wochen organisch identifizierten wir drei Videos mit &uuml;ber 35&nbsp;% durchschnittlicher Watch Rate. Wir schalteten Spark Ads auf genau diese drei Videos. Budget: &euro;1.200 pro Monat. Die Kampagne lief von Februar bis Oktober.</p>
+      <p>Boat Escape Mallorca ist ein Charter-Unternehmen mit Sitz in Palma, das eine Flotte von 12 Booten betreibt. Im Februar 2026 hatte das Unternehmen keinerlei TikTok-Präsenz — weder organisch noch bezahlt.</p>
+      <p>Wir bauten eine Organic-First-Strategie auf: drei Videos pro Woche, die echte Abfahrten, echte Gäste und echte Küstenlinien zeigen. Kein Stockmaterial, keine Drohnenaufnahmen leerer Boote. Ein Teil des Contents wurde bewusst auf Deutsch produziert, um den größten Incoming-Markt direkt anzusprechen.</p>
+      <p>Nach fünf Wochen organisch identifizierten wir drei Videos mit über 35 % durchschnittlicher Watch Rate. Wir schalteten Spark Ads auf genau diese drei Videos. Budget: €1.200 pro Monat. Die Kampagne lief von Februar bis Oktober.</p>
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
@@ -3621,19 +3621,19 @@ export const de = {
           </tbody>
         </table>
       </div>
-      <p>Ein CPB von &euro;38 bei einem durchschnittlichen Buchungswert von &euro;620 entspricht einem 16-fachen Return auf Buchungsebene &mdash; ohne Folgebuchungen oder Empfehlungen zu ber&uuml;cksichtigen. Der entscheidende Faktor war nicht das Anzeigenformat, sondern f&uuml;nf Wochen organischer Content, der zeigte, welches Creative es wert war, mit Budget unterst&uuml;tzt zu werden.</p>
+      <p>Ein CPB von €38 bei einem durchschnittlichen Buchungswert von €620 entspricht einem 16-fachen Return auf Buchungsebene — ohne Folgebuchungen oder Empfehlungen zu berücksichtigen. Der entscheidende Faktor war nicht das Anzeigenformat, sondern fünf Wochen organischer Content, der zeigte, welches Creative es wert war, mit Budget unterstützt zu werden.</p>
 
       <h2>So starten Sie</h2>
-      <p>Vier Schritte, in dieser Reihenfolge. Die Sequenz ist entscheidend &mdash; wer Schritt eins &uuml;berspringt, bekommt die Ergebnisse von Schritt vier nicht:</p>
+      <p>Vier Schritte, in dieser Reihenfolge. Die Sequenz ist entscheidend — wer Schritt eins überspringt, bekommt die Ergebnisse von Schritt vier nicht:</p>
       <ol>
         <li><strong>Vier Wochen organischen Content aufbauen.</strong> Drei Videos pro Woche posten. Noch kein Paid-Budget einsetzen. Den Algorithmus entscheiden lassen, was Watch Time verdient.</li>
-        <li><strong>Die drei besten organischen Videos identifizieren.</strong> TikTok Business Suite nach durchschnittlicher Watch Time und Completion Rate filtern &mdash; nicht nach Likes oder Follower-Zuwachs.</li>
-        <li><strong>Spark Ads auf diese drei Videos schalten.</strong> Mit &euro;50 pro Tag, aufgeteilt auf die drei Videos, starten. Drei Wochen laufen lassen, bevor &Auml;nderungen vorgenommen werden.</li>
+        <li><strong>Die drei besten organischen Videos identifizieren.</strong> TikTok Business Suite nach durchschnittlicher Watch Time und Completion Rate filtern — nicht nach Likes oder Follower-Zuwachs.</li>
+        <li><strong>Spark Ads auf diese drei Videos schalten.</strong> Mit €50 pro Tag, aufgeteilt auf die drei Videos, starten. Drei Wochen laufen lassen, bevor Änderungen vorgenommen werden.</li>
         <li><strong>Auf Buchungen, nicht auf Traffic optimieren.</strong> TikTok Pixel installieren, Buchungs-Event konfigurieren, dem Algorithmus eine Conversion zum Optimieren geben.</li>
       </ol>
-      <p>Weiterf&uuml;hrend: unsere <a href="/de/services/paid-social/">Paid Social Leistung</a> (TikTok, Meta, LinkedIn), unser <a href="/de/industries/hospitality/">Hospitality-Marketing-Playbook</a> f&uuml;r Hotels, Restaurants und Erlebnisbetriebe auf Mallorca &mdash; und unsere <a href="/de/services/creative/">Creative Production</a> f&uuml;r Betriebe ohne eigene Video-Kapazit&auml;t.</p>
+      <p>Weiterführend: unsere <a href="/de/services/paid-social/">Paid Social Leistung</a> (TikTok, Meta, LinkedIn), unser <a href="/de/industries/hospitality/">Hospitality-Marketing-Playbook</a> für Hotels, Restaurants und Erlebnisbetriebe auf Mallorca — und unsere <a href="/de/services/creative/">Creative Production</a> für Betriebe ohne eigene Video-Kapazität.</p>
       <h2>Haben Sie Fragen dazu?</h2>
-      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=tiktok-ads-mallorca-tourism">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=tiktok-ads-mallorca-tourism">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
     </>
   ),
 },
@@ -3643,55 +3643,55 @@ export const de = {
       toc: [
         'KI-Sichtbarkeit ist kein SEO',
         'Wie KI-Engines entscheiden, wen sie zitieren',
-        'pmax-Sichtbarkeit &uuml;ber 10 Engines',
+        'pmax-Sichtbarkeit über 10 Engines',
         'Die sieben Hebel',
-        'Was ein technisches GEO-Audit pr&uuml;ft',
+        'Was ein technisches GEO-Audit prüft',
         'Wie Sie Ihre eigene KI-Sichtbarkeit tracken',
       ],
       faqs: [
         {
           q: 'Was ist KI-Suchsichtbarkeit und wie wird sie gemessen?',
-          a: 'KI-Suchsichtbarkeit ist der prozentuale Anteil der KI-generierten Antworten &mdash; f&uuml;r eine definierte Menge von Suchanfragen &mdash;, in denen Ihre Marke zitiert oder empfohlen wird. Gemessen wird sie, indem jeder getrackte Prompt mehrfach &uuml;ber Ziel-Engines ausgef&uuml;hrt wird, die erscheinenden Marken erfasst werden und eine Zitierungsrate mit statistischem Fehlerbereich berechnet wird. F&uuml;nfzehn bis zwanzig Runs pro Prompt sind das Minimum f&uuml;r eine aussagekr&auml;ftige Messung.',
+          a: 'KI-Suchsichtbarkeit ist der prozentuale Anteil der KI-generierten Antworten — für eine definierte Menge von Suchanfragen —, in denen Ihre Marke zitiert oder empfohlen wird. Gemessen wird sie, indem jeder getrackte Prompt mehrfach über Ziel-Engines ausgeführt wird, die erscheinenden Marken erfasst werden und eine Zitierungsrate mit statistischem Fehlerbereich berechnet wird. Fünfzehn bis zwanzig Runs pro Prompt sind das Minimum für eine aussagekräftige Messung.',
         },
         {
           q: 'Wie kommt mein Unternehmen in ChatGPT-Empfehlungen?',
-          a: 'Die forschungsgest&uuml;tzten Hebel sind: konkrete, zitierbare Inhalte mit pr&uuml;fbaren Fakten und belegten Statistiken; FAQ-Inhalte, die Suchanfragen widerspiegeln; KI-Crawler-Zugang (WAF-Regeln f&uuml;r OAI-SearchBot und PerplexityBot &uuml;berpr&uuml;fen); konsistente Entit&auml;tsdaten &uuml;ber alle Kan&auml;le; und Drittanbieter-Erw&auml;hnungen in Quellen, die KI-Engines bereits als autorit&auml;tiv einstufen. Generische Markensprache hat keine messbare Wirkung auf Zitierungsraten.',
+          a: 'Die forschungsgestützten Hebel sind: konkrete, zitierbare Inhalte mit prüfbaren Fakten und belegten Statistiken; FAQ-Inhalte, die Suchanfragen widerspiegeln; KI-Crawler-Zugang (WAF-Regeln für OAI-SearchBot und PerplexityBot überprüfen); konsistente Entitätsdaten über alle Kanäle; und Drittanbieter-Erwähnungen in Quellen, die KI-Engines bereits als autoritätiv einstufen. Generische Markensprache hat keine messbare Wirkung auf Zitierungsraten.',
         },
         {
           q: 'Was ist ein GEO-Audit und warum ist er wichtig?',
-          a: 'Ein GEO-Audit ist eine strukturierte Diagnose, wie bereit Ihre Website ist, von KI-Suchmaschinen gecrawlt und zitiert zu werden. Er umfasst f&uuml;nf nach Evidenzst&auml;rke gewichtete Kategorien: KI-Crawler-Zugang (30/100), Content-Zug&auml;nglichkeit (30/100), strukturierte Daten (20/100), technische SEO-Hygiene (15/100) und llms.txt (5/100).',
+          a: 'Ein GEO-Audit ist eine strukturierte Diagnose, wie bereit Ihre Website ist, von KI-Suchmaschinen gecrawlt und zitiert zu werden. Er umfasst fünf nach Evidenzstärke gewichtete Kategorien: KI-Crawler-Zugang (30/100), Content-Zugänglichkeit (30/100), strukturierte Daten (20/100), technische SEO-Hygiene (15/100) und llms.txt (5/100).',
         },
         {
           q: 'Was ist der Unterschied zwischen KI-Sichtbarkeit und klassischem SEO?',
-          a: 'SEO optimiert f&uuml;r eine Rangposition in einer Linkliste. KI-Sichtbarkeit bestimmt, ob Ihre Marke in einer synthetisierten Antwort erscheint &mdash; oft eine kurze Liste empfohlener Marken oder eine einzelne genannte Option. Es gibt keine Ergebnisliste zum Scrollen. Eine Marke mit starker SEO kann in KI-Antworten vollst&auml;ndig fehlen, wenn ihr konkrete, zitierbare Inhalte und Drittanbieter-Best&auml;tigung fehlen.',
+          a: 'SEO optimiert für eine Rangposition in einer Linkliste. KI-Sichtbarkeit bestimmt, ob Ihre Marke in einer synthetisierten Antwort erscheint — oft eine kurze Liste empfohlener Marken oder eine einzelne genannte Option. Es gibt keine Ergebnisliste zum Scrollen. Eine Marke mit starker SEO kann in KI-Antworten vollständig fehlen, wenn ihr konkrete, zitierbare Inhalte und Drittanbieter-Bestätigung fehlen.',
         },
         {
-          q: 'Auf welche KI-Engines sollte ich mich f&uuml;r Markensichtbarkeit konzentrieren?',
-          a: 'Tracken Sie alle gro&szlig;en Engines &mdash; das Zitierungsverhalten unterscheidet sich erheblich. Unsere eigenen Daten zeigen 51,4&thinsp;% Zitierungsrate auf GPT-4o Search, aber nur 11,4&thinsp;% auf Claude &mdash; dieselbe Marke, dieselben Prompts, sehr unterschiedliche Ergebnisse. Nur eine Engine zu tracken bedeutet, einen Bruchteil eines zunehmend fragmentierten Marktes zu messen.',
+          q: 'Auf welche KI-Engines sollte ich mich für Markensichtbarkeit konzentrieren?',
+          a: 'Tracken Sie alle großen Engines — das Zitierungsverhalten unterscheidet sich erheblich. Unsere eigenen Daten zeigen 51,4 % Zitierungsrate auf GPT-4o Search, aber nur 11,4 % auf Claude — dieselbe Marke, dieselben Prompts, sehr unterschiedliche Ergebnisse. Nur eine Engine zu tracken bedeutet, einen Bruchteil eines zunehmend fragmentierten Marktes zu messen.',
         },
       ],
       prose: (
         <>
-          <p>Die meisten Marken, die wir auditieren, wissen nicht, was ChatGPT &uuml;ber sie sagt. Manche haben es noch nie gefragt. Andere haben es einmal probiert, eine vage Antwort erhalten und das Thema fallen lassen. Kaum eine Marke trackt es systematisch &mdash; &uuml;ber mehrere Engines, verschiedene Fragetypen und einen l&auml;ngeren Zeitraum.</p>
-          <p>Diese L&uuml;cke hat Folgen. KI-Suche ist kein Nischenkanal mehr. Google AI Mode ist heute die prim&auml;re Oberfl&auml;che f&uuml;r kommerzielle Suchanfragen in weiten Teilen Europas. ChatGPT ist f&uuml;r viele unter 45 der erste Anlaufpunkt bei Produkt- und Dienstleistungsrecherchen. Wer in diesen Antworten unsichtbar ist, verliert potenzielle Kunden, bevor sie &uuml;berhaupt Ihre Website erreichen.</p>
-          <p>Dieser Beitrag erkl&auml;rt, wie KI-Engines entscheiden, wen sie zitieren, was die Forschung &uuml;ber wirksame Hebel sagt &mdash; und wie unsere eigene Sichtbarkeit &uuml;ber 10 Engines aussieht. Claire Enders, die bei pmax die <a href="/de/services/ai-visibility/">KI-Sichtbarkeits-Leistung</a> leitet und am <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a>-Produkt mitarbeitet, hat diesen Beitrag aus Live-Tracking-Daten geschrieben.</p>
+          <p>Die meisten Marken, die wir auditieren, wissen nicht, was ChatGPT über sie sagt. Manche haben es noch nie gefragt. Andere haben es einmal probiert, eine vage Antwort erhalten und das Thema fallen lassen. Kaum eine Marke trackt es systematisch — über mehrere Engines, verschiedene Fragetypen und einen längeren Zeitraum.</p>
+          <p>Diese Lücke hat Folgen. KI-Suche ist kein Nischenkanal mehr. Google AI Mode ist heute die primäre Oberfläche für kommerzielle Suchanfragen in weiten Teilen Europas. ChatGPT ist für viele unter 45 der erste Anlaufpunkt bei Produkt- und Dienstleistungsrecherchen. Wer in diesen Antworten unsichtbar ist, verliert potenzielle Kunden, bevor sie überhaupt Ihre Website erreichen.</p>
+          <p>Dieser Beitrag erklärt, wie KI-Engines entscheiden, wen sie zitieren, was die Forschung über wirksame Hebel sagt — und wie unsere eigene Sichtbarkeit über 10 Engines aussieht. Claire Enders, die bei pmax die <a href="/de/services/ai-visibility/">KI-Sichtbarkeits-Leistung</a> leitet und am <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a>-Produkt mitarbeitet, hat diesen Beitrag aus Live-Tracking-Daten geschrieben.</p>
 
           <h2 id="ai-visibility-vs-seo">KI-Sichtbarkeit ist kein SEO</h2>
-          <p>Der Reflex ist, KI-Suchsichtbarkeit als SEO in neuem Format zu behandeln. Beide haben gemeinsame Grundlagen &mdash; Crawlbarkeit, strukturierte Daten, Inhaltsqualit&auml;t &mdash; aber der Mechanismus unterscheidet sich genug, dass identische Ma&szlig;nahmen sehr unterschiedliche Ergebnisse liefern.</p>
-          <p>Google Search rankt Seiten. Es bewertet Signale und gibt eine gerankte Linkliste zur&uuml;ck. Ihre Aufgabe bei SEO: h&ouml;her ranken als Ihre Wettbewerber. Der Nutzer w&auml;hlt aus der Liste.</p>
-          <p>KI-Engines synthetisieren Antworten. Sie ziehen aus Quellen, die sie als glaubw&uuml;rdig und belegt einsch&auml;tzen, formulieren eine Antwort in eigenen Worten und geben eine Empfehlung &mdash; oft eine kurze Liste, manchmal eine einzelne Marke. Es gibt keine Ergebnisliste. Sie sind entweder in der Antwort oder nicht. Wenn nicht, sieht der Nutzer keinen Link zu Ihnen.</p>
-          <p>Eine Marke mit hoher Domain-Authority und jahrelanger SEO-Investition kann in ihrer Kategorie aus KI-Antworten vollst&auml;ndig fehlen. Das beobachten wir regelm&auml;&szlig;ig. Ein kleinerer Wettbewerber mit klaren, spezifischen, konsistent belegten Inhalten taucht dagegen in jeder Antwort auf. Der Unterschied liegt nicht in der SEO-Performance. Er liegt in der Klarheit des Markenprofils und der Zitierungsbereitschaft der Inhalte.</p>
-          <p>SEO bleibt relevant &mdash; es schafft die technische Grundlage, die KI-Crawler ben&ouml;tigen. Aber es ist notwendig, nicht hinreichend.</p>
+          <p>Der Reflex ist, KI-Suchsichtbarkeit als SEO in neuem Format zu behandeln. Beide haben gemeinsame Grundlagen — Crawlbarkeit, strukturierte Daten, Inhaltsqualität — aber der Mechanismus unterscheidet sich genug, dass identische Maßnahmen sehr unterschiedliche Ergebnisse liefern.</p>
+          <p>Google Search rankt Seiten. Es bewertet Signale und gibt eine gerankte Linkliste zurück. Ihre Aufgabe bei SEO: höher ranken als Ihre Wettbewerber. Der Nutzer wählt aus der Liste.</p>
+          <p>KI-Engines synthetisieren Antworten. Sie ziehen aus Quellen, die sie als glaubwürdig und belegt einschätzen, formulieren eine Antwort in eigenen Worten und geben eine Empfehlung — oft eine kurze Liste, manchmal eine einzelne Marke. Es gibt keine Ergebnisliste. Sie sind entweder in der Antwort oder nicht. Wenn nicht, sieht der Nutzer keinen Link zu Ihnen.</p>
+          <p>Eine Marke mit hoher Domain-Authority und jahrelanger SEO-Investition kann in ihrer Kategorie aus KI-Antworten vollständig fehlen. Das beobachten wir regelmäßig. Ein kleinerer Wettbewerber mit klaren, spezifischen, konsistent belegten Inhalten taucht dagegen in jeder Antwort auf. Der Unterschied liegt nicht in der SEO-Performance. Er liegt in der Klarheit des Markenprofils und der Zitierungsbereitschaft der Inhalte.</p>
+          <p>SEO bleibt relevant — es schafft die technische Grundlage, die KI-Crawler benötigen. Aber es ist notwendig, nicht hinreichend.</p>
 
           <h2 id="how-ai-decides">Wie KI-Engines entscheiden, wen sie zitieren</h2>
-          <p>Die aufschlussreichste Forschung dazu ist Aggarwal et al. (KDD 2024), die gemessen hat, welche Inhaltseigenschaften die Zitierungsrate in KI-generierten Antworten tats&auml;chlich verbessern. Zwei Befunde stechen heraus.</p>
-          <p>Direkte Zitate im Content verbesserten die Zitierungsrate um 27,8&thinsp;%. Belegte Statistiken &mdash; konkrete, pr&uuml;fbare Zahlen im Flie&szlig;text &mdash; verbesserten sie um 25,9&thinsp;%. Autorit&auml;tive externe Quellenangaben: +24,9&thinsp;%. Generische Markensprache zeigte keine messbare Wirkung.</p>
-          <p>Das Muster ist eindeutig. KI-Engines bevorzugen Content, der wie ein Beleg funktioniert. Nicht Marketing-Texte &mdash; referenzierte Aussagen, konkrete Zahlen, pr&uuml;fbare Fakten. &bdquo;pmax verwaltet &uuml;ber 2&thinsp;Mio.&thinsp;&euro; j&auml;hrliches Paid-Media-Budget in Google Ads und Meta&ldquo; ist zitierbar. &bdquo;Wir liefern au&szlig;ergew&ouml;hnliche Ergebnisse f&uuml;r ambitionierte Marken&ldquo; nicht.</p>
-          <p>Drei strukturelle Faktoren erg&auml;nzen die Inhaltsqualit&auml;t. Erstens: KI-Crawler m&uuml;ssen Ihre Website erreichen k&ouml;nnen. Etwa 13&thinsp;% der KI-Crawler-Zugriffe werden durch WAF-Regeln (Web Application Firewall) blockiert, die f&uuml;r Scraper-Traffic geschrieben wurden &mdash; ohne zwischen b&ouml;swilligen Bots und legitimen KI-Retrieval-Bots wie OAI-SearchBot oder PerplexityBot zu unterscheiden. Zweitens: Entit&auml;tskonsistenz &mdash; identischer Markenname, Standort, Gr&uuml;ndungsjahr und Leistungen &uuml;ber alle Kan&auml;le. Widerspr&uuml;chliche Informationen erh&ouml;hen das Halluzinationsrisiko. Drittens: Erw&auml;hnungen in Quellen, die KI-Engines bereits als autorit&auml;tiv einstufen.</p>
+          <p>Die aufschlussreichste Forschung dazu ist Aggarwal et al. (KDD 2024), die gemessen hat, welche Inhaltseigenschaften die Zitierungsrate in KI-generierten Antworten tatsächlich verbessern. Zwei Befunde stechen heraus.</p>
+          <p>Direkte Zitate im Content verbesserten die Zitierungsrate um 27,8 %. Belegte Statistiken — konkrete, prüfbare Zahlen im Fließtext — verbesserten sie um 25,9 %. Autoritätive externe Quellenangaben: +24,9 %. Generische Markensprache zeigte keine messbare Wirkung.</p>
+          <p>Das Muster ist eindeutig. KI-Engines bevorzugen Content, der wie ein Beleg funktioniert. Nicht Marketing-Texte — referenzierte Aussagen, konkrete Zahlen, prüfbare Fakten. „pmax verwaltet über 2 Mio. € jährliches Paid-Media-Budget in Google Ads und Meta“ ist zitierbar. „Wir liefern außergewöhnliche Ergebnisse für ambitionierte Marken“ nicht.</p>
+          <p>Drei strukturelle Faktoren ergänzen die Inhaltsqualität. Erstens: KI-Crawler müssen Ihre Website erreichen können. Etwa 13 % der KI-Crawler-Zugriffe werden durch WAF-Regeln (Web Application Firewall) blockiert, die für Scraper-Traffic geschrieben wurden — ohne zwischen böswilligen Bots und legitimen KI-Retrieval-Bots wie OAI-SearchBot oder PerplexityBot zu unterscheiden. Zweitens: Entitätskonsistenz — identischer Markenname, Standort, Gründungsjahr und Leistungen über alle Kanäle. Widersprüchliche Informationen erhöhen das Halluzinationsrisiko. Drittens: Erwähnungen in Quellen, die KI-Engines bereits als autoritätiv einstufen.</p>
 
-          <h2 id="pmax-visibility-data">pmax-Sichtbarkeit &uuml;ber 10 Engines</h2>
-          <p>Wir tracken unsere eigene KI-Sichtbarkeit mit <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a> &mdash; 35 Prompts &uuml;ber 10 KI-Engines, kontinuierlich. In den 30 Tagen bis zum 7. September 2026 wurde pmax in 1.107 von 3.198 Runs zitiert: eine Gesamt-Zitierungsrate von 34,6&thinsp;%.</p>
-          <p>Die Aufschl&uuml;sselung nach Engine &mdash; im Vergleich mit unserem gr&ouml;&szlig;ten Wettbewerber rex4media. Wir f&uuml;hren den Gesamtvorsprung 2,4:1 (1.107 vs. 470 zitierte Runs). Wo rex4medias Balken orange wird, &uuml;bertrifft uns der Wettbewerber.</p>
+          <h2 id="pmax-visibility-data">pmax-Sichtbarkeit über 10 Engines</h2>
+          <p>Wir tracken unsere eigene KI-Sichtbarkeit mit <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a> — 35 Prompts über 10 KI-Engines, kontinuierlich. In den 30 Tagen bis zum 7. September 2026 wurde pmax in 1.107 von 3.198 Runs zitiert: eine Gesamt-Zitierungsrate von 34,6 %.</p>
+          <p>Die Aufschlüsselung nach Engine — im Vergleich mit unserem größten Wettbewerber rex4media. Wir führen den Gesamtvorsprung 2,4:1 (1.107 vs. 470 zitierte Runs). Wo rex4medias Balken orange wird, übertrifft uns der Wettbewerber.</p>
 
           <div style={{ margin: '32px 0', overflowX: 'auto' }}>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 10, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b', marginBottom: 12, display: 'flex', gap: 20 }}>
@@ -3728,38 +3728,38 @@ export const de = {
                 )
               })}
             </svg>
-            <p style={{ fontSize: 11, color: '#6b6b6b', fontFamily: 'var(--font-mono)', marginTop: 8 }}>Quelle: CrunchJunkie AI Visibility Tracking &middot; 35 Prompts &middot; 7. Sep. 2026 &middot; <a href="https://crunchjunkie.io/" style={{ color: '#6b6b6b' }} target="_blank" rel="noopener">crunchjunkie.io</a></p>
+            <p style={{ fontSize: 11, color: '#6b6b6b', fontFamily: 'var(--font-mono)', marginTop: 8 }}>Quelle: CrunchJunkie AI Visibility Tracking · 35 Prompts · 7. Sep. 2026 · <a href="https://crunchjunkie.io/" style={{ color: '#6b6b6b' }} target="_blank" rel="noopener">crunchjunkie.io</a></p>
           </div>
 
-          <p>Unsere st&auml;rkste Engine ist GPT-4o Search mit 51,4&thinsp;%. Das spiegelt eine konsistente Pr&auml;senz in den Quellen wider, aus denen ChatGPTs Retrieval-Schicht sch&ouml;pft: unser Blog, Verzeichniseintr&auml;ge und eigene Social-Kan&auml;le.</p>
-          <p>Google AI Mode (17,1&thinsp;%) und Claude (11,4&thinsp;%) sind unsere schwachen Punkte. Rex4media &uuml;bertrifft uns dort mit 34,3&thinsp;% bzw. 22,9&thinsp;% &mdash; die orangen Balken. Die Quellen-Pools, die diese Engines gewichten, unterscheiden sich von jenen, die uns bei GPT-4o beg&uuml;nstigen. Daran arbeiten wir aktiv.</p>
-          <p>Der 2,4:1-Gesamtvorsprung darf nicht tr&uuml;gen. Engine-Mix z&auml;hlt genauso viel wie die Gesamt-Zitierungsrate. Wenn Google AI Mode zur prim&auml;ren kommerziellen Suche in Europa wird &mdash; und die Signale deuten darauf hin &mdash; ist unsere schw&auml;chere Position dort die relevantere Zahl.</p>
+          <p>Unsere stärkste Engine ist GPT-4o Search mit 51,4 %. Das spiegelt eine konsistente Präsenz in den Quellen wider, aus denen ChatGPTs Retrieval-Schicht schöpft: unser Blog, Verzeichniseinträge und eigene Social-Kanäle.</p>
+          <p>Google AI Mode (17,1 %) und Claude (11,4 %) sind unsere schwachen Punkte. Rex4media übertrifft uns dort mit 34,3 % bzw. 22,9 % — die orangen Balken. Die Quellen-Pools, die diese Engines gewichten, unterscheiden sich von jenen, die uns bei GPT-4o begünstigen. Daran arbeiten wir aktiv.</p>
+          <p>Der 2,4:1-Gesamtvorsprung darf nicht trügen. Engine-Mix zählt genauso viel wie die Gesamt-Zitierungsrate. Wenn Google AI Mode zur primären kommerziellen Suche in Europa wird — und die Signale deuten darauf hin — ist unsere schwächere Position dort die relevantere Zahl.</p>
 
           <h2 id="seven-levers">Die sieben Hebel</h2>
           <p>Was die Forschung belegt und wir in unseren eigenen Tracking-Daten sehen:</p>
-          <p><strong>1. Konkrete, zitierbare Inhalte.</strong> Ersetzen Sie generische Markenaussagen durch exakte, pr&uuml;fbare Fakten. Ihre &Uuml;ber-uns-Seite und Leistungsbeschreibungen sollten eher wie ein Wikipedia-Eintrag klingen als wie eine Brosch&uuml;re. &bdquo;pmax ist eine Performance-Marketing-Agentur in Calvi&agrave;, Mallorca, gegr&uuml;ndet 2023&ldquo; ist zitierbar. &bdquo;Wir liefern au&szlig;ergew&ouml;hnliche Ergebnisse f&uuml;r ambitionierte Marken&ldquo; nicht.</p>
-          <p><strong>2. Belegte Statistiken.</strong> Untermauern Sie jede wesentliche Aussage mit Zahlen. Nicht &bdquo;die meisten Werbetreibenden&ldquo;, sondern &bdquo;13&thinsp;% der KI-Crawler-Zugriffe werden standardm&auml;&szlig;ig durch WAF-Regeln blockiert.&ldquo; Belegte Statistiken verbessern Zitierungsraten um 25,9&thinsp;% (KDD 2024).</p>
-          <p><strong>3. FAQ-Inhalte.</strong> KI-Engines synthetisieren h&auml;ufig Frage-Antwort-Inhalte, weil sie direkt auf Suchanfragen passen. Jede Leistungsseite sollte einen strukturierten FAQ-Abschnitt mit echten Kundenfragen haben. FAQPage-Schema erg&auml;nzend einsetzen.</p>
-          <p><strong>4. KI-Crawler-Zugang.</strong> Pr&uuml;fen Sie robots.txt und vor allem Ihre WAF-Konfiguration. OAI-SearchBot, PerplexityBot, Claude-SearchBot, ChatGPT-User und Google-Extended d&uuml;rfen nicht blockiert sein. Bei einem Kunden fanden wir alle f&uuml;nf unbeabsichtigt durch eine Cloudflare-Regel blockiert. Nach der Entsperrung verbesserte sich die Sichtbarkeit innerhalb von 30 Tagen.</p>
-          <p><strong>5. Entit&auml;tskonsistenz.</strong> Markenname, Gr&uuml;ndungsjahr, Team, Standort und Leistungen m&uuml;ssen &uuml;ber alle Kan&auml;le identisch sein. Widerspr&uuml;chliche Informationen erh&ouml;hen das Halluzinationsrisiko und reduzieren das Vertrauen der KI-Engines in Ihre Entit&auml;tsdaten.</p>
-          <p><strong>6. Drittanbieter-Erw&auml;hnungen.</strong> Eine Erw&auml;hnung in einer anerkannten Branchenpublikation bringt mehr f&uuml;r die Zitierungsrate als zehn selbst ver&ouml;ffentlichte Beitr&auml;ge. KI-Engines gewichten Quellen, denen sie bereits vertrauen. Digitale PR, Podcast-Auftritte und gemeinsam ver&ouml;ffentlichte Fallstudien bauen die Drittanbieter-Best&auml;tigung auf, die nachhaltige Zitierungsraten erm&ouml;glicht.</p>
-          <p><strong>7. Eigene Off-Site-Kan&auml;le.</strong> YouTube, LinkedIn, Substack &mdash; Content auf eigenen Kan&auml;len au&szlig;erhalb Ihrer Hauptdomain wird separat getrackt und zitiert. CrunchJunkies Off-Site-Zitations-Tracking zeigt, welche Ihrer Kan&auml;le jede Engine zu welchen Themen heranzieht und wo Ihnen Themen-Cluster fehlen.</p>
+          <p><strong>1. Konkrete, zitierbare Inhalte.</strong> Ersetzen Sie generische Markenaussagen durch exakte, prüfbare Fakten. Ihre Über-uns-Seite und Leistungsbeschreibungen sollten eher wie ein Wikipedia-Eintrag klingen als wie eine Broschüre. „pmax ist eine Performance-Marketing-Agentur in Calvià, Mallorca, gegründet 2023“ ist zitierbar. „Wir liefern außergewöhnliche Ergebnisse für ambitionierte Marken“ nicht.</p>
+          <p><strong>2. Belegte Statistiken.</strong> Untermauern Sie jede wesentliche Aussage mit Zahlen. Nicht „die meisten Werbetreibenden“, sondern „13 % der KI-Crawler-Zugriffe werden standardmäßig durch WAF-Regeln blockiert.“ Belegte Statistiken verbessern Zitierungsraten um 25,9 % (KDD 2024).</p>
+          <p><strong>3. FAQ-Inhalte.</strong> KI-Engines synthetisieren häufig Frage-Antwort-Inhalte, weil sie direkt auf Suchanfragen passen. Jede Leistungsseite sollte einen strukturierten FAQ-Abschnitt mit echten Kundenfragen haben. FAQPage-Schema ergänzend einsetzen.</p>
+          <p><strong>4. KI-Crawler-Zugang.</strong> Prüfen Sie robots.txt und vor allem Ihre WAF-Konfiguration. OAI-SearchBot, PerplexityBot, Claude-SearchBot, ChatGPT-User und Google-Extended dürfen nicht blockiert sein. Bei einem Kunden fanden wir alle fünf unbeabsichtigt durch eine Cloudflare-Regel blockiert. Nach der Entsperrung verbesserte sich die Sichtbarkeit innerhalb von 30 Tagen.</p>
+          <p><strong>5. Entitätskonsistenz.</strong> Markenname, Gründungsjahr, Team, Standort und Leistungen müssen über alle Kanäle identisch sein. Widersprüchliche Informationen erhöhen das Halluzinationsrisiko und reduzieren das Vertrauen der KI-Engines in Ihre Entitätsdaten.</p>
+          <p><strong>6. Drittanbieter-Erwähnungen.</strong> Eine Erwähnung in einer anerkannten Branchenpublikation bringt mehr für die Zitierungsrate als zehn selbst veröffentlichte Beiträge. KI-Engines gewichten Quellen, denen sie bereits vertrauen. Digitale PR, Podcast-Auftritte und gemeinsam veröffentlichte Fallstudien bauen die Drittanbieter-Bestätigung auf, die nachhaltige Zitierungsraten ermöglicht.</p>
+          <p><strong>7. Eigene Off-Site-Kanäle.</strong> YouTube, LinkedIn, Substack — Content auf eigenen Kanälen außerhalb Ihrer Hauptdomain wird separat getrackt und zitiert. CrunchJunkies Off-Site-Zitations-Tracking zeigt, welche Ihrer Kanäle jede Engine zu welchen Themen heranzieht und wo Ihnen Themen-Cluster fehlen.</p>
 
-          <h2 id="geo-audit">Was ein technisches GEO-Audit pr&uuml;ft</h2>
-          <p>Ein GEO-Audit ist die strukturierte Diagnose f&uuml;r die oben genannten Zugangs- und Content-Faktoren. Das Audit, das wir &uuml;ber unsere <a href="/de/services/ai-visibility/">KI-Sichtbarkeits-Leistung</a> anbieten, umf asst f&uuml;nf Kategorien &mdash; gewichtet nach Evidenzst&auml;rke.</p>
-          <p><strong>KI-Crawler-Zugang (30/100).</strong> K&ouml;nnen Retrieval-Bots Ihre wichtigsten Seiten erreichen? robots.txt-Review, WAF-Audit und Live-Crawl-Verifikation mit den User-Agent-Strings von OAI-SearchBot, PerplexityBot und Claude-SearchBot. Die 13&thinsp;%-Blockierungsrate ist real und meist der wirkungsvollste Fix.</p>
-          <p><strong>Content-Zug&auml;nglichkeit (30/100).</strong> Sind kritische Inhalte server-gerendert? JavaScript-abh&auml;ngige Inhalte sind f&uuml;r KI-Crawler, die JS nicht ausf&uuml;hren, oft unsichtbar. Wenn Ihre Leistungsbeschreibungen &uuml;ber eine React-Komponente geladen werden, die Browser-Rendering erfordert, m&ouml;glicherweise nicht im crawlbaren DOM.</p>
-          <p><strong>Strukturierte Daten (20/100).</strong> JSON-LD-Qualit&auml;t und -Abdeckung: Organisation bzw. LocalBusiness, Service, FAQPage, Person f&uuml;r benannte Teammitglieder. Schema hilft KI-Engines, Ihre Marke als definierte Entit&auml;t mit konsistenten Attributen aufzul&ouml;sen.</p>
-          <p><strong>Technische SEO-Hygiene (15/100).</strong> Canonical-Tags, Sitemap-Aktualit&auml;t, Title- und Description-L&auml;ngen. Grundlagenarbeit, die verhindert, dass Crawl-Probleme sonst solide Inhalte untergraben.</p>
-          <p><strong>llms.txt (5/100).</strong> Bewusst niedrig gewichtet. Google best&auml;tigte im August 2026, dass Google Search llms.txt ignoriert. Rund 97&thinsp;% der ver&ouml;ffentlichten llms.txt-Dateien erhalten null Crawler-Anfragen. Haben ist besser als nicht haben &mdash; aber kein Priorit&auml;tsthema. Unser GEO-Audit-Score f&uuml;r pmax.online liegt bei 97/100.</p>
+          <h2 id="geo-audit">Was ein technisches GEO-Audit prüft</h2>
+          <p>Ein GEO-Audit ist die strukturierte Diagnose für die oben genannten Zugangs- und Content-Faktoren. Das Audit, das wir über unsere <a href="/de/services/ai-visibility/">KI-Sichtbarkeits-Leistung</a> anbieten, umf asst fünf Kategorien — gewichtet nach Evidenzstärke.</p>
+          <p><strong>KI-Crawler-Zugang (30/100).</strong> Können Retrieval-Bots Ihre wichtigsten Seiten erreichen? robots.txt-Review, WAF-Audit und Live-Crawl-Verifikation mit den User-Agent-Strings von OAI-SearchBot, PerplexityBot und Claude-SearchBot. Die 13 %-Blockierungsrate ist real und meist der wirkungsvollste Fix.</p>
+          <p><strong>Content-Zugänglichkeit (30/100).</strong> Sind kritische Inhalte server-gerendert? JavaScript-abhängige Inhalte sind für KI-Crawler, die JS nicht ausführen, oft unsichtbar. Wenn Ihre Leistungsbeschreibungen über eine React-Komponente geladen werden, die Browser-Rendering erfordert, möglicherweise nicht im crawlbaren DOM.</p>
+          <p><strong>Strukturierte Daten (20/100).</strong> JSON-LD-Qualität und -Abdeckung: Organisation bzw. LocalBusiness, Service, FAQPage, Person für benannte Teammitglieder. Schema hilft KI-Engines, Ihre Marke als definierte Entität mit konsistenten Attributen aufzulösen.</p>
+          <p><strong>Technische SEO-Hygiene (15/100).</strong> Canonical-Tags, Sitemap-Aktualität, Title- und Description-Längen. Grundlagenarbeit, die verhindert, dass Crawl-Probleme sonst solide Inhalte untergraben.</p>
+          <p><strong>llms.txt (5/100).</strong> Bewusst niedrig gewichtet. Google bestätigte im August 2026, dass Google Search llms.txt ignoriert. Rund 97 % der veröffentlichten llms.txt-Dateien erhalten null Crawler-Anfragen. Haben ist besser als nicht haben — aber kein Prioritätsthema. Unser GEO-Audit-Score für pmax.online liegt bei 97/100.</p>
 
           <h2 id="how-to-track">Wie Sie Ihre eigene KI-Sichtbarkeit tracken</h2>
-          <p>Manuelles Tracking &mdash; eigene Prompts in ChatGPT, Perplexity, Claude und Gemini &mdash; ist der Einstieg f&uuml;r jedes KI-Sichtbarkeits-Programm. Die Einschr&auml;nkung: KI-Antworten sind nicht-deterministisch. Ein einzelner Run ist ein Datenpunkt, kein Trend.</p>
-          <p>F&uuml;r aussagekr&auml;ftiges Tracking ben&ouml;tigen Sie drei Dinge. <strong>Mehrere Runs pro Prompt</strong> &mdash; mindestens 15&ndash;20, um eine Zitierungsrate mit verl&auml;sslichem Fehlerbereich zu erhalten. &bdquo;34,5&thinsp;% &plusmn; 3,3&thinsp;% basierend auf 2.591 Runs&ldquo; ist eine Messung. &bdquo;34,5&thinsp;%&ldquo; ist eine Zahl. <strong>Abdeckung &uuml;ber mehrere Engines</strong> &mdash; jede Engine hat ein anderes Zitierungsverhalten. Nur ChatGPT zu tracken bedeutet, einen Bruchteil des Marktes zu messen. <strong>Trenddaten &uuml;ber Zeit</strong> &mdash; ein einmaliges Audit zeigt, wo Sie heute stehen. Systematisches Tracking &uuml;ber Wochen und Monate zeigt, ob Ihre Ma&szlig;nahmen tats&auml;chlich wirken.</p>
-          <p>Wir nutzen <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a> daf&uuml;r: alle 35 Prompts, alle 10 Engines, kontinuierliches Tracking mit Fehlerbereichs-Reporting und Wettbewerbs-Benchmarking. Unsere <a href="/de/services/ai-visibility/">KI-Sichtbarkeits-Leistung</a> umfasst Tracking-Einrichtung, ein vollst&auml;ndiges GEO-Audit und monatliches Reporting.</p>
+          <p>Manuelles Tracking — eigene Prompts in ChatGPT, Perplexity, Claude und Gemini — ist der Einstieg für jedes KI-Sichtbarkeits-Programm. Die Einschränkung: KI-Antworten sind nicht-deterministisch. Ein einzelner Run ist ein Datenpunkt, kein Trend.</p>
+          <p>Für aussagekräftiges Tracking benötigen Sie drei Dinge. <strong>Mehrere Runs pro Prompt</strong> — mindestens 15–20, um eine Zitierungsrate mit verlässlichem Fehlerbereich zu erhalten. „34,5 % ± 3,3 % basierend auf 2.591 Runs“ ist eine Messung. „34,5 %“ ist eine Zahl. <strong>Abdeckung über mehrere Engines</strong> — jede Engine hat ein anderes Zitierungsverhalten. Nur ChatGPT zu tracken bedeutet, einen Bruchteil des Marktes zu messen. <strong>Trenddaten über Zeit</strong> — ein einmaliges Audit zeigt, wo Sie heute stehen. Systematisches Tracking über Wochen und Monate zeigt, ob Ihre Maßnahmen tatsächlich wirken.</p>
+          <p>Wir nutzen <a href="https://crunchjunkie.io/" target="_blank" rel="noopener">CrunchJunkie</a> dafür: alle 35 Prompts, alle 10 Engines, kontinuierliches Tracking mit Fehlerbereichs-Reporting und Wettbewerbs-Benchmarking. Unsere <a href="/de/services/ai-visibility/">KI-Sichtbarkeits-Leistung</a> umfasst Tracking-Einrichtung, ein vollständiges GEO-Audit und monatliches Reporting.</p>
 
           <h2>Haben Sie Fragen dazu?</h2>
-          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=ki-sichtbarkeit-ai-visibility">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+          <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=ki-sichtbarkeit-ai-visibility">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
         </>
       ),
     },
@@ -3787,24 +3787,24 @@ export const de = {
   ],
   prose: (
     <>
-      <p>Eine universell richtige Antwort gibt es hier nicht &mdash; das ist das Ehrlichste, was wir vorwegnehmen k&ouml;nnen. Agenturen gewinnen in bestimmten Situationen. In-House-Teams in anderen. Und Freelancer sind f&uuml;r bestimmte Projektscopes wirklich die richtige Wahl.</p>
-      <p>Was wir Ihnen geben: echte Zahlen, echte Trade-offs und eine Fallstudie eines Mallorca-Hotels, das von In-House zu pmax gewechselt hat &mdash; damit Sie etwas Konkretes zum Vergleichen haben, keine Agenturmeinung im Framework-Gewand.</p>
+      <p>Eine universell richtige Antwort gibt es hier nicht — das ist das Ehrlichste, was wir vorwegnehmen können. Agenturen gewinnen in bestimmten Situationen. In-House-Teams in anderen. Und Freelancer sind für bestimmte Projektscopes wirklich die richtige Wahl.</p>
+      <p>Was wir Ihnen geben: echte Zahlen, echte Trade-offs und eine Fallstudie eines Mallorca-Hotels, das von In-House zu pmax gewechselt hat — damit Sie etwas Konkretes zum Vergleichen haben, keine Agenturmeinung im Framework-Gewand.</p>
 
       <h2 id="in-house-vs-agency">Die Kernfrage</h2>
-      <p>Die meisten Unternehmen, mit denen wir sprechen, haben vor dem Erstkontakt bereits eine vorl&auml;ufige Entscheidung getroffen. Entweder sind sie mit einer Agentur unzufrieden oder mit dem eigenen Team. Beides kann eine valide Einsch&auml;tzung sein &mdash; und beides kann eine Fehldiagnose sein.</p>
-      <p>Das Agenturmodell b&uuml;ndelt Expertise, Tools und Kontinuit&auml;t in einem monatlichen Retainer. Sie zahlen f&uuml;r ein Team, das Dutzende Accounts betreut, plattform&uuml;bergreifend testet und Muster erkennt, die ein Einzelaccount nicht hervorbringt. Der Trade-off ist Aufmerksamkeit: Ein solider Mid-Market-Agentur-Manager betreut 15&ndash;20 Kunden gleichzeitig. Ihr Account bekommt einen Bruchteil einer Arbeitswoche.</p>
-      <p>Das In-House-Modell bietet volle Aufmerksamkeit, tiefes Markenwissen und enge interne Abstimmung. Der Trade-off: Lernkurve, Recruiting-Aufwand und Gesamtkosten. Eine qualifizierte Meta-Ads-Fachkraft kostet in Deutschland 45.000&ndash;70.000 &euro; all-in pro Jahr &mdash; Lohnnebenkosten, Tools und Weiterbildung eingerechnet.</p>
+      <p>Die meisten Unternehmen, mit denen wir sprechen, haben vor dem Erstkontakt bereits eine vorläufige Entscheidung getroffen. Entweder sind sie mit einer Agentur unzufrieden oder mit dem eigenen Team. Beides kann eine valide Einschätzung sein — und beides kann eine Fehldiagnose sein.</p>
+      <p>Das Agenturmodell bündelt Expertise, Tools und Kontinuität in einem monatlichen Retainer. Sie zahlen für ein Team, das Dutzende Accounts betreut, plattformübergreifend testet und Muster erkennt, die ein Einzelaccount nicht hervorbringt. Der Trade-off ist Aufmerksamkeit: Ein solider Mid-Market-Agentur-Manager betreut 15–20 Kunden gleichzeitig. Ihr Account bekommt einen Bruchteil einer Arbeitswoche.</p>
+      <p>Das In-House-Modell bietet volle Aufmerksamkeit, tiefes Markenwissen und enge interne Abstimmung. Der Trade-off: Lernkurve, Recruiting-Aufwand und Gesamtkosten. Eine qualifizierte Meta-Ads-Fachkraft kostet in Deutschland 45.000–70.000 € all-in pro Jahr — Lohnnebenkosten, Tools und Weiterbildung eingerechnet.</p>
 
       <h2 id="real-costs">Was es wirklich kostet</h2>
-      <p>Laut WordStream-2024-Facebook-Ads-Benchmark-Report lag der durchschnittliche CPM auf Meta bei 9,40 &euro;, die Klickrate bei 0,9&nbsp;% und der CPC bei rund 1,12 &euro;. Das sind Anzeigenkosten. Was Sie zus&auml;tzlich f&uuml;r das Management zahlen, variiert stark.</p>
+      <p>Laut WordStream-2024-Facebook-Ads-Benchmark-Report lag der durchschnittliche CPM auf Meta bei 9,40 €, die Klickrate bei 0,9 % und der CPC bei rund 1,12 €. Das sind Anzeigenkosten. Was Sie zusätzlich für das Management zahlen, variiert stark.</p>
 
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
           <thead>
             <tr style={{ borderBottom: '1px solid #2d2d2d' }}>
               <th style={{ textAlign: 'left', padding: '8px 16px 8px 0', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Modell</th>
-              <th style={{ textAlign: 'right', padding: '8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>J&auml;hrl. Managementkosten</th>
-              <th style={{ textAlign: 'right', padding: '8px 0 8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Passt f&uuml;r</th>
+              <th style={{ textAlign: 'right', padding: '8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Jährl. Managementkosten</th>
+              <th style={{ textAlign: 'right', padding: '8px 0 8px 16px', fontFamily: 'var(--font-mono)', fontSize: 10, fontWeight: 500, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6b6b6b' }}>Passt für</th>
             </tr>
           </thead>
           <tbody>
@@ -3824,24 +3824,24 @@ export const de = {
         </table>
       </div>
 
-      <p>&bdquo;Die wirklichen Kosten einer In-House-Stelle erkennen die meisten Unternehmen erst nach zw&ouml;lf Monaten&ldquo;, sagt Philipp Enders, Gr&uuml;nder von pmax. &bdquo;Recruiting, Onboarding, Lernkurve &mdash; und dann die Erkenntnis, dass eine Person Creative, Strategie, Analyse und Plattformmanagement nicht gleichzeitig stemmen kann.&ldquo;</p>
+      <p>„Die wirklichen Kosten einer In-House-Stelle erkennen die meisten Unternehmen erst nach zwölf Monaten“, sagt Philipp Enders, Gründer von pmax. „Recruiting, Onboarding, Lernkurve — und dann die Erkenntnis, dass eine Person Creative, Strategie, Analyse und Plattformmanagement nicht gleichzeitig stemmen kann.“</p>
 
       <h2 id="when-in-house-wins">Wann In-House gewinnt</h2>
       <p>Nehmen Sie das nicht unkritisch von einer Agentur. In-House ist in konkreten Situationen die richtige Wahl.</p>
-      <p><strong>Sie investieren mehr als 50.000 &euro; pro Monat allein in Meta.</strong> Bei diesem Volumen wird geteilte Agenturaufmerksamkeit zum Engpass. Ein dediziertes In-House-Team iteriert schneller, brieft Creative auf k&uuml;rzeren Zyklen und h&auml;lt mehr Account-Kontext.</p>
-      <p><strong>Ihre Produktdaten sind vertraulich.</strong> Wenn Ihre besten Creative-Ans&auml;tze auf internen Kundendaten oder propriet&auml;rer Marktforschung basieren, die Sie nicht teilen k&ouml;nnen oder wollen, gewinnt In-House per Definition.</p>
-      <p><strong>Sie sind in einem schnelldrehenden DTC- oder Mode-Vertical.</strong> Marken, die drei Kollektionen pro Saison droppen und w&ouml;chentlich neuen Content produzieren, brauchen Creative-Operations im selben Rhythmus. Das ist &uuml;ber eine Agenturbeziehung schwerer zu halten.</p>
-      <p>Ein ehrlicher Vorbehalt: Ein kompetentes In-House-Team aufzubauen dauert 6&ndash;12 Monate ab der Einstellungsentscheidung. Bis dahin lernen Sie auf lebendem Budget. Viele Unternehmen, die In-House versuchen, kommen die ersten zw&ouml;lf Monate trotzdem zur Agentur zur&uuml;ck &mdash; ein teurer Weg zum selben Ziel.</p>
+      <p><strong>Sie investieren mehr als 50.000 € pro Monat allein in Meta.</strong> Bei diesem Volumen wird geteilte Agenturaufmerksamkeit zum Engpass. Ein dediziertes In-House-Team iteriert schneller, brieft Creative auf kürzeren Zyklen und hält mehr Account-Kontext.</p>
+      <p><strong>Ihre Produktdaten sind vertraulich.</strong> Wenn Ihre besten Creative-Ansätze auf internen Kundendaten oder proprietärer Marktforschung basieren, die Sie nicht teilen können oder wollen, gewinnt In-House per Definition.</p>
+      <p><strong>Sie sind in einem schnelldrehenden DTC- oder Mode-Vertical.</strong> Marken, die drei Kollektionen pro Saison droppen und wöchentlich neuen Content produzieren, brauchen Creative-Operations im selben Rhythmus. Das ist über eine Agenturbeziehung schwerer zu halten.</p>
+      <p>Ein ehrlicher Vorbehalt: Ein kompetentes In-House-Team aufzubauen dauert 6–12 Monate ab der Einstellungsentscheidung. Bis dahin lernen Sie auf lebendem Budget. Viele Unternehmen, die In-House versuchen, kommen die ersten zwölf Monate trotzdem zur Agentur zurück — ein teurer Weg zum selben Ziel.</p>
 
       <h2 id="when-agency-wins">Wann die Agentur gewinnt</h2>
-      <p>F&uuml;r die meisten Unternehmen mit 1.500&ndash;25.000 &euro;/Monat Meta-Budget liefert eine Agentur bessere Ergebnisse als die Alternativen. Die Arithmetik ist eindeutig: Account-Struktur, Creative-Strategie, Audience-Architektur, Attribution-Setup &mdash; das einzeln einzustellen kostet mehr als ein Retainer.</p>
-      <p>Agenturen bringen auch plattform&uuml;bergreifende Mustererkennung. Wir verwalten Meta neben Google Ads, TikTok, LinkedIn und Pinterest f&uuml;r Kunden aus verschiedenen Branchen. Ver&auml;nderungen in Metas Algorithmus sehen wir im Portfolio fr&uuml;her als jede einzelne Marke.</p>
-      <p>Unsere <a href="/de/services/paid-social/">Paid-Social-Leistung</a> deckt Meta, LinkedIn, TikTok und Pinterest ab. Ausgew&auml;hlte Ergebnisse mit echten Zahlen finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
+      <p>Für die meisten Unternehmen mit 1.500–25.000 €/Monat Meta-Budget liefert eine Agentur bessere Ergebnisse als die Alternativen. Die Arithmetik ist eindeutig: Account-Struktur, Creative-Strategie, Audience-Architektur, Attribution-Setup — das einzeln einzustellen kostet mehr als ein Retainer.</p>
+      <p>Agenturen bringen auch plattformübergreifende Mustererkennung. Wir verwalten Meta neben Google Ads, TikTok, LinkedIn und Pinterest für Kunden aus verschiedenen Branchen. Veränderungen in Metas Algorithmus sehen wir im Portfolio früher als jede einzelne Marke.</p>
+      <p>Unsere <a href="/de/services/paid-social/">Paid-Social-Leistung</a> deckt Meta, LinkedIn, TikTok und Pinterest ab. Ausgewählte Ergebnisse mit echten Zahlen finden Sie in unseren <a href="/de/cases/">Referenzen</a>.</p>
 
       <h2 id="finca-es-pinar">Finca Es Pinar: ein echter Wechsel</h2>
-      <p>Finca Es Pinar ist ein Boutique-Landhotel in Calvi&agrave;, Mallorca. Elf Zimmer, starke Stammgastbasis, saisonale Spitzen in Mai&ndash;Juni und September&ndash;Oktober. Als sie Anfang 2026 zu uns kamen, hatten sie 18 Monate lang Meta Ads intern gemanagt &mdash; durch eine Teilzeit-Koordinatorin, die gleichzeitig Social Media und Newsletter betreute.</p>
-      <p>Die Kampagnen liefen. Die Ergebnisse waren m&auml;&szlig;ig: ROAS 2,1&times; bei 2.400 &euro; monatlichem Budget, rund 68 &euro; pro Buchungs-Lead. Die besten Direktbuchungsmonate h&auml;ngten trotzdem noch vom OTA-Traffic ab.</p>
-      <p>Die Probleme waren struktureller Natur: Zielgruppen zu breit und nie gek&uuml;hlt, Creative aus Instagram-Posts recycelt statt f&uuml;r Conversion gebaut, Attribution mit Doppelz&auml;hlung OTA-gest&uuml;tzter Conversions durch einen falsch konfigurierten Pixel. Keine systematische Creative-Rotation, keine Frequency Caps, kein Retargeting-Trichter jenseits einer generischen Website-Besucher-Zielgruppe.</p>
+      <p>Finca Es Pinar ist ein Boutique-Landhotel in Calvià, Mallorca. Elf Zimmer, starke Stammgastbasis, saisonale Spitzen in Mai–Juni und September–Oktober. Als sie Anfang 2026 zu uns kamen, hatten sie 18 Monate lang Meta Ads intern gemanagt — durch eine Teilzeit-Koordinatorin, die gleichzeitig Social Media und Newsletter betreute.</p>
+      <p>Die Kampagnen liefen. Die Ergebnisse waren mäßig: ROAS 2,1× bei 2.400 € monatlichem Budget, rund 68 € pro Buchungs-Lead. Die besten Direktbuchungsmonate hängten trotzdem noch vom OTA-Traffic ab.</p>
+      <p>Die Probleme waren struktureller Natur: Zielgruppen zu breit und nie gekühlt, Creative aus Instagram-Posts recycelt statt für Conversion gebaut, Attribution mit Doppelzählung OTA-gestützter Conversions durch einen falsch konfigurierten Pixel. Keine systematische Creative-Rotation, keine Frequency Caps, kein Retargeting-Trichter jenseits einer generischen Website-Besucher-Zielgruppe.</p>
 
       <div style={{ overflowX: 'auto', margin: '24px 0' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
@@ -3870,20 +3870,20 @@ export const de = {
         </table>
       </div>
 
-      <p>Das Budget blieb unver&auml;ndert. Was sich &auml;nderte: Zielgruppensegmentierung nach Lead-Quelle und Geografie, Conversion-fokussiertes Creative von Grund auf neu, Frequency Capping pro Funnel-Stufe und eine Retargeting-Sequenz, die die Botschaft an den Buchungsfortschritt der G&auml;ste anpasste. Die Attribution wurde &uuml;ber die Meta Conversions API, direkt verbunden mit dem Property-Management-System, korrigiert.</p>
+      <p>Das Budget blieb unverändert. Was sich änderte: Zielgruppensegmentierung nach Lead-Quelle und Geografie, Conversion-fokussiertes Creative von Grund auf neu, Frequency Capping pro Funnel-Stufe und eine Retargeting-Sequenz, die die Botschaft an den Buchungsfortschritt der Gäste anpasste. Die Attribution wurde über die Meta Conversions API, direkt verbunden mit dem Property-Management-System, korrigiert.</p>
 
       <h2 id="what-to-ask">Sechs Fragen vor der Entscheidung</h2>
       <ol>
-        <li><strong>Wie hoch ist Ihr monatliches Ad-Budget?</strong> Unter 1.500 &euro;: Selbstverwaltung oder Freelancer. 1.500&ndash;25.000 &euro;: Agentur-Wirtschaftlichkeit greift klar. &Uuml;ber 50.000 &euro;: In-House beginnt Sinn zu ergeben.</li>
+        <li><strong>Wie hoch ist Ihr monatliches Ad-Budget?</strong> Unter 1.500 €: Selbstverwaltung oder Freelancer. 1.500–25.000 €: Agentur-Wirtschaftlichkeit greift klar. Über 50.000 €: In-House beginnt Sinn zu ergeben.</li>
         <li><strong>Haben Sie intern jemanden, der Creative briefen kann?</strong> Strategie liefert die Agentur. Creative-Briefing erfordert Markenwissen, das im Unternehmen sitzt.</li>
-        <li><strong>Wie ist Ihr Attribution-Setup?</strong> Wenn Sie nicht wissen, ob Ihr ROAS View-Through oder Click-Through misst, sind Ihre aktuellen Zahlen m&ouml;glicherweise unzuverl&auml;ssig. Zuerst Attribution reparieren, dann Modelle vergleichen.</li>
-        <li><strong>Sind Sie auf mehreren Paid-Kan&auml;len aktiv?</strong> Wenn ja, l&ouml;st eine Mehrkanal-Agentur die Koordination und Budget-Allokation besser als parallele In-House-Spezialisten in Silos.</li>
-        <li><strong>Was kostet eine Fehlbesetzung?</strong> Eine falsche In-House-Stelle kostet 6&ndash;12 Monatsgeh&auml;lter plus Recruiting-Fees &mdash; typischerweise 40.000&ndash;70.000 &euro; Risiko. Das geh&ouml;rt ehrlich in den Vergleich.</li>
+        <li><strong>Wie ist Ihr Attribution-Setup?</strong> Wenn Sie nicht wissen, ob Ihr ROAS View-Through oder Click-Through misst, sind Ihre aktuellen Zahlen möglicherweise unzuverlässig. Zuerst Attribution reparieren, dann Modelle vergleichen.</li>
+        <li><strong>Sind Sie auf mehreren Paid-Kanälen aktiv?</strong> Wenn ja, löst eine Mehrkanal-Agentur die Koordination und Budget-Allokation besser als parallele In-House-Spezialisten in Silos.</li>
+        <li><strong>Was kostet eine Fehlbesetzung?</strong> Eine falsche In-House-Stelle kostet 6–12 Monatsgehälter plus Recruiting-Fees — typischerweise 40.000–70.000 € Risiko. Das gehört ehrlich in den Vergleich.</li>
         <li><strong>Sind Sie ein Saisonbetrieb?</strong> Hotellerie, Tourismus und Events brauchen schnelle Budget-Skalierung. Agenturen skalieren leichter als Headcount.</li>
       </ol>
 
       <h2>Haben Sie Fragen dazu?</h2>
-      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=meta-ads-agency-vs-in-house">schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+      <p>Falls das auf Ihr Unternehmen zutrifft, <a href="/de/contact/?topic=meta-ads-agency-vs-in-house">schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
     </>
   ),
 },
@@ -3923,23 +3923,23 @@ export const de = {
       prose: (
         <>
           <p>Der Markt für KI-Sichtbarkeits-Tools hat ein spezifisches Problem: Er entwickelt sich schnell genug, dass die meisten Käufer noch nicht wissen, welche Fragen sie stellen sollen. Anbieter wissen das, und manche nutzen es aus.</p>
-          <p>Ich habe die letzten Monate damit verbracht, diese Plattformen zu testen &mdash; nicht Demo-Calls anzuschauen, sondern sie tatsächlich auf Kundenkonten laufen zu lassen, zu prüfen, ob die Zahlen stimmen, und Fragen zu stellen, die in Verkaufsgesprächen nicht auftauchen. Das sind meine Erkenntnisse.</p>
+          <p>Ich habe die letzten Monate damit verbracht, diese Plattformen zu testen — nicht Demo-Calls anzuschauen, sondern sie tatsächlich auf Kundenkonten laufen zu lassen, zu prüfen, ob die Zahlen stimmen, und Fragen zu stellen, die in Verkaufsgesprächen nicht auftauchen. Das sind meine Erkenntnisse.</p>
           <p>Sie wollen gerade eine kostenlose Testphase starten? Lesen Sie vorher, <a href="/de/blog/ki-sichtbarkeits-tool-testen/">wie Sie ein KI-Sichtbarkeits-Tool in 7 oder 14 Tagen richtig testen</a>, damit die Testphase Ihre Frage beantwortet.</p>
 
           <h2 id="metering-problem">Das Abrechnungsproblem, das kein Anbieter bewirbt</h2>
-          <p>Bevor Sie Features vergleichen, verstehen Sie, wie jedes Tool abrechnet. Das Preismodell bestimmt, was Sie sich leisten können zu tracken &mdash; und das bestimmt, was Sie tatsächlich über Ihre KI-Suchpräsenz wissen.</p>
+          <p>Bevor Sie Features vergleichen, verstehen Sie, wie jedes Tool abrechnet. Das Preismodell bestimmt, was Sie sich leisten können zu tracken — und das bestimmt, was Sie tatsächlich über Ihre KI-Suchpräsenz wissen.</p>
           <p>Drei Modelle dominieren den Markt.</p>
           <p><strong>Prompt-basierte Abrechnung.</strong> Sie kaufen ein Prompt-Kontingent. 50 auf Einsteigerniveau, vielleicht 150 im nächsten Tier, 350 wenn Sie bereit sind, dafür zu zahlen. Jede Anfrage, die Sie monitoren möchten, verbraucht einen Prompt. Wollen Sie mehr kaufreisebezogene Fragen tracken? Mehr Prompts. Wollen Sie die Liste aktualisieren, wenn sich das KI-Suchverhalten ändert? Sie schöpfen aus demselben Kontingent.</p>
-          <p>Die praktische Konsequenz: Sie beginnen, Ihr eigenes Tracking zu rationieren. Sie wählen 50 Prompts und hoffen, dass es die richtigen sind. Sie lassen die Long-Tail-Anfragen weg. Sie aktualisieren die Liste nicht, wenn sich etwas am Markt verändert. Am Ende haben Sie ein ordentliches Dashboard, das widerspiegelt, was Sie sich leisten konnten zu tracken &mdash; nicht das, was tatsächlich passiert.</p>
-          <p><strong>Engine-basierte Abrechnung.</strong> Viele Tools inkludieren 3&ndash;4 KI-Engines im Basispaket und berechnen den Rest extra. Claude kostet oft Aufpreis. Gemini ist möglicherweise gesperrt. Copilot ist manchmal in Standard-Plänen gar nicht verfügbar.</p>
-          <p>OtterlyAI berechnet je nach Plan $29&ndash;$439 extra pro Monat für Claude-Tracking. Peec AI gibt Ihnen drei der sechs unterstützten Engines pro Plan &mdash; jede weitere Engine kostet $30&ndash;$140 extra pro Monat on top. Wenn Sie einen Listenpreis sehen, müssen Sie erst die Engine-Rechnung aufmachen, bevor Sie ihn akzeptieren.</p>
-          <p><strong>Abrechnung pro Domain oder Marke.</strong> Semrush&rsquo;s AI Visibility Toolkit berechnet $99 pro Domain und Monat. Transparent und planbar bei einer Marke; brutal, wenn Sie das über eine Agentur-Kundenliste multiplizieren.</p>
+          <p>Die praktische Konsequenz: Sie beginnen, Ihr eigenes Tracking zu rationieren. Sie wählen 50 Prompts und hoffen, dass es die richtigen sind. Sie lassen die Long-Tail-Anfragen weg. Sie aktualisieren die Liste nicht, wenn sich etwas am Markt verändert. Am Ende haben Sie ein ordentliches Dashboard, das widerspiegelt, was Sie sich leisten konnten zu tracken — nicht das, was tatsächlich passiert.</p>
+          <p><strong>Engine-basierte Abrechnung.</strong> Viele Tools inkludieren 3–4 KI-Engines im Basispaket und berechnen den Rest extra. Claude kostet oft Aufpreis. Gemini ist möglicherweise gesperrt. Copilot ist manchmal in Standard-Plänen gar nicht verfügbar.</p>
+          <p>OtterlyAI berechnet je nach Plan $29–$439 extra pro Monat für Claude-Tracking. Peec AI gibt Ihnen drei der sechs unterstützten Engines pro Plan — jede weitere Engine kostet $30–$140 extra pro Monat on top. Wenn Sie einen Listenpreis sehen, müssen Sie erst die Engine-Rechnung aufmachen, bevor Sie ihn akzeptieren.</p>
+          <p><strong>Abrechnung pro Domain oder Marke.</strong> Semrush’s AI Visibility Toolkit berechnet $99 pro Domain und Monat. Transparent und planbar bei einer Marke; brutal, wenn Sie das über eine Agentur-Kundenliste multiplizieren.</p>
 
           <h2 id="byok">Was BYOK wirklich ändert</h2>
           <p>CrunchJunkie geht die ganze Preisfrage anders an. Statt API-Aufrufe in ein Prompt-Kontingent zu verpacken, teilt es die Rechnung in zwei Teile: ein Abonnement auf Basis der Anzahl getrackter Marken, und die Scans. Für die Scans gibt es zwei Wege. Mit Managed AI führt CrunchJunkie sie über eigene Konten aus und rechnet sie als eigene Position ab. Mit eigenen API-Keys (BYOK) gehen Ihre Anfragen direkt an OpenAI, Google, Anthropic und die anderen Anbieter, und Sie zahlen diese zu Einkaufspreisen.</p>
-          <p>Das Ergebnis: kein Prompt-Limit. Alle zehn Engines &mdash; ChatGPT, Gemini, <a href="/de/blog/perplexity-visibility/">Perplexity</a>, Claude, Google AI Overviews, Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek &mdash; sind in jedem Plan ab der untersten Stufe enthalten. Keine Engine-Add-ons.</p>
+          <p>Das Ergebnis: kein Prompt-Limit. Alle zehn Engines — ChatGPT, Gemini, <a href="/de/blog/perplexity-visibility/">Perplexity</a>, Claude, Google AI Overviews, Google AI Mode, Microsoft Copilot, Grok, Meta AI und DeepSeek — sind in jedem Plan ab der untersten Stufe enthalten. Keine Engine-Add-ons.</p>
           <p>Das verändert die Anreizstruktur konkret. Mit einem Prompt-Limit haben Sie einen Grund, weniger Anfragen zu tracken als Sie sollten. Ohne Limit tracken Sie, was tatsächlich sinnvoll ist.</p>
-          <p>So sehen die Jahreskosten bei einer konsistenten Konfiguration &mdash; 50 Prompts pro Marke, 5 Engines, wöchentliches Scannen, Jahresabrechnung &mdash; für Tools mit öffentlichen Preisangaben aus:</p>
+          <p>So sehen die Jahreskosten bei einer konsistenten Konfiguration — 50 Prompts pro Marke, 5 Engines, wöchentliches Scannen, Jahresabrechnung — für Tools mit öffentlichen Preisangaben aus:</p>
 
           <div style={{ overflowX: 'auto', margin: '24px 0 8px' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
@@ -3978,74 +3978,74 @@ export const de = {
           <div style={{ fontSize: 12, color: '#949494', lineHeight: 1.75, marginBottom: 24, borderTop: '1px solid #2d2d2d', paddingTop: 16 }}>
             <p style={{ margin: '0 0 12px', color: '#f6f4ef' }}>Diese Zahlen sind eine Schätzung vom August 2026 zu den damaligen Planpreisen. Die CrunchJunkie-Pläne sind seitdem teurer geworden (aktuelle Preise weiter unten), und auch die Preise der Mitbewerber können sich geändert haben.</p>
             <p style={{ margin: '0 0 8px', color: '#b4b4b4', fontWeight: 500 }}>So lesen Sie diese Tabelle</p>
-            <p style={{ margin: '0 0 6px' }}>Jedes Tool ist bei identischer Konfiguration bewertet, damit die Zahlen direkt vergleichbar sind: <strong style={{ color: '#f6f4ef' }}>50 Prompts pro Marke, 5 KI-Engines, wöchentliches Scannen, Jahresabrechnung</strong>. Nur die Plankosten bei dieser genauen Konfiguration werden gezeigt &mdash; kein Rosinenpicken bei günstigeren Tiers, die die Anforderungen nicht erfüllen würden.</p>
-            <p style={{ margin: '0 0 6px' }}>CrunchJunkies Zahl ist das Plattform-Abonnement <em>plus</em> geschätzte BYOK-API-Kosten (was Sie OpenAI, Google, Anthropic usw. direkt zahlen). Die Schätzung ist konservativ &mdash; die tatsächlichen API-Kosten bei 50 Prompts/Woche sind typischerweise niedriger, und Sie sehen genau, was Sie ausgeben, weil Sie die Anbieter direkt zu Einkaufspreisen ohne Aufschlag zahlen.</p>
-            <p style={{ margin: '0 0 12px' }}>Ein Strich (&mdash;) bedeutet, dass kein Self-Serve-Plan diese Konfiguration abdeckt &mdash; Sie bräuchten ein Custom-Enterprise-Angebot.</p>
-            <p style={{ margin: '0 0 4px', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>* Scrunch-Preise ändern sich häufig; Angabe vom August 2026 &mdash; vor dem Zitieren auf scrunch.com prüfen.</p>
-            <p style={{ margin: '0 0 4px', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>&dagger; Ahrefs: Basisplan ($129/Mo.) + Brand-Radar-Add-on mit allen Engines ($699/Mo.). Das enthaltene Brand-Radar-Prompt-Kontingent umfasst nur 5&ndash;20 Prompts &mdash; das Add-on ist erforderlich, um 50+ zu tracken.</p>
-            <p style={{ margin: '0 0 4px', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>&Dagger; GEOly: 5-Engine-Abdeckung erfordert den $999/Mo.-Tier; max. 5 Marken. 10-Marken-Konfiguration nicht im Self-Serve-Plan verfügbar.</p>
-            <p style={{ margin: 0, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>Mitbewerberpreise von öffentlichen Preisseiten verifiziert, wo zugänglich; andernfalls aus sekundären Quellen. Preise ändern sich häufig &mdash; vor dem Abschluss prüfen.</p>
+            <p style={{ margin: '0 0 6px' }}>Jedes Tool ist bei identischer Konfiguration bewertet, damit die Zahlen direkt vergleichbar sind: <strong style={{ color: '#f6f4ef' }}>50 Prompts pro Marke, 5 KI-Engines, wöchentliches Scannen, Jahresabrechnung</strong>. Nur die Plankosten bei dieser genauen Konfiguration werden gezeigt — kein Rosinenpicken bei günstigeren Tiers, die die Anforderungen nicht erfüllen würden.</p>
+            <p style={{ margin: '0 0 6px' }}>CrunchJunkies Zahl ist das Plattform-Abonnement <em>plus</em> geschätzte BYOK-API-Kosten (was Sie OpenAI, Google, Anthropic usw. direkt zahlen). Die Schätzung ist konservativ — die tatsächlichen API-Kosten bei 50 Prompts/Woche sind typischerweise niedriger, und Sie sehen genau, was Sie ausgeben, weil Sie die Anbieter direkt zu Einkaufspreisen ohne Aufschlag zahlen.</p>
+            <p style={{ margin: '0 0 12px' }}>Ein Strich (—) bedeutet, dass kein Self-Serve-Plan diese Konfiguration abdeckt — Sie bräuchten ein Custom-Enterprise-Angebot.</p>
+            <p style={{ margin: '0 0 4px', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>* Scrunch-Preise ändern sich häufig; Angabe vom August 2026 — vor dem Zitieren auf scrunch.com prüfen.</p>
+            <p style={{ margin: '0 0 4px', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>† Ahrefs: Basisplan ($129/Mo.) + Brand-Radar-Add-on mit allen Engines ($699/Mo.). Das enthaltene Brand-Radar-Prompt-Kontingent umfasst nur 5–20 Prompts — das Add-on ist erforderlich, um 50+ zu tracken.</p>
+            <p style={{ margin: '0 0 4px', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>‡ GEOly: 5-Engine-Abdeckung erfordert den $999/Mo.-Tier; max. 5 Marken. 10-Marken-Konfiguration nicht im Self-Serve-Plan verfügbar.</p>
+            <p style={{ margin: 0, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.5px' }}>Mitbewerberpreise von öffentlichen Preisseiten verifiziert, wo zugänglich; andernfalls aus sekundären Quellen. Preise ändern sich häufig — vor dem Abschluss prüfen.</p>
           </div>
 
-          <p>Ein ehrlicher Vorbehalt, den diese Tabelle nicht verstecken sollte: <strong>LLM Pulse ist bei einer Marke günstiger</strong> (&sim;$529/Jahr vs. CrunchJunkies &sim;$601 in der Schätzung vom August). Wenn Sie ein kleines Programm betreiben, keine Multi-Engine-Abdeckung brauchen und mit einem Prompt-Limit leben können, ist es neben CrunchJunkie einen Blick wert. LLM Pulse setzt Prompt-Limits und behandelt Copilot und Claude als kostenpflichtige Add-ons &mdash; bei einer Marke mit begrenzten Prompts und wenigen Engines beißen diese Einschränkungen möglicherweise nicht.</p>
+          <p>Ein ehrlicher Vorbehalt, den diese Tabelle nicht verstecken sollte: <strong>LLM Pulse ist bei einer Marke günstiger</strong> (∼$529/Jahr vs. CrunchJunkies ∼$601 in der Schätzung vom August). Wenn Sie ein kleines Programm betreiben, keine Multi-Engine-Abdeckung brauchen und mit einem Prompt-Limit leben können, ist es neben CrunchJunkie einen Blick wert. LLM Pulse setzt Prompt-Limits und behandelt Copilot und Claude als kostenpflichtige Add-ons — bei einer Marke mit begrenzten Prompts und wenigen Engines beißen diese Einschränkungen möglicherweise nicht.</p>
           <p>Ab fünf Marken dreht sich die Rechnung um. Ab zehn Marken kann Peec AI die Konfiguration nicht einmal ohne Custom-Enterprise-Gespräch anbieten. Semrush läuft bei $19.000+ pro Jahr, bevor das erforderliche Basis-Abonnement hinzukommt.</p>
-          <p>Aktuelle CrunchJunkie-Pläne (EUR zzgl. MwSt., Jahresabrechnung): <strong>Solo &euro;12/Monat</strong> (1 Marke) &middot; <strong>Starter &euro;49/Monat</strong> (5 Marken) &middot; <strong>Pro &euro;124/Monat</strong> (20 Marken) &middot; <strong>Agency &euro;186/Monat</strong> (40 Marken). Bei monatlicher Abrechnung: &euro;14 / &euro;59 / &euro;149 / &euro;224. Die Scans kommen dazu, über Managed AI oder über eigene API-Keys zu Einkaufspreisen.</p>
+          <p>Aktuelle CrunchJunkie-Pläne (EUR zzgl. MwSt., Jahresabrechnung): <strong>Solo €12/Monat</strong> (1 Marke) · <strong>Starter €49/Monat</strong> (5 Marken) · <strong>Pro €124/Monat</strong> (20 Marken) · <strong>Agency €186/Monat</strong> (40 Marken). Bei monatlicher Abrechnung: €14 / €59 / €149 / €224. Die Scans kommen dazu, über Managed AI oder über eigene API-Keys zu Einkaufspreisen.</p>
 
           <h2 id="sample-sizes">Warum Sichtbarkeits-Prozentsätze ohne Stichprobengrößen lügen</h2>
           <p>Das Problem mit KI-Antwortsystemen, das die meisten Sichtbarkeits-Dashboards still übergehen: Sie sind nicht-deterministisch.</p>
-          <p>Führen Sie denselben Prompt zweimal in ChatGPT aus, mit demselben Account, fünf Minuten auseinander. Sie können unterschiedliche Marken in der Antwort, unterschiedliches Framing, unterschiedliche Quellenlisten erhalten. <a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener noreferrer">Eine SparkToro-Studie</a> fand weniger als 1&thinsp;% Überschneidung zwischen ChatGPT und Google AI, die in zwei separaten Antworten auf dieselbe Anfrage dieselbe Markenliste nannten.</p>
-          <p>Das ist kein Randfall. So funktionieren diese Systeme &mdash; sie samplen aus Wahrscheinlichkeitsverteilungen, aktualisieren sich kontinuierlich, personalisieren basierend auf Kontext. Jede KI-Sichtbarkeitszahl, die Sie sehen, basiert auf einer Stichprobe von Antworten, nicht einer vollständigen Erhebung.</p>
-          <p>Wenn ein Tool Ihnen &bdquo;34&thinsp;% Sichtbarkeit&ldquo; zeigt &mdash; was bedeutet das genau? Haben sie den Prompt einmal ausgeführt? Dreimal? Zwanzig Mal? Ist 34&thinsp;% eine stabile Messung mit schmalem Fehlerbereich, oder ein einzelner Datenpunkt, der überall zwischen 10&thinsp;% und 60&thinsp;% hätte landen können?</p>
+          <p>Führen Sie denselben Prompt zweimal in ChatGPT aus, mit demselben Account, fünf Minuten auseinander. Sie können unterschiedliche Marken in der Antwort, unterschiedliches Framing, unterschiedliche Quellenlisten erhalten. <a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener noreferrer">Eine SparkToro-Studie</a> fand weniger als 1 % Überschneidung zwischen ChatGPT und Google AI, die in zwei separaten Antworten auf dieselbe Anfrage dieselbe Markenliste nannten.</p>
+          <p>Das ist kein Randfall. So funktionieren diese Systeme — sie samplen aus Wahrscheinlichkeitsverteilungen, aktualisieren sich kontinuierlich, personalisieren basierend auf Kontext. Jede KI-Sichtbarkeitszahl, die Sie sehen, basiert auf einer Stichprobe von Antworten, nicht einer vollständigen Erhebung.</p>
+          <p>Wenn ein Tool Ihnen „34 % Sichtbarkeit“ zeigt — was bedeutet das genau? Haben sie den Prompt einmal ausgeführt? Dreimal? Zwanzig Mal? Ist 34 % eine stabile Messung mit schmalem Fehlerbereich, oder ein einzelner Datenpunkt, der überall zwischen 10 % und 60 % hätte landen können?</p>
           <p>Die meisten Tools sagen es Ihnen nicht. Sie zeigen die Zahl.</p>
           <p>CrunchJunkie führt jeden Prompt mehrfach aus und zeigt Stichprobengröße und Fehlerbereich neben jeder Sichtbarkeitszahl. Die Produktphilosophie ist explizit: Eine einzelne KI-Antwort ist eine Stichprobe, kein Trend. Jede Metrikänderung wird gegen ihren Fehlerbereich abgewogen, bevor sie als handlungsrelevante Bewegung gilt.</p>
           <p>Das spielt für Agenturen die größte Rolle. Wenn Sie einem Kunden KI-Sichtbarkeit berichten und die Zahl um vier Punkte fällt, müssen Sie wissen, ob das ein echtes Signal ist oder Rauschen. Ohne Stichprobengröße und Fehlerbereiche zeigen Sie einem Kunden ein Diagramm, das möglicherweise nichts bedeutet. Mit ihnen können Sie mit Gewissheit sagen, ob sich wirklich etwas bewegt hat.</p>
 
           <h2 id="follow-up-survival">Eine Metrik, die kein anderes Tool erfasst: Follow-up Survival</h2>
           <p>Überlegen Sie, wie Menschen KI tatsächlich für kommerzielle Entscheidungen nutzen.</p>
-          <p>Jemand fragt ChatGPT: <em>&bdquo;Was sind die besten Projektmanagement-Tools für verteilte Teams?&ldquo;</em> Ihre Marke erscheint. Sichtbarkeit: erfasst. Gewonnen.</p>
-          <p>Aber die Unterhaltung geht weiter. Die Nachfrage: <em>&bdquo;Welches davon eignet sich am besten für ein Team unter fünfzehn Personen, das nicht pro Nutzer zahlen möchte?&ldquo;</em></p>
+          <p>Jemand fragt ChatGPT: <em>„Was sind die besten Projektmanagement-Tools für verteilte Teams?“</em> Ihre Marke erscheint. Sichtbarkeit: erfasst. Gewonnen.</p>
+          <p>Aber die Unterhaltung geht weiter. Die Nachfrage: <em>„Welches davon eignet sich am besten für ein Team unter fünfzehn Personen, das nicht pro Nutzer zahlen möchte?“</em></p>
           <p>Ihre Marke verschwindet.</p>
-          <p>Sie haben die breite Discovery-Anfrage gewonnen und verloren, sobald eine echte Einschränkung angewendet wurde. Das Standard-Sichtbarkeits-Dashboard hat das nie erfasst &mdash; es hat Turn&nbsp;1 gemessen und aufgehört.</p>
-          <p>CrunchJunkie nennt das <strong>Follow-up Survival</strong>: eine Multi-Turn-Metrik, die misst, ob eine Empfehlung standhält, wenn ein Käufer seine Frage in derselben Unterhaltung eingrenzt. Die Plattform führt den Discovery-Prompt aus, erfasst, welche Marken erscheinen (Turn&nbsp;1), sendet eine konfigurierte Folgefrage in derselben Unterhaltung (Turn&nbsp;2) und misst, welche Marken die Verfeinerung überstehen.</p>
-          <p>Kein anderes Tool in der Kategorie produktisiert das. Es ist als Opt-in-Pilotfeature auf bezahlten Plänen verfügbar und kostet ungefähr doppelt so viel pro Prompt &mdash; weil es zwei Konversations-Turns statt eines benötigt.</p>
-          <p>Ein Design-Detail, das wichtig ist: Die Folgefrage wird pro Prompt konfiguriert, nicht generisch angewendet. Ein Narrower, der nach &bdquo;beste Projektmanagement-Tools für verteilte Teams?&ldquo; Sinn ergibt, ist nach &bdquo;beste Espressomaschinen unter &euro;200&ldquo; sinnlos. CrunchJunkie erfordert eine per-Prompt-Folgefrage, bietet einen KI-entworfenen Vorschlag zum Überprüfen und Bearbeiten an, und erfasst den genauen verwendeten Text bei jedem Run als Nachweis &mdash; damit Sie genau wissen, was gefragt wurde, und Ergebnisse über Zeit vergleichen können, weil die Frage konsistent bleibt.</p>
-          <p>Wenn Ihre Käufer Multi-Turn-KI-Unterhaltungen zur Recherche nutzen &mdash; und B2B-Käufer tun das zunehmend &mdash; ist das Überleben in Turn&nbsp;2 kommerziell aussagekräftiger als Sichtbarkeit in Turn&nbsp;1.</p>
+          <p>Sie haben die breite Discovery-Anfrage gewonnen und verloren, sobald eine echte Einschränkung angewendet wurde. Das Standard-Sichtbarkeits-Dashboard hat das nie erfasst — es hat Turn 1 gemessen und aufgehört.</p>
+          <p>CrunchJunkie nennt das <strong>Follow-up Survival</strong>: eine Multi-Turn-Metrik, die misst, ob eine Empfehlung standhält, wenn ein Käufer seine Frage in derselben Unterhaltung eingrenzt. Die Plattform führt den Discovery-Prompt aus, erfasst, welche Marken erscheinen (Turn 1), sendet eine konfigurierte Folgefrage in derselben Unterhaltung (Turn 2) und misst, welche Marken die Verfeinerung überstehen.</p>
+          <p>Kein anderes Tool in der Kategorie produktisiert das. Es ist als Opt-in-Pilotfeature auf bezahlten Plänen verfügbar und kostet ungefähr doppelt so viel pro Prompt — weil es zwei Konversations-Turns statt eines benötigt.</p>
+          <p>Ein Design-Detail, das wichtig ist: Die Folgefrage wird pro Prompt konfiguriert, nicht generisch angewendet. Ein Narrower, der nach „beste Projektmanagement-Tools für verteilte Teams?“ Sinn ergibt, ist nach „beste Espressomaschinen unter €200“ sinnlos. CrunchJunkie erfordert eine per-Prompt-Folgefrage, bietet einen KI-entworfenen Vorschlag zum Überprüfen und Bearbeiten an, und erfasst den genauen verwendeten Text bei jedem Run als Nachweis — damit Sie genau wissen, was gefragt wurde, und Ergebnisse über Zeit vergleichen können, weil die Frage konsistent bleibt.</p>
+          <p>Wenn Ihre Käufer Multi-Turn-KI-Unterhaltungen zur Recherche nutzen — und B2B-Käufer tun das zunehmend — ist das Überleben in Turn 2 kommerziell aussagekräftiger als Sichtbarkeit in Turn 1.</p>
 
           <h2 id="geo-audits">GEO-Audits: warum die Evidenzbasis zählt</h2>
-          <p>Jedes KI-Sichtbarkeits-Tool enthält etwas, das sich <a href="/de/blog/what-is-a-geo-audit/">GEO-Audit</a> nennt &mdash; eine Diagnose, wie bereit Ihre Website ist, von KI-Engines gecrawlt und zitiert zu werden. Die Qualität dieser Audits variiert enorm, aus einem Grund, der erst offensichtlich wird, wenn man genauer hinsieht.</p>
-          <p>Die ehrliche Wahrheit zur KI-Suchoptimierung: Wir haben noch keine jahrzehntelange kontrollierte Evidenzbasis. Wir haben einige Peer-Review-Forschungen, veröffentlichte Dokumentationen von Crawler-Anbietern und viel &bdquo;das könnte helfen&ldquo;-Logik, die niemand tatsächlich gemessen hat. Die guten Audit-Tools sind explizit darüber, in welche Kategorie jeder ihrer Checks fällt. Die schlechten nicht.</p>
+          <p>Jedes KI-Sichtbarkeits-Tool enthält etwas, das sich <a href="/de/blog/what-is-a-geo-audit/">GEO-Audit</a> nennt — eine Diagnose, wie bereit Ihre Website ist, von KI-Engines gecrawlt und zitiert zu werden. Die Qualität dieser Audits variiert enorm, aus einem Grund, der erst offensichtlich wird, wenn man genauer hinsieht.</p>
+          <p>Die ehrliche Wahrheit zur KI-Suchoptimierung: Wir haben noch keine jahrzehntelange kontrollierte Evidenzbasis. Wir haben einige Peer-Review-Forschungen, veröffentlichte Dokumentationen von Crawler-Anbietern und viel „das könnte helfen“-Logik, die niemand tatsächlich gemessen hat. Die guten Audit-Tools sind explizit darüber, in welche Kategorie jeder ihrer Checks fällt. Die schlechten nicht.</p>
           <p>CrunchJunkie strukturiert seinen Audit um eine formale Evidenzleiter:</p>
           <ul>
-            <li><strong>Research</strong> &mdash; durch Peer-Review-Messung von Zitatraten-Effekten belegt</li>
-            <li><strong>Documented</strong> &mdash; veröffentlichtes Plattformverhalten der Crawler-Anbieter selbst</li>
-            <li><strong>Convention</strong> &mdash; entstehende Praxis, noch nicht belegt als von KI-Engines konsumiert</li>
-            <li><strong>Heuristic</strong> &mdash; sinnvoller Proxy, kein direkter Nachweis</li>
+            <li><strong>Research</strong> — durch Peer-Review-Messung von Zitatraten-Effekten belegt</li>
+            <li><strong>Documented</strong> — veröffentlichtes Plattformverhalten der Crawler-Anbieter selbst</li>
+            <li><strong>Convention</strong> — entstehende Praxis, noch nicht belegt als von KI-Engines konsumiert</li>
+            <li><strong>Heuristic</strong> — sinnvoller Proxy, kein direkter Nachweis</li>
           </ul>
           <p>Die Gewichtung jedes Checks im Gesamtscore skaliert mit seinem Evidenzlevel. Heuristiken können eine Kategorie nicht dominieren. Convention-basierte Checks tragen bewusst geringere Gewichtung.</p>
-          <p>Ein konkretes Beispiel: llms.txt. Das war ein stark gehyptes Thema. CrunchJunkie gibt ihm eine Gewichtung von 5 von 100 im Gesamtscore &mdash; bewusst niedrig. Die quartalsweise Forschungsüberprüfung ergab, dass etwa 97&thinsp;% der veröffentlichten llms.txt-Dateien null Crawler-Anfragen erhalten, und Claude Code ist der einzige bestätigte reale Leser des Standards im Maßstab. <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">Googles eigene Leitlinien</a>, aktualisiert im August 2026, stellen explizit fest, dass Google Search llms.txt ignoriert.</p>
+          <p>Ein konkretes Beispiel: llms.txt. Das war ein stark gehyptes Thema. CrunchJunkie gibt ihm eine Gewichtung von 5 von 100 im Gesamtscore — bewusst niedrig. Die quartalsweise Forschungsüberprüfung ergab, dass etwa 97 % der veröffentlichten llms.txt-Dateien null Crawler-Anfragen erhalten, und Claude Code ist der einzige bestätigte reale Leser des Standards im Maßstab. <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">Googles eigene Leitlinien</a>, aktualisiert im August 2026, stellen explizit fest, dass Google Search llms.txt ignoriert.</p>
           <p>Ein Audit-Tool, das llms.txt mit 15 oder 20 Punkten bewertet, sagt Ihnen, dass es mehr bedeutet als die Evidenz stützt. Das bläht Ihren Score auf für etwas, das Ihnen wahrscheinlich noch nicht hilft, und begräbt die Checks, die tatsächlich relevant sind.</p>
-          <p>Auf der Inhaltsseite werden die Checks mit echtem Gewicht durch die <a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener noreferrer">KDD-2024-Studie &bdquo;GEO: Generative Engine Optimization&ldquo;</a> (Aggarwal et al., Princeton/IIT Delhi) gestützt, die tatsächliche Zitatraten-Effekte gemessen hat. Zitate im Content verbesserten Zitatraten um 27,8&thinsp;%. Belegte Statistiken: +25,9&thinsp;%. Autoritative externe Zitate: +24,9&thinsp;%.</p>
-          <p>Der Audit umfasst fünf Kategorien &mdash; Crawler-Zugang (Gewichtung 30), Content-Zugänglichkeit (30), strukturierte Daten (20), technische SEO-Hygiene (15) und llms.txt (5) &mdash; und erzeugt einen 0&ndash;100-Gesamtscore. Diagnostisch, keine Garantie, und ehrlich darüber, was er nicht weiß.</p>
+          <p>Auf der Inhaltsseite werden die Checks mit echtem Gewicht durch die <a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener noreferrer">KDD-2024-Studie „GEO: Generative Engine Optimization“</a> (Aggarwal et al., Princeton/IIT Delhi) gestützt, die tatsächliche Zitatraten-Effekte gemessen hat. Zitate im Content verbesserten Zitatraten um 27,8 %. Belegte Statistiken: +25,9 %. Autoritative externe Zitate: +24,9 %.</p>
+          <p>Der Audit umfasst fünf Kategorien — Crawler-Zugang (Gewichtung 30), Content-Zugänglichkeit (30), strukturierte Daten (20), technische SEO-Hygiene (15) und llms.txt (5) — und erzeugt einen 0–100-Gesamtscore. Diagnostisch, keine Garantie, und ehrlich darüber, was er nicht weiß.</p>
 
           <h2 id="off-site-citations">Eigene Off-Site-Zitationen</h2>
           <p>Wenn eine KI-Engine Ihre Marke zitiert, zieht sie oft aus Inhalten, die außerhalb Ihrer Hauptdomain leben: einem YouTube-Kanal, einer LinkedIn-Unternehmensseite, einem Substack-Beitrag, einem Reddit-Thread, an dem Sie teilnehmen.</p>
-          <p>&bdquo;Brand Radar&ldquo;-Tools aus dem traditionellen SEO lösen das per Web-Index-Matching &mdash; sie crawlen das offene Web und suchen nach Ihrem Markennamen. Das ist breite Abdeckung, aber rauschig: Sie krediten Ihnen Erwähnungen, die Sie nicht kontrollieren, Inhalte, die andere über Sie geschrieben haben, und Markennamen-Verwechslungen.</p>
-          <p>CrunchJunkies Off-Site-Zitations-Tracking funktioniert umgekehrt. Sie deklarieren Ihre eigenen Kanäle &mdash; <code>youtube.com/@ihreMarke</code>, <code>linkedin.com/company/ihreMarke</code>, Ihr Substack, Ihr Medium-Handle. Die Plattform schreibt Ihnen eine Zitation nur zu, wenn sie auf einer URL liegt, die einem deklarierten Kanal entspricht, mit handle-präzisem Matching. Ein YouTube-Video eines anderen Erstellers mit Ihrem Markennamen im Titel zählt nicht.</p>
-          <p>Die Konsequenz ist eine wesentlich handlungsrelevantere Ansicht. Sie sehen exakt, welche Ihrer eigenen Kanäle KI-Engines für welche Themen verwenden, und wo Sie Lücken haben. Das lässt sich direkt in Content-Investitionsentscheidungen übersetzen: nicht &bdquo;bauen Sie eine LinkedIn-Präsenz auf&ldquo; (die haben Sie vielleicht schon und sie funktioniert), sondern &bdquo;stärken Sie Ihre YouTube-Abdeckung für diesen spezifischen Themencluster&ldquo;.</p>
+          <p>„Brand Radar“-Tools aus dem traditionellen SEO lösen das per Web-Index-Matching — sie crawlen das offene Web und suchen nach Ihrem Markennamen. Das ist breite Abdeckung, aber rauschig: Sie krediten Ihnen Erwähnungen, die Sie nicht kontrollieren, Inhalte, die andere über Sie geschrieben haben, und Markennamen-Verwechslungen.</p>
+          <p>CrunchJunkies Off-Site-Zitations-Tracking funktioniert umgekehrt. Sie deklarieren Ihre eigenen Kanäle — <code>youtube.com/@ihreMarke</code>, <code>linkedin.com/company/ihreMarke</code>, Ihr Substack, Ihr Medium-Handle. Die Plattform schreibt Ihnen eine Zitation nur zu, wenn sie auf einer URL liegt, die einem deklarierten Kanal entspricht, mit handle-präzisem Matching. Ein YouTube-Video eines anderen Erstellers mit Ihrem Markennamen im Titel zählt nicht.</p>
+          <p>Die Konsequenz ist eine wesentlich handlungsrelevantere Ansicht. Sie sehen exakt, welche Ihrer eigenen Kanäle KI-Engines für welche Themen verwenden, und wo Sie Lücken haben. Das lässt sich direkt in Content-Investitionsentscheidungen übersetzen: nicht „bauen Sie eine LinkedIn-Präsenz auf“ (die haben Sie vielleicht schon und sie funktioniert), sondern „stärken Sie Ihre YouTube-Abdeckung für diesen spezifischen Themencluster“.</p>
 
           <h2 id="cj-limits">Wann CrunchJunkie nicht die richtige Wahl ist</h2>
           <p>Ein Tool-Leitfaden, der das nicht sagt, ist ein Verkaufspitch.</p>
           <p><strong>Bei einer Marke mit knappem Budget:</strong> LLM Pulse unterbietet CrunchJunkie auf Einzelmarken-Niveau. Wenn Sie ein kleines Programm betreiben, keine Multi-Engine-Abdeckung brauchen und mit einem Prompt-Limit leben können, ist es neben CrunchJunkie einen Blick wert.</p>
-          <p><strong>Wenn Sie SEO und KI-Sichtbarkeit in einer Plattform benötigen:</strong> Semrush&rsquo;s AI Visibility Toolkit sitzt in einer vollständigen SEO-Suite &mdash; Keyword-Recherche, Backlink-Analyse, Rank-Tracking, Site-Audits. Wenn Ihr Team bereits in Semrush arbeitet und KI-Sichtbarkeit ohne ein separates Tool möchte, hat diese Integration echten Wert, auch zum höheren Per-Domain-Preis. CrunchJunkie macht kein traditionelles Rank-Tracking. Es ist zweckgebaut für KI-Sichtbarkeit.</p>
+          <p><strong>Wenn Sie SEO und KI-Sichtbarkeit in einer Plattform benötigen:</strong> Semrush’s AI Visibility Toolkit sitzt in einer vollständigen SEO-Suite — Keyword-Recherche, Backlink-Analyse, Rank-Tracking, Site-Audits. Wenn Ihr Team bereits in Semrush arbeitet und KI-Sichtbarkeit ohne ein separates Tool möchte, hat diese Integration echten Wert, auch zum höheren Per-Domain-Preis. CrunchJunkie macht kein traditionelles Rank-Tracking. Es ist zweckgebaut für KI-Sichtbarkeit.</p>
 
           <h2 id="summary">Das ehrliche Fazit</h2>
           <p>Die meisten KI-Sichtbarkeits-Tools 2026 wurden für den Einzelmarken-Fall entwickelt und passen ihre Preise und Architektur unbeholfen für Multi-Marken-Nutzung an. Engine-Gating und Prompt-Limits sind die Art, wie sie Kosten verwalten, die sie nicht transparent an Sie weitergeben können.</p>
           <p>CrunchJunkie wurde mit Multi-Marken-Tracking als First-Class-Case gebaut. Die Scans werden getrennt vom Abonnement abgerechnet, über Managed AI oder eigene Keys, also folgen Ihre Kosten dem, was Sie tatsächlich scannen. Kein Prompt-Rationieren, keine Engine-Add-ons, keine Kontakt-Sales-Mauer ab fünf Kunden.</p>
-          <p>Was es in der Praxis unterscheidet, hat weniger mit Feature-Listen zu tun und mehr mit intellektueller Ehrlichkeit: Follow-up Survival, weil Empfehlungsbeständigkeit unter Verfeinerung kommerziell wichtiger ist als Headline-Sichtbarkeit; Stichprobengrößen und Fehlerbereiche, weil KI-Antworten volatil sind; ein evidenzbasierter Audit, weil nicht alles, was Anbieter als &bdquo;GEO-Signal&ldquo; bezeichnen, tatsächlich gemessen wurde.</p>
-          <p>Das sind die Dinge, die bestimmen, ob Sie darauf eine Reporting-Praxis aufbauen können &mdash; und ob das, was Sie Kunden zeigen, etwas bedeutet.</p>
-          <p style={{ marginTop: 32, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6a6a6a' }}>Mitbewerberpreise und Kostentabelle verifiziert im August 2026. CrunchJunkie-Planpreise aktualisiert am 22. Oktober 2026 auf crunchjunkie.io/pricing. Mitbewerberpreise gegen öffentliche Preisseiten verifiziert, wo zugänglich; andernfalls aus sekundären Quellen. Preise in dieser Kategorie ändern sich häufig &mdash; vor dem Abschluss prüfen.</p>
-          <p>Möchten Sie wissen, wie Ihre Marke in der KI-Suche abschneidet? <a href="/de/contact/?topic=geo-audit">Schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
-          <p>Weiterlesen: <a href="/de/blog/what-is-a-geo-audit/">Was ist ein GEO-Audit?</a> &middot; <a href="/de/blog/perplexity-visibility/">Perplexity-Sichtbarkeit</a> &middot; <a href="/de/services/ai-visibility/">Unser KI-Sichtbarkeits-Service</a></p>
+          <p>Was es in der Praxis unterscheidet, hat weniger mit Feature-Listen zu tun und mehr mit intellektueller Ehrlichkeit: Follow-up Survival, weil Empfehlungsbeständigkeit unter Verfeinerung kommerziell wichtiger ist als Headline-Sichtbarkeit; Stichprobengrößen und Fehlerbereiche, weil KI-Antworten volatil sind; ein evidenzbasierter Audit, weil nicht alles, was Anbieter als „GEO-Signal“ bezeichnen, tatsächlich gemessen wurde.</p>
+          <p>Das sind die Dinge, die bestimmen, ob Sie darauf eine Reporting-Praxis aufbauen können — und ob das, was Sie Kunden zeigen, etwas bedeutet.</p>
+          <p style={{ marginTop: 32, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6a6a6a' }}>Mitbewerberpreise und Kostentabelle verifiziert im August 2026. CrunchJunkie-Planpreise aktualisiert am 22. Oktober 2026 auf crunchjunkie.io/pricing. Mitbewerberpreise gegen öffentliche Preisseiten verifiziert, wo zugänglich; andernfalls aus sekundären Quellen. Preise in dieser Kategorie ändern sich häufig — vor dem Abschluss prüfen.</p>
+          <p>Möchten Sie wissen, wie Ihre Marke in der KI-Suche abschneidet? <a href="/de/contact/?topic=geo-audit">Schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
+          <p>Weiterlesen: <a href="/de/blog/what-is-a-geo-audit/">Was ist ein GEO-Audit?</a> · <a href="/de/blog/perplexity-visibility/">Perplexity-Sichtbarkeit</a> · <a href="/de/services/ai-visibility/">Unser KI-Sichtbarkeits-Service</a></p>
         </>
       ),
     },
@@ -4076,39 +4076,39 @@ export const de = {
       ],
       prose: (
         <>
-          <p>Eine Suche nach <em>Rezept online einlösen</em> &mdash; letzte Woche. Zwei gesponserte Ergebnisse. Beides Online-Apotheken. Beide mit einer Zeile, die vor einem Monat noch nicht dort stand: <strong>„KI-Offenlegung: Anzeige wurde mit KI erstellt oder bearbeitet."</strong> Nicht hinter dem Drei-Punkte-Menü. Direkt zwischen Anzeigentext und Sternebewertung &mdash; sichtbar für alle, die gerade entscheiden, wo sie ihr Rezept einlösen.</p>
-          <p>DoktorABC. Shop Apotheke. Zusammen über 1,2 Millionen Bewertungen, beide über 4,7 Sterne. Und beide jetzt öffentlich als KI-erstellt gekennzeichnet &mdash; ausgerechnet in einer Branche, in der jedes Vertrauenssignal, das ein Werbetreibender über Jahre aufgebaut hat, neben einem kurzen Hinweis auf die Entstehung seiner Anzeigentexte steht.</p>
-          <p>Das Interessante daran ist nicht, dass diese Apotheken etwas Ungewöhnliches getan haben. Es ist interessant, weil sie es höchstwahrscheinlich gar nicht getan haben &mdash; jedenfalls nicht bewusst. Sie machen das, was Google seit zwei Jahren empfiehlt: Performance Max laufen lassen, Asset-Generierung aktivieren, den Algorithmus optimieren lassen. Nicht sie haben entschieden, ihre Anzeigen mit dem KI-Label zu versehen. Performance Max hat das für sie getan.</p>
+          <p>Eine Suche nach <em>Rezept online einlösen</em> — letzte Woche. Zwei gesponserte Ergebnisse. Beides Online-Apotheken. Beide mit einer Zeile, die vor einem Monat noch nicht dort stand: <strong>„KI-Offenlegung: Anzeige wurde mit KI erstellt oder bearbeitet."</strong> Nicht hinter dem Drei-Punkte-Menü. Direkt zwischen Anzeigentext und Sternebewertung — sichtbar für alle, die gerade entscheiden, wo sie ihr Rezept einlösen.</p>
+          <p>DoktorABC. Shop Apotheke. Zusammen über 1,2 Millionen Bewertungen, beide über 4,7 Sterne. Und beide jetzt öffentlich als KI-erstellt gekennzeichnet — ausgerechnet in einer Branche, in der jedes Vertrauenssignal, das ein Werbetreibender über Jahre aufgebaut hat, neben einem kurzen Hinweis auf die Entstehung seiner Anzeigentexte steht.</p>
+          <p>Das Interessante daran ist nicht, dass diese Apotheken etwas Ungewöhnliches getan haben. Es ist interessant, weil sie es höchstwahrscheinlich gar nicht getan haben — jedenfalls nicht bewusst. Sie machen das, was Google seit zwei Jahren empfiehlt: Performance Max laufen lassen, Asset-Generierung aktivieren, den Algorithmus optimieren lassen. Nicht sie haben entschieden, ihre Anzeigen mit dem KI-Label zu versehen. Performance Max hat das für sie getan.</p>
 
           <h2>Das Label in der Praxis</h2>
-          <p>Google hat das KI-Offenlegungslabel am 9. Juli 2026 offiziell eingeführt &mdash; für Suchanzeigen, YouTube und Discover. Die Ankündigung klang zunächst unspektakulär: ein neuer Eintrag im Anzeigendetailbereich, sichtbar für Nutzer, die auf das Drei-Punkte-Menü tippen.</p>
-          <p>Was der Screenshot oben zeigt, geht einen Schritt weiter: das Label erscheint direkt in der Anzeigenlistung, ohne jede Nutzerinteraktion. Das ist prominenter als das im Juli Angekündigte &mdash; und entspricht exakt dem Testmuster, das Google üblicherweise vor einer breiteren Einführung fährt. Wer das Label heute so sieht, weiß, wo das endet.</p>
-          <p>Der regulatorische Hintergrund ist eindeutig. Artikel 50 der EU-KI-Verordnung &mdash; mit Transparenzpflichten für KI-generierte Inhalte &mdash; trat am 2. August 2026 in Kraft. Drei Wochen später erscheinen gut sichtbare KI-Labels auf europäischen SERPs. Google bewegt sich in Richtung EU-Compliance erfahrungsgemäß vor der formalen Durchsetzung, nicht danach.</p>
+          <p>Google hat das KI-Offenlegungslabel am 9. Juli 2026 offiziell eingeführt — für Suchanzeigen, YouTube und Discover. Die Ankündigung klang zunächst unspektakulär: ein neuer Eintrag im Anzeigendetailbereich, sichtbar für Nutzer, die auf das Drei-Punkte-Menü tippen.</p>
+          <p>Was der Screenshot oben zeigt, geht einen Schritt weiter: das Label erscheint direkt in der Anzeigenlistung, ohne jede Nutzerinteraktion. Das ist prominenter als das im Juli Angekündigte — und entspricht exakt dem Testmuster, das Google üblicherweise vor einer breiteren Einführung fährt. Wer das Label heute so sieht, weiß, wo das endet.</p>
+          <p>Der regulatorische Hintergrund ist eindeutig. Artikel 50 der EU-KI-Verordnung — mit Transparenzpflichten für KI-generierte Inhalte — trat am 2. August 2026 in Kraft. Drei Wochen später erscheinen gut sichtbare KI-Labels auf europäischen SERPs. Google bewegt sich in Richtung EU-Compliance erfahrungsgemäß vor der formalen Durchsetzung, nicht danach.</p>
 
           <h2>Wie Performance Max es ausgelöst hat</h2>
-          <p>Die meisten Kommentare zu diesem Thema behandeln die KI-Offenlegung so, als ob Werbetreibende aktiv entschieden hätten, KI-Tools zu nutzen. Für die Mehrzahl größerer Google-Ads-Konten ist die genauere Beschreibung: Sie haben sich für Performance Max entschieden &mdash; und Performance Max hat sich für KI entschieden.</p>
-          <p>Die Asset-Generierungskette funktioniert so: Sie liefern Headlines, Beschreibungen, Bilder und eine URL. Google nutzt sie, um Anzeigenkombinationen zu bauen. Was viele dabei nicht bemerkt haben: Google generiert darüber hinaus <em>zusätzliche</em> Assets &mdash; neue Headline-Varianten, andere Beschreibungsformulierungen &mdash; auf Basis Ihrer Landingpage, testet sie und schaltet sie, ohne Ihre ausdrückliche Freigabe. Diese Funktion heißt „Automatisch erstellte Assets": ein separater Schalter, in vielen Konfigurationen standardmäßig aktiviert.</p>
+          <p>Die meisten Kommentare zu diesem Thema behandeln die KI-Offenlegung so, als ob Werbetreibende aktiv entschieden hätten, KI-Tools zu nutzen. Für die Mehrzahl größerer Google-Ads-Konten ist die genauere Beschreibung: Sie haben sich für Performance Max entschieden — und Performance Max hat sich für KI entschieden.</p>
+          <p>Die Asset-Generierungskette funktioniert so: Sie liefern Headlines, Beschreibungen, Bilder und eine URL. Google nutzt sie, um Anzeigenkombinationen zu bauen. Was viele dabei nicht bemerkt haben: Google generiert darüber hinaus <em>zusätzliche</em> Assets — neue Headline-Varianten, andere Beschreibungsformulierungen — auf Basis Ihrer Landingpage, testet sie und schaltet sie, ohne Ihre ausdrückliche Freigabe. Diese Funktion heißt „Automatisch erstellte Assets": ein separater Schalter, in vielen Konfigurationen standardmäßig aktiviert.</p>
           <p>Haben diese automatisch erstellten Assets auf Ihren Kampagnen gelaufen, gilt das Label. Sie haben die Vorgaben geliefert. Google hat die Texte geschrieben. Google legt das jetzt offen.</p>
           <p>AI Max for Search geht noch weiter: Es schreibt die Ziel-URL passend zur Suchabsicht um, generiert Keyword-Kombinationen über Ihre eingereichte Liste hinaus und erstellt Anzeigenvarianten, die Sie nicht verfasst haben. In den richtigen Konten bringt es echte Performance-Vorteile. Strukturell ist es KI-erstellte Werbung.</p>
 
           <h2>Drei Wege zum Label</h2>
-          <p>Nicht alle Anzeigen mit dem Label haben es auf demselben Weg bekommen &mdash; das macht einen Unterschied für die Reaktion.</p>
-          <p><strong>Weg 1 &mdash; Googles eigene KI-Tools.</strong> Automatisch erstellte Assets, Performance-Max-Asset-Generierung, AI Max for Search. Das Label wird automatisch vergeben, ohne Zutun des Werbetreibenden. Das ist der Hauptweg für die meisten Konten &mdash; und der, den die meisten nicht bewusst gewählt haben.</p>
-          <p><strong>Weg 2 &mdash; Externe KI, selbst deklariert.</strong> Wer Anzeigentexte mit ChatGPT, Claude, Midjourney oder anderen externen Tools erstellt und dann in Google Ads hochgeladen hat, soll das über eine neue Kontoeinstellung selbst melden. Google hat ausdrücklich angekündigt, Selbstdeklarationen nicht zu überprüfen. Das ist Compliance auf Vertrauensbasis.</p>
-          <p><strong>Weg 3 &mdash; Vollständig manuell verfasst.</strong> Jede Headline, jede Beschreibung ohne KI-Unterstützung geschrieben, automatisch erstellte Assets deaktiviert. Kein Label. Auf großen Konten, die Performance Max im Maßstab betreiben, ist das eine zunehmend seltene Position.</p>
-          <p>Es gibt eine vierte Kategorie, für die noch keine klare Linie gezogen ist: Werbetreibende, die KI informell eingesetzt haben &mdash; Texte durch ein Grammatik-Tool laufen lassen, um erste Ideen gebeten und dann umgeschrieben, oder KI-Bildtools für eine Größenanpassung genutzt. Google hat diese Grenze noch nicht definiert.</p>
+          <p>Nicht alle Anzeigen mit dem Label haben es auf demselben Weg bekommen — das macht einen Unterschied für die Reaktion.</p>
+          <p><strong>Weg 1 — Googles eigene KI-Tools.</strong> Automatisch erstellte Assets, Performance-Max-Asset-Generierung, AI Max for Search. Das Label wird automatisch vergeben, ohne Zutun des Werbetreibenden. Das ist der Hauptweg für die meisten Konten — und der, den die meisten nicht bewusst gewählt haben.</p>
+          <p><strong>Weg 2 — Externe KI, selbst deklariert.</strong> Wer Anzeigentexte mit ChatGPT, Claude, Midjourney oder anderen externen Tools erstellt und dann in Google Ads hochgeladen hat, soll das über eine neue Kontoeinstellung selbst melden. Google hat ausdrücklich angekündigt, Selbstdeklarationen nicht zu überprüfen. Das ist Compliance auf Vertrauensbasis.</p>
+          <p><strong>Weg 3 — Vollständig manuell verfasst.</strong> Jede Headline, jede Beschreibung ohne KI-Unterstützung geschrieben, automatisch erstellte Assets deaktiviert. Kein Label. Auf großen Konten, die Performance Max im Maßstab betreiben, ist das eine zunehmend seltene Position.</p>
+          <p>Es gibt eine vierte Kategorie, für die noch keine klare Linie gezogen ist: Werbetreibende, die KI informell eingesetzt haben — Texte durch ein Grammatik-Tool laufen lassen, um erste Ideen gebeten und dann umgeschrieben, oder KI-Bildtools für eine Größenanpassung genutzt. Google hat diese Grenze noch nicht definiert.</p>
 
           <h2>Die CTR-Frage</h2>
-          <p>Ehrliche Antwort: Es gibt noch keine belastbaren Daten. Die prominente Platzierung ist ein laufender Test, das Label ist zu neu, und die normale CTR-Varianz macht frühe Signale unlesbar. Was immer jetzt behauptet zu wissen, was das KI-Label mit der Klickrate macht, ist Spekulation &mdash; keine Messung.</p>
-          <p>Zwei Szenarien sind gleichermaßen plausibel &mdash; und wahrscheinlich beide in unterschiedlichen Kontexten wahr. Das erste: Das Label verschwindet im visuellen Rauschen, so wie „Gesponsert" es getan hat. Wenn eine Kennzeichnung universell wird, hört sie auf, informativ zu sein. Relevante, KI-gekennzeichnete Anzeigen werden weiter besser klicken als irrelevante ohne Label. Wenn alle es tragen, hat niemand einen relativen Nachteil.</p>
-          <p>Das zweite: In Branchen, in denen Vertrauen die Kaufentscheidung treibt &mdash; Gesundheit, Rechtsberatung, Finanzdienstleistungen &mdash; erzeugt „KI-erstellt" genau im falschen Moment eine Reibung. Die Apotheken-Screenshots illustrieren das am deutlichsten. Wer entscheidet, wo er sein Rezept einlöst, trifft eine Gesundheitsentscheidung. „KI-Offenlegung: Anzeige wurde mit KI erstellt oder bearbeitet" wirkt dort anders als unter einer Anzeige für Sportschuhe.</p>
-          <p>Der wettbewerbsrelevante Aspekt: Wenn alle Mitbewerber auf einem SERP das Label tragen, stehen alle gleich. Wenn nur einer es hat &mdash; oder nur einer es nicht hat &mdash; wird das auf einer Seite sichtbar, auf der Nutzer aktiv vergleichen. Beobachten Sie Ihre konkreten SERPs auf Ihren wichtigsten Suchanfragen. Allgemeine Branchendaten sagen Ihnen nicht, was in Ihrem Konto passiert.</p>
+          <p>Ehrliche Antwort: Es gibt noch keine belastbaren Daten. Die prominente Platzierung ist ein laufender Test, das Label ist zu neu, und die normale CTR-Varianz macht frühe Signale unlesbar. Was immer jetzt behauptet zu wissen, was das KI-Label mit der Klickrate macht, ist Spekulation — keine Messung.</p>
+          <p>Zwei Szenarien sind gleichermaßen plausibel — und wahrscheinlich beide in unterschiedlichen Kontexten wahr. Das erste: Das Label verschwindet im visuellen Rauschen, so wie „Gesponsert" es getan hat. Wenn eine Kennzeichnung universell wird, hört sie auf, informativ zu sein. Relevante, KI-gekennzeichnete Anzeigen werden weiter besser klicken als irrelevante ohne Label. Wenn alle es tragen, hat niemand einen relativen Nachteil.</p>
+          <p>Das zweite: In Branchen, in denen Vertrauen die Kaufentscheidung treibt — Gesundheit, Rechtsberatung, Finanzdienstleistungen — erzeugt „KI-erstellt" genau im falschen Moment eine Reibung. Die Apotheken-Screenshots illustrieren das am deutlichsten. Wer entscheidet, wo er sein Rezept einlöst, trifft eine Gesundheitsentscheidung. „KI-Offenlegung: Anzeige wurde mit KI erstellt oder bearbeitet" wirkt dort anders als unter einer Anzeige für Sportschuhe.</p>
+          <p>Der wettbewerbsrelevante Aspekt: Wenn alle Mitbewerber auf einem SERP das Label tragen, stehen alle gleich. Wenn nur einer es hat — oder nur einer es nicht hat — wird das auf einer Seite sichtbar, auf der Nutzer aktiv vergleichen. Beobachten Sie Ihre konkreten SERPs auf Ihren wichtigsten Suchanfragen. Allgemeine Branchendaten sagen Ihnen nicht, was in Ihrem Konto passiert.</p>
 
           <h2>Was jetzt im Konto zu tun ist</h2>
-          <p><strong>Herausfinden, was wirklich geschaltet wird.</strong> In Google Ads unter Assets &rarr; Alle Assets die Spalte „Quelle" filtern. Assets, die als „Automatisch erstellt" markiert sind, hat Google generiert. Wenn die seit Monaten laufen, ohne dass jemand sie angeschaut hat, ist das ein guter Moment &mdash; nicht nur wegen des Labels, sondern weil Anzeigentexte zu schalten, die man nie geprüft hat, eine eigene Content-Frage ist.</p>
+          <p><strong>Herausfinden, was wirklich geschaltet wird.</strong> In Google Ads unter Assets → Alle Assets die Spalte „Quelle" filtern. Assets, die als „Automatisch erstellt" markiert sind, hat Google generiert. Wenn die seit Monaten laufen, ohne dass jemand sie angeschaut hat, ist das ein guter Moment — nicht nur wegen des Labels, sondern weil Anzeigentexte zu schalten, die man nie geprüft hat, eine eigene Content-Frage ist.</p>
           <p><strong>Den Schalter prüfen.</strong> Auf Kampagnenebene unter Einstellungen lassen sich automatisch erstellte Assets deaktivieren. Das stoppt die Generierung neuer KI-Assets für diese Kampagne. Bereits erstellte automatische Assets können weiter ausgeliefert werden, bis sie einzeln geprüft und verwaltet werden. Eine Massenentfernungs-Funktion gibt es nicht.</p>
-          <p><strong>Jetzt eine CTR-Baseline aufbauen.</strong> Die zwei Wochen vor dem ersten Erscheinen des Labels auf Ihren SERPs in Ihrem Reporting-Tool festhalten. Nach Kampagnentyp segmentieren und innerhalb von Suche nach Anfragetyp &mdash; Markenbegriffe, Mitbewerberbegriffe, generische Suche. Nach vier Wochen Post-Label-Daten vergleichen. Das ist das früheste belastbare Signal, das verfügbar sein wird.</p>
-          <p><strong>Keine bewährte Struktur auf Basis unbewiesener Risiken abbauen.</strong> Der Performance-Fall für KI-Asset-Generierung ist etabliert: mehr Kombinationen getestet, mehr Suchabsichten abgedeckt, in der Regel mehr Reichweite bei gleichem Budget. Der Performance-Schaden durch das Label ist es nicht. Kampagnenstruktur unter Ankündigungsdruck umzubauen, ohne eigene Daten als Grundlage, führt in der Regel zu schlechteren Ergebnissen als abzuwarten. Wenn Sie in einer Branche mit echten Vertrauensbedenken tätig sind, kann sich das verschieben &mdash; aber es sollte sich verschieben, wenn Ihre CTR-Daten das nahelegen, nicht wenn ein Artikel das tut.</p>
+          <p><strong>Jetzt eine CTR-Baseline aufbauen.</strong> Die zwei Wochen vor dem ersten Erscheinen des Labels auf Ihren SERPs in Ihrem Reporting-Tool festhalten. Nach Kampagnentyp segmentieren und innerhalb von Suche nach Anfragetyp — Markenbegriffe, Mitbewerberbegriffe, generische Suche. Nach vier Wochen Post-Label-Daten vergleichen. Das ist das früheste belastbare Signal, das verfügbar sein wird.</p>
+          <p><strong>Keine bewährte Struktur auf Basis unbewiesener Risiken abbauen.</strong> Der Performance-Fall für KI-Asset-Generierung ist etabliert: mehr Kombinationen getestet, mehr Suchabsichten abgedeckt, in der Regel mehr Reichweite bei gleichem Budget. Der Performance-Schaden durch das Label ist es nicht. Kampagnenstruktur unter Ankündigungsdruck umzubauen, ohne eigene Daten als Grundlage, führt in der Regel zu schlechteren Ergebnissen als abzuwarten. Wenn Sie in einer Branche mit echten Vertrauensbedenken tätig sind, kann sich das verschieben — aber es sollte sich verschieben, wenn Ihre CTR-Daten das nahelegen, nicht wenn ein Artikel das tut.</p>
 
           <div className="prose-callout">
             <div className="prose-callout-kicker">Fazit</div>
@@ -4116,7 +4116,7 @@ export const de = {
           </div>
 
           <p>Wenn Sie nicht sicher sind, welche Ihrer Kampagnen das Label trägt oder was in Ihrem Konto gerade passiert, <a href="/de/contact/?topic=google-ads-ai-label">schildern Sie uns kurz Ihre Situation</a> und wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
-          <p>Weiterlesen: <a href="/de/blog/performance-max-2026/">Performance Max 2026 &mdash; die Einstellungen, die wir zuerst ändern</a> &middot; <a href="/de/blog/performance-max-bidding-change-august-2026/">Die Gebotsänderung vom 17. August &mdash; was jetzt zu tun ist</a></p>
+          <p>Weiterlesen: <a href="/de/blog/performance-max-2026/">Performance Max 2026 — die Einstellungen, die wir zuerst ändern</a> · <a href="/de/blog/performance-max-bidding-change-august-2026/">Die Gebotsänderung vom 17. August — was jetzt zu tun ist</a></p>
         </>
       ),
     },
@@ -4134,43 +4134,43 @@ export const de = {
       ],
       prose: (
         <>
-          <p>Die meisten Marken, mit denen wir sprechen, haben keine Ahnung, was ChatGPT über sie sagt. Manche haben nie gefragt. Manche haben einmal gefragt, eine vage Antwort bekommen und dann weitergemacht. Sehr wenige haben systematisch gefragt &mdash; plattformübergreifend, an verschiedenen Tagen, mit unterschiedlichen Fragetypen &mdash; und dokumentiert, was sie herausgefunden haben.</p>
-          <p>Genau dieser systematische Prozess ist ein GEO-Audit. Er ist keine technische Checkliste. Er ist eine strukturierte Untersuchung, wie KI-Plattformen Ihre Marke darstellen &mdash; und was Sie konkret dagegen tun können.</p>
+          <p>Die meisten Marken, mit denen wir sprechen, haben keine Ahnung, was ChatGPT über sie sagt. Manche haben nie gefragt. Manche haben einmal gefragt, eine vage Antwort bekommen und dann weitergemacht. Sehr wenige haben systematisch gefragt — plattformübergreifend, an verschiedenen Tagen, mit unterschiedlichen Fragetypen — und dokumentiert, was sie herausgefunden haben.</p>
+          <p>Genau dieser systematische Prozess ist ein GEO-Audit. Er ist keine technische Checkliste. Er ist eine strukturierte Untersuchung, wie KI-Plattformen Ihre Marke darstellen — und was Sie konkret dagegen tun können.</p>
 
-          <h2>Nicht einfach ein SEO-Audit &mdash; eine andere Frage</h2>
-          <p>SEO-Audits beantworten: <em>Können Suchmaschinen Ihre Seiten finden und ranken?</em> Sie decken Crawlbarkeit, Seitenladezeit, Canonical-Tags und interne Verlinkung ab. Dieses Fundament spielt auch im GEO eine Rolle &mdash; eine Seite, die nicht gecrawlt werden kann, wird auch nicht zitiert &mdash; aber es ist der Boden, nicht die Decke.</p>
-          <p>Ein GEO-Audit beantwortet eine andere Frage: <em>Was glauben KI-Plattformen über Ihre Marke &mdash; und stimmt davon irgendetwas?</em> Sie können eine technisch perfekt optimierte Website haben und trotzdem in der KI-Suche unsichtbar sein, weil KI-Modelle keine Seiten ranken. Sie synthetisieren Antworten aus Quellen, die sie für glaubwürdig und belastbar halten. Wenn diese Quellen nicht genug enthalten, das Sie erwähnt, sind Sie nicht in der Unterhaltung.</p>
+          <h2>Nicht einfach ein SEO-Audit — eine andere Frage</h2>
+          <p>SEO-Audits beantworten: <em>Können Suchmaschinen Ihre Seiten finden und ranken?</em> Sie decken Crawlbarkeit, Seitenladezeit, Canonical-Tags und interne Verlinkung ab. Dieses Fundament spielt auch im GEO eine Rolle — eine Seite, die nicht gecrawlt werden kann, wird auch nicht zitiert — aber es ist der Boden, nicht die Decke.</p>
+          <p>Ein GEO-Audit beantwortet eine andere Frage: <em>Was glauben KI-Plattformen über Ihre Marke — und stimmt davon irgendetwas?</em> Sie können eine technisch perfekt optimierte Website haben und trotzdem in der KI-Suche unsichtbar sein, weil KI-Modelle keine Seiten ranken. Sie synthetisieren Antworten aus Quellen, die sie für glaubwürdig und belastbar halten. Wenn diese Quellen nicht genug enthalten, das Sie erwähnt, sind Sie nicht in der Unterhaltung.</p>
           <p>Die Lücke zwischen SEO- und GEO-Performance kann erheblich sein. Marken mit hoher Domain-Autorität haben manchmal schwache KI-Zitierungsraten. Marken mit kleineren Websites, aber echter Drittquellen-Abdeckung, übertreffen ihren SEO-Rang in KI-Antworten manchmal deutlich. Es ist ein Autoritätsproblem, kein Optimierungsproblem.</p>
 
           <h2>Was ein GEO-Audit umfasst</h2>
           <p>Ein gründlicher GEO-Audit läuft über fünf Ebenen. Bei den meisten Marken gibt es auf mindestens zwei Ebenen Handlungsbedarf.</p>
 
           <h3>1. Crawlbarkeit und KI-Zugang</h3>
-          <p>Zunächst: Können KI-Crawler Ihre Website überhaupt erreichen? Prüfen Sie <code>robots.txt</code> auf Sperren für die relevanten Agents &mdash; <code>GPTBot</code>, <code>ClaudeBot</code>, <code>OAI-SearchBot</code>, <code>Claude-SearchBot</code>, <code>PerplexityBot</code>, <code>Google-Extended</code>.</p>
-          <p>Der entscheidende Unterschied: <em>Training-Crawler</em> (GPTBot, ClaudeBot, Google-Extended) füttern Modell-Trainingsdatensätze. <em>Retrieval-Bots</em> (OAI-SearchBot, PerplexityBot, Claude-SearchBot) ermöglichen Live-Zitate in Echtzeit-Antworten. Das Sperren von Retrieval-Bots unterdrückt aktive Zitate. Für die meisten Marken ist das Sperren beider Typen ein Fehler &mdash; Ihre Inhalte in den Trainingsdaten prägen, was Modelle über Sie denken.</p>
+          <p>Zunächst: Können KI-Crawler Ihre Website überhaupt erreichen? Prüfen Sie <code>robots.txt</code> auf Sperren für die relevanten Agents — <code>GPTBot</code>, <code>ClaudeBot</code>, <code>OAI-SearchBot</code>, <code>Claude-SearchBot</code>, <code>PerplexityBot</code>, <code>Google-Extended</code>.</p>
+          <p>Der entscheidende Unterschied: <em>Training-Crawler</em> (GPTBot, ClaudeBot, Google-Extended) füttern Modell-Trainingsdatensätze. <em>Retrieval-Bots</em> (OAI-SearchBot, PerplexityBot, Claude-SearchBot) ermöglichen Live-Zitate in Echtzeit-Antworten. Das Sperren von Retrieval-Bots unterdrückt aktive Zitate. Für die meisten Marken ist das Sperren beider Typen ein Fehler — Ihre Inhalte in den Trainingsdaten prägen, was Modelle über Sie denken.</p>
 
           <h3>2. Content-Struktur und Zitierbarkeit</h3>
-          <p>KI-Modelle zitieren, was sich zitieren lässt. Vage Markensprache wird nicht zitiert, spezifische faktische Aussagen schon. &bdquo;Wir sind eine führende Digitalagentur&ldquo; ist ein Satz, den kein Modell wiederholen wird. &bdquo;pmax ist eine Performance-Marketing-Agentur in Calvi&agrave;, Mallorca, gegründet 2023&ldquo; schon.</p>
+          <p>KI-Modelle zitieren, was sich zitieren lässt. Vage Markensprache wird nicht zitiert, spezifische faktische Aussagen schon. „Wir sind eine führende Digitalagentur“ ist ein Satz, den kein Modell wiederholen wird. „pmax ist eine Performance-Marketing-Agentur in Calvià, Mallorca, gegründet 2023“ schon.</p>
           <p>Prüfen Sie Ihre Inhalte auf: klare Definitionsparagraphen, die beschreiben, was Sie tun und für wen; spezifische, belegte Aussagen; FAQ-Inhalte zu Fragen, die Menschen tatsächlich stellen; und konsistente Sprache, die Ihre Marke eindeutig macht. Prüfen Sie außerdem: Wird kritischer Content JavaScript-abhängig gerendert? KI-Crawler führen JavaScript weitgehend nicht aus. Wenn Ihre wichtigsten Service-Beschreibungen in einer React-Komponente stecken, die den Browser zum Rendern braucht, sind sie möglicherweise für jeden KI-Crawler unsichtbar.</p>
 
           <h3>3. Entity-Abdeckung</h3>
-          <p>Eine Entität ist ein klar identifizierbares Ding, über das KI-Modelle schlussfolgern können. Ihr Ziel ist es, eine gut definierte Entität zu werden &mdash; nicht nur eine Website &mdash; durch konsistente, bestätigte Präsenz im gesamten Web.</p>
-          <p>Prüfen Sie: strukturierte Daten (schema.org) auf Ihrer Website &mdash; Organisation, LocalBusiness, Service, Person für Gründer; konsistente NAP (Name, Adresse, Telefon) in Verzeichnissen; Erwähnungen in Publikationen, denen Ihre Branche vertraut. Widersprüchliche Informationen über Kanäle hinweg &mdash; verschiedene Gründungsjahre, unterschiedliche Service-Beschreibungen auf verschiedenen Plattformen &mdash; stört die Entitätsauflösung und erhöht das Halluzinationsrisiko.</p>
+          <p>Eine Entität ist ein klar identifizierbares Ding, über das KI-Modelle schlussfolgern können. Ihr Ziel ist es, eine gut definierte Entität zu werden — nicht nur eine Website — durch konsistente, bestätigte Präsenz im gesamten Web.</p>
+          <p>Prüfen Sie: strukturierte Daten (schema.org) auf Ihrer Website — Organisation, LocalBusiness, Service, Person für Gründer; konsistente NAP (Name, Adresse, Telefon) in Verzeichnissen; Erwähnungen in Publikationen, denen Ihre Branche vertraut. Widersprüchliche Informationen über Kanäle hinweg — verschiedene Gründungsjahre, unterschiedliche Service-Beschreibungen auf verschiedenen Plattformen — stört die Entitätsauflösung und erhöht das Halluzinationsrisiko.</p>
 
           <h3>4. KI-Repräsentations-Audit</h3>
-          <p>Die aufschlussreichste Ebene &mdash; und die, die die meisten Marken überspringen. Öffnen Sie ChatGPT, Perplexity, Claude und Gemini und führen Sie eine Reihe von Prompts aus:</p>
+          <p>Die aufschlussreichste Ebene — und die, die die meisten Marken überspringen. Öffnen Sie ChatGPT, Perplexity, Claude und Gemini und führen Sie eine Reihe von Prompts aus:</p>
           <ul>
-            <li>Ihren Markennamen direkt: <em>&bdquo;Was ist [Marke]?&ldquo;</em></li>
-            <li>Kategorie-Anfragen: <em>&bdquo;Beste [Leistung] in [Ort]&ldquo;</em></li>
-            <li>Wettbewerbsvergleiche: <em>&bdquo;Vergleiche [Marke] und [Mitbewerber]&ldquo;</em></li>
+            <li>Ihren Markennamen direkt: <em>„Was ist [Marke]?“</em></li>
+            <li>Kategorie-Anfragen: <em>„Beste [Leistung] in [Ort]“</em></li>
+            <li>Wettbewerbsvergleiche: <em>„Vergleiche [Marke] und [Mitbewerber]“</em></li>
             <li>Problemorientierte Fragen, die Ihre Kunden tatsächlich stellen</li>
           </ul>
           <p>Dokumentieren Sie alles: ob Sie erscheinen, wie Sie beschrieben werden, welche Fakten zitiert werden, woher die Informationen stammen, ob Mitbewerber erscheinen, wo Sie es nicht tun. Das ist Ihre Ausgangslinie. Sie wiederholen das in drei Monaten, um Entwicklungen zu messen.</p>
           <p>Häufige Befunde: falsches Gründungsjahr; eine verworrene Beschreibung, die Ihre Marke mit einem anderen Unternehmen vermischt; ein Mitbewerber, der in jeder Antwort erscheint, wo Sie sein sollten; oder schlicht keine Erwähnung, auf keiner Plattform, in keinem Kontext.</p>
 
           <h3>5. Wettbewerbspositionierung</h3>
-          <p>Wo erscheinen Mitbewerber in Antworten, wo Sie es nicht tun? Auf welche Quellen greift die KI zurück, wenn sie Ihre Kategorie beschreibt? Welche Marken vergleicht sie mit Ihnen &mdash; und wie charakterisiert sie den Unterschied?</p>
-          <p>Das zeigt, wie die KI die Wettbewerbslandschaft sieht &mdash; was manchmal erheblich von Ihrer eigenen Wahrnehmung abweicht. Es zeigt auch, welche Inhaltstypen und Drittquellen das meiste Gewicht haben und wo Authority-Building-Maßnahmen zuerst ansetzen sollten.</p>
+          <p>Wo erscheinen Mitbewerber in Antworten, wo Sie es nicht tun? Auf welche Quellen greift die KI zurück, wenn sie Ihre Kategorie beschreibt? Welche Marken vergleicht sie mit Ihnen — und wie charakterisiert sie den Unterschied?</p>
+          <p>Das zeigt, wie die KI die Wettbewerbslandschaft sieht — was manchmal erheblich von Ihrer eigenen Wahrnehmung abweicht. Es zeigt auch, welche Inhaltstypen und Drittquellen das meiste Gewicht haben und wo Authority-Building-Maßnahmen zuerst ansetzen sollten.</p>
 
           <h2>Die GEO-Audit-Checkliste</h2>
           <p>Arbeiten Sie diese der Reihe nach durch. Die technische Ebene ist am schnellsten zu beheben; die Autoritätsebene braucht am längsten; auf der KI-Repräsentationsebene sehen Sie die Ergebnisse.</p>
@@ -4187,8 +4187,8 @@ export const de = {
           <ul>
             <li>Jede Kernleistung hat mindestens einen klaren, zitierbaren Definitionsparagraphen</li>
             <li>Die Markenbeschreibung ist konsistent in Name, Standort, Gründungsjahr und Leistungen über alle eigenen Seiten</li>
-            <li>FAQ-Inhalte beantworten Fragen, die Menschen tatsächlich stellen &mdash; nicht Fragen, die Sie sich wünschen</li>
-            <li>Aussagen sind spezifisch und nachprüfbar, nicht generisch (&bdquo;die beste&ldquo;, &bdquo;führend&ldquo;, &bdquo;innovativ&ldquo;)</li>
+            <li>FAQ-Inhalte beantworten Fragen, die Menschen tatsächlich stellen — nicht Fragen, die Sie sich wünschen</li>
+            <li>Aussagen sind spezifisch und nachprüfbar, nicht generisch („die beste“, „führend“, „innovativ“)</li>
           </ul>
 
           <h3>Autorität</h3>
@@ -4209,9 +4209,9 @@ export const de = {
           </ul>
 
           <h2>Tools</h2>
-          <p>Die meiste technische Ebene lässt sich mit gängigen SEO-Tools prüfen &mdash; Screaming Frog für Crawlbarkeit, Search Console für Indexierung, Googles Rich Results Test für strukturierte Daten. Kein Spezial-Tool für das Fundament erforderlich.</p>
-          <p>Die KI-Repräsentationsebene kennt keine Abkürzung. Sie müssen die Prompts selbst ausführen &mdash; über mehrere Plattformen, an mehreren Tagen. KI-Antworten variieren je nach Sitzung, Standort und Frageformulierung. Ein einzelner Snapshot kann in die Irre führen.</p>
-          <p>Für das laufende Tracking nutzen wir <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">crunchjunkie</a> &mdash; eine KI-Sichtbarkeitsplattform, die Zitierungshäufigkeit, Share of Voice über Plattformen und Brand-Sentiment in KI-generierten Antworten überwacht. Es ist das nächste Äquivalent zu Search Console für die KI-Suche. Wir binden es in jeden <a href="/de/services/visibility-engineering/">Visibility-Engineering</a>-Retainer ein, den wir betreuen.</p>
+          <p>Die meiste technische Ebene lässt sich mit gängigen SEO-Tools prüfen — Screaming Frog für Crawlbarkeit, Search Console für Indexierung, Googles Rich Results Test für strukturierte Daten. Kein Spezial-Tool für das Fundament erforderlich.</p>
+          <p>Die KI-Repräsentationsebene kennt keine Abkürzung. Sie müssen die Prompts selbst ausführen — über mehrere Plattformen, an mehreren Tagen. KI-Antworten variieren je nach Sitzung, Standort und Frageformulierung. Ein einzelner Snapshot kann in die Irre führen.</p>
+          <p>Für das laufende Tracking nutzen wir <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">crunchjunkie</a> — eine KI-Sichtbarkeitsplattform, die Zitierungshäufigkeit, Share of Voice über Plattformen und Brand-Sentiment in KI-generierten Antworten überwacht. Es ist das nächste Äquivalent zu Search Console für die KI-Suche. Wir binden es in jeden <a href="/de/services/visibility-engineering/">Visibility-Engineering</a>-Retainer ein, den wir betreuen.</p>
 
           <h2>Wie oft ist sinnvoll?</h2>
           <p>KI-Suche ist kein stabiles Umfeld. Modelle werden aktualisiert, Zitierverhalten ändert sich, neue Plattformen entstehen. Für die meisten Unternehmen: ein gründlicher GEO-Audit vierteljährlich, ein leichterer KI-Repräsentations-Check monatlich.</p>
@@ -4219,7 +4219,7 @@ export const de = {
 
           <div className="prose-callout">
             <span className="prose-callout-kicker">Was ein Audit nicht tut</span>
-            <p>Ein Audit zeigt, was falsch läuft. Er behebt es nicht von selbst. Für die meisten Marken liegt der Engpass nicht im Technischen &mdash; sondern in der Autorität. Es gibt nicht genug glaubwürdige externe Bestätigung dessen, was die Marke tut und wem sie dient. Das zu beheben braucht Zeit: digitale PR, strukturierten Content, konsistente Entity-Signale, verdiente Erwähnungen. Sie wirken langsam &mdash; und kumulieren sich.</p>
+            <p>Ein Audit zeigt, was falsch läuft. Er behebt es nicht von selbst. Für die meisten Marken liegt der Engpass nicht im Technischen — sondern in der Autorität. Es gibt nicht genug glaubwürdige externe Bestätigung dessen, was die Marke tut und wem sie dient. Das zu beheben braucht Zeit: digitale PR, strukturierten Content, konsistente Entity-Signale, verdiente Erwähnungen. Sie wirken langsam — und kumulieren sich.</p>
             <p>Deshalb sollte sich ein gut durchgeführter GEO-Audit ein wenig unangenehm anfühlen. Wenn alles gut aussieht, haben Sie wahrscheinlich nicht genau genug hingeschaut.</p>
           </div>
 
@@ -4239,7 +4239,7 @@ export const de = {
       ],
       prose: (
         <>
-          <p>Nehmen wir eine Suche: &bdquo;Immobilienmakler Mallorca&ldquo;, am selben Nachmittag von drei Menschen eingegeben. Ein Paar aus Köln im Urlaub in Alcúdia. Eine Deutsche, die seit zehn Jahren in Palma lebt und jeden Tag Spanisch liest. Ein Käufer, der zu Hause in Hamburg am Laptop sitzt. Alle drei können eine andere erste Seite bekommen. Die Szene ist ein Beispiel, kein Test. Der Mechanismus dahinter ist echt.</p>
+          <p>Nehmen wir eine Suche: „Immobilienmakler Mallorca“, am selben Nachmittag von drei Menschen eingegeben. Ein Paar aus Köln im Urlaub in Alcúdia. Eine Deutsche, die seit zehn Jahren in Palma lebt und jeden Tag Spanisch liest. Ein Käufer, der zu Hause in Hamburg am Laptop sitzt. Alle drei können eine andere erste Seite bekommen. Die Szene ist ein Beispiel, kein Test. Der Mechanismus dahinter ist echt.</p>
           <p>Google sortiert Ergebnisse in zwei Durchgängen. Zuerst bekommt jede Seite einen Score für die Suchanfrage. Dann, bevor etwas erscheint, sortiert Google die Liste für die Person neu, die gerade sucht. Sprache, Standort, Suchverlauf und die Art des Ergebnisses wirken erst nach dem Score. Ihr Ranking-Report zeigt die erste Liste. Ihre Kunden sehen die zweite.</p>
 
           <h2 id="ranking-happens-twice">Google sortiert zweimal</h2>
@@ -4263,9 +4263,9 @@ export const de = {
 
           <h2 id="language">Sprache: der Teil, der Mallorca betrifft</h2>
           <p>RESONEO berichtet von einem Twiddler namens ULP, kurz für User Language Profile. Er enthält die Sprachen, die ein Nutzer liest, jeweils mit einer Wahrscheinlichkeit. Die beschriebene Wirkung: Wer zwei Sprachen liest, kann Seiten in beiden angezeigt bekommen. Auf Mallorca ist das wichtiger als fast überall sonst. Eine Deutsche in Palma, die Spanisch liest, bekommt vielleicht Ihre spanische Seite. Ein Urlauber, der nur Deutsch liest, braucht eine deutsche Seite, sonst gibt es für ihn nichts.</p>
-          <p>Was Google selbst dokumentiert, ist hreflang. Diese Tags sagen Google, welche Seite die deutsche, englische oder spanische Fassung desselben Inhalts ist. <a href="https://developers.google.com/search/docs/specialty/international/localized-versions?hl=de" target="_blank" rel="noopener noreferrer">Googles Anleitung zu lokalisierten Versionen</a> nennt sogar genau diesen Markt als Beispiel: de-ES, &bdquo;deutschsprachige Inhalte für Nutzer in Spanien&ldquo;. Google kann nur zwischen Fassungen wählen, die es gibt. Steht Ihre Website nur auf Spanisch im Netz, gibt es nichts auszutauschen.</p>
+          <p>Was Google selbst dokumentiert, ist hreflang. Diese Tags sagen Google, welche Seite die deutsche, englische oder spanische Fassung desselben Inhalts ist. <a href="https://developers.google.com/search/docs/specialty/international/localized-versions?hl=de" target="_blank" rel="noopener noreferrer">Googles Anleitung zu lokalisierten Versionen</a> nennt sogar genau diesen Markt als Beispiel: de-ES, „deutschsprachige Inhalte für Nutzer in Spanien“. Google kann nur zwischen Fassungen wählen, die es gibt. Steht Ihre Website nur auf Spanisch im Netz, gibt es nichts auszutauschen.</p>
           <HreflangShot lang="de" alt='Google-Search-Central-Dokumentation mit hreflang-Beispielen: de für deutschsprachige Inhalte unabhängig von der Region, en-GB für englischsprachige Inhalte für Nutzer im Vereinigten Königreich und, hervorgehoben, de-ES für deutschsprachige Inhalte für Nutzer in Spanien' caption={<>Googles eigene hreflang-Beispiele enthalten den Fall Mallorca. Screenshot aus <a href="https://developers.google.com/search/docs/specialty/international/localized-versions?hl=de" target="_blank" rel="noopener noreferrer">Google Search Central</a>, 12. November 2026. Markierung von uns.</>} />
-          <p>Dieselbe Dokumentation enthält zwei Warnungen. Leiten Sie Besucher nicht automatisch auf die Sprache um, die Sie bei ihnen vermuten. <a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=de" target="_blank" rel="noopener noreferrer">Google schreibt</a>: &bdquo;Eine IP-Standortanalyse ist komplex und meistens nicht zuverlässig.&ldquo; Automatische Weiterleitungen können außerdem verhindern, dass Google Ihre anderen Fassungen sieht. Setzen Sie stattdessen einen sichtbaren Sprachwechsler auf jede Seite. Maschinelle Übersetzung ist eine eigene Frage. Eine deutsche Seite, die nach Übersetzung klingt, sagt einem deutschen Kunden, dass sie nicht für ihn geschrieben wurde.</p>
+          <p>Dieselbe Dokumentation enthält zwei Warnungen. Leiten Sie Besucher nicht automatisch auf die Sprache um, die Sie bei ihnen vermuten. <a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=de" target="_blank" rel="noopener noreferrer">Google schreibt</a>: „Eine IP-Standortanalyse ist komplex und meistens nicht zuverlässig.“ Automatische Weiterleitungen können außerdem verhindern, dass Google Ihre anderen Fassungen sieht. Setzen Sie stattdessen einen sichtbaren Sprachwechsler auf jede Seite. Maschinelle Übersetzung ist eine eigene Frage. Eine deutsche Seite, die nach Übersetzung klingt, sagt einem deutschen Kunden, dass sie nicht für ihn geschrieben wurde.</p>
           <p>Unser eigenes Rank-Tracking zeigt, wie locker die Verbindung zwischen den Tags und dem Ergebnis sein kann. Am 9. November 2026 lief unsere wöchentliche Abfrage aus Spanien, mit der Google-Oberfläche auf Englisch. Sie fand pmax.online achtmal für englischsprachige Keywords. Sechs dieser Treffer waren unsere spanischen Seiten, einer die deutsche Startseite und nur einer die englische Seite. Unsere hreflang-Tags waren vorhanden und korrekt. Die deutschen und spanischen Abfragen im selben Lauf lieferten alle Seiten in der richtigen Sprache. Wir tracken das mit CrunchJunkie, einem Tool, das wir auch selbst entwickeln.</p>
           <LanguageCheckFigure
             rows={[{ label: 'Oberfläche Englisch', ...LANGUAGE_CHECK_9_NOV[0] }, { label: 'Oberfläche Deutsch', ...LANGUAGE_CHECK_9_NOV[1] }, { label: 'Oberfläche Spanisch', ...LANGUAGE_CHECK_9_NOV[2] }]}
@@ -4275,7 +4275,7 @@ export const de = {
           />
           <p>Eine Messung auf einer einzigen Website beweist wenig, und eine Abfrage ohne Anmeldung hat gar kein Sprachprofil. Sie zeigt aber, was ein Ranking-Report verbirgt. Die Position kann gut aussehen, während die Seite in der falschen Sprache ist.</p>
           <h3 id="update-25-november">Nachtrag, 25. November 2026: ein Keyword, drei Sprachen</h3>
-          <p>Nach der Veröffentlichung haben wir am 16. und am 23. November acht Keywords in allen drei Oberflächensprachen abgefragt: sieben Mallorca-Keywords und &bdquo;performance max agency&ldquo; als Gegenprobe. Gleiches Land, gleiches Tool, ohne Anmeldung, Desktop und Mobil. Am deutlichsten zeigt es die Gegenprobe. Stand 23. November:</p>
+          <p>Nach der Veröffentlichung haben wir am 16. und am 23. November acht Keywords in allen drei Oberflächensprachen abgefragt: sieben Mallorca-Keywords und „performance max agency“ als Gegenprobe. Gleiches Land, gleiches Tool, ohne Anmeldung, Desktop und Mobil. Am deutlichsten zeigt es die Gegenprobe. Stand 23. November:</p>
           <div style={{ overflowX: 'auto' }}>
             <table>
               <thead><tr><th>Oberfläche</th><th>Desktop</th><th>Mobil</th></tr></thead>
@@ -4286,8 +4286,8 @@ export const de = {
           <p>Zwei Einschränkungen. Googles <a href="https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc" target="_blank" rel="noopener noreferrer">Core Update vom November 2026</a> lief vom 10. bis 24. November. Beide Abfragen fallen also hinein, und es kann einen Teil der Bewegung erklären. Außerdem ist jede Abfrage eine einzelne Stichprobe. Google beantwortet dieselbe Suche manchmal schon Minuten später anders. Die Zahlen veranschaulichen den Mechanismus. Sie messen ihn nicht.</p>
 
           <h2 id="location">Standort und Unternehmensprofil</h2>
-          <p>RESONEO berichtet von einem Twiddler namens Nearby. Er misst, wie nah jedes Ergebnis an der suchenden Person liegt, und ein Unternehmen in der Nähe kann Plätze gewinnen. Google sagt das Prinzip offen. <a href="https://support.google.com/business/answer/7091?hl=de" target="_blank" rel="noopener noreferrer">Die Hilfeseite zum lokalen Ranking</a> schreibt: &bdquo;Lokale Suchergebnisse basieren hauptsächlich auf Relevanz, Entfernung und Beliebtheit.&ldquo; Teilt jemand seinen Standort nicht, nutzt Google, was es darüber weiß.</p>
-          <p>Auf einer Insel ändert die Entfernung das Ergebnis schnell. Ein Gast in Palma und eine Einwohnerin von Pollença sind fast eine Stunde Autofahrt voneinander entfernt. Sie sehen für &bdquo;Elektriker&ldquo; oder &bdquo;Bootsverleih&ldquo; nicht dieselben lokalen Ergebnisse. Ihre Website allein ändert daran nichts. Ihr Google-Unternehmensprofil sagt Google, wo Sie sind und welche Gebiete Sie bedienen. Halten Sie Kategorien, Öffnungszeiten und Einzugsgebiet aktuell. Beantworten Sie Rezensionen in der Sprache, in der sie geschrieben wurden. Wer Ihre deutschen Antworten liest, weiß, dass Sie ihn auch am Telefon verstehen.</p>
+          <p>RESONEO berichtet von einem Twiddler namens Nearby. Er misst, wie nah jedes Ergebnis an der suchenden Person liegt, und ein Unternehmen in der Nähe kann Plätze gewinnen. Google sagt das Prinzip offen. <a href="https://support.google.com/business/answer/7091?hl=de" target="_blank" rel="noopener noreferrer">Die Hilfeseite zum lokalen Ranking</a> schreibt: „Lokale Suchergebnisse basieren hauptsächlich auf Relevanz, Entfernung und Beliebtheit.“ Teilt jemand seinen Standort nicht, nutzt Google, was es darüber weiß.</p>
+          <p>Auf einer Insel ändert die Entfernung das Ergebnis schnell. Ein Gast in Palma und eine Einwohnerin von Pollença sind fast eine Stunde Autofahrt voneinander entfernt. Sie sehen für „Elektriker“ oder „Bootsverleih“ nicht dieselben lokalen Ergebnisse. Ihre Website allein ändert daran nichts. Ihr Google-Unternehmensprofil sagt Google, wo Sie sind und welche Gebiete Sie bedienen. Halten Sie Kategorien, Öffnungszeiten und Einzugsgebiet aktuell. Beantworten Sie Rezensionen in der Sprache, in der sie geschrieben wurden. Wer Ihre deutschen Antworten liest, weiß, dass Sie ihn auch am Telefon verstehen.</p>
 
           <h2 id="forums-deals-specialists">Foren, Angebote und Fachhändler</h2>
           <p>RESONEO berichtet von eigenen Twiddlern für Foren, Angebote und Fachhändler. Danach kann eine Diskussion, eine Angebotsseite oder ein Spezialist vor eine Seite rücken, die besser bewertet wurde. Google hat 2022 einen eigenen <a href="https://blog.google/products-and-platforms/products/search/google-search-discussions-forums-news/" target="_blank" rel="noopener noreferrer">Block für Diskussionen und Foren</a> eingeführt. Ein Teil davon ist also bei vielen Suchen schon sichtbar.</p>
@@ -4295,13 +4295,13 @@ export const de = {
 
           <h2 id="freshness">Aktualität ohne Tricks</h2>
           <p>Google hat <a href="https://developers.google.com/search/docs/appearance/ranking-systems-guide?hl=de" target="_blank" rel="noopener noreferrer">sogenannte Aktualitätssysteme</a>. Sie zeigen neuere Inhalte bei Suchen, bei denen Menschen sie erwarten. RESONEO berichtet von einem Freshness-Twiddler, der die Daten einer Seite liest und das Datum, das Google für ihren Inhalt schätzt. Eine echte Aktualisierung mit sichtbarem Datum kann eine Seite vor eine ältere bringen.</p>
-          <p>Das Datum zu ändern, ohne die Seite zu ändern, ist etwas anderes. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=de" target="_blank" rel="noopener noreferrer">Googles Leitfaden für hilfreiche Inhalte</a> fragt: &bdquo;Änderst du das Datum von Seiten, damit sie aktuell erscheinen, wenn sich der Inhalt nicht wesentlich geändert hat?&ldquo; Google führt das als Warnsignal. Aktualisieren Sie eine Seite, wenn sich etwas geändert hat: Preise, Öffnungszeiten, die Saison, die Regeln für Ferienvermietung. Zeigen Sie das Datum dann deutlich an, beschriftet mit &bdquo;Zuletzt aktualisiert&ldquo;, so wie <a href="https://developers.google.com/search/docs/appearance/publication-dates?hl=de" target="_blank" rel="noopener noreferrer">Google es empfiehlt</a>.</p>
+          <p>Das Datum zu ändern, ohne die Seite zu ändern, ist etwas anderes. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=de" target="_blank" rel="noopener noreferrer">Googles Leitfaden für hilfreiche Inhalte</a> fragt: „Änderst du das Datum von Seiten, damit sie aktuell erscheinen, wenn sich der Inhalt nicht wesentlich geändert hat?“ Google führt das als Warnsignal. Aktualisieren Sie eine Seite, wenn sich etwas geändert hat: Preise, Öffnungszeiten, die Saison, die Regeln für Ferienvermietung. Zeigen Sie das Datum dann deutlich an, beschriftet mit „Zuletzt aktualisiert“, so wie <a href="https://developers.google.com/search/docs/appearance/publication-dates?hl=de" target="_blank" rel="noopener noreferrer">Google es empfiehlt</a>.</p>
 
           <h2 id="rank-reports">Wie Sie Ihren Ranking-Report jetzt lesen</h2>
           <p>Ein Rank-Tracker sucht von einem Ort aus, in einer Sprache, ohne Anmeldung und ohne Verlauf. Genau das macht ihn nützlich. Er liefert einen neutralen Messwert, den Sie Woche für Woche vergleichen können. Was ein einzelner Kunde sieht, zeigt er nicht.</p>
           <p>Lesen Sie ihn deshalb als Trend. Tracken Sie jeden Sprachmarkt getrennt: deutsche Keywords mit deutscher Oberfläche, englische mit englischer, spanische mit spanischer. Schauen Sie auf Wochen, nicht auf einzelne Tage. Ein oder zwei Plätze Bewegung an einem Dienstag bedeuten wenig. Prüfen Sie, welche Seite rankt, nicht nur wo. Dass unsere spanischen Seiten bei englischen Suchen auftauchen, sähe in einer Positionsspalte völlig normal aus.</p>
           <p>Die Search Console ist die andere Hälfte. Filtern Sie nach Land und Suchanfrage, dann sehen Sie, welche Seite die Impressionen und Klicks tatsächlich bekommen hat. Wo sich beide widersprechen, ist die Search Console näher an Ihren Kunden.</p>
-          <p>Einen Teil des zweiten Durchgangs zeigt kein Tool. Persönlicher Verlauf und &bdquo;For you&ldquo;-Anpassungen wirken auf die Ergebnisse eines angemeldeten Nutzers. Das gilt auch für <a href="https://blog.google/products-and-platforms/products/search/preferred-sources/" target="_blank" rel="noopener noreferrer">bevorzugte Quellen</a>, mit denen Nutzer die Nachrichtenseiten wählen, die sie in den Top-Meldungen öfter sehen wollen. Von außen sieht das niemand. RESONEO berichtet außerdem, dass der Suchplan hinter dem <a href="https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/" target="_blank" rel="noopener noreferrer">Query-Fan-out im KI-Modus</a> in diesen zweiten Durchgang einfließt. Das ist berichtet, nicht belegt.</p>
+          <p>Einen Teil des zweiten Durchgangs zeigt kein Tool. Persönlicher Verlauf und „For you“-Anpassungen wirken auf die Ergebnisse eines angemeldeten Nutzers. Das gilt auch für <a href="https://blog.google/products-and-platforms/products/search/preferred-sources/" target="_blank" rel="noopener noreferrer">bevorzugte Quellen</a>, mit denen Nutzer die Nachrichtenseiten wählen, die sie in den Top-Meldungen öfter sehen wollen. Von außen sieht das niemand. RESONEO berichtet außerdem, dass der Suchplan hinter dem <a href="https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/" target="_blank" rel="noopener noreferrer">Query-Fan-out im KI-Modus</a> in diesen zweiten Durchgang einfließt. Das ist berichtet, nicht belegt.</p>
           <p>Wenn Sie beim Tracking nach Sprachmärkten oder bei hreflang auf Ihrer Website Hilfe möchten, gehört das zu unserer <a href="/de/seo-agentur-mallorca/">SEO-Arbeit auf Mallorca</a>. Wie Werbung auf der Insel funktioniert, steht in unserem Beitrag zu <a href="/de/blog/google-ads-mallorca/">Google Ads auf Mallorca</a>.</p>
 
           <p>Falls Ihnen das oben Genannte bekannt vorkommt, <a href="/de/contact/?topic=google-ranking-not-what-customers-see">schildern Sie uns kurz Ihre Situation</a> und wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
@@ -4471,7 +4471,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
             <li>Können Sie den eigentlichen Antworttext öffnen? Ein Tool, das nur „erwähnt: ja“ anzeigt, lässt Sie nicht nachprüfen, was die Engine gesagt hat und an welcher Stelle Ihre Marke vorkam.</li>
             <li>Werden zitierte Quellen getrennt von Markennennungen gezeigt? Zitiert werden und genannt werden sind <a href="/de/blog/ki-sichtbarkeit-ai-visibility/">zwei verschiedene Probleme</a>. Eine Engine kann in derselben Antwort Ihren Blogartikel zitieren und einen Wettbewerber empfehlen.</li>
             <li>Zeigt es die Suchen, die die Engine ausgeführt hat? Für genau diese Suchanfragen müssen Ihre Seiten ranken, wenn Sie in der Antwort vorkommen wollen, so wie bei der Liste oben auf dieser Seite. Wie das bei ChatGPT funktioniert, steht in <a href="/de/blog/how-to-get-mentioned-by-chatgpt/">unserem Leitfaden zu ChatGPT-Empfehlungen</a>.</li>
-            <li>Steht neben jedem Prozentwert die Zahl der Antworten? 40&nbsp;% Sichtbarkeit aus 5 Antworten und 40&nbsp;% aus 500 Antworten sind sehr unterschiedliche Befunde.</li>
+            <li>Steht neben jedem Prozentwert die Zahl der Antworten? 40 % Sichtbarkeit aus 5 Antworten und 40 % aus 500 Antworten sind sehr unterschiedliche Befunde.</li>
             <li>Welche Engines laufen in der Testphase, und sind es dieselben wie in dem Plan, den Sie kaufen würden? Eine Testphase auf drei Engines sagt nichts über die vierte, die Ihre Kunden nutzen. Die meisten Anbieter verraten es nicht: Von den 19 Testphasen in der Tabelle unten nennen nur sechs ihre Engines, eine davon ist unsere. Prüfen Sie es am ersten Tag, nicht am siebten.</li>
             <li>Können Sie die Daten exportieren oder in einen Report übernehmen? Bleiben sie im Dashboard, kopiert irgendwann jemand jeden Monat Zahlen von Hand in Folien.</li>
           </ol>
@@ -4537,7 +4537,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
           <p>Alle Reports und Funktionen sind enthalten. Die Sichtbarkeits-Scans laufen auf Perplexity über die API-Keys von CrunchJunkie und kosten Sie nichts. Andere Engines testen Sie in dieser Zeit mit Ihren eigenen API-Keys. Die Testphase ist auf 1 Marke und 10 Prompts mit bis zu 2 Durchläufen pro Prompt begrenzt, und die Scans laufen täglich, ohne dass Sie sie anstoßen müssen.</p>
           <figure style={{ margin: '24px 0' }}>
             <Image src="/blog/crunchjunkie-pricing-trial-card.webp" alt="Preiskarte von CrunchJunkie: 37 € im Monat für 1 Marke und 20 Prompts, wöchentlich auf vier Engines geprüft, davon 12 € für die Software und 25 € für die Scans; die 14-tägige Testphase läuft kostenlos auf Perplexity" width={1042} height={1014} style={{ width: '100%', maxWidth: 521, height: 'auto', borderRadius: 4, border: '1px solid #e8e8e8' }} />
-            <figcaption style={{ fontSize: 11, color: '#6a6a6a', fontFamily: 'var(--font-mono)', letterSpacing: '0.5px', marginTop: 8 }}>Die Preiskarte von CrunchJunkie: 37&nbsp;&euro; im Monat zzgl. MwSt. für eine Marke und 20 Prompts, wöchentlich auf vier Engines geprüft. Davon entfallen 12&nbsp;&euro; auf die Software und 25&nbsp;&euro; auf die Scans.</figcaption>
+            <figcaption style={{ fontSize: 11, color: '#6a6a6a', fontFamily: 'var(--font-mono)', letterSpacing: '0.5px', marginTop: 8 }}>Die Preiskarte von CrunchJunkie: 37 € im Monat zzgl. MwSt. für eine Marke und 20 Prompts, wöchentlich auf vier Engines geprüft. Davon entfallen 12 € auf die Software und 25 € auf die Scans.</figcaption>
           </figure>
           <p>Nach der Testphase enthält jeder Plan alle zehn Engines: ChatGPT, Gemini, Claude, Perplexity, Grok, DeepSeek, Microsoft Copilot, Google AI Overviews, Google AI Mode und Meta AI. Es gibt keine Gebühr pro Engine und kein Prompt-Limit. Die Scans laufen entweder über Managed AI, dann führt CrunchJunkie sie aus und rechnet sie ab, oder über Ihre eigenen Keys zu den Preisen der Anbieter. Pläne und aktuelle Preise stehen auf der <a href="https://crunchjunkie.io/pricing" target="_blank" rel="noopener noreferrer">Preisseite von CrunchJunkie</a>.</p>
           <figure style={{ margin: '24px 0' }}>
@@ -4551,7 +4551,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
           <p>Dann vergleichen Sie die Preise, und zwar richtig. Der Preis, der groß auf der Seite steht, ist selten der, den Sie zahlen. Rechnen Sie die monatlichen Kosten für Ihre echte Prompt-Zahl aus, auf den Engines und im Scan-Rhythmus, die Sie brauchen. Manche Tools rechnen pro Prompt ab, manche verlangen für jede Engine extra, andere rechnen pro Domain. Dieselbe Arbeit kann deshalb sehr unterschiedlich viel kosten. Unser <a href="/de/blog/ai-visibility-tracking-tools-2026/">Leitfaden zu KI-Sichtbarkeits-Tools</a> zeigt, wie sich die einzelnen Preismodelle zusammenrechnen.</p>
           <p>Bestehen zwei Tools, nehmen Sie das, dessen Kosten Sie auch für die Prompt-Zahl im nächsten Jahr vorhersagen können, nicht nur für diesen Monat.</p>
 
-          <p>Möchten Sie wissen, wie Ihre Marke in der KI-Suche abschneidet? <a href="/de/contact/?topic=geo-audit">Schildern Sie uns kurz Ihre Situation</a> &mdash; wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
+          <p>Möchten Sie wissen, wie Ihre Marke in der KI-Suche abschneidet? <a href="/de/contact/?topic=geo-audit">Schildern Sie uns kurz Ihre Situation</a> — wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
         </>
       ),
     },
@@ -4686,47 +4686,47 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
       prose: (
         <>
           <p>Am 15. Juni hat Google drei Änderungen bei Geboten und Budgets in einem einzigen Beitrag angekündigt. Zwei sind optionale Betas. Die dritte ist nicht optional, greift am <strong>17. August</strong> automatisch und bedeutet für viele Konten höhere Kosten pro Conversion. Wenn Sie Performance Max nutzen, ist das die, die Sie lesen sollten.</p>
-          <p>Kurz gesagt: Kampagnen, die ihren Ziel-CPA oder Ziel-ROAS bisher <em>übertroffen</em> haben, werden zurück in Richtung des Ziels gesteuert, das Sie festgelegt haben. Es gibt ein Sechs-Wochen-Fenster, um vorher selbst zu handeln &mdash; und ein Tool, das am <strong>6. Juli</strong> kommt. Unten: was sich ändert, wen es trifft und die Checkliste, die wir vor dem Stichtag über die von uns betreuten Konten laufen lassen.</p>
+          <p>Kurz gesagt: Kampagnen, die ihren Ziel-CPA oder Ziel-ROAS bisher <em>übertroffen</em> haben, werden zurück in Richtung des Ziels gesteuert, das Sie festgelegt haben. Es gibt ein Sechs-Wochen-Fenster, um vorher selbst zu handeln — und ein Tool, das am <strong>6. Juli</strong> kommt. Unten: was sich ändert, wen es trifft und die Checkliste, die wir vor dem Stichtag über die von uns betreuten Konten laufen lassen.</p>
 
           <h2>Die entscheidende Änderung: Bidding Target Optimization</h2>
-          <p>Aktuell kann eine budgetlimitierte Kampagne problemlos deutlich unter ihrem Ziel liefern. Googles eigenes Beispiel: eine Kampagne mit einem Ziel-CPA von 10&nbsp;$, die Conversions für rund 5&nbsp;$ holt &mdash; die Hälfte des Ziels. Ab dem 17. August zielt diese Kampagne darauf, näher an den festgelegten 10&nbsp;$ zu liefern, statt weiter bei 5&nbsp;$ zu bleiben. (Diese Zahlen sind Googles Illustration, kein gemessenes Ergebnis &mdash; Ihre echten Zahlen liefert das Tool.)</p>
-          <p>Gleiche Logik beim Wert: Eine Kampagne mit 300&nbsp;% Ziel-ROAS, die zuletzt eher bei 400&nbsp;% lag, wird Richtung 300&nbsp;% zurückgesteuert.</p>
-          <p>Drei Dinge, die Sie klar haben sollten &mdash; denn genau hier werden Konten kalt erwischt:</p>
+          <p>Aktuell kann eine budgetlimitierte Kampagne problemlos deutlich unter ihrem Ziel liefern. Googles eigenes Beispiel: eine Kampagne mit einem Ziel-CPA von 10 $, die Conversions für rund 5 $ holt — die Hälfte des Ziels. Ab dem 17. August zielt diese Kampagne darauf, näher an den festgelegten 10 $ zu liefern, statt weiter bei 5 $ zu bleiben. (Diese Zahlen sind Googles Illustration, kein gemessenes Ergebnis — Ihre echten Zahlen liefert das Tool.)</p>
+          <p>Gleiche Logik beim Wert: Eine Kampagne mit 300 % Ziel-ROAS, die zuletzt eher bei 400 % lag, wird Richtung 300 % zurückgesteuert.</p>
+          <p>Drei Dinge, die Sie klar haben sollten — denn genau hier werden Konten kalt erwischt:</p>
           <ul>
-            <li><strong>Es betrifft nur budgetlimitierte Kampagnen</strong> &mdash; die, die durch ihr Tages- oder Gesamtbudget gebremst werden, nicht durch ihr Ziel. Ist eine Kampagne durch das Ziel selbst limitiert, steht sie nicht im Fokus.</li>
+            <li><strong>Es betrifft nur budgetlimitierte Kampagnen</strong> — die, die durch ihr Tages- oder Gesamtbudget gebremst werden, nicht durch ihr Ziel. Ist eine Kampagne durch das Ziel selbst limitiert, steht sie nicht im Fokus.</li>
             <li><strong>Es ist automatisch. Kein Opt-out.</strong> Google hat gesagt, dass es Ihre Ziele oder Budgets nicht für Sie anpasst. Tun Sie nichts, kommt die Änderung trotzdem: Ihre übererfüllenden Kampagnen driften zu veralteten Zielen, und für die meisten Konten heißt das höhere Kosten pro Conversion. Nichtstun ist hier eine Entscheidung, kein Standard.</li>
-            <li><strong>Es deckt fast alle Kampagnentypen ab</strong> &mdash; Performance Max, Suche, Shopping, Demand Gen, Reise und Display. App-, Video-Reach- und Video-View-Kampagnen sind ausgenommen. Hotel und Display laufen bereits so.</li>
+            <li><strong>Es deckt fast alle Kampagnentypen ab</strong> — Performance Max, Suche, Shopping, Demand Gen, Reise und Display. App-, Video-Reach- und Video-View-Kampagnen sind ausgenommen. Hotel und Display laufen bereits so.</li>
           </ul>
           <p>Das ist das übliche Thema der langweiligen Grundlagen: Die Änderung belohnt Konten mit Zielen, die der Realität entsprechen, und bestraft die, die mit Zahlen laufen, die seit Monaten niemand angefasst hat. Unsere <a href="/de/blog/performance-max-2026/">Übersicht zu Performance Max 2026</a> erklärt die Struktur, die das Zielmanagement dauerhaft einfacher macht.</p>
 
-          <h2>Ihr Sechs-Wochen-Fenster &mdash; und das Tool vom 6. Juli</h2>
+          <h2>Ihr Sechs-Wochen-Fenster — und das Tool vom 6. Juli</h2>
           <p>Zwischen dem <strong>6. Juli</strong> und dem <strong>17. August</strong> liegt der einzige Zeitraum, in dem Sie entscheiden, nicht der Algorithmus.</p>
           <p>Am 6. Juli rollt Google ein Tool zur Anpassung der Gebotsziele aus (<strong>Bid Target Adjustment Tool</strong>), das per Kontobenachrichtigung bei allen erscheint, die in den letzten 12 Monaten budgetlimitierte, zielbasierte Kampagnen hatten. Es zeigt Ihre bisherige Performance und gibt drei Optionen pro Kampagne:</p>
           <ol>
-            <li><strong>Aktuelles Ziel behalten</strong> &mdash; und die Rücksteuerung dorthin am 17. August akzeptieren.</li>
-            <li><strong>Ziel an die jüngste Performance angleichen</strong> &mdash; die niedrigeren Kosten pro Conversion festschreiben, die Sie ohnehin schon erzielen.</li>
+            <li><strong>Aktuelles Ziel behalten</strong> — und die Rücksteuerung dorthin am 17. August akzeptieren.</li>
+            <li><strong>Ziel an die jüngste Performance angleichen</strong> — die niedrigeren Kosten pro Conversion festschreiben, die Sie ohnehin schon erzielen.</li>
             <li><strong>Eigenes Ziel festlegen.</strong></li>
           </ol>
           <p>Die eigentliche Entscheidung dahinter ist das, was wir die <em>Absichtslücke</em> nennen: <strong>Waren Ihre konservativen Ziele Absicht oder einfach veraltet?</strong></p>
           <ul>
             <li>Haben Sie einen hohen Ziel-CPA (oder einen niedrigen Ziel-ROAS) <em>bewusst</em> gesetzt, damit eine Kampagne kräftig skaliert, wird dieser Hebel gleich schwächer. Senken Sie das Ziel vor dem 17. August, um das Volumen zu halten.</li>
-            <li>Sind die Ziele einfach veraltet, während sich die Performance verbessert hat, können Sie die Änderung akzeptieren und beobachten &mdash; das Konto korrigiert sich von selbst zu Zahlen, die Sie ohnehin gesetzt hätten.</li>
+            <li>Sind die Ziele einfach veraltet, während sich die Performance verbessert hat, können Sie die Änderung akzeptieren und beobachten — das Konto korrigiert sich von selbst zu Zahlen, die Sie ohnehin gesetzt hätten.</li>
           </ul>
           <p>Keine Antwort ist falsch. Keine Antwort pro Kampagne zu haben, schon.</p>
 
           <h2>Die zwei Betas, die Sie kennen sollten</h2>
           <p><strong>Smart Bidding Exploration ist jetzt für Performance Max live.</strong> Global verfügbar für Performance-Max-Kampagnen <em>ohne</em> Produktfeed. Für Shopping und Performance Max <em>mit</em> Feed ist es in der Beta. Die Funktion lässt den Algorithmus auf Suchanfragen ohne erprobte Conversion-Historie bieten, innerhalb einer ROAS-Toleranz, um echte neue Nachfrage zu finden. Google meldet interne Zuwächse im hohen Zehnerbereich; behandeln Sie das als Herstellerangabe, bis Sie es in Ihrem Konto gegen eine saubere Baseline belegt haben.</p>
-          <p><strong>Promotion Mode</strong> ist eine neue Beta nur für <strong>Suche und Performance Max</strong> (vorerst nicht Shopping oder Display). Sie plant eine zeitweise Lockerung Ihrer ROAS-Toleranz plus zusätzliches Tagesbudget über ein festes Fenster &mdash; ein Flash-Sale, ein saisonaler Peak, ein Launch. Das ist nicht dasselbe wie saisonale Anpassungen; verwechseln Sie beides nicht.</p>
-          <p>Eine Randnotiz: Google hat im Juni außerdem zwei Strategien umbenannt, ohne ihr Verhalten zu ändern. &bdquo;Conversions maximieren mit einem Ziel-CPA&ldquo; heißt jetzt schlicht <strong>Ziel-CPA</strong>; &bdquo;Conversion-Wert maximieren mit einem Ziel-ROAS&ldquo; wird zu <strong>Ziel-ROAS</strong>. Rein kosmetisch &mdash; nichts zu tun.</p>
+          <p><strong>Promotion Mode</strong> ist eine neue Beta nur für <strong>Suche und Performance Max</strong> (vorerst nicht Shopping oder Display). Sie plant eine zeitweise Lockerung Ihrer ROAS-Toleranz plus zusätzliches Tagesbudget über ein festes Fenster — ein Flash-Sale, ein saisonaler Peak, ein Launch. Das ist nicht dasselbe wie saisonale Anpassungen; verwechseln Sie beides nicht.</p>
+          <p>Eine Randnotiz: Google hat im Juni außerdem zwei Strategien umbenannt, ohne ihr Verhalten zu ändern. „Conversions maximieren mit einem Ziel-CPA“ heißt jetzt schlicht <strong>Ziel-CPA</strong>; „Conversion-Wert maximieren mit einem Ziel-ROAS“ wird zu <strong>Ziel-ROAS</strong>. Rein kosmetisch — nichts zu tun.</p>
 
           <h2>Was wir vor dem 17. August tun</h2>
           <p>Das ist die Reihenfolge, die wir über die von uns betreuten Konten laufen lassen. Sie funktioniert genauso, wenn Sie Ihr Konto selbst führen.</p>
           <ol>
-            <li><strong>Vor dem 6. Juli &mdash; Baseline festlegen.</strong> Ziehen Sie 90 Tage CPA/ROAS für jede budgetlimitierte Kampagne und markieren Sie die, die ihr Ziel konstant übertreffen. Das sind die Kampagnen, die die August-Änderung trifft.</li>
+            <li><strong>Vor dem 6. Juli — Baseline festlegen.</strong> Ziehen Sie 90 Tage CPA/ROAS für jede budgetlimitierte Kampagne und markieren Sie die, die ihr Ziel konstant übertreffen. Das sind die Kampagnen, die die August-Änderung trifft.</li>
             <li><strong>Absicht von Drift trennen.</strong> Schreiben Sie für jede markierte Kampagne eine Zeile: bewusster Skalierungshebel oder veraltetes Ziel? Diese eine Entscheidung steuert alles Weitere.</li>
-            <li><strong>Ab dem 6. Juli &mdash; das Bid Target Adjustment Tool öffnen.</strong> Gleichen Sie Googles Sicht mit Ihrer ab. Akzeptieren Sie nicht die Voreinstellung &mdash; wählen Sie behalten / angleichen / eigenes Ziel bewusst.</li>
+            <li><strong>Ab dem 6. Juli — das Bid Target Adjustment Tool öffnen.</strong> Gleichen Sie Googles Sicht mit Ihrer ab. Akzeptieren Sie nicht die Voreinstellung — wählen Sie behalten / angleichen / eigenes Ziel bewusst.</li>
             <li><strong>Ziele senken, wo Volumen zählt.</strong> Bei den bewussten Hebel-Kampagnen das Ziel vor dem 17. August neu setzen, damit der Algorithmus weiter Volumen schiebt.</li>
-            <li><strong>Smart Bidding Exploration testen</strong> an ein oder zwei Performance-Max-Kampagnen und inkrementelle Conversions messen &mdash; nicht kontoweit ausrollen, nur wegen eines gemeldeten Zuwachses.</li>
+            <li><strong>Smart Bidding Exploration testen</strong> an ein oder zwei Performance-Max-Kampagnen und inkrementelle Conversions messen — nicht kontoweit ausrollen, nur wegen eines gemeldeten Zuwachses.</li>
             <li><strong>Promotion-Mode-Fenster vorab vorbereiten</strong> für bekannte Peaks (Sommer-Sale, Q4), damit Sie später nicht unter Druck konfigurieren.</li>
             <li><strong>Den 17. August notieren.</strong> CPA/ROAS und Ausgaben ein bis zwei Wochen danach beobachten und korrigieren, was in die falsche Richtung läuft.</li>
           </ol>
@@ -4736,8 +4736,8 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
             <p>Das ist keine Funktion, die Sie einschalten. Es ist eine Verhaltensänderung, die am 17. August von selbst kommt und leise die belohnt, die ihre Ziele ehrlich gehalten haben. Gehen Sie mit einem Plan pro Kampagne rein und Sie behalten Effizienz und Volumen. Gehen Sie mit Zielen rein, die seit dem Frühjahr niemand angesehen hat, und Sie werden wahrscheinlich zusehen, wie Ihre Kosten pro Conversion zu Zahlen hochdriften, die Sie vor Monaten gesetzt haben.</p>
           </div>
 
-          <p>Wenn Sie nicht jede Kampagne von Hand vor dem Stichtag prüfen wollen &mdash; genau das ist unsere Arbeit. Wir betreuen <a href="/de/services/google-ads/">Google Ads und Performance Max</a> zum festen Monatshonorar &mdash; nie als Prozentsatz Ihrer Ausgaben &mdash; damit es nie einen Anreiz gibt, mehr Werbung zu empfehlen, als das Konto braucht. Erstgespräch sind 30 Minuten, auf unsere Rechnung: <a href="/de/contact/">Erzählen Sie uns, was Sie wachsen lassen möchten &rarr;</a></p>
-          <p>Weiterlesen: <a href="/de/blog/performance-max-2026/">Performance Max 2026 &mdash; die Einstellungen, die wir zuerst ändern</a> &middot; <a href="/de/blog/cookieless-tracking/">Cookieless Tracking: Was sich geändert hat</a> &middot; <a href="/de/blog/ai-max-richtig-testen/">AI Max testen, ohne sich selbst zu täuschen</a></p>
+          <p>Wenn Sie nicht jede Kampagne von Hand vor dem Stichtag prüfen wollen — genau das ist unsere Arbeit. Wir betreuen <a href="/de/services/google-ads/">Google Ads und Performance Max</a> zum festen Monatshonorar — nie als Prozentsatz Ihrer Ausgaben — damit es nie einen Anreiz gibt, mehr Werbung zu empfehlen, als das Konto braucht. Erstgespräch sind 30 Minuten, auf unsere Rechnung: <a href="/de/contact/">Erzählen Sie uns, was Sie wachsen lassen möchten →</a></p>
+          <p>Weiterlesen: <a href="/de/blog/performance-max-2026/">Performance Max 2026 — die Einstellungen, die wir zuerst ändern</a> · <a href="/de/blog/cookieless-tracking/">Cookieless Tracking: Was sich geändert hat</a> · <a href="/de/blog/ai-max-richtig-testen/">AI Max testen, ohne sich selbst zu täuschen</a></p>
         </>
       ),
     },
@@ -4754,44 +4754,44 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
       ],
       prose: (
         <>
-          <p>Ein Kunde sagte kürzlich etwas zu uns, das hängenblieb: „Wir tauchen endlich in ChatGPT auf &mdash; aber mein Mitgründer nutzt den ganzen Tag Perplexity, und da sind wir nirgends." Diese Lücke ist real, und sie überrascht viele. Von einer KI-Antwortmaschine empfohlen zu werden, garantiert fast nichts für die nächste.</p>
-          <p>Das ist ein kurzer, praktischer Leitfaden &mdash; kein Jargon, keine Panikmache. Am Ende wissen Sie, was Perplexity-Sichtbarkeit ist, warum sie ein eigenes Thema neben ChatGPT ist und welche fünf Dinge jedes Unternehmen diesen Monat beginnen kann, um zitiert zu werden.</p>
+          <p>Ein Kunde sagte kürzlich etwas zu uns, das hängenblieb: „Wir tauchen endlich in ChatGPT auf — aber mein Mitgründer nutzt den ganzen Tag Perplexity, und da sind wir nirgends." Diese Lücke ist real, und sie überrascht viele. Von einer KI-Antwortmaschine empfohlen zu werden, garantiert fast nichts für die nächste.</p>
+          <p>Das ist ein kurzer, praktischer Leitfaden — kein Jargon, keine Panikmache. Am Ende wissen Sie, was Perplexity-Sichtbarkeit ist, warum sie ein eigenes Thema neben ChatGPT ist und welche fünf Dinge jedes Unternehmen diesen Monat beginnen kann, um zitiert zu werden.</p>
 
           <h2>Was ist Perplexity-Sichtbarkeit?</h2>
-          <p>Wenn jemand Perplexity fragt „Was ist die beste Digitalagentur auf Mallorca?" oder „Vergleiche drei Solarinstallateure in Spanien", schreibt es eine Antwort und versieht sie mit nummerierten Quellenangaben &mdash; den konkreten Webseiten, aus denen es geschöpft hat. Perplexity-Sichtbarkeit ist die Praxis, dafür zu sorgen, dass Ihr Unternehmen eine dieser zitierten Quellen ist &mdash; idealerweise einer der Namen in der Antwort selbst.</p>
-          <p>Sie gehört zur selben Familie wie die Generative Engine Optimisation (GEO), aber die Mechanik ist Perplexity-eigen. Die klassischen SEO-Grundlagen gelten weiterhin &mdash; sie sind das Fundament, nicht die Decke.</p>
+          <p>Wenn jemand Perplexity fragt „Was ist die beste Digitalagentur auf Mallorca?" oder „Vergleiche drei Solarinstallateure in Spanien", schreibt es eine Antwort und versieht sie mit nummerierten Quellenangaben — den konkreten Webseiten, aus denen es geschöpft hat. Perplexity-Sichtbarkeit ist die Praxis, dafür zu sorgen, dass Ihr Unternehmen eine dieser zitierten Quellen ist — idealerweise einer der Namen in der Antwort selbst.</p>
+          <p>Sie gehört zur selben Familie wie die Generative Engine Optimisation (GEO), aber die Mechanik ist Perplexity-eigen. Die klassischen SEO-Grundlagen gelten weiterhin — sie sind das Fundament, nicht die Decke.</p>
 
           <h2>Warum Perplexity ein eigenes Thema ist</h2>
           <p>Die Versuchung ist groß, „KI-Sichtbarkeit" als eine einzige Aufgabe zu behandeln. Das ist sie nicht. Perplexity unterscheidet sich in drei Punkten von ChatGPT, die verändern, was Sie konkret tun:</p>
           <ol>
-            <li><strong>Es ist abruforientiert.</strong> Perplexity führt für fast jede Frage eine Live-Websuche durch und baut seine Antwort aus dem, was es genau jetzt findet &mdash; mit sichtbaren Quellen. Es stützt sich weniger auf das, was ein Modell „erinnert", und mehr auf das, was heute crawlbar, aktuell und zitierbar ist. Frische, gut strukturierte Seiten zählen hier mehr als fast überall sonst.</li>
-            <li><strong>Die Überschneidung mit ChatGPT ist gering.</strong> In unserer eigenen Bestandsaufnahme &mdash; und in unabhängigen Analysen, die zehntausende Prompts vergleichen &mdash; überschneidet sich die Menge der von Perplexity zitierten Domains kaum mit der von ChatGPT zitierten, oft nur etwa eine von zehn. Sie können die eine dominieren und in der anderen unsichtbar sein. Deshalb sagt „Wir sind in ChatGPT" nichts über Perplexity aus.</li>
-            <li><strong>Zitate haben direkten Wert.</strong> Weil Perplexity seine Quellen prominent anzeigt und Menschen darauf klicken, ist ein Zitat keine Eitelkeitskennzahl &mdash; es ist eine Empfehlung mit messbarem Traffic.</li>
+            <li><strong>Es ist abruforientiert.</strong> Perplexity führt für fast jede Frage eine Live-Websuche durch und baut seine Antwort aus dem, was es genau jetzt findet — mit sichtbaren Quellen. Es stützt sich weniger auf das, was ein Modell „erinnert", und mehr auf das, was heute crawlbar, aktuell und zitierbar ist. Frische, gut strukturierte Seiten zählen hier mehr als fast überall sonst.</li>
+            <li><strong>Die Überschneidung mit ChatGPT ist gering.</strong> In unserer eigenen Bestandsaufnahme — und in unabhängigen Analysen, die zehntausende Prompts vergleichen — überschneidet sich die Menge der von Perplexity zitierten Domains kaum mit der von ChatGPT zitierten, oft nur etwa eine von zehn. Sie können die eine dominieren und in der anderen unsichtbar sein. Deshalb sagt „Wir sind in ChatGPT" nichts über Perplexity aus.</li>
+            <li><strong>Zitate haben direkten Wert.</strong> Weil Perplexity seine Quellen prominent anzeigt und Menschen darauf klicken, ist ein Zitat keine Eitelkeitskennzahl — es ist eine Empfehlung mit messbarem Traffic.</li>
           </ol>
 
           <h2>Fünf Maßnahmen für diesen Monat</h2>
           <h3>1. Bestandsaufnahme gezielt in Perplexity</h3>
-          <p>Lassen Sie eine Stunde lang 20 echte Kaufentscheidungsfragen durch Perplexity selbst laufen &mdash; nicht ChatGPT, nicht Gemini. Nutzen Sie Fragen, die ein echter Kunde stellen würde: „Bestes X in Y für Budget Z", „Vergleich A und B". Schreiben Sie auf, welche Mitbewerber genannt und welche Seiten zitiert werden. Diese Liste ist Ihre Ausgangsbasis &mdash; und sie sieht anders aus als Ihre ChatGPT-Basis.</p>
+          <p>Lassen Sie eine Stunde lang 20 echte Kaufentscheidungsfragen durch Perplexity selbst laufen — nicht ChatGPT, nicht Gemini. Nutzen Sie Fragen, die ein echter Kunde stellen würde: „Bestes X in Y für Budget Z", „Vergleich A und B". Schreiben Sie auf, welche Mitbewerber genannt und welche Seiten zitiert werden. Diese Liste ist Ihre Ausgangsbasis — und sie sieht anders aus als Ihre ChatGPT-Basis.</p>
 
           <h3>2. PerplexityBot crawlen lassen</h3>
-          <p>Weil Perplexity abruforientiert arbeitet, ist eine Seite, die es nicht abrufen kann, eine Seite, die es nicht zitieren kann. Prüfen Sie, dass Ihre <code>robots.txt</code> weder <code>PerplexityBot</code> noch <code>Perplexity-User</code> blockiert, dass wichtige Seiten sauber mit 200 antworten und dass relevante Inhalte nicht hinter Skripten verborgen sind, die ein Crawler nicht ausführt. Das ist unspektakulär &mdash; und der häufigste Grund, warum eine gute Seite nie auftaucht.</p>
+          <p>Weil Perplexity abruforientiert arbeitet, ist eine Seite, die es nicht abrufen kann, eine Seite, die es nicht zitieren kann. Prüfen Sie, dass Ihre <code>robots.txt</code> weder <code>PerplexityBot</code> noch <code>Perplexity-User</code> blockiert, dass wichtige Seiten sauber mit 200 antworten und dass relevante Inhalte nicht hinter Skripten verborgen sind, die ein Crawler nicht ausführt. Das ist unspektakulär — und der häufigste Grund, warum eine gute Seite nie auftaucht.</p>
 
           <h3>3. Antwort zuerst, in Häppchen schreiben</h3>
-          <p>Perplexity übernimmt Inhalte stückweise &mdash; also strukturieren Sie dafür. Setzen Sie die direkte Antwort in die ersten ein bis zwei Sätze unter jeder Überschrift, vor den Kontext. Nutzen Sie kurze Absätze, klare Listen und dort, wo es passt, eine Vergleichstabelle. Eine Seite, die mit „Die drei besten Optionen sind …" beginnt, lässt sich weit leichter zitieren als eine, die sich erst vier Absätze lang warmläuft.</p>
+          <p>Perplexity übernimmt Inhalte stückweise — also strukturieren Sie dafür. Setzen Sie die direkte Antwort in die ersten ein bis zwei Sätze unter jeder Überschrift, vor den Kontext. Nutzen Sie kurze Absätze, klare Listen und dort, wo es passt, eine Vergleichstabelle. Eine Seite, die mit „Die drei besten Optionen sind …" beginnt, lässt sich weit leichter zitieren als eine, die sich erst vier Absätze lang warmläuft.</p>
 
           <h3>4. Dort zitiert werden, wo Perplexity bereits vertraut</h3>
-          <p>Perplexity gewichtet einen relativ kleinen Kreis von Quellen stark &mdash; Wikipedia und Wikidata für Entitätsfakten, etablierte Bewertungsplattformen (G2, Capterra, Trustpilot), seriöse Fachpublikationen und insbesondere Reddit, eine seiner meistzitierten Domains. In diesem Kreis ehrliche Nennungen zu verdienen, bringt Ihrer Perplexity-Sichtbarkeit mehr als eine weitere Seite auf Ihrer eigenen Website. PR, die auf überprüfbaren Aussagen beruht, gewinnt diese Nennungen.</p>
+          <p>Perplexity gewichtet einen relativ kleinen Kreis von Quellen stark — Wikipedia und Wikidata für Entitätsfakten, etablierte Bewertungsplattformen (G2, Capterra, Trustpilot), seriöse Fachpublikationen und insbesondere Reddit, eine seiner meistzitierten Domains. In diesem Kreis ehrliche Nennungen zu verdienen, bringt Ihrer Perplexity-Sichtbarkeit mehr als eine weitere Seite auf Ihrer eigenen Website. PR, die auf überprüfbaren Aussagen beruht, gewinnt diese Nennungen.</p>
 
           <h3>5. Monatlich messen</h3>
-          <p>Führen Sie dieselben 20 Prompts jeden Monat erneut aus. Verfolgen Sie, welche Antworten Sie nun nennen und welche noch nicht. <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a> automatisiert das über mehrere Maschinen hinweg &mdash; oder machen Sie es manuell in einer Tabelle. Was Sie nicht messen, können Sie nicht verbessern.</p>
+          <p>Führen Sie dieselben 20 Prompts jeden Monat erneut aus. Verfolgen Sie, welche Antworten Sie nun nennen und welche noch nicht. <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a> automatisiert das über mehrere Maschinen hinweg — oder machen Sie es manuell in einer Tabelle. Was Sie nicht messen, können Sie nicht verbessern.</p>
 
           <div className="prose-callout">
             <div className="prose-callout-kicker">Die ehrliche Version</div>
-            <p>Perplexity-Sichtbarkeit wird verdient, nicht gehackt. Weil die Maschine abruforientiert ist, sehen Sie nach behobenen Crawl- und Strukturproblemen manchmal schneller Bewegung als bei anderen Plattformen &mdash; eine dauerhafte Präsenz braucht aber weiterhin ein paar Monate konsequenter Arbeit an Content, Struktur und Drittanbieter-Vertrauen. Wer Ihnen sofortige Zitate verspricht, verkauft Ihnen etwas.</p>
+            <p>Perplexity-Sichtbarkeit wird verdient, nicht gehackt. Weil die Maschine abruforientiert ist, sehen Sie nach behobenen Crawl- und Strukturproblemen manchmal schneller Bewegung als bei anderen Plattformen — eine dauerhafte Präsenz braucht aber weiterhin ein paar Monate konsequenter Arbeit an Content, Struktur und Drittanbieter-Vertrauen. Wer Ihnen sofortige Zitate verspricht, verkauft Ihnen etwas.</p>
           </div>
 
           <h2>Wie pmax helfen kann</h2>
-          <p>Wir betreiben KI-Sichtbarkeitsprogramme für Unternehmen in ganz Europa und behandeln Perplexity, ChatGPT und Googles KI-Overviews als getrennte Oberflächen mit getrennten Bewertungen &mdash; weil sie es sind. Das heißt: ein Audit pro Maschine, die technischen Grundlagen, Content und PR sowie eine monatliche Messung, die Sie tatsächlich lesen können. Wenn Sie eine kostenlose einseitige Perplexity-Sichtbarkeitsanalyse für Ihre Marke möchten, <a href="/de/contact/?topic=perplexity-audit">schildern Sie uns kurz Ihre Situation</a> und wir senden sie innerhalb einer Woche zurück.</p>
+          <p>Wir betreiben KI-Sichtbarkeitsprogramme für Unternehmen in ganz Europa und behandeln Perplexity, ChatGPT und Googles KI-Overviews als getrennte Oberflächen mit getrennten Bewertungen — weil sie es sind. Das heißt: ein Audit pro Maschine, die technischen Grundlagen, Content und PR sowie eine monatliche Messung, die Sie tatsächlich lesen können. Wenn Sie eine kostenlose einseitige Perplexity-Sichtbarkeitsanalyse für Ihre Marke möchten, <a href="/de/contact/?topic=perplexity-audit">schildern Sie uns kurz Ihre Situation</a> und wir senden sie innerhalb einer Woche zurück.</p>
 
           <h2>Weiterführende Links</h2>
           <ul>
@@ -4860,7 +4860,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         <p>Listing-Gruppen in PMax ermöglichen es Ihnen zu steuern, welche Produkte priorisiert werden. Wir nutzen sie, um margenstarke, niedrig bestandene, saisonale Produkte zu bestimmten Zeiten zu pushen — ein kleiner Hebel, große Auswirkung auf den Gewinn.</p>
         <h2>First-Party-Audience-Signale</h2>
         <p>Laden Sie Ihre Customer-Match-Liste, Ihr High-LTV-Cohort, Ihr Segment der jüngsten Käufer hoch. PMax nutzt diese nicht als Targeting — aber als starkes Signal für den Algorithmus. Der Lift ist real.</p>
-        <p>Verwandte Leistungen: <a href="/de/services/google-ads/">Google Ads &amp; Performance Max</a> &mdash; und wie PMax in den größeren <a href="/de/blog/google-ads-vs-meta-ads-vs-tiktok-ads-ecommerce-2026/">Google vs. Meta vs. TikTok Channel-Mix</a> passt. Außerdem: <a href="/de/blog/performance-max-bidding-change-august-2026/">Gebotsänderung am 17. August</a> &mdash; was vor dem Stichtag zu tun ist.</p>
+        <p>Verwandte Leistungen: <a href="/de/services/google-ads/">Google Ads &amp; Performance Max</a> — und wie PMax in den größeren <a href="/de/blog/google-ads-vs-meta-ads-vs-tiktok-ads-ecommerce-2026/">Google vs. Meta vs. TikTok Channel-Mix</a> passt. Außerdem: <a href="/de/blog/performance-max-bidding-change-august-2026/">Gebotsänderung am 17. August</a> — was vor dem Stichtag zu tun ist.</p>
         <h2>Brauchen Sie dabei Unterstützung?</h2>
         <p>Falls Ihnen das oben Genannte bekannt vorkommt, <a href="/de/contact/?topic=performance-max-2026">schildern Sie uns kurz Ihre Situation</a> und wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
       </>),
@@ -4959,7 +4959,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
       prose: (<>
         <p>Die meisten unabhängigen Hotels verlieren 17–22 % ihres Umsatzes an OTA-Provisionen. Hier ist die echte Geschichte eines Mallorca-Hotels, das den Großteil davon in weniger als drei Monaten zurückgewann.</p>
         <h2>Der Ausgangspunkt</h2>
-        <p>Mar y Roca ist ein 34-Zimmer-Boutique-Hotel in Port d&rsquo;Andratx. Im Jahr 2024 kamen 78 % ihrer Buchungen über Booking.com und Expedia — mit einer durchschnittlichen Provision von 18 %. Direktbuchungen lagen bei rund 22 %, obwohl die Website modern genug aussah.</p>
+        <p>Mar y Roca ist ein 34-Zimmer-Boutique-Hotel in Port d’Andratx. Im Jahr 2024 kamen 78 % ihrer Buchungen über Booking.com und Expedia — mit einer durchschnittlichen Provision von 18 %. Direktbuchungen lagen bei rund 22 %, obwohl die Website modern genug aussah.</p>
         <h2>Die Vier-Wochen-Diagnose</h2>
         <p>Die Website sah modern aus, konvertierte aber schlecht: ein fünfstufiger Buchungsfluss, keine Ratenparität, langsam auf Mobilgeräten und eine Hero-Galerie, die nicht zum tatsächlichen Gefühl des Hotels passte. Meta- und Google-Anzeigen waren generisch und erwähnten keine Preisvorteile gegenüber OTAs.</p>
         <h2>Der Buchungsfluss-Neuaufbau</h2>
@@ -5201,55 +5201,55 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
       deck: 'Kein Marketing-Lehrbuch. Keine Hersteller-Folien. Ein brutal praktischer Side-by-Side-Vergleich, wo jede Plattform 2026 wirklich Geld einbringt — und wo sie still und leise Budget verbrennt.',
       toc: ['Kurzfassung', 'CPC & CPM', 'High vs. Low AOV', 'Attribution', 'Creative-Aufwand', 'Skalierung', 'Remarketing', 'Wann PMax gewinnt', 'Der ehrliche Mix', 'FAQs'],
       prose: (<>
-        <p><strong>Wer 2026 online verkauft, fährt mindestens eines davon: Google Ads, Meta Ads, TikTok Ads.</strong> Die meisten E-Commerce-Marken fahren alle drei gleichzeitig &mdash; ohne ehrliches Framework, welcher Kanal den nächsten Euro verdient. Dieser Beitrag ist genau dieses Framework, auf Basis von rund &euro;2,1 Mio. pmax-gemanagtem E-Commerce-Spend in Q1 2026 über 14 aktive Retainer in EU und UK.</p>
+        <p><strong>Wer 2026 online verkauft, fährt mindestens eines davon: Google Ads, Meta Ads, TikTok Ads.</strong> Die meisten E-Commerce-Marken fahren alle drei gleichzeitig — ohne ehrliches Framework, welcher Kanal den nächsten Euro verdient. Dieser Beitrag ist genau dieses Framework, auf Basis von rund €2,1 Mio. pmax-gemanagtem E-Commerce-Spend in Q1 2026 über 14 aktive Retainer in EU und UK.</p>
         <p>Meinungsstark. Wenig schmeichelhaft. Sprung zur Vergleichstabelle für die 30-Sekunden-Version.</p>
 
-        <h2 id="tldr">Kurzfassung &mdash; eine Zeile pro Plattform</h2>
+        <h2 id="tldr">Kurzfassung — eine Zeile pro Plattform</h2>
         <ul>
           <li><strong>Google Ads</strong> ist der günstigste Ort, jemanden zu finden, der dein Produkt bereits will.</li>
-          <li><strong>Meta Ads</strong> ist der günstigste Ort, Nachfrage zu erzeugen &mdash; wenn du das Creative-Volumen liefern kannst.</li>
-          <li><strong>TikTok Ads</strong> hat den günstigsten CPM im Raum &mdash; und ist der einfachste Ort, Geld zu verlieren, wenn dein Creative-Tempo zu langsam ist.</li>
+          <li><strong>Meta Ads</strong> ist der günstigste Ort, Nachfrage zu erzeugen — wenn du das Creative-Volumen liefern kannst.</li>
+          <li><strong>TikTok Ads</strong> hat den günstigsten CPM im Raum — und ist der einfachste Ort, Geld zu verlieren, wenn dein Creative-Tempo zu langsam ist.</li>
         </ul>
 
-        <h2 id="cpc-cpm">CPC und CPM in der Realität &mdash; was wir 2026 wirklich zahlen</h2>
-        <p>Veröffentlichte Benchmarks sind nutzlos, weil die Streuung gigantisch ist. Was folgt, ist die Median-Range über unsere aktiven EU-E-Commerce-Accounts in Q1 2026 &mdash; nicht theoretisch, nicht offiziell, einfach was die Spend-Reports ausgespuckt haben.</p>
+        <h2 id="cpc-cpm">CPC und CPM in der Realität — was wir 2026 wirklich zahlen</h2>
+        <p>Veröffentlichte Benchmarks sind nutzlos, weil die Streuung gigantisch ist. Was folgt, ist die Median-Range über unsere aktiven EU-E-Commerce-Accounts in Q1 2026 — nicht theoretisch, nicht offiziell, einfach was die Spend-Reports ausgespuckt haben.</p>
 
         <div className="cmp-table-wrap">
           <table className="cmp-table">
             <thead><tr><th>Metrik (EU-Median, Q1 2026)</th><th>Google Ads</th><th>Meta Ads</th><th>TikTok Ads</th></tr></thead>
             <tbody>
-              <tr><th>CPM (&euro;)</th><td>&euro;15&ndash;&euro;55 Shopping &middot; &euro;30&ndash;&euro;120 Brand</td><td>&euro;8&ndash;&euro;18 Prospecting &middot; &euro;18&ndash;&euro;35 Retargeting</td><td>&euro;3&ndash;&euro;8 Prospecting</td></tr>
-              <tr><th>CPC (&euro;)</th><td>&euro;0,40&ndash;&euro;2,20 Shopping &middot; &euro;1,20&ndash;&euro;6,50 Brand</td><td>&euro;0,35&ndash;&euro;1,10</td><td>&euro;0,18&ndash;&euro;0,55</td></tr>
-              <tr><th>CTR</th><td>3,5&ndash;9% Shopping</td><td>0,9&ndash;2,2%</td><td>0,6&ndash;1,5%</td></tr>
-              <tr><th>Median-Conversion-Rate (vom Klick)</th><td>2,4&ndash;5,8%</td><td>0,9&ndash;2,2%</td><td>0,4&ndash;1,4%</td></tr>
+              <tr><th>CPM (€)</th><td>€15–€55 Shopping · €30–€120 Brand</td><td>€8–€18 Prospecting · €18–€35 Retargeting</td><td>€3–€8 Prospecting</td></tr>
+              <tr><th>CPC (€)</th><td>€0,40–€2,20 Shopping · €1,20–€6,50 Brand</td><td>€0,35–€1,10</td><td>€0,18–€0,55</td></tr>
+              <tr><th>CTR</th><td>3,5–9% Shopping</td><td>0,9–2,2%</td><td>0,6–1,5%</td></tr>
+              <tr><th>Median-Conversion-Rate (vom Klick)</th><td>2,4–5,8%</td><td>0,9–2,2%</td><td>0,4–1,4%</td></tr>
             </tbody>
           </table>
         </div>
 
-        <p><strong>Was das wirklich heißt:</strong> Ein Google-Shopping-Klick ist 4&ndash;8&times; teurer als ein TikTok-Klick &mdash; aber auch 4&ndash;10&times; wahrscheinlicher, in einen Kauf umzuschlagen. CPM ist die falsche Einheit für E-Commerce. CPA (oder besser: CAC-Payback) ist die einzig ehrliche.</p>
+        <p><strong>Was das wirklich heißt:</strong> Ein Google-Shopping-Klick ist 4–8× teurer als ein TikTok-Klick — aber auch 4–10× wahrscheinlicher, in einen Kauf umzuschlagen. CPM ist die falsche Einheit für E-Commerce. CPA (oder besser: CAC-Payback) ist die einzig ehrliche.</p>
 
         <div className="cmp-takeaway">
           <span className="k">Die Lektion</span>
           <p><strong>Wer Channels nur nach CPM bewertet, gibt zu viel auf TikTok aus und zu wenig auf Google.</strong> Reichweite ist nicht das Ziel. Bezahlte Aufmerksamkeit von Menschen, die das Produkt wollen und sich leisten können, ist das Ziel.</p>
         </div>
 
-        <h2 id="aov">High AOV vs. Low AOV &mdash; der unterschätzte Hebel</h2>
+        <h2 id="aov">High AOV vs. Low AOV — der unterschätzte Hebel</h2>
         <p>Welche Plattform gewinnt, hängt fast genauso stark vom Average Order Value ab wie von der Kategorie.</p>
 
         <div className="cmp-table-wrap">
           <table className="cmp-table">
             <thead><tr><th>Average Order Value</th><th>Google Ads</th><th>Meta Ads</th><th>TikTok Ads</th></tr></thead>
             <tbody>
-              <tr><th>&euro;20&ndash;&euro;60 (Impuls)</th><td><span className="pill pill-mid">Mittel</span> Margen vom CPC aufgefressen</td><td><span className="pill pill-good">Gut</span> Sweet Spot für Advantage+</td><td><span className="pill pill-good">Gut</span> Native viraler Pfad</td></tr>
-              <tr><th>&euro;60&ndash;&euro;200 (überlegt)</th><td><span className="pill pill-good">Gut</span> Beste Gesamtpassung</td><td><span className="pill pill-good">Gut</span> Stark mit Creative</td><td><span className="pill pill-mid">Mittel</span> Hohe Iteration nötig</td></tr>
-              <tr><th>&euro;200&ndash;&euro;800 (bewusst)</th><td><span className="pill pill-good">Exzellent</span> Brand Search dominiert</td><td><span className="pill pill-mid">Mittel</span> Lange Entscheidung</td><td><span className="pill pill-bad">Schwach</span> Falsche Intent</td></tr>
-              <tr><th>&euro;800+ (Luxus / B2B-nah)</th><td><span className="pill pill-good">Exzellent</span> Microsoft Ads auch relevant</td><td><span className="pill pill-mid">Mittel</span> Lange Zyklen</td><td><span className="pill pill-bad">Schwach</span> Audience-Mismatch</td></tr>
+              <tr><th>€20–€60 (Impuls)</th><td><span className="pill pill-mid">Mittel</span> Margen vom CPC aufgefressen</td><td><span className="pill pill-good">Gut</span> Sweet Spot für Advantage+</td><td><span className="pill pill-good">Gut</span> Native viraler Pfad</td></tr>
+              <tr><th>€60–€200 (überlegt)</th><td><span className="pill pill-good">Gut</span> Beste Gesamtpassung</td><td><span className="pill pill-good">Gut</span> Stark mit Creative</td><td><span className="pill pill-mid">Mittel</span> Hohe Iteration nötig</td></tr>
+              <tr><th>€200–€800 (bewusst)</th><td><span className="pill pill-good">Exzellent</span> Brand Search dominiert</td><td><span className="pill pill-mid">Mittel</span> Lange Entscheidung</td><td><span className="pill pill-bad">Schwach</span> Falsche Intent</td></tr>
+              <tr><th>€800+ (Luxus / B2B-nah)</th><td><span className="pill pill-good">Exzellent</span> Microsoft Ads auch relevant</td><td><span className="pill pill-mid">Mittel</span> Lange Zyklen</td><td><span className="pill pill-bad">Schwach</span> Audience-Mismatch</td></tr>
             </tbody>
           </table>
         </div>
 
-        <h2 id="attribution">Attribution &mdash; was jede Plattform überbewertet</h2>
-        <p>Alle drei Plattformen schreiben sich Conversions zu, die nicht ihre sind. Sie unterscheiden sich darin, wie stark &mdash; und wie leicht man gegensteuern kann.</p>
+        <h2 id="attribution">Attribution — was jede Plattform überbewertet</h2>
+        <p>Alle drei Plattformen schreiben sich Conversions zu, die nicht ihre sind. Sie unterscheiden sich darin, wie stark — und wie leicht man gegensteuern kann.</p>
 
         <div className="cmp-table-wrap">
           <table className="cmp-table">
@@ -5257,23 +5257,23 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
             <tbody>
               <tr><th>Default-Klick-Fenster</th><td>30 Tage Klick, 1 Tag View</td><td>7 Tage Klick, 1 Tag View</td><td>7 Tage Klick, 1 Tag View</td></tr>
               <tr><th>Server-Side-Fix</th><td>Enhanced Conversions + Offline-Import</td><td>CAPI + Offline Events</td><td>Events API (noch jung)</td></tr>
-              <tr><th>Über-Zuweisung (QoQ-Messung)</th><td>~15&ndash;25%</td><td>~25&ndash;40%</td><td>~35&ndash;55%</td></tr>
+              <tr><th>Über-Zuweisung (QoQ-Messung)</th><td>~15–25%</td><td>~25–40%</td><td>~35–55%</td></tr>
               <tr><th>Ehrlichkeits-Score (subjektiv)</th><td>6/10</td><td>4/10</td><td>3/10</td></tr>
             </tbody>
           </table>
         </div>
 
-        <p className="cmp-quote">&bdquo;2026 ist Attribution kein Reporting-Problem mehr. Sie ist die gesamte Performance-Lücke.&ldquo;</p>
+        <p className="cmp-quote">„2026 ist Attribution kein Reporting-Problem mehr. Sie ist die gesamte Performance-Lücke.“</p>
 
-        <h2 id="creative">Creative-Anforderungen &mdash; was jede Plattform wirklich frisst</h2>
+        <h2 id="creative">Creative-Anforderungen — was jede Plattform wirklich frisst</h2>
 
         <div className="cmp-table-wrap">
           <table className="cmp-table">
             <thead><tr><th>Creative-Anforderung</th><th>Google Ads</th><th>Meta Ads</th><th>TikTok Ads</th></tr></thead>
             <tbody>
-              <tr><th>Produktionsfrequenz für stabile Performance</th><td>1&ndash;3 neue Assets pro Quartal</td><td>10&ndash;20 frische Assets pro <em>Woche</em></td><td>15&ndash;30 native Assets pro <em>Woche</em></td></tr>
+              <tr><th>Produktionsfrequenz für stabile Performance</th><td>1–3 neue Assets pro Quartal</td><td>10–20 frische Assets pro <em>Woche</em></td><td>15–30 native Assets pro <em>Woche</em></td></tr>
               <tr><th>Best-Performing-Creative</th><td>Produkt-Feed + Responsive Text</td><td>UGC-Style-Video, gründergetrieben</td><td>Native UGC, hook-led</td></tr>
-              <tr><th>Creative-Fatigue-Fenster</th><td>3&ndash;6 Monate</td><td>2&ndash;4 Wochen</td><td>5&ndash;14 Tage</td></tr>
+              <tr><th>Creative-Fatigue-Fenster</th><td>3–6 Monate</td><td>2–4 Wochen</td><td>5–14 Tage</td></tr>
             </tbody>
           </table>
         </div>
@@ -5283,20 +5283,20 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
           <p><strong>Wer keine 10 frischen Meta-Format-Assets pro Woche liefern kann, sollte Meta Ads nicht starten.</strong> Wer keine 15 nativen TikTok-Assets pro Woche liefern kann, ebenso nicht. Wir sagen das Kunden höflich; sie hören selten beim ersten Mal zu. Dann führen wir das Gespräch in Monat drei erneut.</p>
         </div>
 
-        <h2 id="pmax">Wann Performance Max gewinnt &mdash; und wann es verliert</h2>
-        <h3>PMax gewinnt, wenn &hellip;</h3>
+        <h2 id="pmax">Wann Performance Max gewinnt — und wann es verliert</h2>
+        <h3>PMax gewinnt, wenn …</h3>
         <ul>
           <li>die Marke bereits <strong>starke organische und Brand-Search-Nachfrage</strong> hat;</li>
           <li>der Katalog <strong>konsistente Marge</strong> über SKUs zeigt und der Feed sauber ist;</li>
-          <li>du <strong>tiefe Conversion-Daten</strong> hast &mdash; First-Party-Signale, Offline-Events, value-based Bidding;</li>
+          <li>du <strong>tiefe Conversion-Daten</strong> hast — First-Party-Signale, Offline-Events, value-based Bidding;</li>
           <li>du bereit bist, <strong>Brand Search auszuschließen</strong> und separat manuell zu fahren.</li>
         </ul>
-        <h3>PMax verliert, wenn &hellip;</h3>
+        <h3>PMax verliert, wenn …</h3>
         <ul>
           <li>der Katalog <strong>stark unterschiedliche Margen</strong> enthält;</li>
-          <li>du <strong>chirurgische Keyword-Kontrolle</strong> brauchst &mdash; die liefert PMax nicht;</li>
+          <li>du <strong>chirurgische Keyword-Kontrolle</strong> brauchst — die liefert PMax nicht;</li>
           <li>Brand Search <strong>absorbiert und doppelt gezählt</strong> wird;</li>
-          <li>die Conversion-Daten <strong>flach</strong> sind &mdash; nur Form-Fills, keine Offline-Events.</li>
+          <li>die Conversion-Daten <strong>flach</strong> sind — nur Form-Fills, keine Offline-Events.</li>
         </ul>
 
         <figure className="cmp-screenshot">
@@ -5309,29 +5309,29 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
             style={{ width: '100%', height: 'auto', display: 'block' }}
             loading="lazy"
           />
-          <figcaption>Abb. 1 — Echter Account: Marken-Suchanfragen, die von Performance Max absorbiert und als PMax-Conversions gewertet werden. Der ROAS sieht auf dem Papier stark aus &mdash; der Großteil davon ist eingefangene Brand-Nachfrage, keine durch Paid Media gewonnenen Neukunden.</figcaption>
+          <figcaption>Abb. 1 — Echter Account: Marken-Suchanfragen, die von Performance Max absorbiert und als PMax-Conversions gewertet werden. Der ROAS sieht auf dem Papier stark aus — der Großteil davon ist eingefangene Brand-Nachfrage, keine durch Paid Media gewonnenen Neukunden.</figcaption>
         </figure>
 
-        <p className="cmp-quote">&bdquo;PMax schlägt Meta meist dann, wenn bereits Brand-Search-Nachfrage existiert. Fehlt sie, gewinnt meist Meta &mdash; vorausgesetzt das Creative-Volumen stimmt.&ldquo;</p>
+        <p className="cmp-quote">„PMax schlägt Meta meist dann, wenn bereits Brand-Search-Nachfrage existiert. Fehlt sie, gewinnt meist Meta — vorausgesetzt das Creative-Volumen stimmt.“</p>
 
-        <h2 id="the-honest-mix">Der ehrliche Mix &mdash; unsere Standardempfehlung</h2>
-        <p>Wenn uns ein neuer E-Commerce-Kunde heute fragt, wie er &euro;30.000 Monatsbudget aufteilen soll, ohne weiteren Kontext:</p>
+        <h2 id="the-honest-mix">Der ehrliche Mix — unsere Standardempfehlung</h2>
+        <p>Wenn uns ein neuer E-Commerce-Kunde heute fragt, wie er €30.000 Monatsbudget aufteilen soll, ohne weiteren Kontext:</p>
         <ul>
-          <li><strong>~55% Google Ads</strong> &mdash; Performance Max + sauber strukturierte Search, Brand separat.</li>
-          <li><strong>~35% Meta Ads</strong> &mdash; Advantage+ Shopping fürs Prospecting, DPA fürs Retargeting, 10+ neue Creatives/Woche.</li>
-          <li><strong>~10% TikTok Ads</strong> &mdash; Spark Ads auf Creator-Content, nur mit funktionierender Creative-Pipeline.</li>
+          <li><strong>~55% Google Ads</strong> — Performance Max + sauber strukturierte Search, Brand separat.</li>
+          <li><strong>~35% Meta Ads</strong> — Advantage+ Shopping fürs Prospecting, DPA fürs Retargeting, 10+ neue Creatives/Woche.</li>
+          <li><strong>~10% TikTok Ads</strong> — Spark Ads auf Creator-Content, nur mit funktionierender Creative-Pipeline.</li>
         </ul>
 
-        <h2 id="closing">Abschluss &mdash; wähle, was zum Geschäft passt, nicht was am lautesten ist</h2>
-        <p>Die meisten E-Commerce-Marken haben kein &bdquo;Meta-Problem&ldquo; oder &bdquo;TikTok-Problem&ldquo;. Sie haben ein <strong>Creative-Throughput-Problem</strong>, ein <strong>Attributionsproblem</strong> oder ein <strong>Katalogproblem</strong> &mdash; und beschuldigen die Plattform. Fixe die zugrundeliegende Einschränkung, und der Channel-Mix ordnet sich meist innerhalb eines Quartals von selbst.</p>
+        <h2 id="closing">Abschluss — wähle, was zum Geschäft passt, nicht was am lautesten ist</h2>
+        <p>Die meisten E-Commerce-Marken haben kein „Meta-Problem“ oder „TikTok-Problem“. Sie haben ein <strong>Creative-Throughput-Problem</strong>, ein <strong>Attributionsproblem</strong> oder ein <strong>Katalogproblem</strong> — und beschuldigen die Plattform. Fixe die zugrundeliegende Einschränkung, und der Channel-Mix ordnet sich meist innerhalb eines Quartals von selbst.</p>
         <p>Wenn du eine einseitige Diagnose willst, wo dein Media-Budget über Google, Meta und TikTok leckt: <a href="/de/contact/?topic=channel-mix-audit">30 Minuten kostenlos buchen</a>. Keine Folien, kein Sales-Pitch.</p>
-        <p>Verwandte Leistungen: unser <a href="/de/services/google-ads/">Google Ads &amp; Performance Max Service</a>, unser <a href="/de/services/paid-social/">Paid Social Service</a> (Meta &amp; TikTok), unser <a href="/de/services/analytics/">Analytics &amp; Attribution Setup</a>, unser <a href="/de/industries/ecommerce/">E-Commerce Marketing Playbook</a> &mdash; und <a href="/de/blog/pinterest-ads-home-interiors-local-2026/">für wen Pinterest Ads wirklich funktionieren</a>.</p>
-        <p style={{ marginTop: 32, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6a6a6a' }}>Zuletzt aktualisiert 26. Mai 2026 &middot; Monatlich geprüft &middot; Basis &euro;2,1 Mio. E-Com-Spend Q1 2026</p>
+        <p>Verwandte Leistungen: unser <a href="/de/services/google-ads/">Google Ads &amp; Performance Max Service</a>, unser <a href="/de/services/paid-social/">Paid Social Service</a> (Meta &amp; TikTok), unser <a href="/de/services/analytics/">Analytics &amp; Attribution Setup</a>, unser <a href="/de/industries/ecommerce/">E-Commerce Marketing Playbook</a> — und <a href="/de/blog/pinterest-ads-home-interiors-local-2026/">für wen Pinterest Ads wirklich funktionieren</a>.</p>
+        <p style={{ marginTop: 32, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6a6a6a' }}>Zuletzt aktualisiert 26. Mai 2026 · Monatlich geprüft · Basis €2,1 Mio. E-Com-Spend Q1 2026</p>
       </>),
     },
     'pinterest-ads-home-interiors-local-2026': {
       seoTitle: 'Pinterest Ads 2026: Für wen sie sich wirklich lohnen | pmax',
-      toc: ["Kann jeder Pinterest Ads schalten?", "Für wen es funktioniert", "Rollos &amp; Sonnenschutz", "Retargeting", "Cross-Platform-Strategie", "Creative-Regeln", "Kosten", "Fazit", "FAQs"],
+      toc: ["Kann jeder Pinterest Ads schalten?", "Für wen es funktioniert", "Rollos & Sonnenschutz", "Retargeting", "Cross-Platform-Strategie", "Creative-Regeln", "Kosten", "Fazit", "FAQs"],
       faqs: [
         { q: 'Kann jeder Pinterest Ads schalten?', a: 'Fast. Sie benötigen ein kostenloses Pinterest-Business-Konto und eine verifizierbare Website. Ads Manager ist Self-Serve, sodass ein Solo-Inhaber ohne Agentur starten kann. Die einzige echte Hürde ist geografisch: Pinterest Ads sind nicht in jedem Land verfügbar, aber in den meisten europäischen Ländern, darunter Spanien, Deutschland, UK und die gesamte EU.' },
         { q: 'Für wen funktionieren Pinterest Ads wirklich?', a: 'Visuell geplante, durchdachte Käufe: Wohneinrichtung, Sonnenschutz und Möbel, Hochzeiten, Mode und Beauty, Food und DIY, Reisen. Der gemeinsame Nenner sind Menschen, die einen zukünftigen Kauf Wochen im Voraus planen. Impulskauf-, Commodity- und preisgetriebene Kategorien tendieren zur Underperformance.' },
@@ -5340,16 +5340,16 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         { q: 'Was kosten Pinterest Ads 2026?', a: 'Günstig auf Media-Basis: CPC typischerweise €0,10–€1,50, CPM etwa €2–€5. Der niedrige Preis ist ein zweischneidiges Schwert — es ist einfach, Geld für Reichweite auszugeben, die nie konvertiert, also sind Kosten pro Akquisition (oder pro qualifiziertem Showroom-Besuch) die einzige Zahl, die zählt.' },
       ],
       prose: (<>
-        <p><strong>„Kann irgendjemand Pinterest Ads schalten?"</strong> ist die Frage, die wir bekommen. Die kurze Antwort: ja &mdash; und genau deshalb sollten die meisten, die sie schalten, es nicht tun. Die Plattform ist Self-Serve, das Media ist günstig, und die Einstiegshürde ist fast null. Das sagt nichts darüber aus, ob es für <em>Ihr</em> Unternehmen funktioniert. Dieser Beitrag beantwortet die eigentliche Frage: Für wen ist Pinterest wirklich gut &mdash; und wie betreibt man es, damit es sich rechnet?</p>
+        <p><strong>„Kann irgendjemand Pinterest Ads schalten?"</strong> ist die Frage, die wir bekommen. Die kurze Antwort: ja — und genau deshalb sollten die meisten, die sie schalten, es nicht tun. Die Plattform ist Self-Serve, das Media ist günstig, und die Einstiegshürde ist fast null. Das sagt nichts darüber aus, ob es für <em>Ihr</em> Unternehmen funktioniert. Dieser Beitrag beantwortet die eigentliche Frage: Für wen ist Pinterest wirklich gut — und wie betreibt man es, damit es sich rechnet?</p>
 
         <h2 id="can-anyone">Kann jeder Pinterest Ads schalten? Technisch: fast.</h2>
-        <p>Drei Dinge trennen Sie von einer laufenden Pinterest-Kampagne &mdash; und nur eines davon ist eine echte Hürde.</p>
+        <p>Drei Dinge trennen Sie von einer laufenden Pinterest-Kampagne — und nur eines davon ist eine echte Hürde.</p>
         <ul>
           <li><strong>Ein kostenloses Pinterest-Business-Konto.</strong> Fünf Minuten. Jeder kann eines erstellen.</li>
           <li><strong>Eine verifizierte Website.</strong> Ein kleiner DNS- oder Meta-Tag-Schritt. Keine Hürde.</li>
-          <li><strong>Verfügbarkeit in Ihrem Land.</strong> Das ist die einzige echte Hürde. Pinterest Ads sind nicht in jeder Region aktiv &mdash; aber sie sind in den meisten europäischen Ländern verfügbar, darunter Spanien, Deutschland, Österreich, UK und die gesamte EU. Wenn Sie im Ads Manager eine Meldung „In Ihrer Region nicht verfügbar" sehen, haben Sie Ihren Blocker gefunden. Ansonsten sind Sie frei.</li>
+          <li><strong>Verfügbarkeit in Ihrem Land.</strong> Das ist die einzige echte Hürde. Pinterest Ads sind nicht in jeder Region aktiv — aber sie sind in den meisten europäischen Ländern verfügbar, darunter Spanien, Deutschland, Österreich, UK und die gesamte EU. Wenn Sie im Ads Manager eine Meldung „In Ihrer Region nicht verfügbar" sehen, haben Sie Ihren Blocker gefunden. Ansonsten sind Sie frei.</li>
         </ul>
-        <p>Beachten Sie, was <em>nicht</em> auf dieser Liste steht: Mindestbudgets, Unternehmensgröße, eine Agentur. Ein Solo-Gründer mit &euro;300 im Monat und einer verifizierten Website kann heute Nachmittag eine Pinterest-Kampagne starten.</p>
+        <p>Beachten Sie, was <em>nicht</em> auf dieser Liste steht: Mindestbudgets, Unternehmensgröße, eine Agentur. Ein Solo-Gründer mit €300 im Monat und einer verifizierten Website kann heute Nachmittag eine Pinterest-Kampagne starten.</p>
 
         <div className="cmp-takeaway">
           <span className="k">Das Fazit</span>
@@ -5357,19 +5357,19 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         </div>
 
         <h2 id="who-its-for">Für wen Pinterest wirklich funktioniert</h2>
-        <p>Pinterest ist eine visuelle Planungsmaschine. Menschen kommen hierher, um ein zukünftiges Projekt zu planen &mdash; eine Renovierung, eine Hochzeit, eine Garderobe, ein Abendessen, einen Urlaub &mdash; oft Wochen vor dem Kauf. Diese eine Verhaltenstatsache entscheidet, wer auf der Plattform gewinnt und wer Geld verschwendet.</p>
+        <p>Pinterest ist eine visuelle Planungsmaschine. Menschen kommen hierher, um ein zukünftiges Projekt zu planen — eine Renovierung, eine Hochzeit, eine Garderobe, ein Abendessen, einen Urlaub — oft Wochen vor dem Kauf. Diese eine Verhaltenstatsache entscheidet, wer auf der Plattform gewinnt und wer Geld verschwendet.</p>
 
         <div className="cmp-table-wrap">
           <table className="cmp-table">
             <thead><tr><th>Kategorie</th><th>Pinterest-Fit</th><th>Warum</th></tr></thead>
             <tbody>
-              <tr><th>Wohnen &amp; Einrichten</th><td><span className="pill pill-good">Ausgezeichnet</span></td><td>Die native Pinterest-Kategorie. Sonnenschutz, Möbel, Beleuchtung, Farbe &mdash; alles visuell geplant, Wochen im Voraus.</td></tr>
+              <tr><th>Wohnen &amp; Einrichten</th><td><span className="pill pill-good">Ausgezeichnet</span></td><td>Die native Pinterest-Kategorie. Sonnenschutz, Möbel, Beleuchtung, Farbe — alles visuell geplant, Wochen im Voraus.</td></tr>
               <tr><th>Hochzeiten &amp; Events</th><td><span className="pill pill-good">Ausgezeichnet</span></td><td>Das längste Planungsfenster jedes Verbraucherkaufs. Pinterest ist das Standard-Moodboard.</td></tr>
               <tr><th>Mode, Beauty &amp; Schmuck</th><td><span className="pill pill-good">Stark</span></td><td>Hochvisuell, aspirational, Speichern-und-zurückkehren-Verhalten.</td></tr>
               <tr><th>Food, Rezepte &amp; DIY</th><td><span className="pill pill-good">Stark</span></td><td>Speichern-für-später-Intent; gut für content-getriebene Marken.</td></tr>
               <tr><th>Reisen &amp; Hotellerie</th><td><span className="pill pill-mid">Gut</span></td><td>Stark für Inspiration, schwächer bei direkter Buchungsattribution.</td></tr>
               <tr><th>B2B &amp; SaaS</th><td><span className="pill pill-mid">Nische</span></td><td>Geringeres Volumen, aber die B2B-Nutzer, die dort sind, zeigen echte Absicht. Selten primärer Kanal.</td></tr>
-              <tr><th>Impulskauf / Commodity / preisgetrieben</th><td><span className="pill pill-bad">Schwach</span></td><td>Falsche Denkweise. Pinterest-Nutzer planen &mdash; sie kaufen keine Impulse.</td></tr>
+              <tr><th>Impulskauf / Commodity / preisgetrieben</th><td><span className="pill pill-bad">Schwach</span></td><td>Falsche Denkweise. Pinterest-Nutzer planen — sie kaufen keine Impulse.</td></tr>
             </tbody>
           </table>
         </div>
@@ -5377,10 +5377,10 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         <p>Wenn Sie etwas aus den oberen zwei Reihen verkaufen, verdient Pinterest ein Testbudget vor fast jedem anderen „sekundären" Kanal. Wenn Sie in der unteren Reihe sind, stecken Sie das Geld in Google und Meta.</p>
 
         <h2 id="window-coverings">Warum ein Sonnenschutz-Showroom näher am Sweet Spot ist als die meisten E-Commerce-Shops</h2>
-        <p>Hier ist der Teil, den die meisten Guides übersehen. Pinterests stärkste Einzelkategorie &mdash; Inneneinrichtung &mdash; wird von genau der Art von durchdachtem, hochpreisigem, visuell geplantem Kauf dominiert, den ein Rollladen-, Markisen- oder Rollodepot verkauft. Jemand, der neue Beschattungslösungen plant, verbringt Wochen damit, Räume zu speichern, die ihm gefallen, bevor er je ein Fachgeschäft anruft.</p>
-        <p>Was den lokalen Showroom zu einem ungewöhnlich guten Fit macht: Der Käufer ist bereits auf Pinterest, bereits im Planungsmodus, bereits dabei, die Ästhetik zu speichern, die Sie verkaufen. Die Aufgabe ist nicht, Nachfrage zu schaffen &mdash; sondern lokal präsent zu sein, während er plant, und ihn zurückzuholen, sobald er Ihre Website oder Ihren Showroom besucht hat.</p>
+        <p>Hier ist der Teil, den die meisten Guides übersehen. Pinterests stärkste Einzelkategorie — Inneneinrichtung — wird von genau der Art von durchdachtem, hochpreisigem, visuell geplantem Kauf dominiert, den ein Rollladen-, Markisen- oder Rollodepot verkauft. Jemand, der neue Beschattungslösungen plant, verbringt Wochen damit, Räume zu speichern, die ihm gefallen, bevor er je ein Fachgeschäft anruft.</p>
+        <p>Was den lokalen Showroom zu einem ungewöhnlich guten Fit macht: Der Käufer ist bereits auf Pinterest, bereits im Planungsmodus, bereits dabei, die Ästhetik zu speichern, die Sie verkaufen. Die Aufgabe ist nicht, Nachfrage zu schaffen — sondern lokal präsent zu sein, während er plant, und ihn zurückzuholen, sobald er Ihre Website oder Ihren Showroom besucht hat.</p>
 
-        <div className="cmp-quote">&bdquo;Für Inneneinrichtung und Sonnenschutz ist Pinterest kein Demand-Generation-Kanal. Es ist ein Demand-Capture-Kanal, der zufällig wie Inspiration aussieht.&ldquo;</div>
+        <div className="cmp-quote">„Für Inneneinrichtung und Sonnenschutz ist Pinterest kein Demand-Generation-Kanal. Es ist ein Demand-Capture-Kanal, der zufällig wie Inspiration aussieht.“</div>
 
         <h2 id="retargeting">Wie Pinterest Retargeting wirklich funktioniert</h2>
         <p>Retargeting ist der Kern von Pinterest für durchdachte Kaufentscheidungen, weil das Planungsfenster so lang ist, dass ein einzelner Kontaktpunkt fast nie reicht. Es gibt fünf Mechanismen, und die meisten Marken nutzen einen und ignorieren den Rest.</p>
@@ -5392,37 +5392,37 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
               <tr><th>Website-Besucher-Retargeting</th><td>Erreicht erneut Personen, die Ihre Website oder bestimmte Seiten besucht haben.</td><td>Pinterest Tag (oder Conversions API) auf der gesamten Website installiert.</td></tr>
               <tr><th>Kundenlisten-Targeting</th><td>Gehashte E-Mails oder Mobile-Ad-IDs hochladen, um bestehende Kunden zu targetieren oder auszuschließen.</td><td>CSV mit gehashten Kontakten; mindestens ~100 Matches zum Aktivieren.</td></tr>
               <tr><th>Engagement-Zielgruppen</th><td>Erreicht Personen, die Ihre organischen Pins oder Ads gespeichert, angeklickt oder angesehen haben.</td><td>Bestätigte Domain und organische Pin-Aktivität.</td></tr>
-              <tr><th>Actalike-Zielgruppen</th><td>Pinterests Lookalike &mdash; neue Nutzer finden, die Ihren besten Kunden ähneln.</td><td>Eine Quellzielgruppe (Kunden, Website-Besucher oder Engager).</td></tr>
+              <tr><th>Actalike-Zielgruppen</th><td>Pinterests Lookalike — neue Nutzer finden, die Ihren besten Kunden ähneln.</td><td>Eine Quellzielgruppe (Kunden, Website-Besucher oder Engager).</td></tr>
               <tr><th>Dynamisches Retargeting</th><td>Zeigt Personen die genauen Produkte, die sie angesehen haben, live aus einem Catalog-Feed.</td><td>Catalog-Feed + Pinterest Tag mit Checkout-, AddToCart- und PageVisit-Events. Catalog Sales Ziel. Nicht im Search-Placement verfügbar.</td></tr>
             </tbody>
           </table>
         </div>
 
-        <p>Für ein Produktfeed-Unternehmen ist dynamisches Retargeting der ROI-stärkste der fünf &mdash; es zeigt Personen genau den Rollladen, das Sofa oder die Lampe, die sie sich bereits angesehen haben, mit Live-Preisen. Für einen lokalen Showroom ohne E-Commerce-Katalog übernehmen Website-Besucher-Retargeting plus Engagement-Zielgruppen die Hauptarbeit.</p>
+        <p>Für ein Produktfeed-Unternehmen ist dynamisches Retargeting der ROI-stärkste der fünf — es zeigt Personen genau den Rollladen, das Sofa oder die Lampe, die sie sich bereits angesehen haben, mit Live-Preisen. Für einen lokalen Showroom ohne E-Commerce-Katalog übernehmen Website-Besucher-Retargeting plus Engagement-Zielgruppen die Hauptarbeit.</p>
 
         <div className="cmp-takeaway">
           <span className="k">Das Fazit</span>
           <p><strong>Installieren Sie den Pinterest Tag, bevor Sie einen Euro ausgeben.</strong> Ohne ihn haben Sie keine Website-Besucher-Zielgruppen, kein dynamisches Retargeting, keine Conversion-Daten und keine Möglichkeit zu wissen, ob irgendetwas davon funktioniert hat. Die Marken, die bei Pinterest scheitern, haben diesen Schritt fast immer übersprungen.</p>
         </div>
 
-        <h2 id="cross-platform">Die Cross-Platform-Retargeting-Strategie &mdash; Pinterest, YouTube und Display, gemeinsam</h2>
-        <p>Nehmen Sie einen lokalen Luxaflex-Händler mit einem Showroom. Er betreibt bereits statisches Display-Retargeting für Website-Besucher. Der nächste Schritt &mdash; ein guter &mdash; ist, <em>Video</em>-Retargeting auf YouTube mit neuem Showroom-Material hinzuzufügen, das die tatsächliche Adresse des Geschäfts trägt. Pinterest ist die dritte Schicht derselben Idee.</p>
+        <h2 id="cross-platform">Die Cross-Platform-Retargeting-Strategie — Pinterest, YouTube und Display, gemeinsam</h2>
+        <p>Nehmen Sie einen lokalen Luxaflex-Händler mit einem Showroom. Er betreibt bereits statisches Display-Retargeting für Website-Besucher. Der nächste Schritt — ein guter — ist, <em>Video</em>-Retargeting auf YouTube mit neuem Showroom-Material hinzuzufügen, das die tatsächliche Adresse des Geschäfts trägt. Pinterest ist die dritte Schicht derselben Idee.</p>
         <p>Die Logik ist einfach: Das Retargeting einer Plattform ist ein Anstoß. Drei koordinierte Plattformen sind eine Präsenz. Eine Person, die die Showroom-Website einmal besucht hat, sieht in den folgenden Wochen:</p>
         <ul>
-          <li><strong>Auf YouTube</strong> &mdash; kurzes Showroom-Videomaterial, die Produkte in einem echten Raum, die Adresse des Geschäfts auf dem Bildschirm.</li>
-          <li><strong>Auf Pinterest</strong> &mdash; dieselben Räume als speicherbare, planungsfreundliche Pins, geo-targetiert auf das Einzugsgebiet des Showrooms.</li>
-          <li><strong>Im statischen Display</strong> &mdash; die Always-on-Erinnerung, die die Marke zwischen den größeren Touchpoints präsent hält.</li>
+          <li><strong>Auf YouTube</strong> — kurzes Showroom-Videomaterial, die Produkte in einem echten Raum, die Adresse des Geschäfts auf dem Bildschirm.</li>
+          <li><strong>Auf Pinterest</strong> — dieselben Räume als speicherbare, planungsfreundliche Pins, geo-targetiert auf das Einzugsgebiet des Showrooms.</li>
+          <li><strong>Im statischen Display</strong> — die Always-on-Erinnerung, die die Marke zwischen den größeren Touchpoints präsent hält.</li>
         </ul>
 
         <div className="cmp-takeaway">
           <span className="k">Das lokale Detail, das zählt</span>
-          <p><strong>Geo-targetieren Sie alles auf das Einzugsgebiet des Showrooms.</strong> Pinterest ermöglicht es, die Auslieferung auf Städte, Postleitzahlen oder einen Radius um das Geschäft einzugrenzen. Es hat keinen Sinn, jemanden 400&nbsp;km entfernt mit Footage eines Showrooms zu retargetieren, den er nie besuchen wird.</p>
+          <p><strong>Geo-targetieren Sie alles auf das Einzugsgebiet des Showrooms.</strong> Pinterest ermöglicht es, die Auslieferung auf Städte, Postleitzahlen oder einen Radius um das Geschäft einzugrenzen. Es hat keinen Sinn, jemanden 400 km entfernt mit Footage eines Showrooms zu retargetieren, den er nie besuchen wird.</p>
         </div>
 
-        <h2 id="creative">Creative &mdash; was Pinterest belohnt, und was abgelehnt wird</h2>
-        <p>Pinterest ist die toleranteste Plattform nicht &mdash; wenn es um „werblich aussehende" Werbung geht. Es ist eine Discovery-Umgebung; Menschen sind dort zum Planen, nicht um verkauft zu werden.</p>
+        <h2 id="creative">Creative — was Pinterest belohnt, und was abgelehnt wird</h2>
+        <p>Pinterest ist die toleranteste Plattform nicht — wenn es um „werblich aussehende" Werbung geht. Es ist eine Discovery-Umgebung; Menschen sind dort zum Planen, nicht um verkauft zu werden.</p>
         <ul>
-          <li><strong>Vertikal, 1000&times;1500px (2:3).</strong> Die Plattform ist dafür gebaut.</li>
+          <li><strong>Vertikal, 1000×1500px (2:3).</strong> Die Plattform ist dafür gebaut.</li>
           <li><strong>Minimaler Text-Overlay.</strong> Pinterest bevorzugt saubere Bilder. Nur kurze Phrasen.</li>
           <li><strong>Warmes, natürliches Licht; echte Räume.</strong> Lifestyle-Kontext schlägt Produkt-auf-weiß jedes Mal in Inneneinrichtung.</li>
           <li><strong>Logo vorhanden, aber dezent.</strong> Markenidentität, aber nicht aufdringlich.</li>
@@ -5430,18 +5430,18 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
           <li><strong>Eine Landing Page, die zum Pin passt.</strong> Pinterest prüft die gesamte Customer Journey. Eine Abweichung zwischen Anzeige und Seite ist der häufigste Ablehnungsgrund.</li>
         </ul>
 
-        <h2 id="what-it-costs">Was es kostet &mdash; und die Falle, die damit verbunden ist</h2>
-        <p>Pinterest ist günstig auf Media-Basis &mdash; CPC typischerweise etwa &euro;0,10&ndash;&euro;1,50, CPM etwa &euro;2&ndash;&euro;5. Das ist ein Bruchteil von Google Search und oft unter Meta.</p>
-        <p>Das günstige Media ist genau die Falle. Niedriger Preis macht es gefährlich einfach, Geld für Reichweite auszugeben, die sich produktiv anfühlt und nichts konvertiert. <strong>Kosten pro Akquisition &mdash; oder für einen Showroom, Kosten pro qualifiziertem Besuch oder Anfrage &mdash; ist die einzige Zahl, die entscheidet, ob Pinterest im Mix bleibt.</strong></p>
+        <h2 id="what-it-costs">Was es kostet — und die Falle, die damit verbunden ist</h2>
+        <p>Pinterest ist günstig auf Media-Basis — CPC typischerweise etwa €0,10–€1,50, CPM etwa €2–€5. Das ist ein Bruchteil von Google Search und oft unter Meta.</p>
+        <p>Das günstige Media ist genau die Falle. Niedriger Preis macht es gefährlich einfach, Geld für Reichweite auszugeben, die sich produktiv anfühlt und nichts konvertiert. <strong>Kosten pro Akquisition — oder für einen Showroom, Kosten pro qualifiziertem Besuch oder Anfrage — ist die einzige Zahl, die entscheidet, ob Pinterest im Mix bleibt.</strong></p>
 
         <h2 id="verdict">Das ehrliche Fazit</h2>
-        <p>Pinterest Ads sind 2026 wirklich gut für eine spezifische, identifizierbare Gruppe von Unternehmen: Wohnen und Einrichten, Hochzeiten, Mode, Food, DIY &mdash; alles, was durch visuelle Planung über ein langes Zeitfenster gekauft wird. Für diese ist es einer der günstigsten Kanäle im Paid Media, und die Retargeting-Tools sind besser als der Ruf der „Inspirationsplattform" vermuten lässt. Für einen lokalen Einrichtungs- oder Sonnenschutz-Showroom ist es kein langer Schuss &mdash; es ist nah am Kernnutzen der Plattform.</p>
-        <p>Für alle anderen &mdash; Commodity-E-Commerce, Impulskäufe, die meisten B2B-Fälle, alles Preisgetriebene &mdash; ist es ein „vielleicht später"-Kanal. Fahren Sie zuerst Google und Meta ordentlich.</p>
+        <p>Pinterest Ads sind 2026 wirklich gut für eine spezifische, identifizierbare Gruppe von Unternehmen: Wohnen und Einrichten, Hochzeiten, Mode, Food, DIY — alles, was durch visuelle Planung über ein langes Zeitfenster gekauft wird. Für diese ist es einer der günstigsten Kanäle im Paid Media, und die Retargeting-Tools sind besser als der Ruf der „Inspirationsplattform" vermuten lässt. Für einen lokalen Einrichtungs- oder Sonnenschutz-Showroom ist es kein langer Schuss — es ist nah am Kernnutzen der Plattform.</p>
+        <p>Für alle anderen — Commodity-E-Commerce, Impulskäufe, die meisten B2B-Fälle, alles Preisgetriebene — ist es ein „vielleicht später"-Kanal. Fahren Sie zuerst Google und Meta ordentlich.</p>
 
         <h2 id="closing">Möchten Sie wissen, ob Pinterest zu Ihrem Unternehmen passt?</h2>
-        <p>Wir betreiben Paid Media &mdash; Google, Meta, Microsoft, TikTok und Pinterest &mdash; für Marken in ganz Europa und sagen Ihnen ehrlich, ob Pinterest in Ihren Mix gehört oder ob das Budget besser anderswo eingesetzt wird. <a href="/de/contact/?topic=pinterest-ads">Kostenloses 30-Minuten-Gespräch buchen</a>. Keine Folien, kein Sales-Pitch.</p>
+        <p>Wir betreiben Paid Media — Google, Meta, Microsoft, TikTok und Pinterest — für Marken in ganz Europa und sagen Ihnen ehrlich, ob Pinterest in Ihren Mix gehört oder ob das Budget besser anderswo eingesetzt wird. <a href="/de/contact/?topic=pinterest-ads">Kostenloses 30-Minuten-Gespräch buchen</a>. Keine Folien, kein Sales-Pitch.</p>
         <p>Verwandte Lektüre: unser <a href="/de/blog/google-ads-vs-meta-ads-vs-tiktok-ads-ecommerce-2026/">Google Ads vs. Meta vs. TikTok Vergleich für E-Commerce</a> und unser <a href="/de/services/paid-social/">Paid Social Service</a>.</p>
-        <p style={{ marginTop: 32, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6a6a6a' }}>Zuletzt aktualisiert 1. Juni 2026 &middot; Monatlich geprüft &middot; pmax &middot; Calvi&agrave;, Mallorca</p>
+        <p style={{ marginTop: 32, fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '1.5px', textTransform: 'uppercase', color: '#6a6a6a' }}>Zuletzt aktualisiert 1. Juni 2026 · Monatlich geprüft · pmax · Calvià, Mallorca</p>
       </>),
     },
     'free-website-design': {
@@ -5479,37 +5479,37 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
       ],
       prose: (
         <>
-          <p>Die meisten Angebote f&uuml;r Webdesign beginnen bei 3.000 &euro;. Einen bestehenden Auftritt neu aufzubauen &mdash; Plattform wechseln, Struktur &uuml;berarbeiten, Texte neu schreiben &mdash; kostet in der Regel mehr. Wir machen das kostenlos.</p>
-          <p>Das ist kein Lockangebot mit einem Haken im Kleingedruckten. Der Deal ist einfach, und die Erkl&auml;rung auch.</p>
+          <p>Die meisten Angebote für Webdesign beginnen bei 3.000 €. Einen bestehenden Auftritt neu aufzubauen — Plattform wechseln, Struktur überarbeiten, Texte neu schreiben — kostet in der Regel mehr. Wir machen das kostenlos.</p>
+          <p>Das ist kein Lockangebot mit einem Haken im Kleingedruckten. Der Deal ist einfach, und die Erklärung auch.</p>
 
           <h2 id="why-we-offer-this">Warum wir das anbieten</h2>
-          <p>Wir betreiben Paid-Media-Kampagnen f&uuml;r Unternehmen in ganz Europa &mdash; Google Ads, Meta, TikTok, LinkedIn, Pinterest, Outbrain und mehr. Der gr&ouml;&szlig;te Engpass f&uuml;r die Kampagnenleistung ist meistens nicht die Werbung selbst. Es ist die Website.</p>
-          <p>Eine sauber strukturierte Kampagne, die kaufbereiten Traffic auf eine langsame, un&uuml;bersichtliche oder schlecht konvertierende Seite schickt, verbrennt den Gro&szlig;teil des Budgets, bevor sie wirken kann. Wir haben genug dieser Situationen geerbt, um zu wissen, was sie kosten: typischerweise 40&ndash;70 % des m&ouml;glichen Conversion-Volumens &mdash; weg, bevor ein Formular abgeschickt oder ein Produkt in den Warenkorb gelegt wurde.</p>
-          <p>Wir k&ouml;nnen die Ergebnisse eines Kunden nicht verbessern, ohne die Seite zu optimieren, auf der die Anzeigen landen. Und einen neuen Kunden zu bitten, 5.000 &euro; f&uuml;r einen Website-Neuaufbau auszugeben, bevor er einen einzigen Monat mit einer neuen Agentur erlebt hat, ist ein schwieriges Gespr&auml;ch &mdash; verst&auml;ndlicherweise.</p>
-          <p>Also haben wir die Struktur ge&auml;ndert. Wir &uuml;bernehmen den Website-Aufbau. Sie beauftragen uns mit der Verwaltung Ihrer Werbung.</p>
+          <p>Wir betreiben Paid-Media-Kampagnen für Unternehmen in ganz Europa — Google Ads, Meta, TikTok, LinkedIn, Pinterest, Outbrain und mehr. Der größte Engpass für die Kampagnenleistung ist meistens nicht die Werbung selbst. Es ist die Website.</p>
+          <p>Eine sauber strukturierte Kampagne, die kaufbereiten Traffic auf eine langsame, unübersichtliche oder schlecht konvertierende Seite schickt, verbrennt den Großteil des Budgets, bevor sie wirken kann. Wir haben genug dieser Situationen geerbt, um zu wissen, was sie kosten: typischerweise 40–70 % des möglichen Conversion-Volumens — weg, bevor ein Formular abgeschickt oder ein Produkt in den Warenkorb gelegt wurde.</p>
+          <p>Wir können die Ergebnisse eines Kunden nicht verbessern, ohne die Seite zu optimieren, auf der die Anzeigen landen. Und einen neuen Kunden zu bitten, 5.000 € für einen Website-Neuaufbau auszugeben, bevor er einen einzigen Monat mit einer neuen Agentur erlebt hat, ist ein schwieriges Gespräch — verständlicherweise.</p>
+          <p>Also haben wir die Struktur geändert. Wir übernehmen den Website-Aufbau. Sie beauftragen uns mit der Verwaltung Ihrer Werbung.</p>
 
           <h2 id="what-the-deal-looks-like">Wie der Deal konkret aussieht</h2>
-          <p>Keine propriet&auml;re Plattform. Keine Lock-in-Klausel. Kein &bdquo;kostenlos&ldquo;, das sich nach sechs Monaten in eine monatliche Geb&uuml;hr verwandelt. Die Mechanik:</p>
-          <p><strong>Wir gestalten und bauen Ihre Website.</strong> Das umfasst UX-Strategie, Informationsarchitektur, conversion-optimiertes Seitendesign, Textkonzept, Entwicklung und Launch. Gebaut auf einem modernen, schnellen Stack &mdash; Core-Web-Vitals-Konformit&auml;t vom ersten Commit an. Sie erhalten die fertige Website und sind ab Tag eins uneingeschr&auml;nkter Eigent&uuml;mer.</p>
-          <p><strong>Sie beauftragen uns mit der Verwaltung Ihrer Paid-Media-Kampagnen.</strong> Die Mindestlaufzeit besprechen wir von Fall zu Fall. Der Deal ist sinnvoll f&uuml;r Unternehmen mit einem bestehenden Werbebudget &mdash; typischerweise ab 1.500 &euro;/Monat aktiver Ausgaben, oder mit einem konkreten, budgetierten Plan. Wir &uuml;bernehmen die Kan&auml;le, die f&uuml;r Ihr Unternehmen Sinn ergeben: Google Ads, Meta, TikTok, LinkedIn, Pinterest, Outbrain oder eine Kombination davon.</p>
-          <p><strong>Wir arbeiten an beidem gemeinsam.</strong> Werbung und Website sind keine getrennten Projekte. Creative-Briefings beeinflussen Landing-Page-Entscheidungen. Seitenperformance-Daten flie&szlig;en in die Bidding-Strategie ein. Texte, die in Search Ads getestet wurden, verbessern die Seitenheadlines. Beide Seiten n&auml;hren sich gegenseitig auf eine Art, die eine Web-Agentur und eine Media-Agentur, die separat arbeiten, nie replizieren k&ouml;nnen.</p>
+          <p>Keine proprietäre Plattform. Keine Lock-in-Klausel. Kein „kostenlos“, das sich nach sechs Monaten in eine monatliche Gebühr verwandelt. Die Mechanik:</p>
+          <p><strong>Wir gestalten und bauen Ihre Website.</strong> Das umfasst UX-Strategie, Informationsarchitektur, conversion-optimiertes Seitendesign, Textkonzept, Entwicklung und Launch. Gebaut auf einem modernen, schnellen Stack — Core-Web-Vitals-Konformität vom ersten Commit an. Sie erhalten die fertige Website und sind ab Tag eins uneingeschränkter Eigentümer.</p>
+          <p><strong>Sie beauftragen uns mit der Verwaltung Ihrer Paid-Media-Kampagnen.</strong> Die Mindestlaufzeit besprechen wir von Fall zu Fall. Der Deal ist sinnvoll für Unternehmen mit einem bestehenden Werbebudget — typischerweise ab 1.500 €/Monat aktiver Ausgaben, oder mit einem konkreten, budgetierten Plan. Wir übernehmen die Kanäle, die für Ihr Unternehmen Sinn ergeben: Google Ads, Meta, TikTok, LinkedIn, Pinterest, Outbrain oder eine Kombination davon.</p>
+          <p><strong>Wir arbeiten an beidem gemeinsam.</strong> Werbung und Website sind keine getrennten Projekte. Creative-Briefings beeinflussen Landing-Page-Entscheidungen. Seitenperformance-Daten fließen in die Bidding-Strategie ein. Texte, die in Search Ads getestet wurden, verbessern die Seitenheadlines. Beide Seiten nähren sich gegenseitig auf eine Art, die eine Web-Agentur und eine Media-Agentur, die separat arbeiten, nie replizieren können.</p>
 
           <h2 id="who-qualifies">Wer infrage kommt</h2>
           <p>Sie passen wahrscheinlich, wenn:</p>
           <ul>
-            <li>Sie Paid Advertising intern oder &uuml;ber eine bestehende Agentur schalten und bei Cost per Lead oder ROAS schlechter abschneiden als erwartet &mdash; auf einer beliebigen Plattform: Google, Meta, TikTok, LinkedIn, Pinterest, Outbrain oder anderen</li>
-            <li>Sie 1.500&ndash;25.000 &euro;/Monat f&uuml;r bezahlte Werbung ausgeben</li>
-            <li>Ihre Website &auml;lter als drei Jahre ist oder nicht mit Conversion-Fokus gebaut wurde</li>
-            <li>Sie in einem Bereich mit realen Transaktionswerten t&auml;tig sind: Immobilien, Hotellerie, professionelle Dienstleistungen, E-Commerce, Erneuerbare Energien, Marine</li>
+            <li>Sie Paid Advertising intern oder über eine bestehende Agentur schalten und bei Cost per Lead oder ROAS schlechter abschneiden als erwartet — auf einer beliebigen Plattform: Google, Meta, TikTok, LinkedIn, Pinterest, Outbrain oder anderen</li>
+            <li>Sie 1.500–25.000 €/Monat für bezahlte Werbung ausgeben</li>
+            <li>Ihre Website älter als drei Jahre ist oder nicht mit Conversion-Fokus gebaut wurde</li>
+            <li>Sie in einem Bereich mit realen Transaktionswerten tätig sind: Immobilien, Hotellerie, professionelle Dienstleistungen, E-Commerce, Erneuerbare Energien, Marine</li>
           </ul>
-          <p>Weniger wahrscheinlich passen Sie, wenn kein aktuelles oder geplantes Werbebudget vorhanden ist, wenn Sie ausschlie&szlig;lich nach einer Web-Agentur suchen oder wenn Ihr Unternehmen noch keine Ums&auml;tze erzielt. Der Deal f&uuml;r den kostenlosen <a href="/de/services/conversion-design/">Website-Neuaufbau</a> ist auf eine Paid-Media-Management-Beziehung ausgelegt &mdash; ohne diese ergibt er f&uuml;r keine Seite Sinn.</p>
-          <p>Wir arbeiten mit Unternehmen in Deutschland, &Ouml;sterreich, der Schweiz, Spanien, dem Vereinigten K&ouml;nigreich und der gesamten EU.</p>
+          <p>Weniger wahrscheinlich passen Sie, wenn kein aktuelles oder geplantes Werbebudget vorhanden ist, wenn Sie ausschließlich nach einer Web-Agentur suchen oder wenn Ihr Unternehmen noch keine Umsätze erzielt. Der Deal für den kostenlosen <a href="/de/services/conversion-design/">Website-Neuaufbau</a> ist auf eine Paid-Media-Management-Beziehung ausgelegt — ohne diese ergibt er für keine Seite Sinn.</p>
+          <p>Wir arbeiten mit Unternehmen in Deutschland, Österreich, der Schweiz, Spanien, dem Vereinigten Königreich und der gesamten EU.</p>
 
           <h2 id="portals-properties">Ein echter Neuaufbau: Portals Properties</h2>
-          <p>Portals Properties ist eine Boutique-Immobilienagentur in Puerto Portals, Mallorca, spezialisiert auf Immobilienverkauf und Langzeitvermietungen f&uuml;r britische K&auml;ufer. Als sie zu uns kamen &mdash; Q4 2025 &mdash; gaben sie 6.200 &pound;/Monat f&uuml;r Google Ads aus und generierten rund 28 qualifizierte Anfragen pro Monat. Cost per qualifiziertem Lead: 221 &pound;.</p>
+          <p>Portals Properties ist eine Boutique-Immobilienagentur in Puerto Portals, Mallorca, spezialisiert auf Immobilienverkauf und Langzeitvermietungen für britische Käufer. Als sie zu uns kamen — Q4 2025 — gaben sie 6.200 £/Monat für Google Ads aus und generierten rund 28 qualifizierte Anfragen pro Monat. Cost per qualifiziertem Lead: 221 £.</p>
           <p>Die Kampagnen waren ordentlich strukturiert. Das Problem war die Website.</p>
-          <p>Gebaut 2019. Core-Web-Vitals-Score: 42 auf Mobilger&auml;ten. Die Immobiliensuche erforderte vier Klicks, bevor ein Kontaktformular erschien. Das Titelbild der Startseite war ein Stockfoto. Das Anfrage-Formular hatte elf Felder, darunter drei, die dieselbe Frage auf verschiedene Weisen stellten.</p>
-          <p>Wir haben die Website in acht Wochen neu aufgebaut &mdash; parallel zur &Uuml;bernahme des Ad-Accounts. Die neue Website l&auml;dt in unter 1,5 Sekunden auf Mobilger&auml;ten (Core Web Vitals: 91), zeigt auf der Startseite direkt eine Immobiliensuche und ein zweifeldiges Anfrage-Formular, ersetzt Stockfotos durch eigene Team-Aufnahmen und ein 90-Sekunden-Property-Tour-Video und zeigt echte Verkaufspreise sowie Kundenstimmen auf jeder Objektseite &mdash; weil Mallorca-Immobilienk&auml;ufer ihre Agentur genauso bewusst w&auml;hlen wie die Immobilie selbst.</p>
+          <p>Gebaut 2019. Core-Web-Vitals-Score: 42 auf Mobilgeräten. Die Immobiliensuche erforderte vier Klicks, bevor ein Kontaktformular erschien. Das Titelbild der Startseite war ein Stockfoto. Das Anfrage-Formular hatte elf Felder, darunter drei, die dieselbe Frage auf verschiedene Weisen stellten.</p>
+          <p>Wir haben die Website in acht Wochen neu aufgebaut — parallel zur Übernahme des Ad-Accounts. Die neue Website lädt in unter 1,5 Sekunden auf Mobilgeräten (Core Web Vitals: 91), zeigt auf der Startseite direkt eine Immobiliensuche und ein zweifeldiges Anfrage-Formular, ersetzt Stockfotos durch eigene Team-Aufnahmen und ein 90-Sekunden-Property-Tour-Video und zeigt echte Verkaufspreise sowie Kundenstimmen auf jeder Objektseite — weil Mallorca-Immobilienkäufer ihre Agentur genauso bewusst wählen wie die Immobilie selbst.</p>
           <p>Nach 14 Wochen mit der neuen Website und unserem Google-Ads-Management:</p>
           <div style={{ overflowX: 'auto', margin: '24px 0' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.5 }}>
@@ -5537,18 +5537,18 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
               </tbody>
             </table>
           </div>
-          <p>Das Werbebudget blieb unver&auml;ndert. Was sich &auml;nderte, war, wo der Traffic ankam &mdash; und was er dort vorfand.</p>
+          <p>Das Werbebudget blieb unverändert. Was sich änderte, war, wo der Traffic ankam — und was er dort vorfand.</p>
 
           <h2 id="what-you-keep">Was Sie behalten</h2>
-          <p>Die Website geh&ouml;rt Ihnen. Uneingeschr&auml;nkt. Domain, Quellcode, Hosting-Entscheidungen, alle Assets &mdash; alles Ihres ab Tag eins. Wenn Sie das Werbeverh&auml;ltnis beenden, geht die Website mit Ihnen, intakt.</p>
-          <p>Dasselbe gilt f&uuml;r Ihre Werbekonten. Ihr Google-Ads-Konto verbleibt unter Ihrer E-Mail-Adresse. Ihr Meta Business Manager geh&ouml;rt Ihnen. Wir arbeiten in beiden als Manager, nicht als Kontoinhaber. Kampagnenhistorie, Zielgruppendaten und Creative-Bibliotheken geh&ouml;ren Ihrem Unternehmen, nicht uns.</p>
-          <p>Wir sprechen das so direkt an, weil das Gegenteil &mdash; Agenturen, die Ihre Konten und Websites in Eigenregie halten &mdash; keine Ausnahme ist und f&uuml;r Unternehmen, die sp&auml;ter wechseln oder nachverhandeln m&ouml;chten, ernsthafte Konsequenzen hat. Wir haben genug solcher Situationen geerbt, um den Schaden zu kennen. Wir haben es zum Grundsatz gemacht, es genau anders zu halten.</p>
+          <p>Die Website gehört Ihnen. Uneingeschränkt. Domain, Quellcode, Hosting-Entscheidungen, alle Assets — alles Ihres ab Tag eins. Wenn Sie das Werbeverhältnis beenden, geht die Website mit Ihnen, intakt.</p>
+          <p>Dasselbe gilt für Ihre Werbekonten. Ihr Google-Ads-Konto verbleibt unter Ihrer E-Mail-Adresse. Ihr Meta Business Manager gehört Ihnen. Wir arbeiten in beiden als Manager, nicht als Kontoinhaber. Kampagnenhistorie, Zielgruppendaten und Creative-Bibliotheken gehören Ihrem Unternehmen, nicht uns.</p>
+          <p>Wir sprechen das so direkt an, weil das Gegenteil — Agenturen, die Ihre Konten und Websites in Eigenregie halten — keine Ausnahme ist und für Unternehmen, die später wechseln oder nachverhandeln möchten, ernsthafte Konsequenzen hat. Wir haben genug solcher Situationen geerbt, um den Schaden zu kennen. Wir haben es zum Grundsatz gemacht, es genau anders zu halten.</p>
 
           <h2 id="how-to-start">So starten Sie</h2>
-          <p>Erz&auml;hlen Sie uns von Ihrem aktuellen Werbebudget, Ihrer Website und dem Ergebnis, das Sie anstreben. Das erste Gespr&auml;ch dauert 30 Minuten und geht auf uns.</p>
-          <p>Wir sagen Ihnen klar, ob Ihre Situation f&uuml;r den kostenlosen Website-Aufbau passt &mdash; und wenn nicht, wie die ehrliche Alternative aussieht. Wir nehmen nicht jede Anfrage an, und wir werden Ihnen auch nichts anderes erz&auml;hlen.</p>
-          <h2>Bereit f&uuml;r das Gespr&auml;ch?</h2>
-          <p>Falls Ihnen das oben Genannte bekannt vorkommt, <a href="/de/contact/?topic=free-website-design">schildern Sie uns kurz Ihre Situation</a> und wir melden uns innerhalb eines Werktages. Das erste Gespr&auml;ch: 30 Minuten, auf unsere Rechnung.</p>
+          <p>Erzählen Sie uns von Ihrem aktuellen Werbebudget, Ihrer Website und dem Ergebnis, das Sie anstreben. Das erste Gespräch dauert 30 Minuten und geht auf uns.</p>
+          <p>Wir sagen Ihnen klar, ob Ihre Situation für den kostenlosen Website-Aufbau passt — und wenn nicht, wie die ehrliche Alternative aussieht. Wir nehmen nicht jede Anfrage an, und wir werden Ihnen auch nichts anderes erzählen.</p>
+          <h2>Bereit für das Gespräch?</h2>
+          <p>Falls Ihnen das oben Genannte bekannt vorkommt, <a href="/de/contact/?topic=free-website-design">schildern Sie uns kurz Ihre Situation</a> und wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
         </>
       ),
     },
@@ -5561,26 +5561,26 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         <h2>Was Mallorca wirklich anders macht</h2>
         <p>Drei Faktoren bestimmen, ob eine Google-Ads-Kampagne hier funktioniert oder nur läuft:</p>
         <ol>
-          <li><strong>Mehrsprachigkeit als Kernaufgabe.</strong> Ihre Kunden suchen auf Deutsch, Spanisch, Englisch — manchmal dieselbe Person in derselben Entscheidungsphase. Eine Kampagne, die nur auf Deutsch aufgesetzt ist, verliert 40&ndash;60&nbsp;% der kommerziellen Suchabsicht. Die meisten Agenturen haben weder die Kapazität noch die sprachliche Kompetenz, Kampagnen in allen relevanten Sprachen sauber aufzubauen.</li>
-          <li><strong>Extreme Saisonalität.</strong> Zwischen Juni und September generieren die meisten Gastronomiebetriebe und Tourismusbetriebe auf Mallorca 50&ndash;70&nbsp;% ihres Jahresumsatzes. Eine Kampagne mit gleichmäßig verteiltem Jahresbudget vernichtet Rendite in der Nebensaison. Bidding-Strategien müssen an der echten Nachfragekurve ausgerichtet sein.</li>
-          <li><strong>Falsche Standard-Geo-Einstellung.</strong> Google Ads liefert standardmäßig mit &bdquo;Präsenz oder Interesse&ldquo;. Das bedeutet: Anzeigen für jeden in Deutschland, der sich jemals für Mallorca interessiert hat. Für einen lokalen Dienstleister ist das herausgeworfenes Geld. Diese Einstellung muss in der ersten Woche geändert werden. Viele Agenturen haben das noch nicht getan.</li>
+          <li><strong>Mehrsprachigkeit als Kernaufgabe.</strong> Ihre Kunden suchen auf Deutsch, Spanisch, Englisch — manchmal dieselbe Person in derselben Entscheidungsphase. Eine Kampagne, die nur auf Deutsch aufgesetzt ist, verliert 40–60 % der kommerziellen Suchabsicht. Die meisten Agenturen haben weder die Kapazität noch die sprachliche Kompetenz, Kampagnen in allen relevanten Sprachen sauber aufzubauen.</li>
+          <li><strong>Extreme Saisonalität.</strong> Zwischen Juni und September generieren die meisten Gastronomiebetriebe und Tourismusbetriebe auf Mallorca 50–70 % ihres Jahresumsatzes. Eine Kampagne mit gleichmäßig verteiltem Jahresbudget vernichtet Rendite in der Nebensaison. Bidding-Strategien müssen an der echten Nachfragekurve ausgerichtet sein.</li>
+          <li><strong>Falsche Standard-Geo-Einstellung.</strong> Google Ads liefert standardmäßig mit „Präsenz oder Interesse“. Das bedeutet: Anzeigen für jeden in Deutschland, der sich jemals für Mallorca interessiert hat. Für einen lokalen Dienstleister ist das herausgeworfenes Geld. Diese Einstellung muss in der ersten Woche geändert werden. Viele Agenturen haben das noch nicht getan.</li>
         </ol>
         <h2>Was eine gute Google Ads Agentur für Mallorca leisten muss</h2>
         <p>Drei Fragen, die eine kompetente Agentur von einer mittelmäßigen trennen:</p>
         <p><strong>Fragen Sie nach dem CPC-Aufschluss nach Sprache und Monat.</strong> Wer diese Zahl nicht parat hat, verwaltet den Account — steuert ihn aber nicht.</p>
-        <p><strong>Fragen Sie nach der Vergütungsstruktur.</strong> Agenturen, die einen Prozentsatz der Werbeausgaben berechnen, haben ein wirtschaftliches Interesse an mehr Budget &mdash; nicht an effizienterer Nutzung. Festpreise bringen die Interessen beider Seiten in Deckung. Nicht jede Agentur arbeitet so. Es lohnt sich, direkt zu fragen.</p>
-        <p><strong>Fragen Sie, was das Conversion-Tracking abdeckt.</strong> Eine vollständige Antwort nennt: Formulare, Anrufe, Ladenbesuche (Googles Store-Visits-Conversion ist kostenlos und wird selten genutzt) und &mdash; falls ein CRM vorhanden ist &mdash; Offline-Conversions. Eine vage Antwort ist ein Warnsignal.</p>
+        <p><strong>Fragen Sie nach der Vergütungsstruktur.</strong> Agenturen, die einen Prozentsatz der Werbeausgaben berechnen, haben ein wirtschaftliches Interesse an mehr Budget — nicht an effizienterer Nutzung. Festpreise bringen die Interessen beider Seiten in Deckung. Nicht jede Agentur arbeitet so. Es lohnt sich, direkt zu fragen.</p>
+        <p><strong>Fragen Sie, was das Conversion-Tracking abdeckt.</strong> Eine vollständige Antwort nennt: Formulare, Anrufe, Ladenbesuche (Googles Store-Visits-Conversion ist kostenlos und wird selten genutzt) und — falls ein CRM vorhanden ist — Offline-Conversions. Eine vage Antwort ist ein Warnsignal.</p>
         <h2>Zahlen aus echten Accounts, die wir auf Mallorca betreuen</h2>
-        <p>Diese Werte stammen aus realen Accounts, Q1&ndash;Q2 2026:</p>
+        <p>Diese Werte stammen aus realen Accounts, Q1–Q2 2026:</p>
         <ul>
-          <li>Durchschnittlicher CPC im Gastgewerbe Mallorca (Deutsch&nbsp;+ Englisch): 0,67&ndash;1,40&nbsp;€ je nach Saison und Match-Type</li>
-          <li>Durchschnittliche Conversion-Rate bei Immobilien-Lead-Formularen: 2,8&ndash;5,1&nbsp;%</li>
-          <li>Rückgang des Streuverlusts nach Wechsel auf &bdquo;Nur Präsenz&ldquo;: typischerweise 35&ndash;45&nbsp;% weniger Impressionsvolumen, Cost per Conversion im Schnitt 28&nbsp;% niedriger</li>
-          <li>Mindestzeit bis die Datenbasis belastbar ist: 6&ndash;8 Wochen in einem lokalen Markt mit niedrigem Suchvolumen</li>
+          <li>Durchschnittlicher CPC im Gastgewerbe Mallorca (Deutsch + Englisch): 0,67–1,40 € je nach Saison und Match-Type</li>
+          <li>Durchschnittliche Conversion-Rate bei Immobilien-Lead-Formularen: 2,8–5,1 %</li>
+          <li>Rückgang des Streuverlusts nach Wechsel auf „Nur Präsenz“: typischerweise 35–45 % weniger Impressionsvolumen, Cost per Conversion im Schnitt 28 % niedriger</li>
+          <li>Mindestzeit bis die Datenbasis belastbar ist: 6–8 Wochen in einem lokalen Markt mit niedrigem Suchvolumen</li>
         </ul>
         <h2>Die entscheidende Frage vor Vertragsschluss</h2>
         <p>Bitten Sie die Agentur, konkret zu erklären, wie sie eine Kampagne für Ihr Kundenprofil aufbauen würde. Nicht allgemein. Für Ihren spezifischen Kundentyp, in Ihrer Region, in Ihren Sprachen. Wie wir das für Unternehmen mit deutschsprachigen Kunden auf der Insel und in Deutschland angehen, steht auf der Seite unserer <a href="/de/marketing-agentur-mallorca/">Marketing-Agentur auf Mallorca</a>.</p>
-        <p>Wenn die Antwort vage bleibt &mdash; &bdquo;wir richten Google Ads ein und optimieren laufend&ldquo; &mdash; dann haben Sie Ihre Antwort.</p>
+        <p>Wenn die Antwort vage bleibt — „wir richten Google Ads ein und optimieren laufend“ — dann haben Sie Ihre Antwort.</p>
         <p>Weiterführende Lektüre: unser <a href="/de/services/google-ads/">Google Ads Service</a>, unser <a href="/de/blog/google-ads-mallorca/">Targeting-Leitfaden für Mallorca</a> und die <a href="/de/blog/how-to-advertise-business-mallorca/">vollständige Anleitung zur digitalen Werbung auf Mallorca</a>.</p>
         <h2>Brauchen Sie dabei Unterstützung?</h2>
         <p>Falls Ihnen das oben Genannte bekannt vorkommt, <a href="/de/contact/?topic=google-ads-agency-mallorca">schildern Sie uns kurz Ihre Situation</a> und wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
