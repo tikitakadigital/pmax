@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
+import ProseWithToc from '@/components/ProseWithToc'
 import { breadcrumb, serviceSchema, faqPage } from '@/lib/schema'
 import { siteAlternates } from '@/lib/hreflang'
 import { industryDetails, getIndustryDetail } from '@/lib/content/industries-detail'
@@ -91,7 +92,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
                 <p className="section-head-aside">{detail.sectionAside}</p>
               )}
             </header>
-            <div className="prose">{detail.prose}</div>
+            <ProseWithToc prose={detail.prose} extra={detail.faqs?.length ? [{ label: 'Questions, answered', href: '#faq-h' }] : []} />
           </div>
         </section>
 

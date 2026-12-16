@@ -86,6 +86,13 @@ function assignIds(node: ReactNode, ids: string[], counter: { i: number }): Reac
   return cloneElement(el, undefined, assignIds(children, ids, counter))
 }
 
+/** The text of every h2 in the prose, in order: a TOC for pages that don't list one. */
+export function headingTexts(prose: ReactNode): string[] {
+  const out: Heading[] = []
+  collect(prose, out)
+  return out.filter(h => h.level === 2).map(h => h.text)
+}
+
 export type TocLink = { label: string; href: string }
 
 /**
