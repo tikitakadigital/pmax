@@ -3,6 +3,7 @@ import Link from 'next/link'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
+import ProseWithToc from '@/components/ProseWithToc'
 import { breadcrumb, serviceSchema, faqPage } from '@/lib/schema'
 import { siteAlternates } from '@/lib/hreflang'
 
@@ -154,7 +155,7 @@ export default function GeoAuditPage() {
                 <h2 className="section-head-title">What we do.</h2>
               </div>
             </header>
-            <div className="prose">
+            <ProseWithToc extra={[{ label: 'Questions, answered', href: '#faq-h' }]} prose={<>
 
               <h2>What a GEO audit is</h2>
               <p>
@@ -265,7 +266,7 @@ export default function GeoAuditPage() {
                 Our guide <a href="/blog/what-is-a-geo-audit/">what a GEO audit is and how to run one</a> has the full checklist. For engine-specific fixes, see <a href="/blog/perplexity-visibility/">how to improve your Perplexity visibility</a> and <a href="/blog/how-to-get-mentioned-by-chatgpt/">how to get cited by ChatGPT, Perplexity and Gemini</a>. For the discipline as a whole, read <a href="/blog/what-is-generative-engine-optimisation/">what generative engine optimisation is</a>, and before paying for any tracking tool, ours included, <a href="/blog/ai-visibility-tracking-tools-2026/">what to check before you sign up</a>.
               </p>
 
-            </div>
+            </>} />
           </div>
         </section>
 

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
+import ProseWithToc from '@/components/ProseWithToc'
 import { breadcrumb, serviceSchema, faqPage } from '@/lib/schema'
 import { getT } from '@/lib/i18n'
 import { casePath } from '@/lib/content/case-slugs'
@@ -110,7 +111,7 @@ export default async function ServicePage({ params }: { params: Promise<{ lang: 
                 <h2 className="section-head-title">{lang === 'de' ? 'Was wir tun.' : lang === 'es' ? 'Qué hacemos.' : 'What we do.'}</h2>
               </div>
             </header>
-            <div className="prose">{detail.prose}</div>
+            <ProseWithToc prose={detail.prose} lang={lang === 'de' ? 'de' : 'es'} extra={detail.faqs?.length ? [{ label: lang === 'de' ? 'Fragen, beantwortet' : 'Preguntas, respondidas', href: '#faq-h' }] : []} />
           </div>
         </section>
 

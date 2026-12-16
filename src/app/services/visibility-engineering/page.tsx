@@ -3,6 +3,7 @@ import Link from 'next/link'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
+import ProseWithToc from '@/components/ProseWithToc'
 import { breadcrumb, serviceSchema, faqPage } from '@/lib/schema'
 import { siteAlternates } from '@/lib/hreflang'
 
@@ -164,7 +165,7 @@ export default function VisibilityEngineeringPage() {
                 <h2 className="section-head-title">What we do.</h2>
               </div>
             </header>
-            <div className="prose">
+            <ProseWithToc extra={[{ label: 'Questions, answered', href: '#faq-h' }]} prose={<>
 
               <h2>What Visibility Engineering is</h2>
               <p>
@@ -289,7 +290,7 @@ export default function VisibilityEngineeringPage() {
                 <li><a href="/blog/performance-marketing-agency-vs-in-house/">Agency or in-house team: our honest view</a></li>
               </ul>
 
-            </div>
+            </>} />
           </div>
         </section>
 
