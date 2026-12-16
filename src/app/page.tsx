@@ -162,7 +162,7 @@ export default function HomePage() {
                 <div className="feature-text">
                   <span className="feature-kicker">Spotlight · AI search</span>
                   <h2 className="feature-headline" id="geo-title">
-                    If ChatGPT doesn&apos;t mention you,<br />your customers may&nbsp;not&nbsp;either.
+                    If ChatGPT doesn&apos;t mention you,{' '}<br />your customers may&nbsp;not&nbsp;either.
                   </h2>
                   <p className="feature-deck">
                     <a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Gartner found that 51% of consumers say their research habits have changed because of generative AI</a>. We work to make your brand the one those answers recommend — through clean schema, real reviews, and the technical signals AI tools actually read.
@@ -172,20 +172,18 @@ export default function HomePage() {
                   </Link>
                 </div>
                 <div className="feature-visual">
-                  <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', alignItems: 'flex-start', gap: 14 }}>
+                  <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', alignItems: 'stretch', justifyContent: 'flex-start', gap: 20 }}>
                     <span className="t-eyebrow" style={{ color: 'var(--color-jelly-mint)', fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
                       Microsoft Copilot · 14 Dec 2026
                     </span>
-                    <div className="feature-answer" style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.7, color: '#e9e9e9', display: 'flex', flexDirection: 'column', gap: 14 }}>
-                      <p style={{ color: '#fff', margin: 0 }}>&gt; Question: “best Google Ads agency in Mallorca”</p>
-                      <blockquote style={{ margin: 0 }}>
+                    <p style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.6, color: '#bdbdbd', margin: 0 }}>&gt; Question: “best Google Ads agency in Mallorca”</p>
+                    <blockquote style={{ margin: 'auto 0', fontFamily: 'var(--font-sans)', fontSize: 'clamp(18px, 1.6vw, 22px)', lineHeight: 1.45, color: '#fff' }}>
                         “The strongest Google Ads agencies in Mallorca right now are Ostend Digital, <span style={{ color: 'var(--color-jelly-mint)' }}>PMax Online</span>, Serman, and DankeHanke.” On pmax: “Best for: businesses wanting Google Ads + SEO + AI visibility under one roof.”
                       </blockquote>
-                      <p style={{ margin: 0, color: '#949494', fontSize: 11 }}>
+                    <div className="feature-answer" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 12 }}>
+                      <p style={{ margin: 0, fontFamily: 'var(--font-mono)', color: '#949494', fontSize: 11, lineHeight: 1.6 }}>
                         Quoted from one answer, shortened. Tracked with <a href="https://crunchjunkie.io/" target="_blank" rel="noopener noreferrer">CrunchJunkie</a>, which our founder co-founded.
                       </p>
-                    </div>
-                    <div style={{ marginTop: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
                       <span className="pill-tag" style={{ background: 'var(--color-ultraviolet)', color: '#fff' }}>Real answer</span>
                     </div>
                   </div>
@@ -271,7 +269,7 @@ export default function HomePage() {
               aside="Notes from the work — written for people who actually run marketing, not for search robots. The robots seem to like it anyway."
               action={<Link href="/blog" className="btn-tertiary">All articles →</Link>}
             />
-            <div className="svc-grid reveal-stagger">
+            <div className="svc-grid journal-grid reveal-stagger">
               {posts.slice(0, 3).map((post, i) => (
                 <Link key={post.slug} href={`/blog/${post.slug}`} className={`svc-card ${post.variant}${i === 0 ? ' featured' : ''}`}>
                   <span className="svc-num">{post.date} · {post.readTime}</span>

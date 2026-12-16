@@ -209,6 +209,8 @@ a:hover { color: var(--color-link-hover); }
 .svc-card.is-yellow { background: var(--color-tile-yellow); color: #000; }
 .svc-card.is-pink { background: var(--color-tile-pink); color: #000; }
 .svc-card.is-orange { background: var(--color-tile-orange); color: #000; }
+.journal-grid .svc-card .svc-cta { margin-top: auto; padding-top: 8px; }
+.journal-grid .svc-card:not(.featured) .svc-title { font-size: clamp(30px, 3.2vw, 46px); line-height: 1; }
 .svc-card.is-blue { background: var(--color-tile-blue); color: #000; }
 .svc-card:hover .svc-title { color: var(--color-link-hover); }
 .svc-card.is-outlined:hover { background: rgba(255,255,255,0.02); }
@@ -236,7 +238,7 @@ a:hover { color: var(--color-link-hover); }
 .stream-card.is-blue { background: var(--color-tile-blue); color: #000; }
 .stream-head { font-family: var(--font-sans); font-weight: 700; font-size: 24px; line-height: 1.15; display: block; letter-spacing: -0.2px; margin: 0; }
 .stream-deck { font-family: var(--font-sans); font-weight: 400; font-size: 14px; line-height: 1.5; margin: 4px 0 0; opacity: 0.85; }
-.stream-meta { display: flex; gap: 14px; margin-top: 6px; font-family: var(--font-mono); font-size: 10px; font-weight: 500; letter-spacing: 1.1px; text-transform: uppercase; opacity: 0.7; }
+.stream-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-family: var(--font-mono); font-size: 10px; font-weight: 500; letter-spacing: 1.1px; text-transform: uppercase; opacity: 0.7; }
 .stream-kicker { font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; display: block; }
 .stream-kicker.is-mint-text { color: var(--color-jelly-mint); }
 .stream-result { display: flex; flex-direction: column; text-align: right; white-space: nowrap; }
@@ -278,6 +280,7 @@ a:hover { color: var(--color-link-hover); }
 /* PROMO */
 .promo { padding: 48px; border: 1px solid var(--color-ultraviolet); border-radius: var(--radius-feature); display: grid; grid-template-columns: 1.4fr auto; gap: 40px; align-items: center; margin: 64px 0; position: relative; overflow: hidden; }
 .promo::before { content: ''; position: absolute; inset: -2px -2px auto auto; width: 200px; height: 200px; background: radial-gradient(circle, rgba(82,0,255,0.3), transparent 70%); pointer-events: none; }
+.promo > * { position: relative; z-index: 1; }
 .promo-eyebrow { font-family: var(--font-mono); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #a48bff; margin-bottom: 14px; display: inline-block; }
 .promo-headline { font-family: var(--font-display); font-weight: 900; font-size: clamp(40px, 5vw, 64px); line-height: 0.95; color: #fff; margin: 0 0 16px; }
 .promo-deck { font-family: var(--font-sans); font-size: 16px; line-height: 1.5; color: #e9e9e9; margin: 0 0 24px; }
@@ -324,7 +327,8 @@ a:hover { color: var(--color-link-hover); }
 .footer-socials { display: flex; gap: 18px; flex-wrap: wrap; }
 .footer-socials a:hover, .footer-socials button:hover { color: var(--color-jelly-mint) !important; }
 @media (max-width: 900px) { .footer-cols { grid-template-columns: repeat(2, 1fr); } .footer-tag { text-align: left; } }
-@media (max-width: 540px) { .footer-cols { grid-template-columns: 1fr; } }
+@media (max-width: 540px) { .footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; } .footer-col a { font-size: 14px; } }
+@media (max-width: 540px) { .footer-col .cj-badge { max-width: 100%; gap: 8px !important; padding: 8px 12px 8px 8px !important; font-size: 13px !important; } .cj-badge svg { width: 26px; height: 30px; } }
 
 /* PAGE INTRO */
 .page-intro { padding: 72px 0 56px; border-bottom: 1px solid #2d2d2d; }
@@ -673,3 +677,4 @@ select option { background: var(--color-canvas); }
 .quotes-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin: 20px 0 0; }
 .quotes-note { font-size: 13px; opacity: 0.6; }
 @media (max-width: 980px) { .quotes-grid { grid-template-columns: 1fr; } }
+@media (max-width: 720px) { .feature-headline br { display: none; } }

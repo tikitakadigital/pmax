@@ -78,7 +78,7 @@ export const es = {
     svcCta: 'Ver metodología',
     spotlight: {
       kicker: 'En foco · Búsqueda con IA',
-      headline: <>Si ChatGPT no te menciona,<br />puede que tus clientes tampoco.</>,
+      headline: <>Si ChatGPT no te menciona,{' '}<br />puede que tus clientes tampoco.</>,
       deck: <><a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Según un estudio de Gartner, el 51 % de los consumidores dice que la IA generativa ha cambiado su forma de informarse</a>. Trabajamos para que esas respuestas recomienden tu marca: con schema limpio, reseñas reales y las señales técnicas que las herramientas de IA leen de verdad.</>,
       cta: 'Así lo hacemos',
       engineDate: 'Google AI Mode · 14 dic 2026',
@@ -362,7 +362,7 @@ export const es = {
       },
     ],
     serviceItems: [
-      { slug: 'ai-visibility', num: '01', badge: 'Nuevo 2026', title: 'Visibilidad en IA (GEO)', deck: 'Cuando un comprador pide una recomendación a ChatGPT, Perplexity, Gemini, Claude o a los AI Overviews de Google, trabajamos para que tu marca forme parte de la respuesta. Acceso de los rastreadores, datos de entidad y pruebas en las que confían los motores de IA, medido motor a motor.', tags: ['Entidades', 'Schema', 'llms.txt', 'Seguimiento de citas'], variant: 'is-mint', featured: true },
+      { slug: 'ai-visibility', num: '01', badge: 'Nuevo', title: 'Visibilidad en IA (GEO)', deck: 'Cuando un comprador pide una recomendación a ChatGPT, Perplexity, Gemini, Claude o a los AI Overviews de Google, trabajamos para que tu marca forme parte de la respuesta. Acceso de los rastreadores, datos de entidad y pruebas en las que confían los motores de IA, medido motor a motor.', tags: ['Entidades', 'Schema', 'llms.txt', 'Seguimiento de citas'], variant: 'is-mint', featured: true },
       { slug: 'google-ads', num: '02', title: 'Google Ads & Performance Max', deck: 'Search, Shopping, Performance Max, Demand Gen y YouTube. Primero nos aseguramos de que Google cuenta clientes reales, después reconstruimos la estructura y luego Smart Bidding escala lo que funciona. La cuenta sigue a tu nombre.', tags: ['Search', 'PMax', 'Shopping', 'YouTube'], variant: 'is-slate' },
       { slug: 'paid-social', num: '03', title: 'Paid social', deck: 'Meta, LinkedIn, TikTok y Pinterest, elegidos según cómo compran tus clientes. Conectados a tu CRM para que cada plataforma aprenda de ventas reales, con creatividades nuevas cada semana, medidos en leads, reservas o margen.', tags: ['Meta', 'LinkedIn', 'TikTok', 'Pinterest'], variant: 'is-outlined' },
       { slug: 'seo', num: '04', title: 'SEO', deck: 'SEO técnico, de contenidos y multilingüe en español, inglés y alemán. Un backlog priorizado en lugar de un PDF de 90 páginas, enlaces ganados y no comprados, y un trabajo que también suma en la búsqueda con IA.', tags: ['Técnico', 'Contenido', 'Multilingüe', 'SEO local'], variant: 'is-violet' },

@@ -16,7 +16,7 @@ export const services: Service[] = [
   {
     slug: 'ai-visibility',
     num: '01',
-    badge: 'New for 2026',
+    badge: 'New',
     title: 'AI search visibility (GEO)',
     deck: 'When buyers ask ChatGPT, Perplexity, Gemini, Claude or Google\'s AI Overviews for a recommendation, we work to make your brand part of the answer. Crawler access, entity facts and evidence AI engines trust, measured per engine.',
     longDeck: 'Generative Engine Optimisation (GEO) is the practice of making your brand appear in AI-generated answers. We audit your entity graph, build out your schema, create citation-worthy content, and track how often AI tools recommend you.',

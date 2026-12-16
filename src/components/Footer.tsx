@@ -5,12 +5,13 @@ import CookieSettingsLink from './CookieSettingsLink'
 function CrunchJunkieBadge() {
   return (
     <a
+      className="cj-badge"
       href="https://crunchjunkie.io/?ref=ZV6XQX7E"
       target="_blank"
       rel="noopener"
       style={{ display:'inline-flex', alignItems:'center', textDecoration:'none', boxSizing:'border-box', gap:11, padding:'10px 18px 10px 11px', borderRadius:999, fontWeight:600, fontSize:16, lineHeight:1, fontFamily:'-apple-system,system-ui,sans-serif', background:'#fff', border:'1px solid #e6e6e9', boxShadow:'0 1px 3px rgba(0,0,0,.12)', color:'#1d1d1f' }}
     >
-      <span style={{ display:'inline-flex' }}>
+      <span style={{ display:'inline-flex', flexShrink: 0 }}>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" width="36" height="41" style={{ display:'block' }}>
           <g>
             <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" />

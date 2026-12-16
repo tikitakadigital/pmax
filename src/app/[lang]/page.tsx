@@ -130,18 +130,16 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
                 </Link>
               </div>
               <div className="feature-visual">
-                <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', alignItems: 'flex-start', gap: 14 }}>
+                <div className="feature-visual-inner" style={{ padding: 32, minHeight: 400, flexDirection: 'column', alignItems: 'stretch', justifyContent: 'flex-start', gap: 20 }}>
                   <span className="t-eyebrow" style={{ color: 'var(--color-jelly-mint)', fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
                     {h.spotlight.engineDate}
                   </span>
-                  <div className="feature-answer" style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.7, color: '#e9e9e9', display: 'flex', flexDirection: 'column', gap: 14 }}>
-                    <p style={{ color: '#fff', margin: 0 }}>&gt; {h.spotlight.question}</p>
-                    <blockquote lang={lang} style={{ margin: 0 }}>
+                  <p style={{ fontFamily: 'var(--font-mono)', fontSize: 12, lineHeight: 1.6, color: '#bdbdbd', margin: 0 }}>&gt; {h.spotlight.question}</p>
+                  <blockquote lang={lang} style={{ margin: 'auto 0', fontFamily: 'var(--font-sans)', fontSize: 'clamp(18px, 1.6vw, 22px)', lineHeight: 1.45, color: '#fff' }}>
                       {h.spotlight.answer}
                     </blockquote>
-                    <p style={{ margin: 0, color: '#949494', fontSize: 11 }}>{h.spotlight.note}</p>
-                  </div>
-                  <div style={{ marginTop: 'auto', display: 'flex', gap: 8, alignItems: 'center' }}>
+                  <div className="feature-answer" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 12 }}>
+                    <p style={{ margin: 0, fontFamily: 'var(--font-mono)', color: '#949494', fontSize: 11, lineHeight: 1.6 }}>{h.spotlight.note}</p>
                     <span className="pill-tag" style={{ background: 'var(--color-ultraviolet)', color: '#fff' }}>{h.spotlight.pill}</span>
                   </div>
                 </div>
@@ -204,7 +202,7 @@ export default async function LangHomePage({ params }: { params: Promise<{ lang:
         <section className="section" aria-labelledby="journal-title">
           <div className="container">
             <SectionHead kicker={h.journalKicker} title={h.journalTitle} aside={h.journalAside} action={<Link href={`${p}/blog`} className="btn-tertiary">{h.journalCta}</Link>} />
-            <div className="svc-grid reveal-stagger">
+            <div className="svc-grid journal-grid reveal-stagger">
               {allPosts.filter(post => !post.external).slice(0, 3).map((post, i) => {
                 const loc = t.blog.posts.find(bp => bp.slug === post.slug)
                 return (

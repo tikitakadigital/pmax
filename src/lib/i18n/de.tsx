@@ -118,7 +118,7 @@ export const de = {
     svcCta: 'Mehr erfahren',
     spotlight: {
       kicker: 'Im Fokus · KI-Suche',
-      headline: <>Nennt ChatGPT Sie nicht,<br />tun es Ihre Kunden vielleicht auch nicht.</>,
+      headline: <>Nennt ChatGPT Sie nicht,{' '}<br />tun es Ihre Kunden vielleicht auch nicht.</>,
       deck: <><a href="https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-one-third-of-consumers-say-genai-rivals-search-engines-marketers-must-optimize-for-both-ai-driven-and-traditional-search" target="_blank" rel="noopener noreferrer">Laut einer Gartner-Umfrage sagen 51 % der Verbraucher, dass generative KI ihr Rechercheverhalten verändert hat</a>. Wir arbeiten daran, dass diese Antworten Ihre Marke empfehlen — mit sauberem Schema, echten Bewertungen und den technischen Signalen, die KI-Tools tatsächlich auslesen.</>,
       cta: 'So gehen wir vor',
       engineDate: 'Perplexity · 14. Dez. 2026',
@@ -402,7 +402,7 @@ export const de = {
       },
     ],
     serviceItems: [
-      { slug: 'ai-visibility', num: '01', badge: 'Neu 2026', title: 'KI-Sichtbarkeit (GEO)', deck: 'Wenn Käufer ChatGPT, Perplexity, Gemini, Claude oder Googles AI Overviews nach einer Empfehlung fragen, arbeiten wir daran, dass Ihre Marke Teil der Antwort ist. Crawler-Zugang, Entity-Fakten und Belege, denen KI-Engines vertrauen, je Engine gemessen.', tags: ['Entities', 'Schema', 'llms.txt', 'Citation-Tracking'], variant: 'is-mint', featured: true },
+      { slug: 'ai-visibility', num: '01', badge: 'Neu', title: 'KI-Sichtbarkeit (GEO)', deck: 'Wenn Käufer ChatGPT, Perplexity, Gemini, Claude oder Googles AI Overviews nach einer Empfehlung fragen, arbeiten wir daran, dass Ihre Marke Teil der Antwort ist. Crawler-Zugang, Entity-Fakten und Belege, denen KI-Engines vertrauen, je Engine gemessen.', tags: ['Entities', 'Schema', 'llms.txt', 'Citation-Tracking'], variant: 'is-mint', featured: true },
       { slug: 'google-ads', num: '02', title: 'Google Ads & Performance Max', deck: 'Search, Shopping, Performance Max, Demand Gen und YouTube. Erst sorgen wir dafür, dass Google echte Kunden zählt, dann bauen wir die Struktur um, dann skaliert Smart Bidding, was funktioniert. Das Konto bleibt auf Ihren Namen.', tags: ['Search', 'PMax', 'Shopping', 'YouTube'], variant: 'is-slate' },
       { slug: 'paid-social', num: '03', title: 'Paid Social', deck: 'Meta, LinkedIn, TikTok und Pinterest, ausgewählt danach, wie Ihre Kunden kaufen. An Ihr CRM angebunden, damit jede Plattform aus echten Verkäufen lernt, jede Woche mit neuen Creatives versorgt, gemessen an Leads, Buchungen oder Marge.', tags: ['Meta', 'LinkedIn', 'TikTok', 'Pinterest'], variant: 'is-outlined' },
       { slug: 'seo', num: '04', title: 'SEO', deck: 'Technisches, inhaltliches und mehrsprachiges SEO auf Deutsch, Englisch und Spanisch. Ein priorisiertes Backlog statt eines 90-seitigen PDFs, verdiente statt gekaufter Links, und Arbeit, die auch der KI-Suche zugutekommt.', tags: ['Technisch', 'Content', 'Mehrsprachig', 'Local SEO'], variant: 'is-violet' },
