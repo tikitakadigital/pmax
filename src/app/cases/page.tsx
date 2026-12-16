@@ -44,7 +44,7 @@ export default function CasesPage() {
               <span className="sep">/</span>
               <span>Work</span>
             </nav>
-            <span className="page-intro-eyebrow">Selected work · 2024–2026</span>
+            <span className="page-intro-eyebrow">Selected work · 2020–2026</span>
             <h1 className="page-intro-title">
               Real <em>numbers</em><br />from real clients.
             </h1>
@@ -59,7 +59,7 @@ export default function CasesPage() {
           <div className="container">
             <header className="section-head reveal">
               <div style={{ flex: 1, minWidth: 280 }}>
-                <div className="section-head-kicker">All work · 2024–2026</div>
+                <div className="section-head-kicker">All work · 2020–2026</div>
                 <h2 className="section-head-title">Eleven projects.</h2>
               </div>
               <Link href="/services" className="btn-tertiary">See our services →</Link>
@@ -88,7 +88,7 @@ export default function CasesPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '64px 0 96px' }}>
+        <section className="container" style={{ paddingTop: 64, paddingBottom: 96 }}>
           <div className="promo reveal">
             <div>
               <span className="promo-eyebrow">Want a similar result?</span>

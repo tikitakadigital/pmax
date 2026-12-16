@@ -116,7 +116,7 @@ export default function AgenciaGoogleAdsEcommercePage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">+27 %</span>

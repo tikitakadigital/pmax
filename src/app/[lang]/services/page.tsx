@@ -100,7 +100,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ lang:
           </div>
         </section>
 
-        <section className="container" style={{ padding: '64px 0 96px' }}>
+        <section className="container" style={{ paddingTop: 64, paddingBottom: 96 }}>
           <div className="promo reveal">
             <div>
               <span className="promo-eyebrow">{lang === 'de' ? 'Projekt starten' : lang === 'es' ? 'Iniciar proyecto' : 'Start a project'}</span>

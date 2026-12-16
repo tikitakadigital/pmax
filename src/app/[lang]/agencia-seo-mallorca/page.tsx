@@ -137,7 +137,7 @@ export default function AgenciaSeoMallorcaPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">4</span>
@@ -268,7 +268,7 @@ export default function AgenciaSeoMallorcaPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <SectionHead kicker="Referencia" title="Del archivo." />
           <ol className="stream reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stream-item">

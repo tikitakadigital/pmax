@@ -73,7 +73,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
         </section>
 
         {/* STATS */}
-        <section className="container" style={{ padding: '56px 0' }}>
+        <section className="container" style={{ paddingTop: 56, paddingBottom: 56 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             {detail.stats.map(({ num, label }) => (
               <li key={label} className="stat">
@@ -95,7 +95,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
 
         {/* RELATED CASES */}
         {detail.relatedCases && (
-          <section className="container" style={{ padding: '24px 0 96px' }}>
+          <section className="container" style={{ paddingTop: 24, paddingBottom: 96 }}>
             <header className="section-head reveal">
               <div style={{ flex: 1, minWidth: 280 }}>
                 <div className="section-head-kicker">Related work</div>
@@ -117,7 +117,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
 
         {/* PROMO */}
         {detail.promo && (
-          <section className="container" style={{ padding: detail.relatedCases ? '0 0 96px' : '24px 0 96px' }}>
+          <section className="container" style={{ paddingTop: detail.relatedCases ? 0 : 24, paddingBottom: 96 }}>
             <div className="promo reveal">
               <div>
                 <span className="promo-eyebrow">{detail.promo.eyebrow}</span>

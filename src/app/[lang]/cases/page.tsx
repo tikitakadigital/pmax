@@ -89,7 +89,7 @@ export default async function CasesPage({ params }: { params: Promise<{ lang: st
           </div>
         </section>
 
-        <section className="container" style={{ padding: '64px 0 96px' }}>
+        <section className="container" style={{ paddingTop: 64, paddingBottom: 96 }}>
           <div className="promo reveal">
             <div>
               <span className="promo-eyebrow">{c.promoEyebrow}</span>

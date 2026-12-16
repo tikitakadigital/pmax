@@ -145,7 +145,7 @@ export default function GoogleAdsAgenturSpanienPage() {
           </div>
         </section>
 
-        <section className="container reveal" style={{ padding: '48px 0 0' }}>
+        <section className="container reveal" style={{ paddingTop: 48, paddingBottom: 0 }}>
           <div className="card-outlined" style={{ padding: 0, overflow: 'hidden' }}>
             <Image
               src="/palma-cathedral.webp"
@@ -158,7 +158,7 @@ export default function GoogleAdsAgenturSpanienPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">4</span>
@@ -300,7 +300,7 @@ export default function GoogleAdsAgenturSpanienPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <SectionHead kicker="Referenz" title="Aus dem Archiv." />
           <ol className="stream reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stream-item">

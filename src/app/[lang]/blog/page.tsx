@@ -87,7 +87,7 @@ export default async function BlogPage({ params }: { params: Promise<{ lang: str
           </div>
         </section>
 
-        <section className="container" style={{ padding: '64px 0 96px' }}>
+        <section className="container" style={{ paddingTop: 64, paddingBottom: 96 }}>
           <div className="promo reveal">
             <div>
               <span className="promo-eyebrow">{b.promoEyebrow}</span>

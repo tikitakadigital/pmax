@@ -67,7 +67,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
 
         {/* STATS */}
         {detail.stats.length > 0 && (
-          <section className="container" style={{ padding: '48px 0' }}>
+          <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
             <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
               {detail.stats.map(({ num, label }) => (
                 <li key={label} className="stat">
@@ -112,7 +112,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
 
         {/* RELATED CASE */}
         {detail.relatedCase && (
-          <section className="container" style={{ padding: '48px 0' }}>
+          <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
             <header className="section-head reveal">
               <div style={{ flex: 1, minWidth: 280 }}>
                 <div className="section-head-kicker">Related work</div>
@@ -129,7 +129,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         )}
 
         {/* PROMO */}
-        <section className="container" style={{ padding: '24px 0 96px' }}>
+        <section className="container" style={{ paddingTop: 24, paddingBottom: 96 }}>
           <div className="promo reveal">
             <div>
               <span className="promo-eyebrow">Work with us</span>

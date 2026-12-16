@@ -168,7 +168,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">Calvià</span>
@@ -287,7 +287,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
           </div>
         </section>
 
-        <section className="container reveal" style={{ padding: '0 0 48px' }}>
+        <section className="container reveal" style={{ paddingTop: 0, paddingBottom: 48 }}>
           <figure style={{ margin: 0 }}>
             <div className="card-outlined" style={{ padding: 0, overflow: 'hidden' }}>
               <Image
@@ -305,7 +305,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
           </figure>
         </section>
 
-        <section className="container" style={{ padding: '0 0 48px' }}>
+        <section className="container" style={{ paddingTop: 0, paddingBottom: 48 }}>
           <SectionHead kicker="Resultados reales" title="Con los números por delante." />
           <ol className="stream reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stream-item">

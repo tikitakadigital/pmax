@@ -134,7 +134,7 @@ export default function GeoAuditPage() {
         </section>
 
         {/* STATS */}
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             {stats.map(({ num, label }) => (
               <li key={label} className="stat">
@@ -283,7 +283,7 @@ export default function GeoAuditPage() {
         </section>
 
         {/* PROMO */}
-        <section className="container" style={{ padding: '24px 0 96px' }}>
+        <section className="container" style={{ paddingTop: 24, paddingBottom: 96 }}>
           <div className="promo reveal">
             <div>
               <span className="promo-eyebrow">Start with a free audit</span>

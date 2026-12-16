@@ -131,7 +131,7 @@ export default function SeoCompanyMallorcaPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
               <span className="stat-num">4</span>
@@ -264,7 +264,7 @@ export default function SeoCompanyMallorcaPage() {
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <SectionHead kicker="Related work" title="From the archive." />
           <ol className="stream reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stream-item">

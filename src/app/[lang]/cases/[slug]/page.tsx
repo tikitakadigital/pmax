@@ -90,7 +90,7 @@ export default async function CasePage({ params }: { params: Promise<{ lang: str
           </div>
         </section>
 
-        <section className="container" style={{ padding: '56px 0' }}>
+        <section className="container" style={{ paddingTop: 56, paddingBottom: 56 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             {stats.map(({ num, label }) => (
               <li key={label} className="stat">
@@ -118,7 +118,7 @@ export default async function CasePage({ params }: { params: Promise<{ lang: str
         </section>
 
         {detail.relatedCases && (
-          <section className="container" style={{ padding: '24px 0 96px' }}>
+          <section className="container" style={{ paddingTop: 24, paddingBottom: 96 }}>
             <header className="section-head reveal">
               <div style={{ flex: 1, minWidth: 280 }}>
                 <div className="section-head-kicker">{lang === 'de' ? 'Weitere Referenzen' : lang === 'es' ? 'Más trabajo' : 'Related work'}</div>

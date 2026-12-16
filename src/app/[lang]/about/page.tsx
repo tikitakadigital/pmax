@@ -48,7 +48,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
           </div>
         </section>
 
-        <section className="container" style={{ padding: '48px 0' }}>
+        <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             {a.stats.map(s => (
               <li key={s.num} className="stat"><span className="stat-num">{s.num}</span><span className="stat-label">{s.label}</span></li>
