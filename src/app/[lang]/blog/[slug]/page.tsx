@@ -6,6 +6,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import ImageZoom from '@/components/ImageZoom'
+import AuthorBio from '@/components/AuthorBio'
 import { breadcrumb, article as articleSchema, faqPage } from '@/lib/schema'
 import { posts, getPost } from '@/lib/content/blog'
 import { getBlogDetail, SourcesList } from '@/lib/content/blog-detail'
@@ -199,6 +200,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ lang:
               </aside>
             </div>
           </section>
+
+          <AuthorBio author={post.author} lang={lang === 'de' ? 'de' : 'es'} />
 
         </article>
         <ImageZoom label={lang === 'de' ? 'Vergrößern' : 'Ampliar'} closeLabel={lang === 'de' ? 'Schließen' : 'Cerrar'} />
