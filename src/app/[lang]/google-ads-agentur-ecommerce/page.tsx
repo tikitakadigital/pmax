@@ -15,7 +15,7 @@ const URL = 'https://pmax.online/de/google-ads-agentur-ecommerce/'
 const DESC = 'Google Shopping und Performance Max für Online-Shops, die nach Spanien und Europa verkaufen. Ziele nach Marge, Marke getrennt. Festpreis statt Prozent.'
 
 export const metadata: Metadata = {
-  title: 'Google Ads Agentur für E-Commerce: Shopping & PMax | pmax',
+  title: 'Google Ads Agentur für E-Commerce in Spanien | pmax',
   description: DESC,
   robots: 'index,follow,max-image-preview:large',
   alternates: {
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'pmax',
-    title: 'Google Ads Agentur für E-Commerce | pmax',
+    title: 'Google Ads Agentur für E-Commerce in Spanien | pmax',
     description: 'Shopping und Performance Max für Online-Shops aus dem DACH-Raum, die nach Spanien und Europa verkaufen. Feste Monatspauschale, nie Prozent vom Budget.',
     url: URL,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@pmaxonline',
-    title: 'Google Ads Agentur für E-Commerce | pmax',
+    title: 'Google Ads Agentur für E-Commerce in Spanien | pmax',
     description: 'Shopping und Performance Max für Online-Shops in Spanien und Europa. Feste Monatspauschale statt Prozent vom Werbebudget.',
     images: ['/og-image.jpg'],
   },
@@ -86,7 +86,7 @@ const jsonLd = [
     { name: 'Google Ads für E-Commerce', url: URL },
   ]),
   orgRef,
-  serviceSchema({ name: 'Google Ads Agentur für E-Commerce', description: DESC, url: URL, serviceType: 'Google Ads Management' }),
+  serviceSchema({ name: 'Google Ads für E-Commerce in Spanien', description: DESC, url: URL, serviceType: 'Google Ads Management' }),
   faqPage(faqs),
 ]
 
@@ -106,7 +106,7 @@ export default function GoogleAdsAgenturEcommercePage() {
               <span>Google Ads für E-Commerce</span>
             </nav>
             <span className="page-intro-eyebrow">Google Ads · E-Commerce · Spanien &amp; Europa</span>
-            <h1 className="page-intro-title">Google Ads Agentur <br />für E-Commerce.</h1>
+            <h1 className="page-intro-title">Google Ads Agentur <br />für E-Commerce in Spanien.</h1>
             <p className="page-intro-deck">
               pmax betreut Google Shopping und Performance Max für Online-Shops aus dem
               deutschsprachigen Raum, die in Spanien und anderen europäischen Ländern verkaufen. Wir
@@ -167,6 +167,58 @@ export default function GoogleAdsAgenturEcommercePage() {
                 <Link href="/de/services/google-ads/">Google-Ads-Seite</Link>; hier geht es um
                 Online-Shops.
               </p>
+
+              <h2>Woran Sie eine gute Google Ads Agentur für E-Commerce in Spanien erkennen</h2>
+              <p>
+                Egal, mit welcher Agentur Sie sprechen: An diesen Fragen trennt sich eine Agentur,
+                die ein Shop-Konto führen kann, von einer, die nur Kampagnen betreut. Stellen Sie
+                sie im ersten Gespräch, auch uns. Wie wir sie beantworten, steht in den Abschnitten
+                darunter.
+              </p>
+              <ul>
+                <li>
+                  <strong>Wer kümmert sich um den Produktfeed?</strong> In Shopping und Performance
+                  Max übernimmt der Feed die Arbeit, die in der Suche die Keywords leisten: Titel,
+                  Produkttypen, Custom Labels und abgelehnte Artikel im Merchant Center. Eine
+                  Agentur, die nur die Kampagnen anfasst, steuert mit der Hälfte der Hebel.
+                </li>
+                <li>
+                  <strong>Wie wird das Ziel festgelegt?</strong> Ein einziges ROAS-Ziel für das
+                  ganze Sortiment behandelt ein Produkt mit wenig Marge wie eines mit viel. Die
+                  Antwort sollte bei Ihren Margen anfangen, nicht beim Ziel, das Google vorschlägt.
+                </li>
+                <li>
+                  <strong>Was passiert, wenn sich Bestand oder Preise ändern?</strong> Kampagnen
+                  sollten aufhören, Produkte zu bewerben, die Sie nicht liefern können, und neue
+                  aufnehmen, ohne dass es erst eine Woche später jemandem auffällt.
+                </li>
+                <li>
+                  <strong>Werden Markensuchen getrennt ausgewiesen?</strong> Verkäufe an Menschen,
+                  die gezielt nach Ihrem Shop suchen, wären größtenteils ohnehin passiert. Werden sie
+                  mit Neukunden vermischt, sieht jeder Bericht besser aus als das Konto.
+                </li>
+                <li>
+                  <strong>Was ist mit anderen Ländern?</strong> Wenn Sie über Spanien hinaus
+                  verkaufen oder es planen, fragen Sie, wer in jeder Sprache die Anzeigen schreibt
+                  und die Suchbegriffe liest, und ob jedes Land ein eigenes Budget und Ziel bekommt.
+                </li>
+                <li>
+                  <strong>Wem gehören die Konten, und wie wird das Honorar berechnet?</strong>
+                  Google Ads und Merchant Center sollten auf Ihren Namen laufen. Ein Honorar als
+                  Prozentsatz des Werbebudgets belohnt die Agentur dafür, mehr auszugeben, eine feste
+                  Pauschale nicht. Fragen Sie auch nach der Mindestlaufzeit.
+                </li>
+                <li>
+                  <strong>Google Partner oder Premier Partner?</strong> Beides sind Abzeichen von
+                  Google selbst. Ein Google Partner erfüllt Googles Anforderungen an Leistung,
+                  Werbeausgaben und Zertifizierungen. Premier Partner werden jedes Jahr die besten
+                  3 % der Partner-Unternehmen eines Landes, das sagt also viel über die Größe einer
+                  Agentur und wenig darüber, ob sie zu einem Shop wie Ihrem passt. pmax ist Google
+                  Partner, kein Premier Partner. Google erklärt beides auf seiner{' '}
+                  <a href="https://support.google.com/google-ads/answer/9702452" target="_blank" rel="noopener noreferrer">Seite
+                  zum Partnerprogramm</a>.
+                </li>
+              </ul>
 
               <h2>Drei Probleme, die wir in fast jedem Shop-Konto finden</h2>
               <ul>

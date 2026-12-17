@@ -242,7 +242,9 @@ export default function GoogleAdsAgenturSpanienPage() {
                 getrennten Asset-Gruppen und — bei längeren Verkaufszyklen — zurückgespielten
                 CRM-Daten. Das spanische Merchant Center verlangt zudem spezifische Konfiguration:
                 IVA-Einstellungen, anbieterspezifische Versandregeln und Produktdaten-Korrekturen,
-                die ausländische Händler regelmäßig übersehen.
+                die ausländische Händler regelmäßig übersehen. Für Online-Shops beschreibt unsere{' '}
+                <Link href="/de/google-ads-agentur-ecommerce/">Seite zu Google Ads für E-Commerce</Link>{' '}
+                Feeds, margenbasierte Ziele und woran Sie eine E-Commerce-Agentur in Spanien erkennen.
               </p>
               <figure style={{ margin: '32px 0' }}>
                 <div className="card-outlined" style={{ padding: 0, overflow: 'hidden' }}>

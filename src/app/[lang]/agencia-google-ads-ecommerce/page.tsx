@@ -15,7 +15,7 @@ const URL = 'https://pmax.online/es/agencia-google-ads-ecommerce/'
 const DESC = 'Shopping y Performance Max para tiendas online en España y Europa: feed, objetivos por margen y marca aparte. Tarifa fija, nunca un % de la inversión.'
 
 export const metadata: Metadata = {
-  title: 'Agencia Google Ads ecommerce y Performance Max | pmax',
+  title: 'Agencia Google Ads ecommerce en España | pmax',
   description: DESC,
   robots: 'index,follow,max-image-preview:large',
   alternates: {
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@pmaxonline',
-    title: 'Agencia de Google Ads para ecommerce | pmax',
+    title: 'Agencia de Google Ads para ecommerce en España | pmax',
     description: 'Shopping y Performance Max para tiendas online en España y Europa. Tarifa fija, nunca un porcentaje de la inversión.',
     images: ['/og-image.jpg'],
   },
@@ -86,7 +86,7 @@ const jsonLd = [
     { name: 'Google Ads para ecommerce', url: URL },
   ]),
   orgRef,
-  serviceSchema({ name: 'Agencia de Google Ads para ecommerce', description: DESC, url: URL, serviceType: 'Google Ads Management' }),
+  serviceSchema({ name: 'Google Ads para ecommerce en España', description: DESC, url: URL, serviceType: 'Google Ads Management' }),
   faqPage(faqs),
 ]
 
@@ -106,7 +106,7 @@ export default function AgenciaGoogleAdsEcommercePage() {
               <span>Google Ads para ecommerce</span>
             </nav>
             <span className="page-intro-eyebrow">Google Ads · Performance Max · Ecommerce</span>
-            <h1 className="page-intro-title">Agencia de Google Ads <br />para ecommerce.</h1>
+            <h1 className="page-intro-title">Agencia de Google Ads <br />para ecommerce en España.</h1>
             <p className="page-intro-deck">
               En pmax gestionamos Google Shopping y Performance Max para tiendas online que venden
               en España y en el resto de Europa. Estamos en Calvià, Mallorca, y trabajamos en
@@ -166,6 +166,58 @@ export default function AgenciaGoogleAdsEcommercePage() {
                 <Link href="/es/services/google-ads/">servicio de Google Ads</Link>; esta página trata
                 de tiendas online.
               </p>
+
+              <h2>Cómo elegir una agencia de Google Ads para ecommerce en España</h2>
+              <p>
+                Hables con la agencia que hables, estas preguntas separan a la que sabe llevar la
+                cuenta de una tienda de la que solo gestiona campañas. Házselas en la primera
+                llamada, también a nosotros. Cómo respondemos a cada una está en las secciones de
+                abajo.
+              </p>
+              <ul>
+                <li>
+                  <strong>¿Quién se ocupa del feed de productos?</strong> En Shopping y Performance
+                  Max, el feed hace el trabajo que en búsqueda hacen las palabras clave: títulos,
+                  tipos de producto, etiquetas personalizadas y productos rechazados en Merchant
+                  Center. Una agencia que solo toca las campañas conduce con la mitad de los mandos.
+                </li>
+                <li>
+                  <strong>¿Cómo se fija el objetivo?</strong> Un único objetivo de ROAS para todo el
+                  catálogo trata igual un producto con poco margen que uno con mucho. La respuesta
+                  debería empezar por tus márgenes, no por el objetivo que sugiere Google.
+                </li>
+                <li>
+                  <strong>¿Qué pasa cuando cambian el stock o los precios?</strong> Las campañas
+                  deberían dejar de empujar productos que no puedes enviar y recoger los nuevos sin
+                  que alguien tenga que darse cuenta una semana después.
+                </li>
+                <li>
+                  <strong>¿Se informan aparte las búsquedas de marca?</strong> Las ventas a quien
+                  busca tu tienda por su nombre se habrían producido casi siempre de todos modos. Si
+                  se mezclan con clientes nuevos, cada informe parece mejor de lo que está la cuenta.
+                </li>
+                <li>
+                  <strong>¿Y otros países?</strong> Si vendes fuera de España, o piensas hacerlo,
+                  pregunta quién escribe los anuncios y revisa los términos de búsqueda en cada
+                  idioma, y si cada país tiene su propio presupuesto y objetivo.
+                </li>
+                <li>
+                  <strong>¿De quién son las cuentas y cómo se calcula la tarifa?</strong> Google Ads
+                  y Merchant Center deberían estar a tu nombre. Una tarifa en porcentaje de la
+                  inversión premia a la agencia por gastar más; una tarifa fija, no. Pregunta
+                  también por la permanencia mínima.
+                </li>
+                <li>
+                  <strong>¿Google Partner o Premier Partner?</strong> Las dos son insignias de la
+                  propia Google. Un Google Partner cumple los requisitos de Google de rendimiento,
+                  inversión publicitaria y certificaciones. Premier Partner se concede cada año al
+                  3 % de las empresas Partner con mejores resultados de cada país, así que dice mucho
+                  del tamaño de una agencia y poco de si encaja con una tienda como la tuya. pmax es
+                  Google Partner, no Premier Partner. Google explica ambas en su{' '}
+                  <a href="https://support.google.com/google-ads/answer/9702452" target="_blank" rel="noopener noreferrer">página
+                  del programa Partners</a>.
+                </li>
+              </ul>
 
               <h2>Tres problemas que encontramos en casi todas las cuentas de ecommerce</h2>
               <ul>

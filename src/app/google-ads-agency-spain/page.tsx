@@ -240,7 +240,9 @@ export default function GoogleAdsAgencySpainPage() {
                 and — where the sales cycle is longer than a week — CRM data fed back into Smart
                 Bidding. Spanish Merchant Center also requires specific configuration: IVA tax
                 settings, carrier-specific shipping rules, and product data quality fixes that
-                foreign sellers routinely miss.
+                foreign sellers routinely miss. For online shops, our{' '}
+                <Link href="/google-ads-agency-ecommerce-spain/">e-commerce Google Ads page</Link>{' '}
+                covers feeds, margin-based targets and how to choose an e-commerce agency in Spain.
               </p>
               <figure style={{ margin: '32px 0' }}>
                 <div className="card-outlined" style={{ padding: 0, overflow: 'hidden' }}>

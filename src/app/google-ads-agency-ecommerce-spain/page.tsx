@@ -163,6 +163,57 @@ export default function GoogleAdsEcommerceSpainPage() {
                 service page</Link>; this page is about online shops.
               </p>
 
+              <h2>How to choose an e-commerce Google Ads agency in Spain</h2>
+              <p>
+                Whichever agency you talk to, these questions separate one that can run a
+                shop&apos;s account from one that only runs campaigns. Ask them in the first call,
+                including to us. How we answer each one is in the sections below.
+              </p>
+              <ul>
+                <li>
+                  <strong>Who looks after the product feed?</strong> In Shopping and Performance Max
+                  the feed does the work that keywords do in search: titles, product types, custom
+                  labels and disapprovals in Merchant Center. An agency that only touches the
+                  campaigns is steering with half the controls.
+                </li>
+                <li>
+                  <strong>How is the target set?</strong> One ROAS target for the whole catalogue
+                  treats a low-margin product like a high-margin one. The answer should start with
+                  your margins, not with the target Google suggests.
+                </li>
+                <li>
+                  <strong>What happens when stock or prices change?</strong> Campaigns should stop
+                  pushing products you can&apos;t ship and pick up new ones without anyone having to
+                  notice a week later.
+                </li>
+                <li>
+                  <strong>Are brand searches reported separately?</strong> Sales from people who
+                  search for your shop by name would mostly have happened anyway. If they are mixed
+                  in with new customers, every report looks better than the account is.
+                </li>
+                <li>
+                  <strong>What about other countries?</strong> If you sell beyond Spain, or plan
+                  to, ask who writes the ads and reads the search terms in each language, and
+                  whether each country gets its own budget and target.
+                </li>
+                <li>
+                  <strong>Who owns the accounts, and how is the fee worked out?</strong> Google Ads
+                  and Merchant Center should be in your name. A fee taken as a percentage of ad
+                  spend rewards the agency for spending more; a fixed fee doesn&apos;t. Ask about the
+                  minimum term too.
+                </li>
+                <li>
+                  <strong>Google Partner or Premier Partner?</strong> Both are Google&apos;s own
+                  badges. A Google Partner meets Google&apos;s requirements for performance, ad spend
+                  and certifications. Premier Partner goes each year to the top 3% of Partner
+                  companies in each country, so it says a lot about an agency&apos;s size and
+                  little about whether it suits a shop like yours. pmax is a Google Partner, not
+                  a Premier Partner. Google explains both on its{' '}
+                  <a href="https://support.google.com/google-ads/answer/9702452" target="_blank" rel="noopener noreferrer">Partners
+                  program page</a>.
+                </li>
+              </ul>
+
               <h2>Three problems we find in most e-commerce accounts</h2>
               <ul>
                 <li>

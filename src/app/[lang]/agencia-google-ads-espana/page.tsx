@@ -245,7 +245,9 @@ export default function AgenciaGoogleAdsEspanaPage() {
                 realimentados en Smart Bidding. El Merchant Center español también exige una
                 configuración específica: ajustes de IVA, reglas de envío por transportista y
                 correcciones de calidad de datos que los vendedores extranjeros suelen pasar por
-                alto.
+                alto. Para tiendas online, nuestra página de{' '}
+                <Link href="/es/agencia-google-ads-ecommerce/">agencia Google Ads para ecommerce en España</Link>{' '}
+                explica feeds, objetivos por margen y cómo elegir agencia.
               </p>
               <figure style={{ margin: '32px 0' }}>
                 <div className="card-outlined" style={{ padding: 0, overflow: 'hidden' }}>
