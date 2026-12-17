@@ -4955,23 +4955,55 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
     },
     'hotel-direct-bookings': {
       title: 'Mallorca-Hotel: +52 % Direktbuchungen in 11 Wochen',
-      toc: ['Der Ausgangspunkt', 'Die Vier-Wochen-Diagnose', 'Der Buchungsfluss-Neuaufbau', 'Die Paid-Media-Verschiebung', 'Die Zahlen'],
+      toc: ['Der Ausgangspunkt', 'Die Vier-Wochen-Diagnose', 'Der Buchungsfluss-Neuaufbau', 'Die Paid-Media-Verschiebung', 'Die Zahlen', 'Bestpreis auf der eigenen Website', 'So prüfen Sie Ihr eigenes Hotel', 'Wann sich der Aufwand nicht lohnt', 'Häufige Fragen'],
       prose: (<>
-        <p>Die meisten unabhängigen Hotels verlieren 17–22 % ihres Umsatzes an OTA-Provisionen. Hier ist die echte Geschichte eines Mallorca-Hotels, das den Großteil davon in weniger als drei Monaten zurückgewann.</p>
+        <p>Die meisten unabhängigen Hotels verlieren 17–22 % ihres Umsatzes an OTA-Provisionen. Hier ist die echte Geschichte eines Mallorca-Hotels, das den Großteil davon in weniger als drei Monaten zurückgewann, und was Sie daraus für Ihr eigenes Haus mitnehmen können.</p>
         <h2>Der Ausgangspunkt</h2>
         <p>Mar y Roca ist ein 34-Zimmer-Boutique-Hotel in Port d’Andratx. Im Jahr 2024 kamen 78 % ihrer Buchungen über Booking.com und Expedia — mit einer durchschnittlichen Provision von 18 %. Direktbuchungen lagen bei rund 22 %, obwohl die Website modern genug aussah.</p>
+        <p>Die Provision ist dabei nur der sichtbare Teil. Wer über eine Buchungsplattform kommt, gehört in erster Linie der Plattform: Sie bekommen selten eine echte E-Mail-Adresse, können den Gast vor der Anreise kaum persönlich ansprechen und erreichen ihn nach der Abreise nicht für den nächsten Aufenthalt. Ein Direktgast dagegen ist ein Kontakt, den Sie behalten.</p>
         <h2>Die Vier-Wochen-Diagnose</h2>
-        <p>Die Website sah modern aus, konvertierte aber schlecht: ein fünfstufiger Buchungsfluss, keine Ratenparität, langsam auf Mobilgeräten und eine Hero-Galerie, die nicht zum tatsächlichen Gefühl des Hotels passte. Meta- und Google-Anzeigen waren generisch und erwähnten keine Preisvorteile gegenüber OTAs.</p>
+        <p>Bevor wir etwas geändert haben, haben wir vier Wochen lang nachgesehen, wo Gäste auf dem Weg zur Direktbuchung abspringen. Die Website sah modern aus, konvertierte aber schlecht. Fünf Punkte fielen auf:</p>
+        <ul>
+          <li><strong>Ein fünfstufiger Buchungsfluss.</strong> Jeder zusätzliche Schritt ist eine Gelegenheit, den Tab zu schließen und doch bei Booking.com zu buchen, wo die Zahlungsdaten schon gespeichert sind.</li>
+          <li><strong>Keine Ratenparität.</strong> Der Preis auf der eigenen Website war nicht verlässlich günstiger als auf den Plattformen. Wer vergleicht, und das tun die meisten, hatte keinen Grund, direkt zu buchen.</li>
+          <li><strong>Langsam auf Mobilgeräten.</strong> Ein großer Teil der Hotelsuchen beginnt auf dem Handy. Eine Seite, die dort zäh lädt, verliert genau diese Gäste.</li>
+          <li><strong>Eine Hero-Galerie, die nicht zum Hotel passte.</strong> Die Bilder zeigten eine austauschbare Urlaubsstimmung statt der Zimmer und Ausblicke, für die Gäste das Haus tatsächlich buchen.</li>
+          <li><strong>Generische Anzeigen.</strong> Meta- und Google-Anzeigen erwähnten keine Preisvorteile gegenüber OTAs und gaben damit keinen Grund, über die Website statt über die Plattform zu buchen.</li>
+        </ul>
         <h2>Der Buchungsfluss-Neuaufbau</h2>
         <p>Fünf Schritte wurden zu drei. Mobile-First. Eine klare Botschaft „Bester Preis garantiert — direkt buchen und X € sparen", verknüpft mit Live-OTA-Rate-Scraping, damit die Ersparnis immer real war. Die Conversion-Rate vom Buchungsmaschinen-Einstieg bis zur bestätigten Buchung stieg von 2,1 % auf 8,4 %.</p>
+        <p>Entscheidend war die Verknüpfung mit den Live-Preisen. Ein Bestpreis-Versprechen, das an einem Tag stimmt und am nächsten nicht, schadet mehr, als es nützt: Der Gast vergleicht, findet den günstigeren Preis auf der Plattform und bucht dort, mit weniger Vertrauen in Ihre Website als vorher. Ein Hinweis, der automatisch den tatsächlichen Unterschied zeigt, bleibt dagegen immer wahr.</p>
         <h2>Die Paid-Media-Verschiebung</h2>
         <p><a href="/de/services/paid-social/">Meta</a> und <a href="/de/services/google-ads/">Google Hotel Ads</a>. Das Meta-Creative konzentrierte sich auf die Zimmer und Ausblicke, für die das Hotel wirklich bekannt war, nicht auf generische Reisebilder. Google Hotel Ads wurden nur auf Datumsbereiche geboten, an denen das Hotel Verfügbarkeit hatte.</p>
+        <p>Das klingt selbstverständlich, wird aber oft übersehen. Wer in der Hochsaison für Zeiträume bietet, in denen das Haus ohnehin ausgebucht ist, zahlt für Klicks, die nicht buchen können. Das Budget floss stattdessen in die Wochen, in denen freie Zimmer tatsächlich verkauft werden mussten.</p>
         <h2>Die Zahlen</h2>
         <p>Nach 11 Wochen waren Direktbuchungen um 52 % gewachsen und Gesamtbuchungen um 11 %. Bei rund 350.000 € monatlichem Direktumsatz gegenüber der vorherigen Verlaufsrate betrug die jährlich eingesparte OTA-Provision etwa 184.000 €.</p>
+        <p>Wichtig ist das Zusammenspiel der beiden ersten Zahlen. Wären nur die Direktbuchungen gestiegen und die Gesamtbuchungen gleich geblieben, hätte das Hotel Gäste lediglich von der Plattform auf die eigene Website verschoben. Dass auch die Gesamtbuchungen gewachsen sind, zeigt: Ein Teil der Direktbuchungen war zusätzliches Geschäft.</p>
+        <h2>Bestpreis auf der eigenen Website: Was erlaubt ist</h2>
+        <p>Viele Hoteliers zögern beim Bestpreis-Hinweis, weil sie Paritätsklauseln aus ihren Plattformverträgen im Kopf haben. Seit Booking.com unter dem Digital Markets Act der EU als Gatekeeper eingestuft ist, darf die Plattform Hotels in der EU nicht mehr untersagen, auf anderen Kanälen andere Preise oder Konditionen anzubieten, auch auf der eigenen Website. In Deutschland hatte das Bundeskartellamt solche Klauseln für Booking.com schon früher untersagt.</p>
+        <p>Prüfen Sie trotzdem Ihre aktuellen Verträge mit allen Plattformen, und lassen Sie sich im Zweifel rechtlich beraten. Wer keinen niedrigeren Preis anbieten möchte, kann den Direktvorteil auch anders gestalten: kostenlose Stornierung, ein Upgrade nach Verfügbarkeit, Late Check-out oder ein Willkommensgetränk. Wichtig ist nur, dass der Vorteil auf der Website klar benannt wird.</p>
+        <h2>So prüfen Sie Ihr eigenes Hotel</h2>
+        <p>Die meisten dieser Punkte können Sie an einem Nachmittag selbst testen, ohne Agentur und ohne Tool:</p>
+        <ol>
+          <li><strong>Buchen Sie auf dem Handy einmal selbst.</strong> Zählen Sie die Schritte von der Startseite bis zur Bestätigung und notieren Sie, wo Sie zögern oder etwas suchen müssen.</li>
+          <li><strong>Vergleichen Sie Ihre Preise.</strong> Nehmen Sie drei Zeiträume, einen in der Hochsaison, einen in der Nebensaison und ein Wochenende, und vergleichen Sie Ihren Direktpreis mit Booking.com und Expedia.</li>
+          <li><strong>Laden Sie Ihre Website über das Mobilfunknetz.</strong> Nicht im Büro-WLAN, sondern unterwegs. Wenn Sie selbst ungeduldig werden, werden es Ihre Gäste auch.</li>
+          <li><strong>Sehen Sie sich Ihre Bildergalerie mit den Augen eines Gastes an.</strong> Zeigt sie die Zimmer und Ausblicke, die Gäste in Bewertungen loben, oder allgemeine Urlaubsbilder?</li>
+          <li><strong>Prüfen Sie, ob Ihre Buchungen gemessen werden.</strong> Die Buchungsmaschine läuft oft auf einer eigenen Domain. Wenn abgeschlossene Buchungen dort nicht an Google Analytics und Google Ads zurückgemeldet werden, optimieren Ihre Anzeigen auf Klicks statt auf Buchungen.</li>
+          <li><strong>Lesen Sie Ihre Anzeigen.</strong> Sagen sie, warum es sich lohnt, direkt zu buchen? Wenn nicht, wirbt die Anzeige am Ende auch für die Plattform.</li>
+        </ol>
+        <h2>Wann sich der Aufwand nicht lohnt</h2>
+        <p>Nicht jedes Hotel sollte in Direktbuchungen investieren. Wenn Ihr Haus über die Plattformen ohnehin Monate im Voraus ausgebucht ist, bringt mehr Werbung wenig. Wenn Sie vertraglich an eine Buchungsmaschine gebunden sind, die sich weder anpassen noch messen lässt, sollten Sie das zuerst lösen. Und wenn Sie weder einen besseren Preis noch einen anderen Vorteil für Direktgäste anbieten können oder wollen, fehlt der wichtigste Grund, direkt zu buchen. In diesen Fällen sagen wir Ihnen das im ersten Gespräch.</p>
         <p>Wir nutzten <a href="/de/services/conversion-design/">Conversion Design (CRO)</a>, <a href="/de/services/google-ads/">Google Ads</a> und <a href="/de/services/paid-social/">Meta Ads</a>. Mehr in unserem <a href="/de/industries/hospitality/">Hospitality-Marketing-Playbook</a> und unseren <a href="/de/cases/">Referenzen</a>. Auf Mallorca ansässig und suchen eine Full-Service-Agentur? Sehen Sie unsere <a href="/de/marketing-agentur-mallorca/">Marketing Agentur Mallorca</a>.</p>
         <h2>Brauchen Sie dabei Unterstützung?</h2>
         <p>Falls Ihnen das oben Genannte bekannt vorkommt, <a href="/de/contact/?topic=hotel-direct-bookings">schildern Sie uns kurz Ihre Situation</a> und wir melden uns innerhalb eines Werktages. Das erste Gespräch: 30 Minuten, auf unsere Rechnung.</p>
       </>),
+      faqs: [
+        { q: 'Brauche ich für mehr Direktbuchungen eine neue Website?', a: 'Nicht unbedingt. Bei Mar y Roca sah die Website modern aus. Das Problem lag im Buchungsfluss, und dort setzte die Arbeit an: weniger Schritte, mobil zuerst und ein Bestpreis-Hinweis, der an die Live-Preise der Plattformen gekoppelt ist.' },
+        { q: 'Darf ich auf meiner Website günstiger sein als auf Booking.com?', a: 'In der EU darf Booking.com als Gatekeeper unter dem Digital Markets Act Hotels nicht mehr verbieten, auf anderen Kanälen andere Preise anzubieten, auch auf der eigenen Website. Prüfen Sie trotzdem Ihre aktuellen Verträge mit allen Plattformen und lassen Sie sich im Zweifel rechtlich beraten.' },
+        { q: 'Was sind Google Hotel Ads?', a: 'Google Hotel Ads zeigen Ihren Zimmerpreis direkt in der Hotelsuche und auf Google Maps, neben den Preisen der Buchungsplattformen. Ein Klick führt zu Ihrer eigenen Buchungsmaschine. Bei Mar y Roca wurde nur für Zeiträume mit freien Zimmern geboten.' },
+        { q: 'Woran erkenne ich, ob mein Hotel Direktbuchungen verschenkt?', a: 'Buchen Sie einmal selbst auf dem Handy, vergleichen Sie Ihren Direktpreis mit den Plattformen für drei Zeiträume und prüfen Sie, ob abgeschlossene Buchungen an Google Analytics und Google Ads zurückgemeldet werden. Die Checkliste oben führt Sie durch alle sechs Punkte.' },
+      ],
     },
     'b2b-linkedin-playbook': {
       title: 'B2B-LinkedIn-Playbook für SaaS-Kunden',
