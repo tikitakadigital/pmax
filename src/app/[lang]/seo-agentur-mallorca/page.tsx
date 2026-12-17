@@ -16,7 +16,7 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   title: 'SEO Agentur Mallorca — lokal & mehrsprachig | pmax',
-  description: 'pmax ist eine SEO Agentur auf Mallorca. Wir bringen Unternehmen in vier Sprachen nach oben — Deutsch, Spanisch, Englisch und Katalanisch — mit technischem SEO, lokaler Suche und KI-Sichtbarkeit. Sitz in Calvià.',
+  description: 'pmax ist eine SEO Agentur auf Mallorca. Wir bringen Unternehmen auf Deutsch, Spanisch und Englisch nach oben — mit technischem SEO, lokaler Suche und KI-Sichtbarkeit. Sitz in Calvià.',
   alternates: {
     canonical: 'https://pmax.online/de/seo-agentur-mallorca/',
     languages: {
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'SEO Agentur Mallorca | pmax — Lokale & mehrsprachige SEO aus Calvià',
-    description: 'pmax ist eine SEO Agentur auf Mallorca. Wir bringen Unternehmen in vier Sprachen nach oben — Deutsch, Spanisch, Englisch und Katalanisch. Sitz in Calvià.',
+    description: 'pmax ist eine SEO Agentur auf Mallorca. Wir bringen Unternehmen auf Deutsch, Spanisch und Englisch nach oben. Sitz in Calvià.',
     url: 'https://pmax.online/de/seo-agentur-mallorca/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@pmaxonline',
     title: 'SEO Agentur Mallorca | pmax — Lokale & mehrsprachige SEO aus Calvià',
-    description: 'pmax ist eine SEO Agentur auf Mallorca. Wir bringen Unternehmen in vier Sprachen nach oben — mit technischem SEO, lokaler Suche und KI-Sichtbarkeit.',
+    description: 'pmax ist eine SEO Agentur auf Mallorca. Wir bringen Unternehmen in drei Sprachen nach oben — mit technischem SEO, lokaler Suche und KI-Sichtbarkeit.',
     images: ['/og-image.jpg'],
   },
   other: {
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'Was macht eine SEO Agentur auf Mallorca anders als eine Agentur auf dem Festland?',
-    a: 'Mallorca ist ein Vier-Sprachen-Markt — Deutsch, Spanisch, Englisch und Katalanisch. Ein Unternehmen, das nur in einer Sprache rankt, ist für die meisten seiner Kunden unsichtbar. Eine SEO Agentur, die die Insel versteht, baut und rankt Seiten in jeder relevanten Sprache mit korrektem hreflang, plant die Saisonalität des Tourismus ein und behandelt Palma, Calvià, Andratx und Pollença als getrennte lokale Märkte.',
+    a: 'Mallorca ist ein Drei-Sprachen-Markt — Deutsch, Spanisch und Englisch. Ein Unternehmen, das nur in einer Sprache rankt, ist für die meisten seiner Kunden unsichtbar. Eine SEO Agentur, die die Insel versteht, baut und rankt Seiten in jeder relevanten Sprache mit korrektem hreflang, plant die Saisonalität des Tourismus ein und behandelt Palma, Calvià, Andratx und Pollença als getrennte lokale Märkte.',
   },
   {
     q: 'Wie lange dauert SEO für ein Unternehmen auf Mallorca?',
@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: 'Bringt ihr Unternehmen auch auf Deutsch nach oben, nicht nur auf Spanisch?',
-    a: 'Ja. Wir arbeiten auf Deutsch, Spanisch, Englisch und Katalanisch. Für die meisten Unternehmen auf Mallorca ist der deutschsprachige Markt die am stärksten unterschätzte SEO-Chance der Insel, weil kaum eine lokale Agentur richtige deutschsprachige Seiten baut. Wir tun es — übersetzt und optimiert, niemals maschinell übersetzt.',
+    a: 'Ja. Wir arbeiten auf Deutsch, Spanisch und Englisch. Für die meisten Unternehmen auf Mallorca ist der deutschsprachige Markt die am stärksten unterschätzte SEO-Chance der Insel, weil kaum eine lokale Agentur richtige deutschsprachige Seiten baut. Wir tun es — übersetzt und optimiert, niemals maschinell übersetzt.',
   },
   {
     q: 'Wie wichtig ist ein Google-Unternehmensprofil für das Ranking auf Mallorca?',
@@ -99,7 +99,7 @@ const localBusinessSchema = {
     { '@type': 'Place', name: 'Pollença' },
     { '@type': 'Place', name: 'Balearische Inseln' },
   ],
-  knowsLanguage: ['de', 'es', 'en', 'ca'],
+  knowsLanguage: ['de', 'es', 'en'],
   sameAs: ['https://www.linkedin.com/company/pmax-online-s-l/', 'https://www.sortlist.com/agency/pmax-online-sl'],
 }
 
@@ -131,7 +131,7 @@ export default function SeoAgenturMallorcaPage() {
             <h1 className="page-intro-title">SEO Agentur<br />auf Mallorca.</h1>
             <p className="page-intro-deck">
               Die meisten Ihrer Kunden suchen nicht in einer Sprache. Wir bringen Unternehmen auf
-              den Balearen in Deutsch, Spanisch, Englisch und Katalanisch nach oben — mit technischem
+              den Balearen auf Deutsch, Spanisch und Englisch nach oben — mit technischem
               SEO, lokaler Suche und KI-Sichtbarkeit. Sitz in Calvià, tätig auf der ganzen Insel.
             </p>
           </div>
@@ -158,7 +158,7 @@ export default function SeoAgenturMallorcaPage() {
           <div className="container">
             <SectionHead
               kicker="das Inselproblem"
-              title={<>SEO auf Mallorca ist ein<br />Vier-Sprachen-Problem.</>}
+              title={<>SEO auf Mallorca ist ein<br />Drei-Sprachen-Problem.</>}
             />
             <div className="prose reveal">
               <p>
@@ -170,8 +170,8 @@ export default function SeoAgenturMallorcaPage() {
                 Ein Klempner in Palma wird von Einheimischen als <em>&bdquo;fontanero Palma&ldquo;</em>{' '}
                 gesucht, von den deutschen Residenten, die einen riesigen Teil der Kaufkraft der
                 Insel ausmachen, als <em>&bdquo;Klempner Mallorca&ldquo;</em>, von britischen und
-                skandinavischen Auswanderern als <em>&bdquo;plumber Mallorca&ldquo;</em> — und
-                gelegentlich auch auf Katalanisch. Vier Suchanfragen, vier Sprachen, vier Sätze
+                skandinavischen Auswanderern als <em>&bdquo;plumber Mallorca&ldquo;</em>. Drei
+                Suchanfragen, drei Sprachen, drei Sätze
                 von Wettbewerbern, für dasselbe Unternehmen. Wer nur auf Spanisch rankt, ist für
                 die meisten Menschen mit Kaufkraft unsichtbar.
               </p>
@@ -185,7 +185,7 @@ export default function SeoAgenturMallorcaPage() {
 
               <h3>1. In jeder relevanten Sprache bauen und ranken</h3>
               <p>
-                Echte, sprachspezifische Seiten auf Deutsch, Spanisch, Englisch und Katalanisch —
+                Echte, sprachspezifische Seiten auf Deutsch, Spanisch und Englisch —
                 geschrieben und optimiert, niemals maschinell übersetzt — mit korrekt implementiertem
                 hreflang, damit Google die richtige Seite an den richtigen Suchenden ausspielt.
                 Besonders der deutschsprachige Markt ist weit offen, weil so wenige lokale Agenturen

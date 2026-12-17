@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: '¿En qué os diferenciáis de una agencia de la península?',
-    a: 'Estamos en la isla. Entendemos que la base de compradores de Mallorca busca en cuatro idiomas — español, alemán, inglés y catalán — y que un negocio de fontanería en Calvià y una marca de villas de lujo en Andratx son problemas de marketing completamente distintos. Llevamos campañas para negocios en Mallorca desde 2023 y conocemos las curvas de demanda estacional, las diferencias de CPC locales y qué canales convierten realmente en la isla.',
+    a: 'Estamos en la isla. Entendemos que la base de compradores de Mallorca busca en español, alemán e inglés — y que un negocio de fontanería en Calvià y una marca de villas de lujo en Andratx son problemas de marketing completamente distintos. Llevamos campañas para negocios en Mallorca desde 2023 y conocemos las curvas de demanda estacional, las diferencias de CPC locales y qué canales convierten realmente en la isla.',
   },
   {
     q: '¿Trabajáis en alemán — campañas, reporting y comunicación?',
@@ -109,7 +109,7 @@ const localBusinessSchema = {
     { '@type': 'Place', name: 'España' },
     { '@type': 'Place', name: 'Europa' },
   ],
-  knowsLanguage: ['es', 'de', 'en', 'ca'],
+  knowsLanguage: ['es', 'de', 'en'],
   knowsAbout: [
     'Google Ads', 'Performance Max', 'Meta Ads', 'LinkedIn Ads', 'TikTok Ads',
     'SEO', 'AI Search Visibility', 'Generative Engine Optimisation', 'GEO',
@@ -185,7 +185,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
           <div className="container">
             <SectionHead
               kicker="el mercado de Mallorca"
-              title={<>El marketing digital en Mallorca es un problema<br />de ocho servicios, cuatro idiomas y doce meses.</>}
+              title={<>El marketing digital en Mallorca es un problema<br />de ocho servicios, tres idiomas y doce meses.</>}
             />
             <div className="prose reveal">
               <h2>¿Qué es una agencia de marketing digital en Mallorca?</h2>
@@ -196,9 +196,9 @@ export default function AgenciaDeMarketingMallorcaPage() {
                 Los resultados en activos: +365 % de ingresos gracias al SEO en ocho meses para LEDXpress y +183 % de clics en el número de teléfono para Unisono Luxury Homes. No son cifras de un deck — están en nuestros casos de estudio con los números por delante.
               </p>
               <p>
-                Mallorca no es un mercado de marketing sencillo. Hay cuatro poblaciones de
-                compradores que se solapan — residentes españoles, expatriados alemanes y
-                propietarios, turistas y jubilados anglófonos, y una base local catalanohablante
+                Mallorca no es un mercado de marketing sencillo. Hay tres poblaciones de
+                compradores que se solapan — residentes hispanohablantes, expatriados alemanes y
+                propietarios, y turistas y jubilados anglófonos
                 — cada una busca de forma distinta, cada una responde a mensajes diferentes
                 y cada una está activa en estaciones distintas.
               </p>
@@ -206,7 +206,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
                 Una empresa de alquiler de villas en Andratx necesita Google Ads en alemán
                 en enero (early bookers), Meta en inglés en marzo (pico de decisión) y SEO
                 en español todo el año para la cuota de búsqueda local. Un restaurante en
-                Palma necesita visibilidad en Google Maps en cuatro idiomas y una presencia
+                Palma necesita visibilidad en Google Maps en tres idiomas y una presencia
                 en Meta que convierta durante los meses de turismo sin quemar presupuesto
                 en enero. Una empresa de charter náutico necesita ventanas de remarketing
                 de 60–90 días, no el estándar de Meta de 30.
@@ -222,7 +222,7 @@ export default function AgenciaDeMarketingMallorcaPage() {
               <ul>
                 <li><Link href="/es/services/google-ads">Google Ads y Performance Max</Link> — Search, Shopping, PMax y YouTube sobre una configuración de conversión limpia. Exclusiones de marca en PMax, importaciones de conversiones offline correctas, revisiones semanales de cuenta.</li>
                 <li><Link href="/es/services/paid-social">Paid social</Link> — Meta, TikTok y LinkedIn conectados a tu CRM. Orientado a creatividad y medido en ingresos, no en impresiones.</li>
-                <li><Link href="/es/agencia-seo-mallorca">SEO</Link> — SEO técnico, de contenidos y local en cuatro idiomas. Rankings que se acumulan y se trasladan a la búsqueda con IA.</li>
+                <li><Link href="/es/agencia-seo-mallorca">SEO</Link> — SEO técnico, de contenidos y local en tres idiomas. Rankings que se acumulan y se trasladan a la búsqueda con IA.</li>
                 <li><Link href="/es/services/ai-visibility">Visibilidad en búsqueda con IA (GEO)</Link> — ser la empresa que ChatGPT, Perplexity y las AI Overviews de Google citan cuando alguien pregunta por una agencia, villa, hotel o servicio en Mallorca.</li>
                 <li><Link href="/es/services/conversion-design">Diseño de conversión (CRO)</Link> — más ingresos con el mismo tráfico. Reconstrucción de landing pages, optimización del flujo de reservas, tests A/B.</li>
                 <li><Link href="/es/services/analytics">Analítica y tracking</Link> — GTM server-side, Consent Mode v2, GA4, conversiones offline alimentadas por CRM. La capa de medición de la que depende todo lo demás.</li>

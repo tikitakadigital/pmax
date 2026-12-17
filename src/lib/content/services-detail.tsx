@@ -158,7 +158,7 @@ export const serviceDetails: ServiceDetail[] = [
           <li><strong>Lead-generation businesses</strong>, from training providers to B2B services and franchise networks, where the hard part is telling Google which enquiries are worth something.</li>
           <li><strong>SaaS and regulated products</strong> with a long road from click to customer. <a href="/cases/imero/">IMERO</a> runs campaigns in 11 languages.</li>
         </ul>
-        <p>We work in English, German and Spanish, from Calvià in Mallorca. If your campaigns target Spain specifically (regional CPCs, Catalan, Spanish Merchant Center settings), see our page on <a href="/google-ads-agency-spain/">Google Ads in Spain</a>. For online shops, <a href="/google-ads-agency-ecommerce-spain/">Google Ads for e-commerce</a> covers Shopping, Performance Max and the feed in more detail. This page is about how we run an account wherever it sells.</p>
+        <p>We work in English, German and Spanish, from Calvià in Mallorca. If your campaigns target Spain specifically (regional CPCs, Spanish Merchant Center settings), see our page on <a href="/google-ads-agency-spain/">Google Ads in Spain</a>. For online shops, <a href="/google-ads-agency-ecommerce-spain/">Google Ads for e-commerce</a> covers Shopping, Performance Max and the feed in more detail. This page is about how we run an account wherever it sells.</p>
 
         <h2>What we usually find when we take over an account</h2>
         <ul>
@@ -406,7 +406,7 @@ export const serviceDetails: ServiceDetail[] = [
       { num: '+365%', label: 'monthly revenue in eight months for LEDXpress (e-commerce, DACH)' },
       { num: '193', label: 'keywords on page one for PRIMUNDUS after a regional SEO rebuild' },
       { num: '0.8% → 1.9%', label: 'organic click-through rate for Unisono Luxury Homes, year on year' },
-      { num: 'EN · DE · ES', label: 'languages we write, build and track SEO in (plus Catalan in Mallorca)' },
+      { num: 'EN · DE · ES', label: 'languages we write, build and track SEO in' },
     ],
     sectionKicker: 'the channel',
     prose: (

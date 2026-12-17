@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     q: 'What makes you different from an agency on the Spanish mainland?',
-    a: 'We are based on the island. We understand that Mallorca\'s buyer populations search in four languages — Spanish, German, English and Catalan — and that a plumbing business in Calvià and a luxury villa brand in Andratx are completely different marketing problems. We have run campaigns for Mallorca businesses since 2023 and know the seasonal demand curves, the local CPC differences, and which channels actually convert on the island.',
+    a: 'We are based on the island. We understand that Mallorca\'s buyer populations search in Spanish, German and English — and that a plumbing business in Calvià and a luxury villa brand in Andratx are completely different marketing problems. We have run campaigns for Mallorca businesses since 2023 and know the seasonal demand curves, the local CPC differences, and which channels actually convert on the island.',
   },
   {
     q: 'Do you run campaigns and reporting in German?',
@@ -103,7 +103,7 @@ const localBusinessSchema = {
     { '@type': 'Place', name: 'Spain' },
     { '@type': 'Place', name: 'Europe' },
   ],
-  knowsLanguage: ['en', 'de', 'es', 'ca'],
+  knowsLanguage: ['en', 'de', 'es'],
   sameAs: [
     'https://www.linkedin.com/company/pmax-online-s-l/',
     'https://www.facebook.com/profile.php?id=61590296614624',
@@ -166,13 +166,13 @@ export default function MarketingAgencyMallorcaPage() {
           <div className="container">
             <SectionHead
               kicker="the mallorca market"
-              title={<>Marketing in Mallorca is a seven-service,<br />four-language, twelve-month problem.</>}
+              title={<>Marketing in Mallorca is a seven-service,<br />three-language, twelve-month problem.</>}
             />
             <div className="prose reveal">
               <p>
-                Mallorca is not a simple market to run marketing in. There are four overlapping
-                buyer populations — Spanish residents, German expats and property owners,
-                English-speaking tourists and retirees, and a Catalan-speaking local base —
+                Mallorca is not a simple market to run marketing in. There are three overlapping
+                buyer populations — Spanish-speaking locals, German expats and property owners,
+                and English-speaking tourists and retirees —
                 each searching differently, each responding to different messages, and each
                 active in different seasons.
               </p>
@@ -180,7 +180,7 @@ export default function MarketingAgencyMallorcaPage() {
                 A villa rental business in Andratx needs German Google Ads in January (early
                 bookers), English Meta in March (peak decision), and Spanish SEO year-round
                 for the local search share. A restaurant in Palma needs Google Maps visibility
-                in four languages and a Meta presence that converts during the tourist months
+                in three languages and a Meta presence that converts during the tourist months
                 without burning budget in January. A yacht charter company needs remarketing
                 windows of 60–90 days, not the Meta default of 30.
               </p>
@@ -194,7 +194,7 @@ export default function MarketingAgencyMallorcaPage() {
               <ul>
                 <li><Link href="/services/google-ads">Google Ads &amp; Performance Max</Link> — Search, Shopping, PMax and YouTube on a clean conversion setup. Brand exclusions on PMax, proper offline conversion imports, weekly account reviews.</li>
                 <li><Link href="/services/paid-social">Paid social</Link> — Meta, TikTok and LinkedIn connected to your CRM. Creative-led and measured against revenue, not impressions.</li>
-                <li><Link href="/seo-company-mallorca">SEO</Link> — technical, content and local SEO in four languages. Rankings that compound and carry into AI search.</li>
+                <li><Link href="/seo-company-mallorca">SEO</Link> — technical, content and local SEO in three languages. Rankings that compound and carry into AI search.</li>
                 <li><Link href="/services/ai-visibility">AI search visibility (GEO)</Link> — be the business ChatGPT, Perplexity and Google AI Overviews cite when someone asks for an agency, villa, hotel or service in Mallorca.</li>
                 <li><Link href="/services/conversion-design">Conversion design (CRO)</Link> — more revenue from the same traffic. Landing page rebuilds, booking flow optimisation, A/B testing.</li>
                 <li><Link href="/services/analytics">Analytics &amp; tracking</Link> — server-side GTM, Consent Mode v2, GA4, CRM-fed offline conversions. The measurement layer everything else depends on.</li>

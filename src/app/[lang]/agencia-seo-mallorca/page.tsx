@@ -16,7 +16,7 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   title: 'Agencia SEO Mallorca | pmax — SEO local y multilingüe desde Calvià',
-  description: 'pmax es una agencia SEO en Mallorca. Posicionamos negocios en cuatro idiomas — español, alemán, inglés y catalán — con SEO técnico, búsqueda local y visibilidad en IA. Con sede en Calvià.',
+  description: 'pmax es una agencia SEO en Mallorca. Posicionamos negocios en español, alemán e inglés — con SEO técnico, búsqueda local y visibilidad en IA. Con sede en Calvià.',
   alternates: {
     canonical: 'https://pmax.online/es/agencia-seo-mallorca/',
     languages: {
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'Agencia SEO Mallorca | pmax — SEO local y multilingüe desde Calvià',
-    description: 'pmax es una agencia SEO en Mallorca. Posicionamos negocios en cuatro idiomas con SEO técnico, búsqueda local y visibilidad en IA.',
+    description: 'pmax es una agencia SEO en Mallorca. Posicionamos negocios en tres idiomas con SEO técnico, búsqueda local y visibilidad en IA.',
     url: 'https://pmax.online/es/agencia-seo-mallorca/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@pmaxonline',
     title: 'Agencia SEO Mallorca | pmax — SEO local y multilingüe desde Calvià',
-    description: 'pmax es una agencia SEO en Mallorca. Posicionamos negocios en cuatro idiomas con SEO técnico, búsqueda local y visibilidad en IA.',
+    description: 'pmax es una agencia SEO en Mallorca. Posicionamos negocios en tres idiomas con SEO técnico, búsqueda local y visibilidad en IA.',
     images: ['/og-image.jpg'],
   },
   other: {
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: '¿Qué hace diferente a una agencia SEO en Mallorca frente a una de la península?',
-    a: 'Mallorca es un mercado de cuatro idiomas — español, alemán, inglés y catalán — y un negocio que solo posiciona en uno es invisible para la mayoría de sus clientes. Una agencia SEO que entiende la isla crea y posiciona páginas en cada idioma relevante con hreflang correcto, planifica la estacionalidad turística y trata Palma, Calvià, Andratx y Pollença como mercados locales distintos, no como uno solo.',
+    a: 'Mallorca es un mercado de tres idiomas — español, alemán e inglés — y un negocio que solo posiciona en uno es invisible para la mayoría de sus clientes. Una agencia SEO que entiende la isla crea y posiciona páginas en cada idioma relevante con hreflang correcto, planifica la estacionalidad turística y trata Palma, Calvià, Andratx y Pollença como mercados locales distintos, no como uno solo.',
   },
   {
     q: '¿Cuánto tarda el SEO en funcionar para un negocio en Mallorca?',
@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: '¿Posicionáis también en alemán e inglés, no solo en español?',
-    a: 'Sí. Trabajamos en español, alemán, inglés y catalán. Para la mayoría de negocios de Mallorca, el mercado de habla alemana es la oportunidad SEO más desaprovechada de la isla, porque casi ninguna agencia local crea páginas en alemán de verdad. Nosotros sí — traducidas y optimizadas, nunca con traducción automática.',
+    a: 'Sí. Trabajamos en español, alemán e inglés. Para la mayoría de negocios de Mallorca, el mercado de habla alemana es la oportunidad SEO más desaprovechada de la isla, porque casi ninguna agencia local crea páginas en alemán de verdad. Nosotros sí — traducidas y optimizadas, nunca con traducción automática.',
   },
   {
     q: '¿Qué importancia tiene el perfil de Google Business para posicionar en Mallorca?',
@@ -99,7 +99,7 @@ const localBusinessSchema = {
     { '@type': 'Place', name: 'Pollença' },
     { '@type': 'Place', name: 'Islas Baleares' },
   ],
-  knowsLanguage: ['es', 'de', 'en', 'ca'],
+  knowsLanguage: ['es', 'de', 'en'],
   sameAs: ['https://www.linkedin.com/company/pmax-online-s-l/', 'https://www.sortlist.com/agency/pmax-online-sl'],
 }
 
@@ -131,7 +131,7 @@ export default function AgenciaSeoMallorcaPage() {
             <h1 className="page-intro-title">Agencia SEO<br />en Mallorca.</h1>
             <p className="page-intro-deck">
               La mayoría de tus clientes no buscan en un solo idioma. Posicionamos negocios de las
-              Baleares en español, alemán, inglés y catalán — con SEO técnico, búsqueda local y
+              Baleares en español, alemán e inglés — con SEO técnico, búsqueda local y
               visibilidad en IA. Con sede en Calvià, trabajando en toda la isla.
             </p>
           </div>
@@ -158,7 +158,7 @@ export default function AgenciaSeoMallorcaPage() {
           <div className="container">
             <SectionHead
               kicker="el problema de la isla"
-              title={<>El SEO en Mallorca es un<br />problema de cuatro idiomas.</>}
+              title={<>El SEO en Mallorca es un<br />problema de tres idiomas.</>}
             />
             <div className="prose reveal">
               <p>
@@ -170,8 +170,8 @@ export default function AgenciaSeoMallorcaPage() {
                 A un fontanero de Palma lo buscan los locales como <em>&laquo;fontanero Palma&raquo;</em>,
                 los residentes alemanes —que representan una enorme parte del poder adquisitivo de
                 la isla— como <em>&laquo;Klempner Mallorca&raquo;</em>, los expatriados británicos y
-                escandinavos como <em>&laquo;plumber Mallorca&raquo;</em>, y a veces también en
-                catalán. Cuatro búsquedas, cuatro idiomas, cuatro grupos de competidores, para el
+                escandinavos como <em>&laquo;plumber Mallorca&raquo;</em>. Tres
+                búsquedas, tres idiomas, tres grupos de competidores, para el
                 mismo negocio. Si solo posicionas en español, eres invisible para la mayoría de la
                 gente con dinero para gastar.
               </p>
@@ -184,7 +184,7 @@ export default function AgenciaSeoMallorcaPage() {
 
               <h3>1. Crear y posicionar en cada idioma que importa</h3>
               <p>
-                Páginas reales, específicas por idioma, en español, alemán, inglés y catalán —
+                Páginas reales, específicas por idioma, en español, alemán e inglés —
                 escritas y optimizadas, nunca con traducción automática — con hreflang bien
                 implementado para que Google sirva la página correcta al buscador correcto. El
                 mercado de habla alemana, en particular, está abierto de par en par, porque muy

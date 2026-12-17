@@ -531,7 +531,7 @@ export const de = {
             <li><strong>Unternehmen, die Anfragen gewinnen wollen</strong>: Schulungsanbieter, B2B-Dienstleister, Franchise-Netze. Schwierig ist hier, Google beizubringen, welche Anfrage wirklich etwas wert ist.</li>
             <li><strong>SaaS und regulierte Produkte</strong> mit langem Weg vom Klick zum Kunden. <a href="/de/cases/imero/">IMERO</a> wirbt in 11 Sprachen.</li>
           </ul>
-          <p>Wir arbeiten von Calvià auf Mallorca aus. Wenn Ihre Kampagnen speziell auf Spanien zielen (regionale Klickpreise, Katalanisch, spanische Merchant-Center-Einstellungen), lesen Sie unsere Seite <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a>. Für Online-Shops beschreibt die Seite <a href="/de/google-ads-agentur-ecommerce/">Google Ads Agentur für E-Commerce</a> Shopping, Performance Max und den Feed genauer. Hier geht es darum, wie wir ein Konto führen, egal wo es verkauft.</p>
+          <p>Wir arbeiten von Calvià auf Mallorca aus. Wenn Ihre Kampagnen speziell auf Spanien zielen (regionale Klickpreise, spanische Merchant-Center-Einstellungen), lesen Sie unsere Seite <a href="/de/google-ads-agentur-spanien/">Google Ads Agentur Spanien</a>. Für Online-Shops beschreibt die Seite <a href="/de/google-ads-agentur-ecommerce/">Google Ads Agentur für E-Commerce</a> Shopping, Performance Max und den Feed genauer. Hier geht es darum, wie wir ein Konto führen, egal wo es verkauft.</p>
           <h2>Was wir in übernommenen Konten fast immer finden</h2>
           <ul>
             <li><strong>Conversions, die keine Kunden sind.</strong> Seitenaufrufe zählen als Conversion, echte Anfragen fehlen teilweise. Smart Bidding wird dann sehr gut darin, das Falsche einzukaufen. Beim <a href="/de/cases/schulungsanbieter-google-ads/">Schulungsanbieter</a> gab eine bundesweite Kampagne rund ein Viertel des Jahresbudgets für etwa 570 € pro Conversion aus. Und das nach der alten, geschönten Definition.</li>
@@ -745,7 +745,7 @@ export const de = {
         { num: '+365 %', label: 'Monatsumsatz in acht Monaten für LEDXpress (E-Commerce, DACH)' },
         { num: '193', label: 'Keywords auf Seite 1 für PRIMUNDUS nach dem Umbau auf regionales SEO' },
         { num: '0,8 % → 1,9 %', label: 'organische Klickrate für Unisono Luxury Homes im Jahresvergleich' },
-        { num: 'DE · EN · ES', label: 'Sprachen, in denen wir SEO schreiben, umsetzen und messen (auf Mallorca auch Katalanisch)' },
+        { num: 'DE · EN · ES', label: 'Sprachen, in denen wir SEO schreiben, umsetzen und messen' },
       ],
       prose: (
         <>
@@ -1915,7 +1915,7 @@ export const de = {
           <p>Tagestouren und Vermietung laufen in einer kürzeren Version. Die Bekanntheitskampagnen starten im Februar und richten sich an Menschen, die eine Reise planen; die Creatives werden im Januar geplant. In der Saison folgen die Anzeigen der Verfügbarkeit: Volle Termine bekommen kein Budget mehr, und die Creatives sagen, wann die letzten freien Tage sind. In der Hochsaison steigen die Anzeigenpreise auf allen Plattformen, ein weiterer Grund, Zielgruppen früh aufzubauen.</p>
           <h2>Sprachen und Märkte</h2>
           <p>Chartergäste kommen aus ganz Europa und darüber hinaus. Eine einzige englische Kampagne verpasst die meisten. Wir bauen eine Kampagne pro Sprache, mit Suchbegriffen, Anzeigen und Landingpages in dieser Sprache, und berichten die Kosten pro Anfrage nach Sprache und Monat.</p>
-          <p>Wir arbeiten auf Deutsch, Spanisch, Englisch und Katalanisch. Die Kontostruktur ist nicht die Grenze: Für <a href="/de/cases/imero/">IMERO</a>, einen SaaS-Kunden, steuern wir 11 Sprachen parallel. Die Grenze ist der Text. Sind viele Ihrer Gäste Franzosen, Italiener oder Niederländer, klären wir mit Ihnen, wer für diesen Markt muttersprachlich schreibt, bevor wir dort Geld ausgeben. Maschinell übersetzte Anzeigen sind die Stelle, an der mehrsprachige Budgets versickern.</p>
+          <p>Wir arbeiten auf Deutsch, Spanisch und Englisch. Die Kontostruktur ist nicht die Grenze: Für <a href="/de/cases/imero/">IMERO</a>, einen SaaS-Kunden, steuern wir 11 Sprachen parallel. Die Grenze ist der Text. Sind viele Ihrer Gäste Franzosen, Italiener oder Niederländer, klären wir mit Ihnen, wer für diesen Markt muttersprachlich schreibt, bevor wir dort Geld ausgeben. Maschinell übersetzte Anzeigen sind die Stelle, an der mehrsprachige Budgets versickern.</p>
           <h2>Remarketing für eine lange Entscheidung</h2>
           <p>Ein Chartergast schaut sich Ihre Boote an, geht, vergleicht und kommt Wochen später zurück. Die Standard-Remarketing-Fenster der Plattformen sind kürzer als diese Entscheidung, also stellen wir längere ein, mit Frequenzgrenzen, damit niemand jeden Tag dieselbe Anzeige sieht. Die Zielgruppen sind danach getrennt, wie weit ein Gast gekommen ist: Boot angesehen, Anfrage begonnen, Angebot erhalten, schon einmal mitgesegelt. Frühere Gäste bekommen E-Mails und eine eigene Meta-Zielgruppe, damit die Wiederbuchung direkt kommt.</p>
           <h2>Erst die Marke, dann die Suche</h2>
@@ -1947,7 +1947,7 @@ export const de = {
       ),
       faqs: [
         { q: 'Wann sollte ein Charterunternehmen für den Sommer mit Werbung beginnen?', a: 'Früher als die meisten. Wochencharter folgen vier Phasen: Frühbucher im Herbst, Hauptbuchungszeit vom Winter bis ins Frühjahr, Last Minute im Frühsommer und Randwochen am Anfang und Ende der Saison. Bei Tagestouren starten die Bekanntheitskampagnen im Februar, geplant im Januar. In der Saison folgt das Budget der Verfügbarkeit.' },
-        { q: 'Welche Sprachen und Länder sollte ein Yachtcharter ansprechen?', a: 'Die, aus denen Ihre Gäste kommen, jeweils in ihrer Sprache, mit eigener Kampagne und eigenen Landingpages. Wir arbeiten auf Deutsch, Spanisch, Englisch und Katalanisch; für weitere Märkte klären wir muttersprachliche Texte mit Ihnen, bevor dort Geld fließt. Kampagnen vor der Reise zielen auf die Heimatländer, Tagestour-Kampagnen für Menschen auf der Insel nutzen „Präsenz“.' },
+        { q: 'Welche Sprachen und Länder sollte ein Yachtcharter ansprechen?', a: 'Die, aus denen Ihre Gäste kommen, jeweils in ihrer Sprache, mit eigener Kampagne und eigenen Landingpages. Wir arbeiten auf Deutsch, Spanisch und Englisch; für weitere Märkte klären wir muttersprachliche Texte mit Ihnen, bevor dort Geld fließt. Kampagnen vor der Reise zielen auf die Heimatländer, Tagestour-Kampagnen für Menschen auf der Insel nutzen „Präsenz“.' },
         { q: 'Ist Google Ads oder Meta besser für Yachtcharter?', a: 'Beides, für verschiedene Aufgaben. Die Google-Suche erreicht Gäste, die schon suchen, auch nach Ihrem Namen. Meta und kurzes Video bauen die Marke auf, Monate bevor gesucht wird, und dort geben die meisten Charterunternehmen zu wenig aus. Bei Tagestouren kann TikTok der stärkste Kanal sein, wenn Sie regelmäßig Videos produzieren können.' },
         { q: 'Wie messen Sie Anfragen, die per E-Mail oder Telefon zur Buchung werden?', a: 'Anrufe, Klicks auf die E-Mail-Adresse und Anfrageformulare zählen als Conversions. Wir speichern die Klick-ID mit jeder Anfrage und melden bestätigte Buchungen mit ihrem Wert aus Ihrem Buchungssystem oder CRM an Google und Meta zurück. Jeden Monat gleichen wir die Plattformzahlen mit Ihren eigenen ab.' },
         { q: 'Sollten wir Charterportale weiter nutzen?', a: 'Ja, für das Volumen, das sie bringen. Portal-Inserate betreuen wir nicht. Wir machen den direkten Weg so bequem wie das Portal, mit Verfügbarkeit, Preisen, kurzem Anfrageformular und sichtbarer Telefonnummer, und sichern die Suche nach Ihrem Namen ab, damit Gäste, die Sie auf einem Portal finden, direkt buchen können.' },
@@ -2256,7 +2256,7 @@ export const de = {
       stats: [
         { num: '+183 %', label: 'Klicks auf die Telefonnummer im Jahresvergleich für Unisono Luxury Homes, eine Villenmarke auf Mallorca' },
         { num: '+25 %', label: 'Anfragen über die deutsche Kontaktseite, gleiches Programm' },
-        { num: '4', label: 'Sprachen, in denen wir arbeiten: Deutsch, Spanisch, Englisch, Katalanisch' },
+        { num: '3', label: 'Sprachen, in denen wir arbeiten: Deutsch, Spanisch, Englisch' },
         { num: '0 %', label: 'Ihres Werbebudgets berechnen wir als Honorar' },
       ],
       prose: (
@@ -2293,7 +2293,7 @@ export const de = {
           <h2>Sprache und Standort: Gäste dort erreichen, wo sie wohnen</h2>
           <p>Zwei Einstellungen sind wichtiger als jede Gebotsstrategie.</p>
           <p><strong>Standort.</strong> Google Ads steht standardmäßig auf „Präsenz oder Interesse“. Damit sehen Ihre Anzeigen alle, die irgendwann Interesse an Ihrer Region gezeigt haben, egal wo sie sind. Für ein Restaurant oder alles, was sich an Menschen auf der Insel richtet, stellen wir am ersten Tag auf „Präsenz“ um. Für Buchungen vor der Reise machen wir es umgekehrt: Wir zielen auf die Heimatländer der Gäste, und das Reiseziel steckt im Suchbegriff und in der Anzeige. Das sind getrennte Kampagnen mit getrennten Budgets. Mehr dazu in unserem <a href="/de/blog/google-ads-mallorca/">Google-Ads-Leitfaden für Mallorca</a>.</p>
-          <p><strong>Sprache.</strong> Eine Kampagne pro Sprache, mit Suchbegriffen, Anzeigen und Landingpages in dieser Sprache, keine maschinell übersetzten Kopien. Deutsch ist die Lücke, die wir am häufigsten sehen: Deutschsprachige Gäste gehören zu den größten Märkten der Insel, trotzdem läuft der Großteil der Werbung auf der Insel auf Spanisch oder Englisch. Wir arbeiten auf Deutsch, Spanisch, Englisch und Katalanisch. Spricht ein großer Teil Ihrer Gäste eine andere Sprache, sagen wir Ihnen, was dieser Markt wirklich braucht, bevor wir dort Geld ausgeben. Unsere Berichte trennen die Kosten pro Buchung nach Sprache und Monat.</p>
+          <p><strong>Sprache.</strong> Eine Kampagne pro Sprache, mit Suchbegriffen, Anzeigen und Landingpages in dieser Sprache, keine maschinell übersetzten Kopien. Deutsch ist die Lücke, die wir am häufigsten sehen: Deutschsprachige Gäste gehören zu den größten Märkten der Insel, trotzdem läuft der Großteil der Werbung auf der Insel auf Spanisch oder Englisch. Wir arbeiten auf Deutsch, Spanisch und Englisch. Spricht ein großer Teil Ihrer Gäste eine andere Sprache, sagen wir Ihnen, was dieser Markt wirklich braucht, bevor wir dort Geld ausgeben. Unsere Berichte trennen die Kosten pro Buchung nach Sprache und Monat.</p>
           <h2>Welche Kanäle für welchen Betrieb</h2>
           <ul>
             <li><strong>Hotels und Fincas:</strong> Google-Suche auf Ihren Namen und auf das, wonach Gäste suchen, Googles Hotelsuche, wenn die Buchungsmaschine es kann, Meta für die Zeit vor der Reise, danach Remarketing und frühere Gäste.</li>

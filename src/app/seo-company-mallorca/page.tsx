@@ -10,7 +10,7 @@ import { cases } from '@/lib/content/cases'
 
 export const metadata: Metadata = {
   title: 'SEO Company Mallorca — Local & Multilingual SEO | pmax',
-  description: 'pmax is an SEO company in Mallorca. We rank Balearic businesses in four languages — Spanish, German, English and Catalan — with technical SEO, local search and AI visibility. Based in Calvià.',
+  description: 'pmax is an SEO company in Mallorca. We rank Balearic businesses in Spanish, German and English — with technical SEO, local search and AI visibility. Based in Calvià.',
   alternates: {
     canonical: 'https://pmax.online/seo-company-mallorca/',
     languages: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'SEO Company Mallorca | pmax — Local & multilingual SEO from Calvià',
-    description: 'pmax is an SEO company in Mallorca. We rank Balearic businesses in four languages — Spanish, German, English and Catalan — with technical SEO, local search and AI visibility.',
+    description: 'pmax is an SEO company in Mallorca. We rank Balearic businesses in Spanish, German and English — with technical SEO, local search and AI visibility.',
     url: 'https://pmax.online/seo-company-mallorca/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@pmaxonline',
     title: 'SEO Company Mallorca | pmax — Local & multilingual SEO from Calvià',
-    description: 'pmax is an SEO company in Mallorca. We rank Balearic businesses in four languages — Spanish, German, English and Catalan — with technical SEO, local search and AI visibility.',
+    description: 'pmax is an SEO company in Mallorca. We rank Balearic businesses in Spanish, German and English — with technical SEO, local search and AI visibility.',
     images: ['/og-image.jpg'],
   },
   other: {
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'What does an SEO company in Mallorca do differently from a mainland agency?',
-    a: 'Mallorca is a four-language market — Spanish, German, English and Catalan — and a business that only ranks in one of them is invisible to most of its customers. An SEO company that understands the island builds and ranks pages in every relevant language with proper hreflang, plans for tourism seasonality, and treats Palma, Calvià, Andratx and Pollença as separate local markets rather than one.',
+    a: 'Mallorca is a three-language market — Spanish, German and English — and a business that only ranks in one of them is invisible to most of its customers. An SEO company that understands the island builds and ranks pages in every relevant language with proper hreflang, plans for tourism seasonality, and treats Palma, Calvià, Andratx and Pollença as separate local markets rather than one.',
   },
   {
     q: 'How long does SEO take to work for a Mallorca business?',
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: 'Do you rank businesses in German and Spanish, not just English?',
-    a: 'Yes. We work in Spanish, German, English and Catalan. For most Mallorca businesses the German-speaking expat and visitor market is the single most underserved SEO opportunity on the island, because almost no local agency builds proper German-language pages. We do — translated and optimised, never auto-translated.',
+    a: 'Yes. We work in Spanish, German and English. For most Mallorca businesses the German-speaking expat and visitor market is the single most underserved SEO opportunity on the island, because almost no local agency builds proper German-language pages. We do — translated and optimised, never auto-translated.',
   },
   {
     q: 'How important is a Google Business Profile for ranking in Mallorca?',
@@ -93,7 +93,7 @@ const localBusinessSchema = {
     { '@type': 'Place', name: 'Pollença' },
     { '@type': 'Place', name: 'Balearic Islands' },
   ],
-  knowsLanguage: ['es', 'de', 'en', 'ca'],
+  knowsLanguage: ['es', 'de', 'en'],
   sameAs: ['https://www.linkedin.com/company/pmax-online-s-l/', 'https://www.sortlist.com/agency/pmax-online-sl'],
 }
 
@@ -125,7 +125,7 @@ export default function SeoCompanyMallorcaPage() {
             <h1 className="page-intro-title">SEO company<br />in Mallorca.</h1>
             <p className="page-intro-deck">
               Most of your customers aren&apos;t searching in one language. We rank Balearic businesses
-              in Spanish, German, English and Catalan — with technical SEO, local search and AI
+              in Spanish, German and English — with technical SEO, local search and AI
               visibility done properly. Based in Calvià, working across the island.
             </p>
           </div>
@@ -152,7 +152,7 @@ export default function SeoCompanyMallorcaPage() {
           <div className="container">
             <SectionHead
               kicker="the island problem"
-              title={<>SEO in Mallorca is a<br />four-language problem.</>}
+              title={<>SEO in Mallorca is a<br />three-language problem.</>}
             />
             <div className="prose reveal">
               <p>
@@ -164,8 +164,8 @@ export default function SeoCompanyMallorcaPage() {
                 A plumber in Palma is searched for as <em>&ldquo;fontanero Palma&rdquo;</em> by locals,{' '}
                 <em>&ldquo;Klempner Mallorca&rdquo;</em> by the German residents who make up a huge share
                 of the island&apos;s spending power, <em>&ldquo;plumber Mallorca&rdquo;</em> by British
-                and Scandinavian expats, and occasionally in Catalan too. Four queries, four languages,
-                four sets of competitors — for the same business. If you only rank in Spanish, you are
+                and Scandinavian expats. Three queries, three languages,
+                three sets of competitors — for the same business. If you only rank in Spanish, you are
                 invisible to most of the people with money to spend.
               </p>
               <p>
@@ -177,7 +177,7 @@ export default function SeoCompanyMallorcaPage() {
 
               <h3>1. Build and rank in every language that matters</h3>
               <p>
-                Real, locale-specific pages in Spanish, German, English and Catalan — written and
+                Real, locale-specific pages in Spanish, German and English — written and
                 optimised, never auto-translated — with hreflang implemented correctly so Google serves
                 the right page to the right searcher. The German-speaking market in particular is wide
                 open, because so few local agencies build for it.

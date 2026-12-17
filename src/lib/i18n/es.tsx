@@ -501,7 +501,7 @@ export const es = {
             <li><strong>Negocios que viven de captar solicitudes</strong>: centros de formación, servicios B2B, redes de franquicias. Lo difícil es enseñarle a Google qué solicitud vale algo de verdad.</li>
             <li><strong>SaaS y productos regulados</strong>, con un camino largo del clic al cliente. <a href="/es/cases/imero/">IMERO</a> tiene campañas en 11 idiomas.</li>
           </ul>
-          <p>Trabajamos desde Calvià, en Mallorca. Si tus campañas van dirigidas a España en concreto (CPC por regiones, catalán, configuración del Merchant Center para España), consulta nuestra página de <a href="/es/agencia-google-ads-espana/">agencia de Google Ads en España</a>. Para tiendas online, la página de <a href="/es/agencia-google-ads-ecommerce/">agencia de Google Ads para ecommerce</a> entra en detalle en Shopping, Performance Max y el feed. Aquí explicamos cómo llevamos una cuenta, venda donde venda.</p>
+          <p>Trabajamos desde Calvià, en Mallorca. Si tus campañas van dirigidas a España en concreto (CPC por regiones, configuración del Merchant Center para España), consulta nuestra página de <a href="/es/agencia-google-ads-espana/">agencia de Google Ads en España</a>. Para tiendas online, la página de <a href="/es/agencia-google-ads-ecommerce/">agencia de Google Ads para ecommerce</a> entra en detalle en Shopping, Performance Max y el feed. Aquí explicamos cómo llevamos una cuenta, venda donde venda.</p>
 
           <h2>Lo que casi siempre encontramos al heredar una cuenta</h2>
           <ul>
@@ -732,7 +732,7 @@ export const es = {
         { num: '+365 %', label: 'de ingresos mensuales en ocho meses para LEDXpress (e-commerce, DACH)' },
         { num: '193', label: 'keywords en página 1 para PRIMUNDUS tras rehacer su SEO regional' },
         { num: '0,8 % → 1,9 %', label: 'de CTR orgánico para Unisono Luxury Homes, interanual' },
-        { num: 'ES · EN · DE', label: 'idiomas en los que escribimos, implementamos y medimos SEO (en Mallorca, también catalán)' },
+        { num: 'ES · EN · DE', label: 'idiomas en los que escribimos, implementamos y medimos SEO' },
       ],
       prose: (
         <>
@@ -1938,7 +1938,7 @@ export const es = {
           <p>Las excursiones y el alquiler funcionan con una versión más corta. La notoriedad arranca en febrero, dirigida a gente que está planeando el viaje, y las creatividades se preparan en enero. En temporada, los anuncios siguen a la disponibilidad: las fechas completas dejan de recibir presupuesto y las creatividades dicen cuándo quedan los últimos días libres. En temporada alta los anuncios se encarecen en todas las plataformas, otra razón para crear audiencias pronto.</p>
           <h2>Idiomas y mercados</h2>
           <p>Los clientes de chárter vienen de toda Europa y de más lejos. Una sola campaña en inglés se pierde a la mayoría. Montamos una campaña por idioma, con palabras clave, anuncios y landing pages en ese idioma, y damos el coste por consulta por idioma y por mes.</p>
-          <p>Trabajamos en español, alemán, inglés y catalán. La estructura de la cuenta no es el límite: para <a href="/es/cases/imero/">IMERO</a>, un cliente SaaS, gestionamos 11 idiomas en paralelo. El límite es el texto. Si muchos de tus clientes son franceses, italianos o neerlandeses, acordamos contigo quién escribe de forma nativa para ese mercado antes de invertir en él. Los anuncios traducidos a máquina son por donde se escapa el presupuesto multilingüe.</p>
+          <p>Trabajamos en español, alemán e inglés. La estructura de la cuenta no es el límite: para <a href="/es/cases/imero/">IMERO</a>, un cliente SaaS, gestionamos 11 idiomas en paralelo. El límite es el texto. Si muchos de tus clientes son franceses, italianos o neerlandeses, acordamos contigo quién escribe de forma nativa para ese mercado antes de invertir en él. Los anuncios traducidos a máquina son por donde se escapa el presupuesto multilingüe.</p>
           <h2>Remarketing para una decisión larga</h2>
           <p>Un cliente de chárter mira tus barcos, se va, compara y vuelve semanas después. Las ventanas de remarketing por defecto de las plataformas son más cortas que esa decisión, así que las alargamos, con límites de frecuencia para que nadie vea el mismo anuncio cada día. Las audiencias se separan según hasta dónde llegó cada uno: vio un barco, empezó una consulta, recibió una oferta, ya navegó contigo. Los antiguos clientes reciben emails y tienen su propia audiencia en Meta, para que la siguiente reserva llegue directa.</p>
           <h2>Primero la marca, después la búsqueda</h2>
@@ -1970,7 +1970,7 @@ export const es = {
       ),
       faqs: [
         { q: '¿Cuándo debería empezar a anunciarse una empresa de chárter para el verano?', a: 'Antes de lo que suele hacerse. El chárter semanal sigue cuatro fases: reserva anticipada en otoño, reserva principal del invierno a la primavera, última hora a principios de verano y semanas de borde al principio y al final de la temporada. En excursiones, la notoriedad arranca en febrero y se prepara en enero. En temporada, el presupuesto sigue a la disponibilidad.' },
-        { q: '¿A qué idiomas y países debería dirigirse una empresa de chárter?', a: 'A los de tus clientes, cada uno en su idioma, con su propia campaña y sus landing pages. Trabajamos en español, alemán, inglés y catalán; para otros mercados acordamos contigo textos nativos antes de invertir. Las campañas de antes del viaje se dirigen a los países de origen y las de excursiones para quien está en la isla usan «Presencia».' },
+        { q: '¿A qué idiomas y países debería dirigirse una empresa de chárter?', a: 'A los de tus clientes, cada uno en su idioma, con su propia campaña y sus landing pages. Trabajamos en español, alemán e inglés; para otros mercados acordamos contigo textos nativos antes de invertir. Las campañas de antes del viaje se dirigen a los países de origen y las de excursiones para quien está en la isla usan «Presencia».' },
         { q: '¿Qué funciona mejor para el chárter, Google Ads o Meta?', a: 'Los dos, para cosas distintas. La búsqueda de Google capta a quien ya está buscando, también tu propio nombre. Meta y el vídeo corto construyen la marca meses antes de que se busque, y ahí es donde la mayoría de empresas de chárter se queda corta. En excursiones, TikTok puede ser el canal más fuerte si puedes producir vídeo con regularidad.' },
         { q: '¿Cómo medís las consultas que acaban en reserva por email o por teléfono?', a: 'Contamos como conversiones las llamadas, los clics en el email y los formularios, guardamos el ID de clic con cada consulta y devolvemos a Google y a Meta las reservas confirmadas con su importe, desde tu sistema de reservas o tu CRM. Cada mes cuadramos las cifras de las plataformas con las tuyas.' },
         { q: '¿Seguimos usando los portales de chárter?', a: 'Sí, por el volumen que aportan. No gestionamos anuncios en portales. Hacemos que reservar directo sea tan fácil como en el portal, con disponibilidad, precios, un formulario corto y el teléfono visible, y protegemos las búsquedas de tu nombre para que quien te encuentre en un portal pueda reservar directo.' },
@@ -2279,7 +2279,7 @@ export const es = {
       stats: [
         { num: '+183 %', label: 'Clics en el número de teléfono, interanual: Unisono Luxury Homes, una marca de villas en Mallorca' },
         { num: '+25 %', label: 'Solicitudes desde la página de contacto en alemán, mismo programa' },
-        { num: '4', label: 'Idiomas en los que trabajamos: español, alemán, inglés y catalán' },
+        { num: '3', label: 'Idiomas en los que trabajamos: español, alemán e inglés' },
         { num: '0 %', label: 'De tu inversión publicitaria como honorarios' },
       ],
       prose: (
@@ -2316,7 +2316,7 @@ export const es = {
           <h2>Idioma y ubicación: llegar al huésped donde vive</h2>
           <p>Dos ajustes pesan más que cualquier estrategia de puja.</p>
           <p><strong>Ubicación.</strong> Google Ads viene configurado por defecto en «Presencia o interés», que enseña tus anuncios a cualquiera que haya mostrado interés por tu zona, esté donde esté. Para un restaurante o cualquier cosa dirigida a quien ya está en la isla, lo cambiamos a «Presencia» el primer día. Para las reservas antes del viaje hacemos lo contrario: segmentamos los países de origen de tus huéspedes y dejamos que la palabra clave y el anuncio lleven el destino. Son campañas distintas, con presupuestos distintos. Más detalle en nuestra <a href="/es/blog/google-ads-mallorca/">guía de Google Ads en Mallorca</a>.</p>
-          <p><strong>Idioma.</strong> Una campaña por idioma, con palabras clave, anuncios y landing pages escritos en ese idioma, no copias traducidas a máquina. El alemán es el hueco que vemos más a menudo: los huéspedes de habla alemana son uno de los mayores mercados de la isla y aun así la mayor parte de la publicidad de Mallorca está en español o en inglés. Trabajamos en español, alemán, inglés y catalán. Si una parte grande de tus huéspedes habla otro idioma, te diremos qué hace falta para trabajar ese mercado bien antes de invertir en él. Los informes separan el coste por reserva por idioma y por mes.</p>
+          <p><strong>Idioma.</strong> Una campaña por idioma, con palabras clave, anuncios y landing pages escritos en ese idioma, no copias traducidas a máquina. El alemán es el hueco que vemos más a menudo: los huéspedes de habla alemana son uno de los mayores mercados de la isla y aun así la mayor parte de la publicidad de Mallorca está en español o en inglés. Trabajamos en español, alemán e inglés. Si una parte grande de tus huéspedes habla otro idioma, te diremos qué hace falta para trabajar ese mercado bien antes de invertir en él. Los informes separan el coste por reserva por idioma y por mes.</p>
           <h2>Qué canales, para qué negocio</h2>
           <ul>
             <li><strong>Hoteles y agroturismos:</strong> búsqueda en Google con tu nombre y con lo que buscan los huéspedes, los resultados de hoteles de Google si tu motor lo permite, Meta para la fase antes del viaje, y después remarketing y antiguos huéspedes.</li>
