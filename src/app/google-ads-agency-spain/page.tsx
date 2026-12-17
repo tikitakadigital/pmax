@@ -11,7 +11,7 @@ import { cases } from '@/lib/content/cases'
 
 export const metadata: Metadata = {
   title: 'Google Ads Agency Spain — Local & Multilingual | pmax',
-  description: 'pmax is a Google Ads agency based in Spain. We run Search, Shopping and Performance Max for businesses entering the Spanish market and brands already here — in Spanish, German, English and Catalan. Flat fees, no % of spend.',
+  description: 'pmax is a Google Ads agency based in Spain. We run Search, Shopping and Performance Max for businesses entering the Spanish market and brands already here — in Spanish, German and English. Flat fees, no % of spend.',
   robots: 'index,follow,max-image-preview:large',
   alternates: {
     canonical: 'https://pmax.online/google-ads-agency-spain/',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'Google Ads Agency Spain | pmax — Based in Spain, fluent in your market',
-    description: 'pmax is a Google Ads agency based in Spain. Search, Shopping and Performance Max for businesses entering the Spanish market — in Spanish, German, English and Catalan.',
+    description: 'pmax is a Google Ads agency based in Spain. Search, Shopping and Performance Max for businesses entering the Spanish market — in Spanish, German and English.',
     url: 'https://pmax.online/google-ads-agency-spain/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@pmaxonline',
     title: 'Google Ads Agency Spain | pmax — Based in Spain, fluent in your market',
-    description: 'pmax is a Google Ads agency based in Spain. Search, Shopping and Performance Max in Spanish, German, English and Catalan.',
+    description: 'pmax is a Google Ads agency based in Spain. Search, Shopping and Performance Max in Spanish, German and English.',
     images: ['/og-image.jpg'],
   },
   other: {
@@ -48,27 +48,27 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'What does a Google Ads agency based in Spain do differently?',
-    a: 'The main difference is market fluency and accountability. Spain is not one homogenous market — CPCs in Madrid and Barcelona run meaningfully higher than in Andalucía or the islands, seasonality swings are extreme in tourism-adjacent categories, and the four-language reality (Spanish, Catalan, English, German) means a single-language campaign misses large segments of the buying public. A Spain-based agency that runs accounts here every day understands which geo-bid adjustments actually matter, which keywords convert versus which just look good in a report, and how to handle Spanish invoicing and IVA settings that routinely trip up agencies working the country remotely.',
+    a: 'The main difference is market fluency and accountability. Spain is not one homogenous market — CPCs in Madrid and Barcelona run meaningfully higher than in Andalucía or the islands, seasonality swings are extreme in tourism-adjacent categories, and buyers search in Spanish, English or German depending on the region, so a single-language campaign misses whole groups of buyers. A Spain-based agency that runs accounts here every day understands which geo-bid adjustments actually matter, which keywords convert versus which just look good in a report, and how to handle Spanish invoicing and IVA settings that routinely trip up agencies working the country remotely.',
   },
   {
     q: 'We are a foreign business entering the Spanish market — can you help?',
-    a: 'That is our most common brief from new clients. Germany and the UK in particular are sending more businesses into Spain in 2025–2026, attracted by lower operating costs, strong domestic consumption, and record inbound tourism driving service demand. We set up the account from scratch in Spanish, advise on localised landing pages, help you understand where competition is thin versus where you will be outspent, and give honest guidance on budget before you commit. We do not work on percentage of spend, so our advice on whether to increase budget is never conflicted.',
+    a: 'That is our most common brief from new clients. We set up the account from scratch in Spanish, advise on localised landing pages, help you understand where competition is thin versus where you will be outspent, and give honest guidance on budget before you commit. We do not work on percentage of spend, so our advice on whether to increase budget is never conflicted.',
   },
   {
     q: 'How do Google Ads CPCs in Spain compare to the UK or Germany?',
-    a: 'Generally 30–60% lower in most B2B and e-commerce categories — which makes Spain genuinely attractive for market entry right now. Madrid and Barcelona are the exceptions: certain financial, legal and real estate keywords in the capital now match or exceed London CPCs. The bigger opportunity is that English-language competition for Spanish commercial intent is still thin. Most of the brands bidding on "Google Ads agency Spain" in English are either small local shops or large global networks — the mid-market is underserved. That is exactly where we sit.',
+    a: 'It depends on the category, and the honest answer comes from Google\'s Keyword Planner for your own keywords, not from a rule of thumb. In many categories Spanish clicks cost less than in the UK or Germany, which makes Spain attractive for market entry; in Madrid and Barcelona, competitive financial, legal and real estate keywords can cost as much as in London. We pull the real CPC estimates for your keywords before you commit a budget. The bigger opportunity is that English-language competition for Spanish commercial intent is still thin. Most of the brands bidding on "Google Ads agency Spain" in English are either small local shops or large global networks — the mid-market is underserved. That is exactly where we sit.',
   },
   {
     q: 'Do you run Performance Max and Shopping for Spanish e-commerce?',
-    a: 'Yes. Spain is one of the fastest-growing e-commerce markets in Western Europe — annual online retail growth has consistently outpaced the EU average and shows no sign of slowing. PMax is the dominant vehicle for shopping intent, but it requires proper guardrails: brand exclusions to stop it cannibalising organic brand traffic, asset groups split by margin tier, and CRM data fed back in for accounts with a meaningful offline component. We also handle Spanish Merchant Center configuration — IVA tax settings, Correos and MRW shipping rules, and the product data quality issues that cause Spanish Shopping campaigns to underperform for foreign sellers.',
+    a: 'Yes. Performance Max and Shopping are the main campaign types for shopping intent, but PMax requires proper guardrails: brand exclusions to stop it cannibalising organic brand traffic, asset groups split by margin tier, and CRM data fed back in for accounts with a meaningful offline component. We also handle Spanish Merchant Center configuration — IVA tax settings, Correos and MRW shipping rules, and the product data quality issues that cause Spanish Shopping campaigns to underperform for foreign sellers.',
   },
   {
     q: 'What does tourism seasonality mean for Google Ads in Spain?',
-    a: 'Spain broke its international visitor record in 2024 and is on track to do so again in 2025. That is good news for tourism businesses but it creates a CPC problem for everyone else: advertisers in hospitality, activities, villa rentals and marine see demand spike in Q2–Q3 when they need to have already won their rankings and audience lists. For year-round businesses the tourist season inflates auction floors in adjacent categories from April through September. We model the seasonality curve for every account, build pre-season — not during-season — and plan budgets around actual demand, not calendar quarters.',
+    a: 'Spain broke its international visitor record in 2024. That is good news for tourism businesses but it creates a CPC problem for everyone else: advertisers in hospitality, activities, villa rentals and marine see demand spike in Q2–Q3 when they need to have already won their rankings and audience lists. For year-round businesses the tourist season inflates auction floors in adjacent categories from April through September. We model the seasonality curve for every account, build pre-season — not during-season — and plan budgets around actual demand, not calendar quarters.',
   },
   {
     q: 'Do you charge a percentage of Google Ads spend?',
-    a: 'No. Flat monthly retainer, always. Percentage-of-spend pricing creates a structural conflict of interest: the agency earns more by recommending bigger budgets regardless of efficiency. Our fee does not change whether your media budget is €3,000 or €300,000 per month. We never touch your media money — you pay Google directly, we manage the account. When you ask us whether to increase spend, we have no financial reason to say yes.',
+    a: 'No. Flat monthly retainer, always. Percentage-of-spend pricing creates a structural conflict of interest: the agency earns more by recommending bigger budgets regardless of efficiency. Our fee is agreed up front for the scope of work and does not rise when your media budget does. We never touch your media money — you pay Google directly, we manage the account. When you ask us whether to increase spend, we have no financial reason to say yes.',
   },
 ]
 
@@ -98,7 +98,7 @@ const localBusinessSchema = {
     { '@type': 'Place', name: 'Mallorca' },
     { '@type': 'AdministrativeArea', name: 'European Union' },
   ],
-  knowsLanguage: ['es', 'de', 'en', 'ca'],
+  knowsLanguage: ['es', 'de', 'en'],
   sameAs: ['https://www.linkedin.com/company/pmax-online-s-l/', 'https://www.sortlist.com/agency/pmax-online-sl'],
 }
 
@@ -133,8 +133,8 @@ export default function GoogleAdsAgencySpainPage() {
             <p className="page-intro-deck">
               Most agencies that claim to cover Spain are either remote UK or US shops with nobody
               on the ground, or local Spanish agencies whose English SEO is invisible to foreign
-              buyers. We are physically based in Spain, run accounts in Spanish, German, English
-              and Catalan every day, and charge flat fees — never a percentage of your spend.
+              buyers. We are physically based in Spain, run accounts in Spanish, German and
+              English every day, and charge flat fees — never a percentage of your spend.
             </p>
           </div>
         </section>
@@ -155,8 +155,8 @@ export default function GoogleAdsAgencySpainPage() {
         <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
-              <span className="stat-num">4</span>
-              <span className="stat-label">languages we run campaigns in — Spanish, German, English, Catalan</span>
+              <span className="stat-num">3</span>
+              <span className="stat-label">languages we run campaigns in — Spanish, German, English</span>
             </li>
             <li className="stat">
               <span className="stat-num">Spain</span>
@@ -177,34 +177,30 @@ export default function GoogleAdsAgencySpainPage() {
             />
             <div className="prose reveal">
               <p>
-                Spain&apos;s economy has outperformed most of Western Europe since 2023. Tourism
-                is breaking records, foreign direct investment is rising, and a wave of German and
-                British businesses is entering the market — attracted by lower operating costs,
-                strong domestic consumption, and a young, digitally-native population that buys
-                online at one of the highest rates in the EU. The result: Spanish Google Ads
+                Spain&apos;s economy has been one of the strongest in Western Europe since 2023,
+                tourism keeps setting records, and more German and British businesses are looking
+                at the market. The result: Spanish Google Ads
                 auctions are getting more competitive, CPCs are rising in the major cities, and the
                 window to enter cheaply is narrowing.
               </p>
               <p>
                 At the same time, the opportunity for foreign businesses searching in English is
                 still wide open. Most of the competition on queries like &ldquo;Google Ads agency
-                Spain&rdquo; is either small local shops or large global networks charging 15–20%
-                of media spend. The mid-market — a genuinely Spain-based team that understands the
+                Spain&rdquo; is either small local shops or large global networks that charge a
+                percentage of media spend. The mid-market — a genuinely Spain-based team that understands the
                 market and charges flat fees — is almost uncontested.
               </p>
 
               <h2>What running Google Ads in Spain actually requires</h2>
 
-              <h3>1. Four languages, not one</h3>
+              <h3>1. More than one language</h3>
               <p>
-                Spain has four co-official languages and a significant English and German-speaking
-                population on the coasts and islands. A campaign that only runs in Castilian Spanish
-                ignores Catalan speakers in the Barcelona and Valencia markets (who convert well for
-                local businesses that address them in Catalan), the English-speaking expat and
-                tourist market on the Costa del Sol and the islands, and the German-speaking market
-                concentrated in Mallorca, Tenerife and Gran Canaria. We build and manage in every
-                language that has commercial volume for your category — not as a upsell, as a
-                standard practice.
+                Spain has a large English- and German-speaking population on the coasts and
+                islands. A campaign that only runs in Spanish ignores the English-speaking expat
+                and tourist market on the Costa del Sol and the islands, and the German-speaking
+                market concentrated in Mallorca, Tenerife and Gran Canaria. We build and manage
+                campaigns in Spanish, English and German wherever your category has search volume
+                in them — as standard practice, not as an upsell.
               </p>
 
               <h3>2. Regional CPC strategy is not optional</h3>
@@ -231,8 +227,8 @@ export default function GoogleAdsAgencySpainPage() {
 
               <h3>4. Performance Max for Spanish e-commerce — with guardrails</h3>
               <p>
-                Spain is one of the fastest-growing e-commerce markets in Western Europe and{' '}
-                <Link href="/services/google-ads">Performance Max</Link> is the primary vehicle for
+                For most online shops,{' '}
+                <Link href="/services/google-ads">Performance Max</Link> is the main campaign type for
                 shopping intent. But PMax without proper setup absorbs brand traffic, conflates margin
                 tiers and produces ROAS figures that look strong in the platform and mean nothing for
                 your P&L. In every Spanish account we manage, the first step is brand exclusions to

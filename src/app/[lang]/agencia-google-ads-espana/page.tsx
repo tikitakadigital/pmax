@@ -16,7 +16,7 @@ export function generateStaticParams() {
 
 export const metadata: Metadata = {
   title: 'Agencia Google Ads España — Performance Max | pmax',
-  description: 'pmax es una agencia de Google Ads en España — sobre el terreno en Mallorca, no en remoto. Search, Shopping y Performance Max en cuatro idiomas. Tarifa fija, nunca un porcentaje de tu inversión.',
+  description: 'pmax es una agencia de Google Ads en España — sobre el terreno en Mallorca, no en remoto. Search, Shopping y Performance Max en tres idiomas. Tarifa fija, nunca un porcentaje de tu inversión.',
   robots: 'index,follow,max-image-preview:large',
   alternates: {
     canonical: 'https://pmax.online/es/agencia-google-ads-espana/',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'pmax',
     title: 'Agencia Google Ads España | pmax — sobre el terreno, multilingüe, tarifa fija',
-    description: 'Agencia de Google Ads en España — sobre el terreno en Mallorca. Search, Shopping y Performance Max en cuatro idiomas. Tarifa fija, nunca un porcentaje de tu inversión.',
+    description: 'Agencia de Google Ads en España — sobre el terreno en Mallorca. Search, Shopping y Performance Max en tres idiomas. Tarifa fija, nunca un porcentaje de tu inversión.',
     url: 'https://pmax.online/es/agencia-google-ads-espana/',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@pmaxonline',
     title: 'Agencia Google Ads España | pmax',
-    description: 'Agencia de Google Ads en España — sobre el terreno en Mallorca, cuatro idiomas, tarifa fija en vez de un porcentaje de la inversión.',
+    description: 'Agencia de Google Ads en España — sobre el terreno en Mallorca, tres idiomas, tarifa fija en vez de un porcentaje de la inversión.',
     images: ['/og-image.jpg'],
   },
   other: {
@@ -53,19 +53,19 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: '¿Qué hace diferente a una agencia de Google Ads con sede en España?',
-    a: 'La diferencia es el conocimiento del mercado y la responsabilidad. España no es un mercado homogéneo — los CPC en Madrid y Barcelona son notablemente más altos que en Andalucía o las islas, la estacionalidad es extrema en categorías ligadas al turismo, y la realidad de cuatro idiomas (español, catalán, inglés, alemán) hace que una campaña en un solo idioma pierda grandes segmentos de compradores. Una agencia con sede aquí entiende qué ajustes de puja por zona importan y cómo gestionar la facturación y el IVA que hacen tropezar a las agencias en remoto.',
+    a: 'La diferencia es el conocimiento del mercado y la responsabilidad. España no es un mercado homogéneo — los CPC en Madrid y Barcelona son notablemente más altos que en Andalucía o las islas, la estacionalidad es extrema en categorías ligadas al turismo, y según la región los compradores buscan en español, inglés o alemán, así que una campaña en un solo idioma pierde grupos enteros de compradores. Una agencia con sede aquí entiende qué ajustes de puja por zona importan y cómo gestionar la facturación y el IVA que hacen tropezar a las agencias en remoto.',
   },
   {
     q: 'Somos una empresa extranjera entrando en el mercado español, ¿podéis ayudar?',
-    a: 'Es el encargo más habitual de nuestros nuevos clientes. Alemania y Reino Unido están enviando más empresas a España en 2025–2026, atraídas por costes más bajos, consumo fuerte y turismo récord. Montamos la cuenta desde cero en español, asesoramos sobre landing pages localizadas y damos orientación honesta sobre presupuesto antes de comprometerte. No trabajamos a porcentaje, así que nuestro consejo sobre aumentar el presupuesto nunca tiene conflicto.',
+    a: 'Es el encargo más habitual de nuestros nuevos clientes. Montamos la cuenta desde cero en español, asesoramos sobre landing pages localizadas y damos orientación honesta sobre presupuesto antes de comprometerte. No trabajamos a porcentaje, así que nuestro consejo sobre aumentar el presupuesto nunca tiene conflicto.',
   },
   {
     q: '¿Cómo se comparan los CPC de España con Reino Unido o Alemania?',
-    a: 'Generalmente entre un 30 y un 60% más bajos en la mayoría de categorías B2B y e-commerce — lo que hace a España muy atractiva para entrar ahora. Madrid y Barcelona son la excepción: ciertas keywords financieras, legales e inmobiliarias ya igualan o superan los CPC de Londres. La mayor oportunidad: la competencia en inglés por la intención comercial española sigue siendo escasa.',
+    a: 'Depende de la categoría, y la respuesta honesta la da el Planificador de Palabras Clave de Google para tus propias keywords, no una regla general. En muchas categorías los clics en España cuestan menos que en Reino Unido o Alemania, lo que hace atractiva la entrada al mercado; en Madrid y Barcelona, las keywords financieras, legales e inmobiliarias más disputadas pueden costar tanto como en Londres. Sacamos las estimaciones reales de CPC para tus keywords antes de que fijes un presupuesto. La mayor oportunidad: la competencia en inglés por la intención comercial española sigue siendo escasa.',
   },
   {
     q: '¿Gestionáis Performance Max y Shopping para e-commerce español?',
-    a: 'Sí. España es uno de los mercados de e-commerce de más rápido crecimiento de Europa Occidental. PMax es el vehículo dominante para la intención de compra, pero requiere límites: exclusiones de marca, grupos de recursos separados por margen y datos de CRM realimentados. También gestionamos la configuración de Merchant Center en España — IVA, reglas de envío de Correos y MRW, y los problemas de datos de producto que lastran a los vendedores extranjeros.',
+    a: 'Sí. Performance Max y Shopping son los principales tipos de campaña para la intención de compra, pero PMax requiere límites: exclusiones de marca, grupos de recursos separados por margen y datos de CRM realimentados. También gestionamos la configuración de Merchant Center en España — IVA, reglas de envío de Correos y MRW, y los problemas de datos de producto que lastran a los vendedores extranjeros.',
   },
   {
     q: '¿Qué supone la estacionalidad turística para Google Ads en España?',
@@ -73,7 +73,7 @@ const faqs = [
   },
   {
     q: '¿Cobráis un porcentaje de la inversión en Google Ads?',
-    a: 'No. Siempre una tarifa mensual fija. El precio a porcentaje crea un conflicto de interés estructural: la agencia gana más recomendando presupuestos mayores, independientemente de la eficiencia. Nuestra tarifa no cambia tanto si tu presupuesto es de 3.000 € como de 300.000 € al mes. Pagas a Google directamente, nosotros gestionamos la cuenta.',
+    a: 'No. Siempre una tarifa mensual fija. El precio a porcentaje crea un conflicto de interés estructural: la agencia gana más recomendando presupuestos mayores, independientemente de la eficiencia. Nuestra tarifa se acuerda de antemano según el alcance del trabajo y no sube cuando sube tu presupuesto en medios. Pagas a Google directamente, nosotros gestionamos la cuenta.',
   },
 ]
 
@@ -103,7 +103,7 @@ const localBusinessSchema = {
     { '@type': 'Place', name: 'Barcelona' },
     { '@type': 'Place', name: 'Islas Baleares' },
   ],
-  knowsLanguage: ['es', 'de', 'en', 'ca'],
+  knowsLanguage: ['es', 'de', 'en'],
   sameAs: ['https://www.linkedin.com/company/pmax-online-s-l/', 'https://www.sortlist.com/agency/pmax-online-sl'],
 }
 
@@ -139,8 +139,8 @@ export default function AgenciaGoogleAdsEspanaPage() {
               La mayoría de agencias que dicen cubrir España son, o bien equipos remotos de
               Reino Unido o EE.&nbsp;UU. sin nadie sobre el terreno, o bien agencias locales
               españolas cuyo SEO en inglés es invisible para los compradores extranjeros. Nosotros
-              estamos físicamente en España, gestionamos cuentas en español, alemán, inglés y
-              catalán cada día, y cobramos tarifa fija — nunca un porcentaje de tu inversión.
+              estamos físicamente en España, gestionamos cuentas en español, alemán e inglés
+              cada día, y cobramos tarifa fija — nunca un porcentaje de tu inversión.
             </p>
           </div>
         </section>
@@ -161,8 +161,8 @@ export default function AgenciaGoogleAdsEspanaPage() {
         <section className="container" style={{ paddingTop: 48, paddingBottom: 48 }}>
           <ul className="stats reveal-stagger" style={{ listStyle: 'none', padding: 0 }}>
             <li className="stat">
-              <span className="stat-num">4</span>
-              <span className="stat-label">idiomas en los que lanzamos campañas — ES, DE, EN, CA</span>
+              <span className="stat-num">3</span>
+              <span className="stat-label">idiomas en los que lanzamos campañas — ES, DE, EN</span>
             </li>
             <li className="stat">
               <span className="stat-num">España</span>
@@ -183,11 +183,9 @@ export default function AgenciaGoogleAdsEspanaPage() {
             />
             <div className="prose reveal">
               <p>
-                La economía española ha superado a la mayoría de Europa Occidental desde 2023. El
-                turismo bate récords, la inversión extranjera directa sube, y una ola de empresas
-                alemanas y británicas entra en el mercado — atraídas por costes operativos más
-                bajos, un consumo interno fuerte y una población joven y nativa digital que compra
-                online a uno de los ritmos más altos de la UE. ¿El resultado? Las subastas de
+                La economía española está entre las más fuertes de Europa Occidental desde 2023,
+                el turismo sigue batiendo récords y cada vez más empresas alemanas y británicas
+                estudian el mercado. ¿El resultado? Las subastas de
                 Google Ads en España son cada vez más competitivas, los CPC suben en las grandes
                 ciudades, y la ventana para entrar barato se estrecha.
               </p>
@@ -195,22 +193,21 @@ export default function AgenciaGoogleAdsEspanaPage() {
                 Al mismo tiempo, la oportunidad para empresas extranjeras que buscan en inglés
                 sigue muy abierta. La mayor parte de la competencia por consultas como «Google Ads
                 agency Spain» son pequeñas agencias locales o grandes redes globales que cobran un
-                15–20&nbsp;% de la inversión. El mercado intermedio — un equipo realmente con sede
+                porcentaje de la inversión. El mercado intermedio — un equipo realmente con sede
                 en España que entiende el mercado y cobra tarifa fija — está prácticamente sin
                 disputar.
               </p>
 
               <h2>Lo que de verdad exige gestionar Google Ads en España</h2>
 
-              <h3>1. Cuatro idiomas, no uno</h3>
+              <h3>1. Más de un idioma</h3>
               <p>
-                España tiene cuatro lenguas cooficiales y una población significativa de habla
-                inglesa y alemana en las costas y las islas. Una campaña que solo se lanza en
-                castellano ignora a los catalanohablantes de los mercados de Barcelona y Valencia,
-                al mercado expatriado y turístico de habla inglesa de la Costa del Sol y las islas,
-                y al mercado de habla alemana concentrado en Mallorca, Tenerife y Gran Canaria.
-                Construimos y gestionamos en cada idioma con volumen comercial para tu categoría
-                — como práctica estándar, no como un extra.
+                En las costas y las islas vive una población muy amplia de habla inglesa y alemana.
+                Una campaña que solo se lanza en español ignora al mercado expatriado y turístico
+                de habla inglesa de la Costa del Sol y las islas, y al mercado de habla alemana
+                concentrado en Mallorca, Tenerife y Gran Canaria. Construimos y gestionamos
+                campañas en español, inglés y alemán allí donde tu categoría tiene volumen de
+                búsqueda en esos idiomas — como práctica estándar, no como un extra.
               </p>
 
               <h3>2. La estrategia de CPC por región no es opcional</h3>
@@ -235,8 +232,8 @@ export default function AgenciaGoogleAdsEspanaPage() {
 
               <h3>4. Performance Max para e-commerce español — con límites</h3>
               <p>
-                España es uno de los mercados de e-commerce de más rápido crecimiento de Europa
-                Occidental y Performance Max es el vehículo principal para la intención de compra.
+                Para la mayoría de tiendas online, Performance Max es el principal tipo de campaña
+                para la intención de compra.
                 Pero PMax sin una configuración adecuada absorbe el tráfico de marca, mezcla
                 niveles de margen y produce cifras de ROAS que parecen sólidas en la plataforma y
                 no significan nada para tu cuenta de resultados. En cada cuenta española que
