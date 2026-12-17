@@ -4,6 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import SectionHead from '@/components/SectionHead'
+import ProseWithToc from '@/components/ProseWithToc'
 import PromoBlock from '@/components/PromoBlock'
 import { breadcrumb, faqPage, orgRef } from '@/lib/schema'
 
@@ -95,7 +96,7 @@ export default function PricingPage() {
               <span>Pricing</span>
             </nav>
             <span className="page-intro-eyebrow">Pricing · Google Ads &amp; paid media</span>
-            <h1 className="page-intro-title">Google Ads agency pricing. <br />A flat fee, in writing.</h1>
+            <h1 className="page-intro-title page-intro-title--long">Google Ads agency pricing. <br />A flat fee, in writing.</h1>
             <p className="page-intro-deck">
               pmax charges a flat monthly fee for Google Ads and paid media management, typically
               €1,500–€5,000 a month depending on the channels and the scope. Never a percentage of
@@ -107,7 +108,7 @@ export default function PricingPage() {
 
         <section className="section">
           <div className="container">
-            <div className="prose reveal">
+            <ProseWithToc extra={[{ label: 'Questions, answered', href: '#faq-h' }]} prose={<>
               <div className="cmp-takeaway">
                 <span className="k">The short version</span>
                 <p>
@@ -256,7 +257,7 @@ export default function PricingPage() {
                 <Link href="/de/preise/">German (Preise)</Link> and{' '}
                 <Link href="/es/precios/">Spanish (Precios)</Link>.
               </p>
-            </div>
+            </>} />
           </div>
         </section>
 

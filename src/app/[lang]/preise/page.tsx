@@ -4,6 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import SectionHead from '@/components/SectionHead'
+import ProseWithToc from '@/components/ProseWithToc'
 import PromoBlock from '@/components/PromoBlock'
 import { breadcrumb, faqPage, orgRef } from '@/lib/schema'
 
@@ -99,7 +100,7 @@ export default function PreisePage() {
               <span>Preise</span>
             </nav>
             <span className="page-intro-eyebrow">Preise · Google Ads &amp; Paid Media</span>
-            <h1 className="page-intro-title">Google Ads zum Festpreis. <br />Statt Stundensatz.</h1>
+            <h1 className="page-intro-title page-intro-title--long">Google Ads zum Festpreis. <br />Statt Stundensatz.</h1>
             <p className="page-intro-deck">
               pmax betreut Google Ads und Paid Media zu einer festen Monatspauschale, meist
               1.500–5.000 € im Monat, je nach Kanälen und Umfang. Keine Stundenabrechnung und nie ein
@@ -112,7 +113,7 @@ export default function PreisePage() {
 
         <section className="section">
           <div className="container">
-            <div className="prose reveal">
+            <ProseWithToc lang="de" extra={[{ label: 'Fragen, beantwortet', href: '#faq-h' }]} prose={<>
               <div className="cmp-takeaway">
                 <span className="k">Kurz gesagt</span>
                 <p>
@@ -253,7 +254,7 @@ export default function PreisePage() {
                 <Link href="/pricing/">Englisch (Pricing)</Link> und{' '}
                 <Link href="/es/precios/">Spanisch (Precios)</Link>.
               </p>
-            </div>
+            </>} />
           </div>
         </section>
 

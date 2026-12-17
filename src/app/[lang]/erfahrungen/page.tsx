@@ -4,6 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import SectionHead from '@/components/SectionHead'
+import ProseWithToc from '@/components/ProseWithToc'
 import PromoBlock from '@/components/PromoBlock'
 import { breadcrumb, faqPage, orgRef } from '@/lib/schema'
 import { testimonials, SORTLIST_PROFILE } from '@/lib/content/testimonials'
@@ -103,7 +104,7 @@ export default function ErfahrungenPage() {
               <span>Erfahrungen</span>
             </nav>
             <span className="page-intro-eyebrow">Erfahrungen · Stand 15. Dezember 2026</span>
-            <h1 className="page-intro-title">pmax Erfahrungen: <br />was unsere Kunden sagen.</h1>
+            <h1 className="page-intro-title page-intro-title--long">pmax Erfahrungen: <br />was unsere Kunden sagen.</h1>
             <p className="page-intro-deck">
               Auf Sortlist haben uns fünf Kunden bewertet, alle mit 5 von 5 Punkten. Bei Google sind es
               zwei Bewertungen (5,0), auf Clutch eine verifizierte Bewertung (5,0). Hier stehen alle
@@ -115,7 +116,7 @@ export default function ErfahrungenPage() {
 
         <section className="section">
           <div className="container">
-            <div className="prose reveal">
+            <ProseWithToc lang="de" extra={[{ label: 'Fragen, beantwortet', href: '#faq-h' }]} prose={<>
               <div className="cmp-takeaway">
                 <span className="k">Kurz gesagt</span>
                 <p>
@@ -276,7 +277,7 @@ export default function ErfahrungenPage() {
                 <Link href="/reviews/">Englisch (Reviews)</Link> und{' '}
                 <Link href="/es/opiniones/">Spanisch (Opiniones)</Link>.
               </p>
-            </div>
+            </>} />
           </div>
         </section>
 

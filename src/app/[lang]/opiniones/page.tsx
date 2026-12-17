@@ -4,6 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import SectionHead from '@/components/SectionHead'
+import ProseWithToc from '@/components/ProseWithToc'
 import PromoBlock from '@/components/PromoBlock'
 import { breadcrumb, faqPage, orgRef } from '@/lib/schema'
 import { testimonials, SORTLIST_PROFILE } from '@/lib/content/testimonials'
@@ -104,7 +105,7 @@ export default function OpinionesPage() {
               <span>Opiniones</span>
             </nav>
             <span className="page-intro-eyebrow">Opiniones · a 15 de diciembre de 2026</span>
-            <h1 className="page-intro-title">Opiniones sobre pmax. <br />Con las críticas incluidas.</h1>
+            <h1 className="page-intro-title page-intro-title--long">Opiniones sobre pmax. <br />Con las críticas incluidas.</h1>
             <p className="page-intro-deck">
               Cinco clientes nos han valorado en Sortlist, todos con 5 sobre 5. En Google tenemos dos
               reseñas (5,0) y en Clutch, una reseña verificada (5,0). Aquí están todas, con su fuente y su
@@ -115,7 +116,7 @@ export default function OpinionesPage() {
 
         <section className="section">
           <div className="container">
-            <div className="prose reveal">
+            <ProseWithToc lang="es" extra={[{ label: 'Preguntas frecuentes', href: '#faq-h' }]} prose={<>
               <div className="cmp-takeaway">
                 <span className="k">En resumen</span>
                 <p>
@@ -283,7 +284,7 @@ export default function OpinionesPage() {
                 <Link href="/reviews/">inglés (Reviews)</Link> y en{' '}
                 <Link href="/de/erfahrungen/">alemán (Erfahrungen)</Link>.
               </p>
-            </div>
+            </>} />
           </div>
         </section>
 

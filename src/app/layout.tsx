@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Space_Grotesk, Space_Mono, Newsreader, Anton } from 'next/font/google'
 import Script from 'next/script'
 import RevealObserver from '@/components/RevealObserver'
+import TableLabels from '@/components/TableLabels'
 import CursorDot from '@/components/CursorDot'
 import CookieBanner from '@/components/CookieBanner'
 import ScrollDepth from '@/components/ScrollDepth'
@@ -121,6 +122,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </noscript>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(globalJsonLd) }} />
         <RevealObserver />
+        <TableLabels />
         <CursorDot />
         <CookieBanner />
         <ScrollDepth />

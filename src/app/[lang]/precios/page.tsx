@@ -4,6 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FaqList from '@/components/FaqList'
 import SectionHead from '@/components/SectionHead'
+import ProseWithToc from '@/components/ProseWithToc'
 import PromoBlock from '@/components/PromoBlock'
 import { breadcrumb, faqPage, orgRef } from '@/lib/schema'
 
@@ -99,7 +100,7 @@ export default function PreciosPage() {
               <span>Precios</span>
             </nav>
             <span className="page-intro-eyebrow">Precios · Google Ads y medios de pago</span>
-            <h1 className="page-intro-title">Agencia de Google Ads con tarifa fija: <br />cuánto cuesta en España.</h1>
+            <h1 className="page-intro-title page-intro-title--long">Agencia de Google Ads con tarifa fija: <br />cuánto cuesta en España.</h1>
             <p className="page-intro-deck">
               En España, los planes estandarizados de gestión de Google Ads que publican las agencias
               empiezan entre 75 y 150 € al mes para cuentas pequeñas, y las cuentas grandes pasan de
@@ -112,7 +113,7 @@ export default function PreciosPage() {
 
         <section className="section">
           <div className="container">
-            <div className="prose reveal">
+            <ProseWithToc lang="es" extra={[{ label: 'Preguntas frecuentes', href: '#faq-h' }]} prose={<>
               <div className="cmp-takeaway">
                 <span className="k">En resumen</span>
                 <p>
@@ -252,7 +253,7 @@ export default function PreciosPage() {
                 <Link href="/pricing/">inglés (Pricing)</Link> y{' '}
                 <Link href="/de/preise/">alemán (Preise)</Link>.
               </p>
-            </div>
+            </>} />
           </div>
         </section>
 
