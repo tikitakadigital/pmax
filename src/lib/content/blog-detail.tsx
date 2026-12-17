@@ -911,7 +911,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
       <h2 id="mallorca-different">What makes Mallorca different</h2>
       <p>Three things drive the difference:</p>
       <ol>
-        <li><strong>Language complexity.</strong> Customers here search in Spanish, German, English and sometimes Mallorquín — often the same person across multiple sessions before they decide. A campaign built around Spanish keywords misses 40–60% of commercial search intent depending on the season. Most agencies don't have the infrastructure to run campaigns in all four languages.</li>
+        <li><strong>Language complexity.</strong> Customers here search in Spanish, German and English — often the same person across multiple sessions before they decide. A campaign built around Spanish keywords misses 40–60% of commercial search intent depending on the season. Most agencies don't have the infrastructure to run campaigns in all four languages.</li>
         <li><strong>Severe seasonality.</strong> The 12 weeks between June and September account for 50–70% of annual revenue for most hospitality and tourism businesses. A campaign running flat budgets year-round destroys value during shoulder months. Bid strategies need to be built around the actual demand curve, not the annual average.</li>
         <li><strong>Wrong default targeting.</strong> Google Ads ships with "Presence or interest" as the location setting. For a local business in Mallorca, this means showing ads to anyone in Spain who has ever shown interest in Mallorca — millions of people, very few of them your customers. This needs to be changed on day one. Many agencies haven't done it.</li>
       </ol>
@@ -3227,7 +3227,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         <h2>The default geo settings are wrong</h2>
         <p>Google Ads ships with “Presence or interest” as the default location setting. For local Mallorca businesses, this means showing ads to anyone in Spain who has ever shown “interest” in Mallorca — which is millions of people who will never become customers. Switch to “Presence only” on day one.</p>
         <h2>Language settings cut both ways</h2>
-        <p>Mallorca customers Google in Spanish, Catalan, German and English — sometimes all four in a single search session. Do not pick one language. Build separate campaigns per language, with translated keywords, translated ads, and translated landing pages. Auto-translate copies cost you 30–40% of performance.</p>
+        <p>Mallorca customers Google in Spanish, German and English — sometimes all three in a single search session. Do not pick one language. Build separate campaigns per language, with translated keywords, translated ads, and translated landing pages. Auto-translate copies cost you 30–40% of performance.</p>
         <h2>Local conversion tracking</h2>
         <p>For physical-location businesses (restaurants, agencies, clinics), call tracking and in-person visit tracking matter more than form fills. Set them up. Google’s “Store visits” conversion is free and underused.</p>
         <h2>Bidding for tourist seasonality</h2>

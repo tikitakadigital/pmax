@@ -5080,7 +5080,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         <h2>La configuración geográfica predeterminada está mal</h2>
         <p>Google Ads viene con «Presencia o interés» como configuración de ubicación predeterminada. Para negocios locales en Mallorca, esto significa mostrar anuncios a cualquier persona en España que haya mostrado alguna vez «interés» en Mallorca — millones de personas que nunca serán clientes. Cambia a «Solo presencia» el primer día.</p>
         <h2>La configuración de idioma afecta en ambos sentidos</h2>
-        <p>Los clientes de Mallorca buscan en español, catalán, alemán e inglés — a veces los cuatro en una misma sesión de búsqueda. No elijas un solo idioma. Construye campañas separadas por idioma, con palabras clave, anuncios y landing pages traducidos. Las copias autotraducidas te cuestan un 30–40 % del rendimiento.</p>
+        <p>Los clientes de Mallorca buscan en español, alemán e inglés — a veces los tres en una misma sesión de búsqueda. No elijas un solo idioma. Construye campañas separadas por idioma, con palabras clave, anuncios y landing pages traducidos. Las copias autotraducidas te cuestan un 30–40 % del rendimiento.</p>
         <h2>Tracking de conversiones local</h2>
         <p>Para negocios con ubicación física (restaurantes, agencias, clínicas), el tracking de llamadas y el tracking de visitas en persona importan más que los formularios completados. Configúralos. La conversión «Store visits» de Google es gratuita e infrautilizada.</p>
         <h2>Pujas para la estacionalidad turística</h2>
@@ -5726,7 +5726,7 @@ WHERE campaign.advertising_channel_type = 'PERFORMANCE_MAX'`}</code></pre>
         <h2>Por qué Mallorca es diferente</h2>
         <p>Tres variables impulsan la diferencia:</p>
         <ol>
-          <li><strong>Complejidad lingüística.</strong> Tus clientes buscan en español, alemán, inglés y a veces en mallorquín —muchas veces el mismo perfil de cliente, en varias sesiones, antes de decidir. Una campaña construida solo sobre palabras clave en español pierde entre el 40 y el 60 % del intento de búsqueda comercial según la temporada. La mayoría de las agencias no tienen la capacidad operativa para construir campañas en los cuatro idiomas.</li>
+          <li><strong>Complejidad lingüística.</strong> Tus clientes buscan en español, alemán e inglés —muchas veces el mismo perfil de cliente, en varias sesiones, antes de decidir. Una campaña construida solo sobre palabras clave en español pierde entre el 40 y el 60 % del intento de búsqueda comercial según la temporada. La mayoría de las agencias no tienen la capacidad operativa para construir campañas en los cuatro idiomas.</li>
           <li><strong>Estacionalidad pronunciada.</strong> Las 12 semanas entre junio y septiembre concentran el 50–70 % de la facturación anual en hostelería y turismo. Una campaña con presupuesto plano todo el año destruye valor en temporada baja. Las estrategias de puja deben construirse sobre la curva real de demanda, no sobre el promedio anual.</li>
           <li><strong>Geolocalización predeterminada incorrecta.</strong> Google Ads viene por defecto con «Presencia o interés» como configuración de ubicación. Para un negocio local en Mallorca, esto significa mostrar anuncios a cualquier persona en España que haya mostrado algún interés en la isla —millones de personas, muy pocas de ellas clientes reales. Hay que cambiarlo el primer día. Muchas agencias no lo han hecho.</li>
         </ol>
